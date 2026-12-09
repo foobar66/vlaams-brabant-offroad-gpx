@@ -26,3 +26,9 @@ Python-scripts om onverharde wegen, trage wegen, buurtwegen en voetwegen uit Ope
 ```
 
 Geen externe Python-packages vereist (enkel de standaardbibliotheek).
+
+## Licentie & Bronvermelding
+
+- **Scripts (`*.py`)**: beschikbaar onder de [MIT License](LICENSE).
+- **GPX-data (`gpx/`)**: kaartgegevens © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), beschikbaar onder de [Open Database License (ODbL 1.0)](https://opendatacommons.org/licenses/odbl/).
+
