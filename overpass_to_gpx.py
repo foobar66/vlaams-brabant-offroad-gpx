@@ -252,7 +252,7 @@ def build_trk_element(
 
 
 def write_gpx_document(tracks: list[ET.Element], output_path: Path) -> None:
-    """Schrijf één of meerdere <trk>-elementen als geldig GPX 1.1-bestand weg."""
+    """Schrijf één of meerdere <trk>-elementen als geldig GPX 1.1-bestand weg met OSM-attributie."""
     gpx = ET.Element(
         "gpx",
         {
@@ -261,6 +261,13 @@ def write_gpx_document(tracks: list[ET.Element], output_path: Path) -> None:
             "xmlns": GPX_NS,
         },
     )
+
+    metadata = ET.SubElement(gpx, "metadata")
+    copyright_el = ET.SubElement(metadata, "copyright", {"author": "OpenStreetMap contributors"})
+    ET.SubElement(copyright_el, "license").text = "https://opendatacommons.org/licenses/odbl/"
+    link_el = ET.SubElement(metadata, "link", {"href": "https://www.openstreetmap.org/copyright"})
+    ET.SubElement(link_el, "text").text = "© OpenStreetMap contributors (ODbL 1.0)"
+
     for trk in tracks:
         gpx.append(trk)
 

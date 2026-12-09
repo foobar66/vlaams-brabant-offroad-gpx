@@ -1,5 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <copyright author="OpenStreetMap contributors">
+      <license>https://opendatacommons.org/licenses/odbl/</license>
+    </copyright>
+    <link href="https://www.openstreetmap.org/copyright">
+      <text>© OpenStreetMap contributors (ODbL 1.0)</text>
+    </link>
+  </metadata>
   <trk>
     <name>Way 24037492</name>
     <desc>gemeente=Tremelo, osm_way_id=24037492, highway=track</desc>

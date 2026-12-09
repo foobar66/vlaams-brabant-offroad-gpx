@@ -1,5 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <copyright author="OpenStreetMap contributors">
+      <license>https://opendatacommons.org/licenses/odbl/</license>
+    </copyright>
+    <link href="https://www.openstreetmap.org/copyright">
+      <text>© OpenStreetMap contributors (ODbL 1.0)</text>
+    </link>
+  </metadata>
   <trk>
     <name>Buurtweg 4 - Tisseltstraat</name>
     <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=4831222, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate</desc>
