@@ -1,0 +1,1636 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Geburenstraat - Rue des Voisins</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=23147693, highway=unclassified, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8521793" lon="4.4818584" />
+      <trkpt lat="50.8521233" lon="4.4817506" />
+      <trkpt lat="50.8518905" lon="4.4815087" />
+      <trkpt lat="50.8518230" lon="4.4814151" />
+      <trkpt lat="50.8517822" lon="4.4813488" />
+      <trkpt lat="50.8517539" lon="4.4813095" />
+      <trkpt lat="50.8515552" lon="4.4810738" />
+      <trkpt lat="50.8514019" lon="4.4809001" />
+      <trkpt lat="50.8513436" lon="4.4808312" />
+      <trkpt lat="50.8511195" lon="4.4805667" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hippodroomlaan / Renbaanlaan - Avenue de l'Hippodrome</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=28762029, highway=track, surface=unpaved, tracktype=grade3, smoothness=intermediate, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8576382" lon="4.4968228" />
+      <trkpt lat="50.8575708" lon="4.4970065" />
+      <trkpt lat="50.8572553" lon="4.4977261" />
+      <trkpt lat="50.8570465" lon="4.4980332" />
+      <trkpt lat="50.8568438" lon="4.4982602" />
+      <trkpt lat="50.8564177" lon="4.4986015" />
+      <trkpt lat="50.8559973" lon="4.4989418" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vosberg</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=30145153, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8384906" lon="4.5022499" />
+      <trkpt lat="50.8381305" lon="4.5022955" />
+      <trkpt lat="50.8378856" lon="4.5023117" />
+      <trkpt lat="50.8374138" lon="4.5023329" />
+      <trkpt lat="50.8370326" lon="4.5023436" />
+      <trkpt lat="50.8368914" lon="4.5023662" />
+      <trkpt lat="50.8367917" lon="4.5023815" />
+      <trkpt lat="50.8365652" lon="4.5024414" />
+      <trkpt lat="50.8361272" lon="4.5026049" />
+      <trkpt lat="50.8360867" lon="4.5026087" />
+      <trkpt lat="50.8360079" lon="4.5025972" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Perkstraat - Rue Perk</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=30628562, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8462821" lon="4.5087672" />
+      <trkpt lat="50.8462210" lon="4.5086483" />
+      <trkpt lat="50.8460297" lon="4.5085964" />
+      <trkpt lat="50.8447491" lon="4.5082491" />
+      <trkpt lat="50.8439702" lon="4.5080658" />
+      <trkpt lat="50.8438642" lon="4.5080447" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kievitlaan - Avenue du Vanneau</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=30629887, highway=path, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8546570" lon="4.4953216" />
+      <trkpt lat="50.8549282" lon="4.4951620" />
+      <trkpt lat="50.8550302" lon="4.4951065" />
+      <trkpt lat="50.8558429" lon="4.4946773" />
+      <trkpt lat="50.8559777" lon="4.4945513" />
+      <trkpt lat="50.8560933" lon="4.4943481" />
+      <trkpt lat="50.8561844" lon="4.4940931" />
+      <trkpt lat="50.8566827" lon="4.4924972" />
+      <trkpt lat="50.8569265" lon="4.4919822" />
+      <trkpt lat="50.8575225" lon="4.4909265" />
+      <trkpt lat="50.8577447" lon="4.4905403" />
+      <trkpt lat="50.8582702" lon="4.4898536" />
+      <trkpt lat="50.8583720" lon="4.4897138" />
+      <trkpt lat="50.8587220" lon="4.4890702" />
+      <trkpt lat="50.8588466" lon="4.4887717" />
+      <trkpt lat="50.8589918" lon="4.4884240" />
+      <trkpt lat="50.8593630" lon="4.4877006" />
+      <trkpt lat="50.8594281" lon="4.4875611" />
+      <trkpt lat="50.8594837" lon="4.4874094" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grote Geeststraat</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=30666185, highway=track, surface=gravel, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8526090" lon="4.5053103" />
+      <trkpt lat="50.8528367" lon="4.5037148" />
+      <trkpt lat="50.8530142" lon="4.5025159" />
+      <trkpt lat="50.8530817" lon="4.5019382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oudergemseweg - Chemin d'Auderghem</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=31658220, highway=track, surface=gravel, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8415460" lon="4.5022242" />
+      <trkpt lat="50.8407049" lon="4.5003131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sint-Hubertuslaan - Avenue Saint-Hubert</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=32844529, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8494196" lon="4.5016204" />
+      <trkpt lat="50.8492170" lon="4.5013384" />
+      <trkpt lat="50.8491419" lon="4.5012801" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 33572286</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=33572286, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8483351" lon="4.4920211" />
+      <trkpt lat="50.8483588" lon="4.4921064" />
+      <trkpt lat="50.8483762" lon="4.4921691" />
+      <trkpt lat="50.8483700" lon="4.4924506" />
+      <trkpt lat="50.8483201" lon="4.4924183" />
+      <trkpt lat="50.8482765" lon="4.4924074" />
+      <trkpt lat="50.8481936" lon="4.4924166" />
+      <trkpt lat="50.8480571" lon="4.4924791" />
+      <trkpt lat="50.8479714" lon="4.4924556" />
+      <trkpt lat="50.8479095" lon="4.4924161" />
+      <trkpt lat="50.8478791" lon="4.4923538" />
+      <trkpt lat="50.8478404" lon="4.4922569" />
+      <trkpt lat="50.8477999" lon="4.4920778" />
+      <trkpt lat="50.8477709" lon="4.4920549" />
+      <trkpt lat="50.8477055" lon="4.4920630" />
+      <trkpt lat="50.8476265" lon="4.4921171" />
+      <trkpt lat="50.8476029" lon="4.4921493" />
+      <trkpt lat="50.8475905" lon="4.4922376" />
+      <trkpt lat="50.8475713" lon="4.4924131" />
+      <trkpt lat="50.8474951" lon="4.4925561" />
+      <trkpt lat="50.8474577" lon="4.4926262" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grote Oppemweg - Grand Chemin d'Oppem</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=33574402, highway=track, surface=ground, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8390242" lon="4.4961759" />
+      <trkpt lat="50.8389658" lon="4.4963394" />
+      <trkpt lat="50.8386897" lon="4.4969501" />
+      <trkpt lat="50.8385675" lon="4.4971823" />
+      <trkpt lat="50.8382450" lon="4.4977133" />
+      <trkpt lat="50.8381846" lon="4.4978222" />
+      <trkpt lat="50.8381356" lon="4.4979467" />
+      <trkpt lat="50.8380564" lon="4.4982175" />
+      <trkpt lat="50.8379507" lon="4.4986541" />
+      <trkpt lat="50.8378651" lon="4.4989710" />
+      <trkpt lat="50.8378003" lon="4.4991885" />
+      <trkpt lat="50.8377169" lon="4.4994046" />
+      <trkpt lat="50.8374149" lon="4.5000710" />
+      <trkpt lat="50.8372197" lon="4.5005001" />
+      <trkpt lat="50.8368950" lon="4.5011987" />
+      <trkpt lat="50.8365101" lon="4.5019437" />
+      <trkpt lat="50.8362835" lon="4.5022695" />
+      <trkpt lat="50.8360079" lon="4.5025972" />
+      <trkpt lat="50.8356647" lon="4.5028163" />
+      <trkpt lat="50.8354147" lon="4.5029549" />
+      <trkpt lat="50.8352760" lon="4.5030123" />
+      <trkpt lat="50.8350750" lon="4.5031061" />
+      <trkpt lat="50.8347248" lon="4.5032886" />
+      <trkpt lat="50.8344216" lon="4.5034494" />
+      <trkpt lat="50.8341554" lon="4.5035934" />
+      <trkpt lat="50.8336487" lon="4.5038733" />
+      <trkpt lat="50.8333207" lon="4.5040557" />
+      <trkpt lat="50.8332922" lon="4.5040716" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 33587487</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=33587487, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8335387" lon="4.4955475" />
+      <trkpt lat="50.8336427" lon="4.4955799" />
+      <trkpt lat="50.8337485" lon="4.4956903" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 33587488</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=33587488, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8330397" lon="4.4954693" />
+      <trkpt lat="50.8328307" lon="4.4954500" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 34385600</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=34385600, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8373192" lon="4.4804320" />
+      <trkpt lat="50.8377605" lon="4.4807206" />
+      <trkpt lat="50.8377576" lon="4.4807615" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 34387217</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=34387217, highway=footway, surface=ground, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8297454" lon="4.4961878" />
+      <trkpt lat="50.8298824" lon="4.4963070" />
+      <trkpt lat="50.8300385" lon="4.4964418" />
+      <trkpt lat="50.8303255" lon="4.4967239" />
+      <trkpt lat="50.8303252" lon="4.4967730" />
+      <trkpt lat="50.8303267" lon="4.4968256" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koningstraatje - Petite rue du Roi</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=34388006, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8393272" lon="4.4915089" />
+      <trkpt lat="50.8392137" lon="4.4921908" />
+      <trkpt lat="50.8392061" lon="4.4923451" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oudergemseweg - Chemin d'Auderghem</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=34871148, highway=track, surface=mud, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8407049" lon="4.5003131" />
+      <trkpt lat="50.8404365" lon="4.4996794" />
+      <trkpt lat="50.8402784" lon="4.4989707" />
+      <trkpt lat="50.8400385" lon="4.4976560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vosberg</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=34871149, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8399856" lon="4.5014487" />
+      <trkpt lat="50.8399612" lon="4.5014776" />
+      <trkpt lat="50.8395796" lon="4.5019293" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 34923078</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=34923078, highway=track, surface=ground, tracktype=grade3, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.8333819" lon="4.5070605" />
+      <trkpt lat="50.8335929" lon="4.5070503" />
+      <trkpt lat="50.8339660" lon="4.5070323" />
+      <trkpt lat="50.8351960" lon="4.5069099" />
+      <trkpt lat="50.8355931" lon="4.5068741" />
+      <trkpt lat="50.8360489" lon="4.5068329" />
+      <trkpt lat="50.8364920" lon="4.5067804" />
+      <trkpt lat="50.8365579" lon="4.5067710" />
+      <trkpt lat="50.8366202" lon="4.5067482" />
+      <trkpt lat="50.8367686" lon="4.5067226" />
+      <trkpt lat="50.8369170" lon="4.5067115" />
+      <trkpt lat="50.8371046" lon="4.5066557" />
+      <trkpt lat="50.8375059" lon="4.5064619" />
+      <trkpt lat="50.8377078" lon="4.5063483" />
+      <trkpt lat="50.8379011" lon="4.5062153" />
+      <trkpt lat="50.8385492" lon="4.5057663" />
+      <trkpt lat="50.8387964" lon="4.5056544" />
+      <trkpt lat="50.8388809" lon="4.5056208" />
+      <trkpt lat="50.8389471" lon="4.5055690" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 34923079</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=34923079, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8389471" lon="4.5055690" />
+      <trkpt lat="50.8409821" lon="4.5037051" />
+      <trkpt lat="50.8412331" lon="4.5034665" />
+      <trkpt lat="50.8413106" lon="4.5033729" />
+      <trkpt lat="50.8416513" lon="4.5030328" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 51830946</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=51830946, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8553489" lon="4.5050181" />
+      <trkpt lat="50.8533929" lon="4.5016185" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 51830950</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=51830950, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8546438" lon="4.4874356" />
+      <trkpt lat="50.8546294" lon="4.4874720" />
+      <trkpt lat="50.8546192" lon="4.4875181" />
+      <trkpt lat="50.8545989" lon="4.4879043" />
+      <trkpt lat="50.8545913" lon="4.4882746" />
+      <trkpt lat="50.8546145" lon="4.4884437" />
+      <trkpt lat="50.8546495" lon="4.4886138" />
+      <trkpt lat="50.8546876" lon="4.4887780" />
+      <trkpt lat="50.8547105" lon="4.4890308" />
+      <trkpt lat="50.8547656" lon="4.4900515" />
+      <trkpt lat="50.8547935" lon="4.4901909" />
+      <trkpt lat="50.8548380" lon="4.4902754" />
+      <trkpt lat="50.8548883" lon="4.4902834" />
+      <trkpt lat="50.8549750" lon="4.4902752" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 51830951</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=51830951, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8548721" lon="4.4873887" />
+      <trkpt lat="50.8549434" lon="4.4875798" />
+      <trkpt lat="50.8549813" lon="4.4878202" />
+      <trkpt lat="50.8550247" lon="4.4882325" />
+      <trkpt lat="50.8550901" lon="4.4884600" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 58497576</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=58497576, highway=track, surface=unpaved, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8472123" lon="4.4985790" />
+      <trkpt lat="50.8473076" lon="4.4985265" />
+      <trkpt lat="50.8474369" lon="4.4984909" />
+      <trkpt lat="50.8476307" lon="4.4984183" />
+      <trkpt lat="50.8483567" lon="4.4980849" />
+      <trkpt lat="50.8487889" lon="4.4979126" />
+      <trkpt lat="50.8492218" lon="4.4977869" />
+      <trkpt lat="50.8499823" lon="4.4976351" />
+      <trkpt lat="50.8507226" lon="4.4976364" />
+      <trkpt lat="50.8512266" lon="4.4976209" />
+      <trkpt lat="50.8515928" lon="4.4975291" />
+      <trkpt lat="50.8519786" lon="4.4973256" />
+      <trkpt lat="50.8528759" lon="4.4965807" />
+      <trkpt lat="50.8532388" lon="4.4962764" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Elisabethlaan - Avenue Elisabeth</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=71747375, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8349918" lon="4.5091159" />
+      <trkpt lat="50.8352830" lon="4.5088257" />
+      <trkpt lat="50.8359954" lon="4.5081845" />
+      <trkpt lat="50.8362463" lon="4.5079587" />
+      <trkpt lat="50.8367235" lon="4.5075108" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 77039193</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=77039193, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8523815" lon="4.4910591" />
+      <trkpt lat="50.8524419" lon="4.4910553" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Elisabethlaan - Avenue Elisabeth</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=81959763, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8338501" lon="4.5100421" />
+      <trkpt lat="50.8341506" lon="4.5097845" />
+      <trkpt lat="50.8343210" lon="4.5096385" />
+      <trkpt lat="50.8344627" lon="4.5095281" />
+      <trkpt lat="50.8346520" lon="4.5093806" />
+      <trkpt lat="50.8349918" lon="4.5091159" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Gemeentestraatje</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=81959781, highway=footway, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8550901" lon="4.4884600" />
+      <trkpt lat="50.8551245" lon="4.4886138" />
+      <trkpt lat="50.8551383" lon="4.4887120" />
+      <trkpt lat="50.8551449" lon="4.4887994" />
+      <trkpt lat="50.8551576" lon="4.4891655" />
+      <trkpt lat="50.8551632" lon="4.4893473" />
+      <trkpt lat="50.8551579" lon="4.4894531" />
+      <trkpt lat="50.8551500" lon="4.4895671" />
+      <trkpt lat="50.8551385" lon="4.4896232" />
+      <trkpt lat="50.8551182" lon="4.4896780" />
+      <trkpt lat="50.8550697" lon="4.4898225" />
+      <trkpt lat="50.8550325" lon="4.4899791" />
+      <trkpt lat="50.8550170" lon="4.4900856" />
+      <trkpt lat="50.8550102" lon="4.4901533" />
+      <trkpt lat="50.8549925" lon="4.4902338" />
+      <trkpt lat="50.8549750" lon="4.4902752" />
+      <trkpt lat="50.8550340" lon="4.4903773" />
+      <trkpt lat="50.8550881" lon="4.4904699" />
+      <trkpt lat="50.8551254" lon="4.4905651" />
+      <trkpt lat="50.8551406" lon="4.4907206" />
+      <trkpt lat="50.8551077" lon="4.4911183" />
+      <trkpt lat="50.8550682" lon="4.4912448" />
+      <trkpt lat="50.8550018" lon="4.4913536" />
+      <trkpt lat="50.8548952" lon="4.4914940" />
+      <trkpt lat="50.8548172" lon="4.4916111" />
+      <trkpt lat="50.8547370" lon="4.4916818" />
+      <trkpt lat="50.8545971" lon="4.4917305" />
+      <trkpt lat="50.8544051" lon="4.4917950" />
+      <trkpt lat="50.8541746" lon="4.4917974" />
+      <trkpt lat="50.8538162" lon="4.4917519" />
+      <trkpt lat="50.8535200" lon="4.4917142" />
+      <trkpt lat="50.8534050" lon="4.4916380" />
+      <trkpt lat="50.8533140" lon="4.4916159" />
+      <trkpt lat="50.8532641" lon="4.4915867" />
+      <trkpt lat="50.8531677" lon="4.4915317" />
+      <trkpt lat="50.8530459" lon="4.4914752" />
+      <trkpt lat="50.8529229" lon="4.4913935" />
+      <trkpt lat="50.8527560" lon="4.4913584" />
+      <trkpt lat="50.8526376" lon="4.4913088" />
+      <trkpt lat="50.8525948" lon="4.4912993" />
+      <trkpt lat="50.8525618" lon="4.4913120" />
+      <trkpt lat="50.8524742" lon="4.4913489" />
+      <trkpt lat="50.8524277" lon="4.4913599" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 82970512</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=82970512, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8491419" lon="4.5012801" />
+      <trkpt lat="50.8490639" lon="4.5011093" />
+      <trkpt lat="50.8488820" lon="4.5008575" />
+      <trkpt lat="50.8487943" lon="4.5007817" />
+      <trkpt lat="50.8487027" lon="4.5006722" />
+      <trkpt lat="50.8486353" lon="4.5005725" />
+      <trkpt lat="50.8485847" lon="4.5005089" />
+      <trkpt lat="50.8485274" lon="4.5005482" />
+      <trkpt lat="50.8485013" lon="4.5005443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 85255166</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=85255166, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8543675" lon="4.4845809" />
+      <trkpt lat="50.8544067" lon="4.4847819" />
+      <trkpt lat="50.8544235" lon="4.4849829" />
+      <trkpt lat="50.8543936" lon="4.4851219" />
+      <trkpt lat="50.8541926" lon="4.4853371" />
+      <trkpt lat="50.8541842" lon="4.4854361" />
+      <trkpt lat="50.8542332" lon="4.4857022" />
+      <trkpt lat="50.8543565" lon="4.4862485" />
+      <trkpt lat="50.8545443" lon="4.4866365" />
+      <trkpt lat="50.8545529" lon="4.4866766" />
+      <trkpt lat="50.8545487" lon="4.4867227" />
+      <trkpt lat="50.8545135" lon="4.4869173" />
+      <trkpt lat="50.8545090" lon="4.4869736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sterrenveld - Champ des Étoiles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103501418, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8472316" lon="4.5048570" />
+      <trkpt lat="50.8471741" lon="4.5047914" />
+      <trkpt lat="50.8468884" lon="4.5045863" />
+      <trkpt lat="50.8468175" lon="4.5045158" />
+      <trkpt lat="50.8467194" lon="4.5041839" />
+      <trkpt lat="50.8466805" lon="4.5040391" />
+      <trkpt lat="50.8466339" lon="4.5039050" />
+      <trkpt lat="50.8465247" lon="4.5037829" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 103501420</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103501420, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8487622" lon="4.5041318" />
+      <trkpt lat="50.8482665" lon="4.5047512" />
+      <trkpt lat="50.8483130" lon="4.5048451" />
+      <trkpt lat="50.8483012" lon="4.5048800" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sterrenveld - Champ des Étoiles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103501424, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8466654" lon="4.5047823" />
+      <trkpt lat="50.8465367" lon="4.5043787" />
+      <trkpt lat="50.8466766" lon="4.5042705" />
+      <trkpt lat="50.8466623" lon="4.5042214" />
+      <trkpt lat="50.8467194" lon="4.5041839" />
+      <trkpt lat="50.8468981" lon="4.5040297" />
+      <trkpt lat="50.8470607" lon="4.5038889" />
+      <trkpt lat="50.8471147" lon="4.5038044" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zonneveld - Champ du Soleil</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503136, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8465586" lon="4.5063874" />
+      <trkpt lat="50.8464171" lon="4.5063565" />
+      <trkpt lat="50.8462473" lon="4.5063103" />
+      <trkpt lat="50.8462186" lon="4.5062888" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zonneveld - Champ du Soleil</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503139, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8458697" lon="4.5062624" />
+      <trkpt lat="50.8460866" lon="4.5060951" />
+      <trkpt lat="50.8460150" lon="4.5059314" />
+      <trkpt lat="50.8459858" lon="4.5058102" />
+      <trkpt lat="50.8459727" lon="4.5057854" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Leeuwerikenveld - Champs des Alouettes</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503140, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8451089" lon="4.5068287" />
+      <trkpt lat="50.8453481" lon="4.5066188" />
+      <trkpt lat="50.8453781" lon="4.5065785" />
+      <trkpt lat="50.8454061" lon="4.5065302" />
+      <trkpt lat="50.8454090" lon="4.5065047" />
+      <trkpt lat="50.8454145" lon="4.5064719" />
+      <trkpt lat="50.8455111" lon="4.5062894" />
+      <trkpt lat="50.8456536" lon="4.5060585" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Leeuwerikenveld - Champs des Alouettes</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503151, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8457303" lon="4.5068831" />
+      <trkpt lat="50.8455352" lon="4.5066723" />
+      <trkpt lat="50.8454674" lon="4.5065798" />
+      <trkpt lat="50.8454090" lon="4.5065047" />
+      <trkpt lat="50.8453112" lon="4.5063377" />
+      <trkpt lat="50.8452274" lon="4.5061211" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zonneveld - Champ du Soleil</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503152, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8460720" lon="4.5064939" />
+      <trkpt lat="50.8462186" lon="4.5062888" />
+      <trkpt lat="50.8463647" lon="4.5060226" />
+      <trkpt lat="50.8463748" lon="4.5059316" />
+      <trkpt lat="50.8464724" lon="4.5058055" />
+      <trkpt lat="50.8465355" lon="4.5053537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwaluwenveld - Champ des Hirondelles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503156, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8449027" lon="4.5044609" />
+      <trkpt lat="50.8450686" lon="4.5040015" />
+      <trkpt lat="50.8451589" lon="4.5037589" />
+      <trkpt lat="50.8453111" lon="4.5034002" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Leeuwerikenveld - Champs des Alouettes</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503158, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8454371" lon="4.5073588" />
+      <trkpt lat="50.8452781" lon="4.5071161" />
+      <trkpt lat="50.8451453" lon="4.5069232" />
+      <trkpt lat="50.8451089" lon="4.5068287" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zonneveld - Champ du Soleil</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503166, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8467649" lon="4.5067000" />
+      <trkpt lat="50.8466398" lon="4.5064826" />
+      <trkpt lat="50.8465890" lon="4.5064182" />
+      <trkpt lat="50.8465586" lon="4.5063874" />
+      <trkpt lat="50.8463647" lon="4.5060226" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Leeuwerikenveld - Champs des Alouettes</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503168, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8452781" lon="4.5071161" />
+      <trkpt lat="50.8454120" lon="4.5068990" />
+      <trkpt lat="50.8455250" lon="4.5067059" />
+      <trkpt lat="50.8455352" lon="4.5066723" />
+      <trkpt lat="50.8457398" lon="4.5061366" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boekweitveld - Champ du Sarrasin</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103503173, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8472653" lon="4.5057895" />
+      <trkpt lat="50.8472410" lon="4.5056954" />
+      <trkpt lat="50.8472402" lon="4.5056176" />
+      <trkpt lat="50.8473198" lon="4.5053990" />
+      <trkpt lat="50.8474435" lon="4.5051592" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwaluwenveld - Champ des Hirondelles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103652378, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8454326" lon="4.5044270" />
+      <trkpt lat="50.8454422" lon="4.5043733" />
+      <trkpt lat="50.8454425" lon="4.5042971" />
+      <trkpt lat="50.8454174" lon="4.5042309" />
+      <trkpt lat="50.8453421" lon="4.5040856" />
+      <trkpt lat="50.8451589" lon="4.5037589" />
+      <trkpt lat="50.8449388" lon="4.5034233" />
+      <trkpt lat="50.8449129" lon="4.5033746" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Witte-Dovennetellaan - Avenue du Lamier Blanc</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103652381, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8459157" lon="4.5043581" />
+      <trkpt lat="50.8458062" lon="4.5046853" />
+      <trkpt lat="50.8457747" lon="4.5047653" />
+      <trkpt lat="50.8457041" lon="4.5049605" />
+      <trkpt lat="50.8456787" lon="4.5050342" />
+      <trkpt lat="50.8457000" lon="4.5051018" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwaluwenveld - Champ des Hirondelles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103652383, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8449388" lon="4.5034233" />
+      <trkpt lat="50.8448195" lon="4.5036082" />
+      <trkpt lat="50.8446247" lon="4.5039576" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwaluwenveld - Champ des Hirondelles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=103652385, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8448195" lon="4.5036082" />
+      <trkpt lat="50.8450533" lon="4.5039973" />
+      <trkpt lat="50.8450686" lon="4.5040015" />
+      <trkpt lat="50.8452426" lon="4.5042222" />
+      <trkpt lat="50.8454326" lon="4.5044270" />
+      <trkpt lat="50.8457747" lon="4.5047653" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 104687205</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=104687205, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8326720" lon="4.4869870" />
+      <trkpt lat="50.8326932" lon="4.4872378" />
+      <trkpt lat="50.8325200" lon="4.4877588" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 104853325</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=104853325, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8337845" lon="4.4880559" />
+      <trkpt lat="50.8338255" lon="4.4880579" />
+      <trkpt lat="50.8338961" lon="4.4883791" />
+      <trkpt lat="50.8343725" lon="4.4880755" />
+      <trkpt lat="50.8347024" lon="4.4877123" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 108457692</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=108457692, highway=footway, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8483508" lon="4.4926470" />
+      <trkpt lat="50.8483652" lon="4.4925000" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Elisabethlaan - Avenue Elisabeth</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=109843417, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8336480" lon="4.5102393" />
+      <trkpt lat="50.8337900" lon="4.5100999" />
+      <trkpt lat="50.8338501" lon="4.5100421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 114393898</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=114393898, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8446941" lon="4.4855231" />
+      <trkpt lat="50.8446874" lon="4.4856009" />
+      <trkpt lat="50.8446443" lon="4.4857006" />
+      <trkpt lat="50.8444870" lon="4.4858526" />
+      <trkpt lat="50.8444354" lon="4.4859025" />
+      <trkpt lat="50.8444107" lon="4.4859264" />
+      <trkpt lat="50.8443715" lon="4.4859175" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 114393901</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=114393901, highway=footway, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8443715" lon="4.4859175" />
+      <trkpt lat="50.8443655" lon="4.4859093" />
+      <trkpt lat="50.8443420" lon="4.4858770" />
+      <trkpt lat="50.8443264" lon="4.4858128" />
+      <trkpt lat="50.8443426" lon="4.4857316" />
+      <trkpt lat="50.8443554" lon="4.4856913" />
+      <trkpt lat="50.8443746" lon="4.4856309" />
+      <trkpt lat="50.8443978" lon="4.4855534" />
+      <trkpt lat="50.8445041" lon="4.4853212" />
+      <trkpt lat="50.8445244" lon="4.4853119" />
+      <trkpt lat="50.8445632" lon="4.4852993" />
+      <trkpt lat="50.8446002" lon="4.4853188" />
+      <trkpt lat="50.8446616" lon="4.4853820" />
+      <trkpt lat="50.8446933" lon="4.4854596" />
+      <trkpt lat="50.8446941" lon="4.4855231" />
+      <trkpt lat="50.8447939" lon="4.4855463" />
+      <trkpt lat="50.8448338" lon="4.4856098" />
+      <trkpt lat="50.8449077" lon="4.4855937" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 114583892</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=114583892, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8400385" lon="4.4976560" />
+      <trkpt lat="50.8400174" lon="4.4982769" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Windmolenstraat - Rue du Moulin à Vent</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=114584035, highway=track, surface=dirt, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8400385" lon="4.4976560" />
+      <trkpt lat="50.8398407" lon="4.4983221" />
+      <trkpt lat="50.8396860" lon="4.4988865" />
+      <trkpt lat="50.8396589" lon="4.4995474" />
+      <trkpt lat="50.8397293" lon="4.5002598" />
+      <trkpt lat="50.8395796" lon="4.5019293" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Windmolenstraat - Rue du Moulin à Vent</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=114584104, highway=track, surface=compacted, tracktype=grade2, smoothness=bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8401091" lon="4.4960246" />
+      <trkpt lat="50.8401082" lon="4.4967972" />
+      <trkpt lat="50.8400385" lon="4.4976560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 118220634</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=118220634, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8467999" lon="4.4926894" />
+      <trkpt lat="50.8467949" lon="4.4926688" />
+      <trkpt lat="50.8467761" lon="4.4926117" />
+      <trkpt lat="50.8467396" lon="4.4925675" />
+      <trkpt lat="50.8466938" lon="4.4925308" />
+      <trkpt lat="50.8466610" lon="4.4925265" />
+      <trkpt lat="50.8466203" lon="4.4925351" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 118220751</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=118220751, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8463306" lon="4.4936483" />
+      <trkpt lat="50.8463574" lon="4.4936641" />
+      <trkpt lat="50.8464708" lon="4.4930898" />
+      <trkpt lat="50.8464658" lon="4.4929304" />
+      <trkpt lat="50.8465530" lon="4.4923836" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 134725816</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=134725816, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8519475" lon="4.4827247" />
+      <trkpt lat="50.8519378" lon="4.4828776" />
+      <trkpt lat="50.8518179" lon="4.4831841" />
+      <trkpt lat="50.8517141" lon="4.4834495" />
+      <trkpt lat="50.8517053" lon="4.4834833" />
+      <trkpt lat="50.8517050" lon="4.4835177" />
+      <trkpt lat="50.8517096" lon="4.4835739" />
+      <trkpt lat="50.8517053" lon="4.4836334" />
+      <trkpt lat="50.8516944" lon="4.4836884" />
+      <trkpt lat="50.8516740" lon="4.4837298" />
+      <trkpt lat="50.8516440" lon="4.4837634" />
+      <trkpt lat="50.8516112" lon="4.4838202" />
+      <trkpt lat="50.8515946" lon="4.4838674" />
+      <trkpt lat="50.8515865" lon="4.4839161" />
+      <trkpt lat="50.8515886" lon="4.4839681" />
+      <trkpt lat="50.8516008" lon="4.4840090" />
+      <trkpt lat="50.8519251" lon="4.4843243" />
+      <trkpt lat="50.8519791" lon="4.4843265" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143397561</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=143397561, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8501217" lon="4.5049789" />
+      <trkpt lat="50.8500226" lon="4.5049542" />
+      <trkpt lat="50.8499988" lon="4.5049511" />
+      <trkpt lat="50.8499739" lon="4.5049521" />
+      <trkpt lat="50.8498357" lon="4.5049647" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143402054</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=143402054, highway=path, surface=fine_gravel, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8457527" lon="4.4868626" />
+      <trkpt lat="50.8458472" lon="4.4868821" />
+      <trkpt lat="50.8462452" lon="4.4874962" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147663004</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=147663004, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8556626" lon="4.4869587" />
+      <trkpt lat="50.8556576" lon="4.4868107" />
+      <trkpt lat="50.8556538" lon="4.4862520" />
+      <trkpt lat="50.8559517" lon="4.4862366" />
+      <trkpt lat="50.8559592" lon="4.4860282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sterrenveld - Champ des Étoiles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149027816, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8473469" lon="4.5045727" />
+      <trkpt lat="50.8472225" lon="4.5044294" />
+      <trkpt lat="50.8468981" lon="4.5040297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 149027846</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149027846, highway=service, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8495324" lon="4.5027359" />
+      <trkpt lat="50.8493565" lon="4.5025059" />
+      <trkpt lat="50.8493453" lon="4.5024654" />
+      <trkpt lat="50.8493606" lon="4.5024022" />
+      <trkpt lat="50.8496237" lon="4.5018740" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlindersveld - Champ des Papillons</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149029505, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8456097" lon="4.5077157" />
+      <trkpt lat="50.8456254" lon="4.5076910" />
+      <trkpt lat="50.8457772" lon="4.5075087" />
+      <trkpt lat="50.8458820" lon="4.5073181" />
+      <trkpt lat="50.8458887" lon="4.5072792" />
+      <trkpt lat="50.8458861" lon="4.5072180" />
+      <trkpt lat="50.8457690" lon="4.5069520" />
+      <trkpt lat="50.8457499" lon="4.5069091" />
+      <trkpt lat="50.8457303" lon="4.5068831" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlindersveld - Champ des Papillons</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149029511, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8457690" lon="4.5069520" />
+      <trkpt lat="50.8458753" lon="4.5067375" />
+      <trkpt lat="50.8460174" lon="4.5065128" />
+      <trkpt lat="50.8460720" lon="4.5064939" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zonneveld - Champ du Soleil</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149029514, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8463748" lon="4.5059316" />
+      <trkpt lat="50.8463075" lon="4.5059294" />
+      <trkpt lat="50.8460866" lon="4.5060951" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlindersveld - Champ des Papillons</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149029516, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8458753" lon="4.5067375" />
+      <trkpt lat="50.8460531" lon="4.5070426" />
+      <trkpt lat="50.8460684" lon="4.5070755" />
+      <trkpt lat="50.8460904" lon="4.5071192" />
+      <trkpt lat="50.8460996" lon="4.5074026" />
+      <trkpt lat="50.8460922" lon="4.5074369" />
+      <trkpt lat="50.8460277" lon="4.5075179" />
+      <trkpt lat="50.8456961" lon="4.5078873" />
+      <trkpt lat="50.8456097" lon="4.5077157" />
+      <trkpt lat="50.8455500" lon="4.5077258" />
+      <trkpt lat="50.8455026" lon="4.5077446" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zonneveld - Champ du Soleil</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149029519, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8460866" lon="4.5060951" />
+      <trkpt lat="50.8462186" lon="4.5062888" />
+      <trkpt lat="50.8463261" lon="4.5064558" />
+      <trkpt lat="50.8464331" lon="4.5066349" />
+      <trkpt lat="50.8466076" lon="4.5068933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bloemenveld - Champs des Fleurs</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149029744, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8443358" lon="4.5043414" />
+      <trkpt lat="50.8446169" lon="4.5049738" />
+      <trkpt lat="50.8447683" lon="4.5053219" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bloemenveld - Champs des Fleurs</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=149029746, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8441182" lon="4.5045876" />
+      <trkpt lat="50.8441193" lon="4.5046453" />
+      <trkpt lat="50.8441680" lon="4.5048948" />
+      <trkpt lat="50.8442325" lon="4.5051696" />
+      <trkpt lat="50.8442891" lon="4.5053735" />
+      <trkpt lat="50.8443645" lon="4.5056170" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165821689</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=165821689, highway=footway, surface=ground, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8341118" lon="4.5105691" />
+      <trkpt lat="50.8341529" lon="4.5106794" />
+      <trkpt lat="50.8346619" lon="4.5120447" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 168846426</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=168846426, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8337497" lon="4.4982997" />
+      <trkpt lat="50.8337257" lon="4.4981787" />
+      <trkpt lat="50.8337215" lon="4.4981575" />
+      <trkpt lat="50.8337196" lon="4.4981480" />
+      <trkpt lat="50.8336981" lon="4.4980394" />
+      <trkpt lat="50.8336824" lon="4.4979523" />
+      <trkpt lat="50.8336877" lon="4.4978840" />
+      <trkpt lat="50.8337118" lon="4.4978496" />
+      <trkpt lat="50.8337520" lon="4.4978199" />
+      <trkpt lat="50.8340808" lon="4.4976211" />
+      <trkpt lat="50.8349338" lon="4.4971441" />
+      <trkpt lat="50.8349764" lon="4.4971343" />
+      <trkpt lat="50.8350251" lon="4.4972258" />
+      <trkpt lat="50.8351782" lon="4.4976007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 168846429</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=168846429, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8356656" lon="4.4972332" />
+      <trkpt lat="50.8356112" lon="4.4973047" />
+      <trkpt lat="50.8355347" lon="4.4973521" />
+      <trkpt lat="50.8351782" lon="4.4976007" />
+      <trkpt lat="50.8351359" lon="4.4976316" />
+      <trkpt lat="50.8349710" lon="4.4977275" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181683825</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=181683825, highway=service, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8312823" lon="4.5139718" />
+      <trkpt lat="50.8309061" lon="4.5143334" />
+      <trkpt lat="50.8308972" lon="4.5144315" />
+      <trkpt lat="50.8306749" lon="4.5146505" />
+      <trkpt lat="50.8306332" lon="4.5146004" />
+      <trkpt lat="50.8305726" lon="4.5146626" />
+      <trkpt lat="50.8304672" lon="4.5147720" />
+      <trkpt lat="50.8302317" lon="4.5150027" />
+      <trkpt lat="50.8301362" lon="4.5151045" />
+      <trkpt lat="50.8301005" lon="4.5151339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlindersveld - Champ des Papillons</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=184591292, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8460531" lon="4.5070426" />
+      <trkpt lat="50.8462639" lon="4.5069173" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wezembeekwandeling</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=185796094, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8338238" lon="4.5106205" />
+      <trkpt lat="50.8337361" lon="4.5107601" />
+      <trkpt lat="50.8336299" lon="4.5108599" />
+      <trkpt lat="50.8335757" lon="4.5109212" />
+      <trkpt lat="50.8333964" lon="4.5111087" />
+      <trkpt lat="50.8332493" lon="4.5112768" />
+      <trkpt lat="50.8332438" lon="4.5113136" />
+      <trkpt lat="50.8331110" lon="4.5113854" />
+      <trkpt lat="50.8329849" lon="4.5115045" />
+      <trkpt lat="50.8328809" lon="4.5116079" />
+      <trkpt lat="50.8327869" lon="4.5117936" />
+      <trkpt lat="50.8327338" lon="4.5118566" />
+      <trkpt lat="50.8326873" lon="4.5119424" />
+      <trkpt lat="50.8325623" lon="4.5120563" />
+      <trkpt lat="50.8325092" lon="4.5121509" />
+      <trkpt lat="50.8324992" lon="4.5122385" />
+      <trkpt lat="50.8324428" lon="4.5123050" />
+      <trkpt lat="50.8324251" lon="4.5123663" />
+      <trkpt lat="50.8323421" lon="4.5125082" />
+      <trkpt lat="50.8322503" lon="4.5125941" />
+      <trkpt lat="50.8321928" lon="4.5126186" />
+      <trkpt lat="50.8321187" lon="4.5127482" />
+      <trkpt lat="50.8320512" lon="4.5128358" />
+      <trkpt lat="50.8319837" lon="4.5130565" />
+      <trkpt lat="50.8318919" lon="4.5132719" />
+      <trkpt lat="50.8318598" lon="4.5133280" />
+      <trkpt lat="50.8316949" lon="4.5134629" />
+      <trkpt lat="50.8314714" lon="4.5137554" />
+      <trkpt lat="50.8312823" lon="4.5139718" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 186012977</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=186012977, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8342462" lon="4.4856141" />
+      <trkpt lat="50.8346851" lon="4.4848353" />
+      <trkpt lat="50.8348174" lon="4.4846604" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 186012978</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=186012978, highway=path, surface=dirt, bicycle=yes, foot=yes, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8352236" lon="4.4844245" />
+      <trkpt lat="50.8352562" lon="4.4844756" />
+      <trkpt lat="50.8352687" lon="4.4845182" />
+      <trkpt lat="50.8352610" lon="4.4845746" />
+      <trkpt lat="50.8352610" lon="4.4846187" />
+      <trkpt lat="50.8352716" lon="4.4846674" />
+      <trkpt lat="50.8353302" lon="4.4847664" />
+      <trkpt lat="50.8354418" lon="4.4848835" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 251733850</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=251733850, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8524419" lon="4.4910553" />
+      <trkpt lat="50.8526077" lon="4.4910659" />
+      <trkpt lat="50.8527811" lon="4.4910905" />
+      <trkpt lat="50.8531323" lon="4.4911186" />
+      <trkpt lat="50.8532884" lon="4.4912429" />
+      <trkpt lat="50.8533457" lon="4.4913585" />
+      <trkpt lat="50.8533919" lon="4.4913856" />
+      <trkpt lat="50.8534990" lon="4.4913631" />
+      <trkpt lat="50.8536047" lon="4.4913575" />
+      <trkpt lat="50.8536570" lon="4.4913921" />
+      <trkpt lat="50.8537027" lon="4.4913655" />
+      <trkpt lat="50.8537438" lon="4.4913438" />
+      <trkpt lat="50.8538012" lon="4.4913012" />
+      <trkpt lat="50.8538545" lon="4.4913092" />
+      <trkpt lat="50.8538982" lon="4.4913325" />
+      <trkpt lat="50.8539373" lon="4.4913840" />
+      <trkpt lat="50.8539469" lon="4.4914082" />
+      <trkpt lat="50.8539298" lon="4.4914520" />
+      <trkpt lat="50.8539241" lon="4.4914669" />
+      <trkpt lat="50.8539048" lon="4.4915224" />
+      <trkpt lat="50.8538824" lon="4.4915883" />
+      <trkpt lat="50.8538200" lon="4.4916849" />
+      <trkpt lat="50.8538149" lon="4.4917243" />
+      <trkpt lat="50.8538162" lon="4.4917519" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapelanestraatje</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=266572368, highway=path, surface=gravel, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8541772" lon="4.4801537" />
+      <trkpt lat="50.8541517" lon="4.4801862" />
+      <trkpt lat="50.8539846" lon="4.4804214" />
+      <trkpt lat="50.8538905" lon="4.4805982" />
+      <trkpt lat="50.8538573" lon="4.4806677" />
+      <trkpt lat="50.8537914" lon="4.4807866" />
+      <trkpt lat="50.8537122" lon="4.4809438" />
+      <trkpt lat="50.8536942" lon="4.4809802" />
+      <trkpt lat="50.8535348" lon="4.4813100" />
+      <trkpt lat="50.8534739" lon="4.4814458" />
+      <trkpt lat="50.8534178" lon="4.4815604" />
+      <trkpt lat="50.8533884" lon="4.4816445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 272780708</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=272780708, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8393070" lon="4.4842021" />
+      <trkpt lat="50.8393525" lon="4.4842067" />
+      <trkpt lat="50.8395692" lon="4.4842304" />
+      <trkpt lat="50.8397792" lon="4.4842210" />
+      <trkpt lat="50.8398093" lon="4.4842029" />
+      <trkpt lat="50.8398561" lon="4.4841961" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koningstraatje - Petite rue du Roi</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=285152537, highway=path, surface=paved, mtb:scale=0, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8392061" lon="4.4923451" />
+      <trkpt lat="50.8391650" lon="4.4924147" />
+      <trkpt lat="50.8391275" lon="4.4925202" />
+      <trkpt lat="50.8391182" lon="4.4925784" />
+      <trkpt lat="50.8390945" lon="4.4927158" />
+      <trkpt lat="50.8390252" lon="4.4931069" />
+      <trkpt lat="50.8390120" lon="4.4931648" />
+      <trkpt lat="50.8389985" lon="4.4931946" />
+      <trkpt lat="50.8389371" lon="4.4932634" />
+      <trkpt lat="50.8386568" lon="4.4935450" />
+      <trkpt lat="50.8383055" lon="4.4938814" />
+      <trkpt lat="50.8381806" lon="4.4940175" />
+      <trkpt lat="50.8381764" lon="4.4940781" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 310409516</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=310409516, highway=path, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8347440" lon="4.4877462" />
+      <trkpt lat="50.8352537" lon="4.4870123" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 310410408</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=310410408, highway=service, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8337845" lon="4.4880559" />
+      <trkpt lat="50.8331040" lon="4.4879360" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 310412762</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=310412762, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8375392" lon="4.4899554" />
+      <trkpt lat="50.8377197" lon="4.4891410" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 310412764</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=310412764, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8377197" lon="4.4891410" />
+      <trkpt lat="50.8381725" lon="4.4894651" />
+      <trkpt lat="50.8383301" lon="4.4895881" />
+      <trkpt lat="50.8387001" lon="4.4898804" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sterrenveld - Champ des Étoiles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=330804495, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8466563" lon="4.5047903" />
+      <trkpt lat="50.8463571" lon="4.5050295" />
+      <trkpt lat="50.8462640" lon="4.5050986" />
+      <trkpt lat="50.8463231" lon="4.5052840" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 446513450</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=446513450, highway=track, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8497106" lon="4.4772957" />
+      <trkpt lat="50.8497199" lon="4.4772044" />
+      <trkpt lat="50.8497541" lon="4.4770754" />
+      <trkpt lat="50.8498415" lon="4.4768796" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sterrenveld - Champ des Étoiles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=552508993, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8472225" lon="4.5044294" />
+      <trkpt lat="50.8468884" lon="4.5045863" />
+      <trkpt lat="50.8466654" lon="4.5047823" />
+      <trkpt lat="50.8466563" lon="4.5047903" />
+      <trkpt lat="50.8465908" lon="4.5050623" />
+      <trkpt lat="50.8465355" lon="4.5053537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563118115</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=563118115, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8445033" lon="4.4993731" />
+      <trkpt lat="50.8445626" lon="4.4993788" />
+      <trkpt lat="50.8446228" lon="4.4994090" />
+      <trkpt lat="50.8446682" lon="4.4994860" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563465653</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=563465653, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8406690" lon="4.4932343" />
+      <trkpt lat="50.8405274" lon="4.4935262" />
+      <trkpt lat="50.8402887" lon="4.4940965" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 788692722</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=788692722, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8423178" lon="4.4870601" />
+      <trkpt lat="50.8408574" lon="4.4854718" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 870515118</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=870515118, highway=path, surface=grass_paver</desc>
+    <trkseg>
+      <trkpt lat="50.8346944" lon="4.4963563" />
+      <trkpt lat="50.8349062" lon="4.4967997" />
+      <trkpt lat="50.8349808" lon="4.4970014" />
+      <trkpt lat="50.8349764" lon="4.4971343" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 870518824</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=870518824, highway=track, surface=grass, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8371460" lon="4.4965468" />
+      <trkpt lat="50.8370774" lon="4.4968937" />
+      <trkpt lat="50.8370458" lon="4.4971913" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 870678977</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=870678977, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8324009" lon="4.4980378" />
+      <trkpt lat="50.8325457" lon="4.4981182" />
+      <trkpt lat="50.8326287" lon="4.4980860" />
+      <trkpt lat="50.8326807" lon="4.4980169" />
+      <trkpt lat="50.8327960" lon="4.4978350" />
+      <trkpt lat="50.8329452" lon="4.4976374" />
+      <trkpt lat="50.8330191" lon="4.4975550" />
+      <trkpt lat="50.8330972" lon="4.4974739" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 886708728</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=886708728, highway=footway, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8483381" lon="4.4927769" />
+      <trkpt lat="50.8483508" lon="4.4926470" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 886708729</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=886708729, highway=footway, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8483652" lon="4.4925000" />
+      <trkpt lat="50.8483700" lon="4.4924506" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 886934974</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=886934974, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8533457" lon="4.4913585" />
+      <trkpt lat="50.8533155" lon="4.4914038" />
+      <trkpt lat="50.8533019" lon="4.4914521" />
+      <trkpt lat="50.8532641" lon="4.4915867" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Diepstraat - Rue Profonde</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=906326576, highway=track, surface=dirt, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8335303" lon="4.4926664" />
+      <trkpt lat="50.8335849" lon="4.4926128" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapelanestraatje</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=914818676, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8544723" lon="4.4803384" />
+      <trkpt lat="50.8544579" lon="4.4803595" />
+      <trkpt lat="50.8544335" lon="4.4803548" />
+      <trkpt lat="50.8544119" lon="4.4803382" />
+      <trkpt lat="50.8543891" lon="4.4803138" />
+      <trkpt lat="50.8543562" lon="4.4802792" />
+      <trkpt lat="50.8543122" lon="4.4802559" />
+      <trkpt lat="50.8542301" lon="4.4801959" />
+      <trkpt lat="50.8541772" lon="4.4801537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 914831932</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=914831932, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8521013" lon="4.4820146" />
+      <trkpt lat="50.8521764" lon="4.4821335" />
+      <trkpt lat="50.8523265" lon="4.4821524" />
+      <trkpt lat="50.8524349" lon="4.4824029" />
+      <trkpt lat="50.8524744" lon="4.4824553" />
+      <trkpt lat="50.8525224" lon="4.4824861" />
+      <trkpt lat="50.8525585" lon="4.4825123" />
+      <trkpt lat="50.8525947" lon="4.4825539" />
+      <trkpt lat="50.8526264" lon="4.4826206" />
+      <trkpt lat="50.8526428" lon="4.4826739" />
+      <trkpt lat="50.8526503" lon="4.4827388" />
+      <trkpt lat="50.8526531" lon="4.4827953" />
+      <trkpt lat="50.8526428" lon="4.4828666" />
+      <trkpt lat="50.8526332" lon="4.4829518" />
+      <trkpt lat="50.8526288" lon="4.4830405" />
+      <trkpt lat="50.8526396" lon="4.4830564" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 921631262</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=921631262, highway=track, surface=grass, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8323304" lon="4.4908535" />
+      <trkpt lat="50.8324076" lon="4.4911482" />
+      <trkpt lat="50.8324149" lon="4.4911916" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946466761</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=946466761, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8491259" lon="4.4925203" />
+      <trkpt lat="50.8491750" lon="4.4922951" />
+      <trkpt lat="50.8492292" lon="4.4921610" />
+      <trkpt lat="50.8494476" lon="4.4915897" />
+      <trkpt lat="50.8499641" lon="4.4909352" />
+      <trkpt lat="50.8500737" lon="4.4907474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946466945</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=946466945, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8483588" lon="4.4921064" />
+      <trkpt lat="50.8485120" lon="4.4921905" />
+      <trkpt lat="50.8487194" lon="4.4922924" />
+      <trkpt lat="50.8488465" lon="4.4923890" />
+      <trkpt lat="50.8489091" lon="4.4924882" />
+      <trkpt lat="50.8489865" lon="4.4926378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946467298</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=946467298, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8431603" lon="4.4947187" />
+      <trkpt lat="50.8431586" lon="4.4947600" />
+      <trkpt lat="50.8428334" lon="4.4951396" />
+      <trkpt lat="50.8428316" lon="4.4952214" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 992854998</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=992854998, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8546790" lon="4.4843929" />
+      <trkpt lat="50.8546810" lon="4.4845864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1030892746</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1030892746, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8460297" lon="4.5085964" />
+      <trkpt lat="50.8459150" lon="4.5084473" />
+      <trkpt lat="50.8458439" lon="4.5083052" />
+      <trkpt lat="50.8458201" lon="4.5081657" />
+      <trkpt lat="50.8457981" lon="4.5080477" />
+      <trkpt lat="50.8457778" lon="4.5079753" />
+      <trkpt lat="50.8456961" lon="4.5078873" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlindersveld - Champ des Papillons</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1030892747, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8460922" lon="4.5074369" />
+      <trkpt lat="50.8461779" lon="4.5076394" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bloemenveld - Champs des Fleurs</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1030909797, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8442325" lon="4.5051696" />
+      <trkpt lat="50.8446169" lon="4.5049738" />
+      <trkpt lat="50.8448692" lon="4.5045421" />
+      <trkpt lat="50.8449027" lon="4.5044609" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zonneveld - Champ du Soleil</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1030909801, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8456536" lon="4.5060585" />
+      <trkpt lat="50.8457327" lon="4.5059165" />
+      <trkpt lat="50.8458114" lon="4.5057380" />
+      <trkpt lat="50.8458701" lon="4.5057531" />
+      <trkpt lat="50.8459727" lon="4.5057854" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1030910156</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1030910156, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8458501" lon="4.5042823" />
+      <trkpt lat="50.8459150" lon="4.5041826" />
+      <trkpt lat="50.8464959" lon="4.5037562" />
+      <trkpt lat="50.8465247" lon="4.5037829" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1109683693</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1109683693, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8394880" lon="4.4905083" />
+      <trkpt lat="50.8392117" lon="4.4902832" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vosberg</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1112755928, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8395796" lon="4.5019293" />
+      <trkpt lat="50.8391060" lon="4.5021309" />
+      <trkpt lat="50.8386412" lon="4.5022261" />
+      <trkpt lat="50.8384906" lon="4.5022499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Windmolenstraat - Rue du Moulin à Vent</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1112755929, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8395796" lon="4.5019293" />
+      <trkpt lat="50.8395210" lon="4.5028852" />
+      <trkpt lat="50.8394757" lon="4.5032448" />
+      <trkpt lat="50.8394666" lon="4.5033171" />
+      <trkpt lat="50.8394392" lon="4.5034575" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Windmolenstraat - Rue du Moulin à Vent</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1112755930, highway=track, surface=compacted, tracktype=grade2, smoothness=bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8394392" lon="4.5034575" />
+      <trkpt lat="50.8391705" lon="4.5046537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168520191</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1168520191, highway=footway, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8452096" lon="4.4874783" />
+      <trkpt lat="50.8452343" lon="4.4874447" />
+      <trkpt lat="50.8453156" lon="4.4873025" />
+      <trkpt lat="50.8454333" lon="4.4870826" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168520196</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1168520196, highway=footway, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8455623" lon="4.4880228" />
+      <trkpt lat="50.8458025" lon="4.4876633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168520198</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1168520198, highway=footway, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8462791" lon="4.4884608" />
+      <trkpt lat="50.8458025" lon="4.4876633" />
+      <trkpt lat="50.8454333" lon="4.4870826" />
+      <trkpt lat="50.8451901" lon="4.4866996" />
+      <trkpt lat="50.8451437" lon="4.4866266" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1180089839</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1180089839, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8451901" lon="4.4866996" />
+      <trkpt lat="50.8449514" lon="4.4870763" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1180089840</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1180089840, highway=footway, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8451437" lon="4.4866266" />
+      <trkpt lat="50.8449180" lon="4.4862800" />
+      <trkpt lat="50.8448681" lon="4.4863455" />
+      <trkpt lat="50.8448492" lon="4.4863640" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1180252943</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1180252943, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8336291" lon="4.4990578" />
+      <trkpt lat="50.8336872" lon="4.4992200" />
+      <trkpt lat="50.8337240" lon="4.4992495" />
+      <trkpt lat="50.8337481" lon="4.4992462" />
+      <trkpt lat="50.8337918" lon="4.4991751" />
+      <trkpt lat="50.8338053" lon="4.4991083" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sterrenveld - Champ des Étoiles</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1190190762, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8465232" lon="4.5040150" />
+      <trkpt lat="50.8466339" lon="4.5039050" />
+      <trkpt lat="50.8466898" lon="4.5037506" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1193373854</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1193373854, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8301596" lon="4.5135579" />
+      <trkpt lat="50.8301392" lon="4.5135689" />
+      <trkpt lat="50.8301168" lon="4.5135782" />
+      <trkpt lat="50.8301037" lon="4.5135805" />
+      <trkpt lat="50.8300915" lon="4.5135789" />
+      <trkpt lat="50.8300793" lon="4.5135774" />
+      <trkpt lat="50.8300647" lon="4.5135720" />
+      <trkpt lat="50.8300516" lon="4.5135666" />
+      <trkpt lat="50.8300203" lon="4.5135446" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1198574287</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1198574287, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8394757" lon="4.5032448" />
+      <trkpt lat="50.8395540" lon="4.5029053" />
+      <trkpt lat="50.8395960" lon="4.5025040" />
+      <trkpt lat="50.8396258" lon="4.5023645" />
+      <trkpt lat="50.8396908" lon="4.5022594" />
+      <trkpt lat="50.8398277" lon="4.5021263" />
+      <trkpt lat="50.8399320" lon="4.5020126" />
+      <trkpt lat="50.8400174" lon="4.5019075" />
+      <trkpt lat="50.8400486" lon="4.5018281" />
+      <trkpt lat="50.8400499" lon="4.5017358" />
+      <trkpt lat="50.8400052" lon="4.5015706" />
+      <trkpt lat="50.8399612" lon="4.5014776" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1231456831</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1231456831, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8526616" lon="4.4830820" />
+      <trkpt lat="50.8526392" lon="4.4831463" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1284384306</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1284384306, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8408574" lon="4.4854718" />
+      <trkpt lat="50.8410497" lon="4.4849629" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1286602957</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1286602957, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8348174" lon="4.4846604" />
+      <trkpt lat="50.8349086" lon="4.4849052" />
+      <trkpt lat="50.8349994" lon="4.4850082" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1378855897</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1378855897, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8472123" lon="4.4985790" />
+      <trkpt lat="50.8473250" lon="4.4987134" />
+      <trkpt lat="50.8477022" lon="4.4992561" />
+      <trkpt lat="50.8480621" lon="4.4997644" />
+      <trkpt lat="50.8484895" lon="4.5003819" />
+      <trkpt lat="50.8485374" lon="4.5004507" />
+      <trkpt lat="50.8485847" lon="4.5005089" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1582763583</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1582763583, highway=track, surface=ground, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8370458" lon="4.4971913" />
+      <trkpt lat="50.8370172" lon="4.4974606" />
+      <trkpt lat="50.8369310" lon="4.4978941" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1582819590</name>
+    <desc>gemeente=Wezembeek-Oppem, osm_way_id=1582819590, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8370774" lon="4.4968937" />
+      <trkpt lat="50.8369128" lon="4.4967395" />
+      <trkpt lat="50.8367807" lon="4.4965786" />
+      <trkpt lat="50.8366587" lon="4.4964766" />
+      <trkpt lat="50.8365130" lon="4.4963640" />
+      <trkpt lat="50.8363945" lon="4.4962728" />
+      <trkpt lat="50.8362352" lon="4.4962031" />
+      <trkpt lat="50.8360354" lon="4.4961172" />
+      <trkpt lat="50.8359405" lon="4.4960743" />
+      <trkpt lat="50.8357914" lon="4.4958973" />
+      <trkpt lat="50.8357180" lon="4.4957677" />
+      <trkpt lat="50.8356914" lon="4.4957229" />
+    </trkseg>
+  </trk>
+</gpx>

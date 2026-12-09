@@ -1,0 +1,3908 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Jachthoorndreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=23117659, highway=residential, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="51.0056215" lon="4.6494077" />
+      <trkpt lat="51.0051643" lon="4.6496342" />
+      <trkpt lat="51.0051118" lon="4.6496789" />
+      <trkpt lat="51.0050830" lon="4.6498046" />
+      <trkpt lat="51.0050737" lon="4.6499572" />
+      <trkpt lat="51.0048285" lon="4.6502579" />
+      <trkpt lat="51.0043646" lon="4.6507446" />
+      <trkpt lat="51.0040268" lon="4.6507872" />
+      <trkpt lat="51.0031928" lon="4.6509001" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Azaleadreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=24916476, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9952891" lon="4.6463612" />
+      <trkpt lat="50.9952832" lon="4.6464415" />
+      <trkpt lat="50.9952772" lon="4.6465230" />
+      <trkpt lat="50.9952711" lon="4.6465681" />
+      <trkpt lat="50.9951266" lon="4.6476300" />
+      <trkpt lat="50.9948951" lon="4.6488931" />
+      <trkpt lat="50.9946423" lon="4.6496807" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nachtegalendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=24916477, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0056562" lon="4.6579087" />
+      <trkpt lat="51.0059791" lon="4.6578513" />
+      <trkpt lat="51.0062443" lon="4.6578438" />
+      <trkpt lat="51.0062786" lon="4.6578459" />
+      <trkpt lat="51.0064896" lon="4.6578589" />
+      <trkpt lat="51.0068615" lon="4.6579237" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Eekhoorndreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26581654, highway=residential, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9951395" lon="4.6398735" />
+      <trkpt lat="50.9956440" lon="4.6398823" />
+      <trkpt lat="50.9957170" lon="4.6397786" />
+      <trkpt lat="50.9959201" lon="4.6392979" />
+      <trkpt lat="50.9963092" lon="4.6383870" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Berkendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26581704, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="51.0045261" lon="4.6410852" />
+      <trkpt lat="51.0039564" lon="4.6403691" />
+      <trkpt lat="51.0034788" lon="4.6395812" />
+      <trkpt lat="51.0034511" lon="4.6395290" />
+      <trkpt lat="51.0032034" lon="4.6390611" />
+      <trkpt lat="51.0030592" lon="4.6388120" />
+      <trkpt lat="51.0028409" lon="4.6383406" />
+      <trkpt lat="51.0028000" lon="4.6382524" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dennendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26598648, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0006487" lon="4.6410472" />
+      <trkpt lat="51.0002690" lon="4.6413489" />
+      <trkpt lat="51.0002944" lon="4.6418053" />
+      <trkpt lat="51.0003845" lon="4.6421177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koekoekdreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26598728, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9984567" lon="4.6464348" />
+      <trkpt lat="50.9984173" lon="4.6465521" />
+      <trkpt lat="50.9981387" lon="4.6477407" />
+      <trkpt lat="50.9981106" lon="4.6478607" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lijsterdreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26628683, highway=residential, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0026708" lon="4.6556993" />
+      <trkpt lat="51.0021776" lon="4.6557845" />
+      <trkpt lat="51.0018356" lon="4.6557954" />
+      <trkpt lat="51.0014079" lon="4.6558544" />
+      <trkpt lat="51.0009849" lon="4.6558810" />
+      <trkpt lat="51.0005803" lon="4.6559026" />
+      <trkpt lat="51.0005399" lon="4.6559236" />
+      <trkpt lat="51.0004792" lon="4.6559788" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koekoekdreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26629332, highway=residential, surface=gravel, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9981106" lon="4.6478607" />
+      <trkpt lat="50.9980801" lon="4.6479827" />
+      <trkpt lat="50.9976098" lon="4.6498633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nindsebaan</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26629343, highway=residential, surface=compacted, tracktype=grade2, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.9955785" lon="4.6630644" />
+      <trkpt lat="50.9959008" lon="4.6612787" />
+      <trkpt lat="50.9960401" lon="4.6605247" />
+      <trkpt lat="50.9961674" lon="4.6598043" />
+      <trkpt lat="50.9961879" lon="4.6596912" />
+      <trkpt lat="50.9962235" lon="4.6595005" />
+      <trkpt lat="50.9966147" lon="4.6573897" />
+      <trkpt lat="50.9971497" lon="4.6545303" />
+      <trkpt lat="50.9976458" lon="4.6525775" />
+      <trkpt lat="50.9978967" lon="4.6513131" />
+      <trkpt lat="50.9980195" lon="4.6505479" />
+      <trkpt lat="50.9983033" lon="4.6491446" />
+      <trkpt lat="50.9985131" lon="4.6482993" />
+      <trkpt lat="50.9985389" lon="4.6482016" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Raymond Lambertslaan</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26775995, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9980195" lon="4.6505479" />
+      <trkpt lat="50.9976098" lon="4.6498633" />
+      <trkpt lat="50.9975420" lon="4.6497323" />
+      <trkpt lat="50.9966501" lon="4.6481056" />
+      <trkpt lat="50.9964563" lon="4.6478124" />
+      <trkpt lat="50.9962198" lon="4.6475586" />
+      <trkpt lat="50.9959948" lon="4.6472864" />
+      <trkpt lat="50.9956266" lon="4.6468789" />
+      <trkpt lat="50.9952772" lon="4.6465230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26775997</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26775997, highway=track, surface=ground, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0008995" lon="4.6468131" />
+      <trkpt lat="51.0005824" lon="4.6479008" />
+      <trkpt lat="51.0004165" lon="4.6485119" />
+      <trkpt lat="51.0001420" lon="4.6494131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pauwdreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26775998, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0010776" lon="4.6488189" />
+      <trkpt lat="51.0013762" lon="4.6488992" />
+      <trkpt lat="51.0018565" lon="4.6490300" />
+      <trkpt lat="51.0027915" lon="4.6494720" />
+      <trkpt lat="51.0033974" lon="4.6497859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heideveld</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26776008, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0050787" lon="4.6465566" />
+      <trkpt lat="51.0052815" lon="4.6464871" />
+      <trkpt lat="51.0059392" lon="4.6463573" />
+      <trkpt lat="51.0061501" lon="4.6462622" />
+      <trkpt lat="51.0066297" lon="4.6460459" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vinkendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26776047, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9978967" lon="4.6513131" />
+      <trkpt lat="50.9983104" lon="4.6519472" />
+      <trkpt lat="50.9994810" lon="4.6538117" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nindsebaan</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26787712, highway=unclassified, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9955785" lon="4.6630644" />
+      <trkpt lat="50.9951862" lon="4.6628939" />
+      <trkpt lat="50.9949183" lon="4.6628919" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blaasberg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26787736, highway=unclassified, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9949183" lon="4.6628919" />
+      <trkpt lat="50.9948098" lon="4.6628803" />
+      <trkpt lat="50.9947199" lon="4.6628203" />
+      <trkpt lat="50.9946864" lon="4.6626388" />
+      <trkpt lat="50.9946414" lon="4.6620614" />
+      <trkpt lat="50.9946402" lon="4.6616934" />
+      <trkpt lat="50.9946418" lon="4.6610198" />
+      <trkpt lat="50.9946175" lon="4.6607648" />
+      <trkpt lat="50.9945447" lon="4.6601611" />
+      <trkpt lat="50.9943653" lon="4.6589933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mwami Mutaradreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26843078, highway=residential, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9978482" lon="4.6942799" />
+      <trkpt lat="50.9987633" lon="4.6929070" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mwami Mutaradreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26843079, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9971089" lon="4.6900154" />
+      <trkpt lat="50.9971257" lon="4.6900996" />
+      <trkpt lat="50.9974079" lon="4.6908060" />
+      <trkpt lat="50.9974973" lon="4.6909074" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bosduifweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26843327, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0075770" lon="4.6958024" />
+      <trkpt lat="51.0073320" lon="4.6966220" />
+      <trkpt lat="51.0069470" lon="4.6976420" />
+      <trkpt lat="51.0067320" lon="4.6979900" />
+      <trkpt lat="51.0066930" lon="4.6981400" />
+      <trkpt lat="51.0066540" lon="4.6987585" />
+      <trkpt lat="51.0066230" lon="4.6989637" />
+      <trkpt lat="51.0064576" lon="4.6992003" />
+      <trkpt lat="51.0063370" lon="4.6993320" />
+      <trkpt lat="51.0062322" lon="4.6994271" />
+      <trkpt lat="51.0061846" lon="4.6994562" />
+      <trkpt lat="51.0061326" lon="4.6994585" />
+      <trkpt lat="51.0060725" lon="4.6994364" />
+      <trkpt lat="51.0059903" lon="4.6993952" />
+      <trkpt lat="51.0057770" lon="4.6992674" />
+      <trkpt lat="51.0053694" lon="4.6990263" />
+      <trkpt lat="51.0047529" lon="4.6986523" />
+      <trkpt lat="51.0044750" lon="4.6984954" />
+      <trkpt lat="51.0040900" lon="4.6983646" />
+      <trkpt lat="51.0040618" lon="4.6983550" />
+      <trkpt lat="51.0038365" lon="4.6982991" />
+      <trkpt lat="51.0037271" lon="4.6983073" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26944902</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26944902, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0042145" lon="4.6901098" />
+      <trkpt lat="51.0042756" lon="4.6901491" />
+      <trkpt lat="51.0050630" lon="4.6905930" />
+      <trkpt lat="51.0055840" lon="4.6909475" />
+      <trkpt lat="51.0058970" lon="4.6911030" />
+      <trkpt lat="51.0066020" lon="4.6914670" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Burundidreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26944903, highway=residential, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0020276" lon="4.6948752" />
+      <trkpt lat="51.0019819" lon="4.6949133" />
+      <trkpt lat="51.0019207" lon="4.6949304" />
+      <trkpt lat="51.0014650" lon="4.6949300" />
+      <trkpt lat="51.0007548" lon="4.6949691" />
+      <trkpt lat="51.0001575" lon="4.6951541" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mwami Mutaradreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26960577, highway=track, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9987633" lon="4.6929070" />
+      <trkpt lat="50.9987961" lon="4.6928412" />
+      <trkpt lat="50.9989359" lon="4.6926711" />
+      <trkpt lat="50.9991274" lon="4.6924421" />
+      <trkpt lat="50.9996054" lon="4.6918703" />
+      <trkpt lat="50.9997683" lon="4.6913874" />
+      <trkpt lat="51.0000520" lon="4.6905462" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Azaleadreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26969631, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9946423" lon="4.6496807" />
+      <trkpt lat="50.9945775" lon="4.6497941" />
+      <trkpt lat="50.9944621" lon="4.6500300" />
+      <trkpt lat="50.9943644" lon="4.6500911" />
+      <trkpt lat="50.9938171" lon="4.6498513" />
+      <trkpt lat="50.9931465" lon="4.6495164" />
+      <trkpt lat="50.9929005" lon="4.6493829" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bremstraat</name>
+    <desc>gemeente=Keerbergen, osm_way_id=26988111, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9978961" lon="4.6337235" />
+      <trkpt lat="50.9978108" lon="4.6336024" />
+      <trkpt lat="50.9973987" lon="4.6330164" />
+      <trkpt lat="50.9973481" lon="4.6329045" />
+      <trkpt lat="50.9972959" lon="4.6322757" />
+      <trkpt lat="50.9972656" lon="4.6319514" />
+      <trkpt lat="50.9971548" lon="4.6315138" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Eekhoorndreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=27008402, highway=residential, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9959201" lon="4.6392979" />
+      <trkpt lat="50.9967310" lon="4.6411913" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 27090380</name>
+    <desc>gemeente=Keerbergen, osm_way_id=27090380, highway=track, surface=dirt, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9917433" lon="4.6436138" />
+      <trkpt lat="50.9918049" lon="4.6436671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bosduifweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=27234077, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0066540" lon="4.6987585" />
+      <trkpt lat="51.0067826" lon="4.6988110" />
+      <trkpt lat="51.0071306" lon="4.6990369" />
+      <trkpt lat="51.0077916" lon="4.6994457" />
+      <trkpt lat="51.0087832" lon="4.7000507" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grotstraat</name>
+    <desc>gemeente=Keerbergen, osm_way_id=27234302, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0003520" lon="4.6709325" />
+      <trkpt lat="50.9993695" lon="4.6720560" />
+      <trkpt lat="50.9988850" lon="4.6726381" />
+      <trkpt lat="50.9985143" lon="4.6730567" />
+      <trkpt lat="50.9983886" lon="4.6731489" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Leeuwerikweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=27234305, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9961034" lon="4.6869135" />
+      <trkpt lat="50.9962750" lon="4.6864160" />
+      <trkpt lat="50.9972200" lon="4.6839070" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Leeuwerikweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=27234579, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9961034" lon="4.6869135" />
+      <trkpt lat="50.9959817" lon="4.6872568" />
+      <trkpt lat="50.9956741" lon="4.6880823" />
+      <trkpt lat="50.9955770" lon="4.6883431" />
+      <trkpt lat="50.9955714" lon="4.6885436" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 27235518</name>
+    <desc>gemeente=Keerbergen, osm_way_id=27235518, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0054982" lon="4.7014725" />
+      <trkpt lat="51.0053870" lon="4.7017890" />
+      <trkpt lat="51.0053504" lon="4.7018932" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 27235732</name>
+    <desc>gemeente=Keerbergen, osm_way_id=27235732, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9969551" lon="4.6935789" />
+      <trkpt lat="50.9969894" lon="4.6934442" />
+      <trkpt lat="50.9971398" lon="4.6926113" />
+      <trkpt lat="50.9971857" lon="4.6923801" />
+      <trkpt lat="50.9972317" lon="4.6922410" />
+      <trkpt lat="50.9978738" lon="4.6920776" />
+      <trkpt lat="50.9979614" lon="4.6920490" />
+      <trkpt lat="50.9980117" lon="4.6920121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nindsebaan</name>
+    <desc>gemeente=Keerbergen, osm_way_id=30898689, highway=residential, surface=compacted, tracktype=grade2, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.9955785" lon="4.6630644" />
+      <trkpt lat="50.9953440" lon="4.6644492" />
+      <trkpt lat="50.9952947" lon="4.6647321" />
+      <trkpt lat="50.9951614" lon="4.6656819" />
+      <trkpt lat="50.9951194" lon="4.6658463" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 38245581</name>
+    <desc>gemeente=Keerbergen, osm_way_id=38245581, highway=cycleway, surface=dirt, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9866361" lon="4.6441235" />
+      <trkpt lat="50.9868224" lon="4.6453809" />
+      <trkpt lat="50.9868988" lon="4.6460156" />
+      <trkpt lat="50.9869194" lon="4.6461871" />
+      <trkpt lat="50.9868910" lon="4.6463456" />
+      <trkpt lat="50.9868606" lon="4.6465156" />
+      <trkpt lat="50.9868452" lon="4.6466015" />
+      <trkpt lat="50.9868863" lon="4.6472660" />
+      <trkpt lat="50.9869006" lon="4.6473370" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dennendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=38247003, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9954210" lon="4.6424805" />
+      <trkpt lat="50.9955933" lon="4.6425980" />
+      <trkpt lat="50.9956646" lon="4.6426276" />
+      <trkpt lat="50.9957971" lon="4.6426405" />
+      <trkpt lat="50.9959227" lon="4.6426444" />
+      <trkpt lat="50.9968695" lon="4.6424635" />
+      <trkpt lat="50.9977209" lon="4.6424681" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Hansbrug</name>
+    <desc>gemeente=Keerbergen, osm_way_id=38283552, highway=pedestrian, surface=wood, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9866090" lon="4.6423602" />
+      <trkpt lat="50.9867924" lon="4.6425503" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaleken</name>
+    <desc>gemeente=Keerbergen, osm_way_id=39431602, highway=track, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0153553" lon="4.6866554" />
+      <trkpt lat="51.0153924" lon="4.6866501" />
+      <trkpt lat="51.0154862" lon="4.6866618" />
+      <trkpt lat="51.0155071" lon="4.6866520" />
+      <trkpt lat="51.0159483" lon="4.6864443" />
+      <trkpt lat="51.0165808" lon="4.6860875" />
+      <trkpt lat="51.0175629" lon="4.6854916" />
+      <trkpt lat="51.0176480" lon="4.6854805" />
+      <trkpt lat="51.0177399" lon="4.6855056" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaleken</name>
+    <desc>gemeente=Keerbergen, osm_way_id=39431609, highway=track, tracktype=grade3, bicycle=yes, foot=yes, access=private</desc>
+    <trkseg>
+      <trkpt lat="51.0121544" lon="4.6868278" />
+      <trkpt lat="51.0129175" lon="4.6867867" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meidoornweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=39431613, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0195830" lon="4.6846582" />
+      <trkpt lat="51.0195974" lon="4.6851760" />
+      <trkpt lat="51.0196159" lon="4.6861298" />
+      <trkpt lat="51.0196378" lon="4.6870839" />
+      <trkpt lat="51.0196463" lon="4.6874510" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Narcisweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=39431620, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0191846" lon="4.6848767" />
+      <trkpt lat="51.0192803" lon="4.6874579" />
+      <trkpt lat="51.0192893" lon="4.6875591" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldstraat</name>
+    <desc>gemeente=Keerbergen, osm_way_id=40504719, highway=unclassified, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0063773" lon="4.6240171" />
+      <trkpt lat="51.0063622" lon="4.6240749" />
+      <trkpt lat="51.0062766" lon="4.6244683" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Spuibeekweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=40692820, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9999446" lon="4.6136958" />
+      <trkpt lat="51.0000106" lon="4.6135056" />
+      <trkpt lat="51.0000599" lon="4.6133549" />
+      <trkpt lat="51.0000590" lon="4.6132135" />
+      <trkpt lat="50.9999106" lon="4.6130579" />
+      <trkpt lat="50.9998188" lon="4.6129034" />
+      <trkpt lat="50.9996603" lon="4.6125116" />
+      <trkpt lat="50.9995145" lon="4.6122884" />
+      <trkpt lat="50.9994137" lon="4.6121224" />
+      <trkpt lat="50.9993218" lon="4.6119164" />
+      <trkpt lat="50.9993002" lon="4.6116961" />
+      <trkpt lat="50.9993002" lon="4.6115044" />
+      <trkpt lat="50.9993218" lon="4.6110838" />
+      <trkpt lat="50.9993363" lon="4.6104859" />
+      <trkpt lat="50.9993868" lon="4.6098852" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pater Damiaandijk</name>
+    <desc>gemeente=Keerbergen, osm_way_id=40695527, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9859362" lon="4.6437090" />
+      <trkpt lat="50.9860582" lon="4.6435988" />
+      <trkpt lat="50.9862282" lon="4.6433873" />
+      <trkpt lat="50.9866239" lon="4.6428671" />
+      <trkpt lat="50.9867857" lon="4.6426738" />
+      <trkpt lat="50.9868618" lon="4.6426160" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pater Damiaandijk</name>
+    <desc>gemeente=Keerbergen, osm_way_id=42279635, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9911894" lon="4.6392721" />
+      <trkpt lat="50.9912510" lon="4.6391138" />
+      <trkpt lat="50.9912924" lon="4.6389958" />
+      <trkpt lat="50.9913549" lon="4.6386887" />
+      <trkpt lat="50.9913802" lon="4.6384527" />
+      <trkpt lat="50.9913937" lon="4.6382247" />
+      <trkpt lat="50.9913903" lon="4.6377473" />
+      <trkpt lat="50.9913836" lon="4.6372551" />
+      <trkpt lat="50.9914004" lon="4.6370754" />
+      <trkpt lat="50.9914457" lon="4.6368145" />
+      <trkpt lat="50.9914988" lon="4.6365792" />
+      <trkpt lat="50.9915755" lon="4.6363456" />
+      <trkpt lat="50.9916675" lon="4.6361690" />
+      <trkpt lat="50.9917574" lon="4.6360399" />
+      <trkpt lat="50.9918731" lon="4.6359045" />
+      <trkpt lat="50.9921410" lon="4.6356554" />
+      <trkpt lat="50.9923056" lon="4.6354666" />
+      <trkpt lat="50.9924114" lon="4.6353102" />
+      <trkpt lat="50.9924799" lon="4.6351902" />
+      <trkpt lat="50.9925319" lon="4.6350232" />
+      <trkpt lat="50.9925814" lon="4.6348057" />
+      <trkpt lat="50.9926166" lon="4.6345794" />
+      <trkpt lat="50.9926180" lon="4.6343705" />
+      <trkpt lat="50.9925956" lon="4.6341530" />
+      <trkpt lat="50.9925419" lon="4.6337859" />
+      <trkpt lat="50.9924334" lon="4.6332748" />
+      <trkpt lat="50.9922065" lon="4.6322542" />
+      <trkpt lat="50.9920454" lon="4.6315158" />
+      <trkpt lat="50.9919843" lon="4.6311633" />
+      <trkpt lat="50.9919699" lon="4.6308987" />
+      <trkpt lat="50.9919724" lon="4.6306444" />
+      <trkpt lat="50.9920183" lon="4.6301878" />
+      <trkpt lat="50.9920773" lon="4.6297695" />
+      <trkpt lat="50.9921426" lon="4.6294812" />
+      <trkpt lat="50.9924670" lon="4.6283558" />
+      <trkpt lat="50.9925030" lon="4.6281290" />
+      <trkpt lat="50.9925141" lon="4.6278488" />
+      <trkpt lat="50.9925058" lon="4.6275356" />
+      <trkpt lat="50.9925092" lon="4.6272973" />
+      <trkpt lat="50.9925602" lon="4.6270761" />
+      <trkpt lat="50.9926288" lon="4.6268990" />
+      <trkpt lat="50.9927172" lon="4.6267497" />
+      <trkpt lat="50.9928484" lon="4.6265689" />
+      <trkpt lat="50.9931150" lon="4.6262626" />
+      <trkpt lat="50.9932047" lon="4.6261551" />
+      <trkpt lat="50.9932835" lon="4.6260168" />
+      <trkpt lat="50.9933441" lon="4.6259094" />
+      <trkpt lat="50.9933866" lon="4.6257256" />
+      <trkpt lat="50.9933995" lon="4.6255380" />
+      <trkpt lat="50.9933827" lon="4.6253547" />
+      <trkpt lat="50.9933367" lon="4.6251491" />
+      <trkpt lat="50.9931045" lon="4.6245124" />
+      <trkpt lat="50.9930241" lon="4.6242888" />
+      <trkpt lat="50.9929781" lon="4.6240994" />
+      <trkpt lat="50.9929693" lon="4.6238977" />
+      <trkpt lat="50.9929899" lon="4.6237074" />
+      <trkpt lat="50.9930418" lon="4.6234374" />
+      <trkpt lat="50.9931044" lon="4.6231578" />
+      <trkpt lat="50.9931511" lon="4.6228589" />
+      <trkpt lat="50.9931796" lon="4.6224152" />
+      <trkpt lat="50.9932216" lon="4.6216591" />
+      <trkpt lat="50.9932759" lon="4.6210963" />
+      <trkpt lat="50.9933193" lon="4.6208507" />
+      <trkpt lat="50.9933851" lon="4.6205977" />
+      <trkpt lat="50.9934739" lon="4.6203293" />
+      <trkpt lat="50.9935256" lon="4.6201343" />
+      <trkpt lat="50.9935577" lon="4.6199523" />
+      <trkpt lat="50.9935786" lon="4.6197276" />
+      <trkpt lat="50.9935873" lon="4.6194834" />
+      <trkpt lat="50.9935737" lon="4.6192239" />
+      <trkpt lat="50.9935495" lon="4.6190163" />
+      <trkpt lat="50.9934988" lon="4.6188041" />
+      <trkpt lat="50.9934063" lon="4.6185246" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43303063</name>
+    <desc>gemeente=Keerbergen, osm_way_id=43303063, highway=path, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9941240" lon="4.6014255" />
+      <trkpt lat="50.9941590" lon="4.6015924" />
+      <trkpt lat="50.9941774" lon="4.6018546" />
+      <trkpt lat="50.9941911" lon="4.6021181" />
+      <trkpt lat="50.9941109" lon="4.6024202" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Spuibeekweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=43303092, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9999446" lon="4.6136958" />
+      <trkpt lat="50.9998683" lon="4.6138564" />
+      <trkpt lat="50.9997480" lon="4.6141100" />
+      <trkpt lat="50.9996698" lon="4.6142928" />
+      <trkpt lat="50.9995675" lon="4.6143717" />
+      <trkpt lat="50.9994310" lon="4.6144200" />
+      <trkpt lat="50.9993122" lon="4.6144452" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43305119</name>
+    <desc>gemeente=Keerbergen, osm_way_id=43305119, highway=footway, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0018152" lon="4.6185611" />
+      <trkpt lat="51.0011480" lon="4.6193200" />
+      <trkpt lat="51.0006220" lon="4.6199346" />
+      <trkpt lat="51.0005851" lon="4.6203454" />
+      <trkpt lat="51.0008390" lon="4.6209300" />
+      <trkpt lat="51.0011098" lon="4.6212813" />
+      <trkpt lat="51.0014222" lon="4.6216269" />
+      <trkpt lat="51.0016811" lon="4.6219366" />
+      <trkpt lat="51.0015582" lon="4.6224108" />
+      <trkpt lat="51.0015054" lon="4.6227121" />
+      <trkpt lat="51.0016025" lon="4.6228444" />
+      <trkpt lat="51.0015758" lon="4.6230112" />
+      <trkpt lat="51.0015525" lon="4.6231146" />
+      <trkpt lat="51.0014924" lon="4.6232766" />
+      <trkpt lat="51.0014692" lon="4.6233838" />
+      <trkpt lat="51.0014229" lon="4.6235296" />
+      <trkpt lat="51.0013169" lon="4.6237911" />
+      <trkpt lat="51.0010680" lon="4.6242100" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43305130</name>
+    <desc>gemeente=Keerbergen, osm_way_id=43305130, highway=footway, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0020612" lon="4.6207228" />
+      <trkpt lat="51.0019799" lon="4.6209337" />
+      <trkpt lat="51.0019707" lon="4.6209767" />
+      <trkpt lat="51.0019801" lon="4.6210197" />
+      <trkpt lat="51.0020294" lon="4.6210924" />
+      <trkpt lat="51.0025992" lon="4.6216553" />
+      <trkpt lat="51.0029710" lon="4.6222021" />
+      <trkpt lat="51.0030946" lon="4.6223839" />
+      <trkpt lat="51.0033418" lon="4.6228623" />
+      <trkpt lat="51.0035595" lon="4.6239245" />
+      <trkpt lat="51.0036471" lon="4.6244574" />
+      <trkpt lat="51.0043516" lon="4.6255698" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rijmenamsebaan</name>
+    <desc>gemeente=Keerbergen, osm_way_id=54484644, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0008987" lon="4.6074011" />
+      <trkpt lat="51.0016563" lon="4.6090832" />
+      <trkpt lat="51.0018050" lon="4.6094342" />
+      <trkpt lat="51.0018641" lon="4.6095655" />
+      <trkpt lat="51.0024458" lon="4.6108656" />
+      <trkpt lat="51.0024546" lon="4.6109456" />
+      <trkpt lat="51.0024344" lon="4.6110384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rosstal</name>
+    <desc>gemeente=Keerbergen, osm_way_id=55817090, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9947111" lon="4.6113907" />
+      <trkpt lat="50.9961447" lon="4.6116425" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 100174861</name>
+    <desc>gemeente=Keerbergen, osm_way_id=100174861, highway=track, surface=grass, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0070568" lon="4.7058639" />
+      <trkpt lat="51.0076941" lon="4.7041451" />
+      <trkpt lat="51.0077096" lon="4.7040808" />
+      <trkpt lat="51.0077014" lon="4.7040121" />
+      <trkpt lat="51.0076795" lon="4.7039655" />
+      <trkpt lat="51.0076624" lon="4.7039173" />
+      <trkpt lat="51.0076608" lon="4.7038863" />
+      <trkpt lat="51.0076648" lon="4.7038418" />
+      <trkpt lat="51.0084042" lon="4.7011597" />
+      <trkpt lat="51.0084897" lon="4.7009376" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kempervendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=101697788, highway=path, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9939953" lon="4.6459533" />
+      <trkpt lat="50.9939954" lon="4.6461183" />
+      <trkpt lat="50.9939849" lon="4.6478553" />
+      <trkpt lat="50.9940143" lon="4.6484120" />
+      <trkpt lat="50.9941010" lon="4.6488050" />
+      <trkpt lat="50.9942194" lon="4.6491345" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 107104072</name>
+    <desc>gemeente=Keerbergen, osm_way_id=107104072, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="51.0029791" lon="4.6088590" />
+      <trkpt lat="51.0027176" lon="4.6080885" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mimosadreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=107104079, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0073618" lon="4.6189539" />
+      <trkpt lat="51.0075711" lon="4.6180506" />
+      <trkpt lat="51.0078871" lon="4.6172787" />
+      <trkpt lat="51.0081185" lon="4.6164573" />
+      <trkpt lat="51.0079012" lon="4.6160935" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111829306</name>
+    <desc>gemeente=Keerbergen, osm_way_id=111829306, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9911894" lon="4.6392721" />
+      <trkpt lat="50.9912704" lon="4.6392828" />
+      <trkpt lat="50.9913202" lon="4.6393526" />
+      <trkpt lat="50.9916739" lon="4.6397670" />
+      <trkpt lat="50.9917128" lon="4.6398059" />
+      <trkpt lat="50.9917432" lon="4.6398179" />
+      <trkpt lat="50.9917736" lon="4.6398072" />
+      <trkpt lat="50.9919019" lon="4.6396731" />
+      <trkpt lat="50.9921533" lon="4.6395157" />
+      <trkpt lat="50.9927629" lon="4.6392572" />
+      <trkpt lat="50.9928059" lon="4.6392926" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hansbrug</name>
+    <desc>gemeente=Keerbergen, osm_way_id=114929470, highway=pedestrian, surface=unhewn_cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9868618" lon="4.6426160" />
+      <trkpt lat="50.9867924" lon="4.6425503" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pater Damiaandijk</name>
+    <desc>gemeente=Keerbergen, osm_way_id=116911293, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9898406" lon="4.6619521" />
+      <trkpt lat="50.9896322" lon="4.6614270" />
+      <trkpt lat="50.9895528" lon="4.6611698" />
+      <trkpt lat="50.9895118" lon="4.6609956" />
+      <trkpt lat="50.9894808" lon="4.6607860" />
+      <trkpt lat="50.9894505" lon="4.6603711" />
+      <trkpt lat="50.9894551" lon="4.6601591" />
+      <trkpt lat="50.9894846" lon="4.6597614" />
+      <trkpt lat="50.9894910" lon="4.6595073" />
+      <trkpt lat="50.9894638" lon="4.6592574" />
+      <trkpt lat="50.9894433" lon="4.6590956" />
+      <trkpt lat="50.9893977" lon="4.6589191" />
+      <trkpt lat="50.9893323" lon="4.6587692" />
+      <trkpt lat="50.9892427" lon="4.6586273" />
+      <trkpt lat="50.9891434" lon="4.6585310" />
+      <trkpt lat="50.9890153" lon="4.6584322" />
+      <trkpt lat="50.9889388" lon="4.6584074" />
+      <trkpt lat="50.9887943" lon="4.6583605" />
+      <trkpt lat="50.9886900" lon="4.6583528" />
+      <trkpt lat="50.9885324" lon="4.6583596" />
+      <trkpt lat="50.9884335" lon="4.6583434" />
+      <trkpt lat="50.9883677" lon="4.6582947" />
+      <trkpt lat="50.9883289" lon="4.6582447" />
+      <trkpt lat="50.9883110" lon="4.6581934" />
+      <trkpt lat="50.9883052" lon="4.6581031" />
+      <trkpt lat="50.9885061" lon="4.6572967" />
+      <trkpt lat="50.9885401" lon="4.6571130" />
+      <trkpt lat="50.9885572" lon="4.6568759" />
+      <trkpt lat="50.9885590" lon="4.6565559" />
+      <trkpt lat="50.9885296" lon="4.6562474" />
+      <trkpt lat="50.9884966" lon="4.6559754" />
+      <trkpt lat="50.9884552" lon="4.6557556" />
+      <trkpt lat="50.9883807" lon="4.6555018" />
+      <trkpt lat="50.9883158" lon="4.6553274" />
+      <trkpt lat="50.9882037" lon="4.6551181" />
+      <trkpt lat="50.9880766" lon="4.6549290" />
+      <trkpt lat="50.9880005" lon="4.6547872" />
+      <trkpt lat="50.9879129" lon="4.6545734" />
+      <trkpt lat="50.9873749" lon="4.6531538" />
+      <trkpt lat="50.9872695" lon="4.6528230" />
+      <trkpt lat="50.9872413" lon="4.6527108" />
+      <trkpt lat="50.9872150" lon="4.6525473" />
+      <trkpt lat="50.9872083" lon="4.6523732" />
+      <trkpt lat="50.9872218" lon="4.6521939" />
+      <trkpt lat="50.9872941" lon="4.6518637" />
+      <trkpt lat="50.9873251" lon="4.6516886" />
+      <trkpt lat="50.9873335" lon="4.6514797" />
+      <trkpt lat="50.9873156" lon="4.6512578" />
+      <trkpt lat="50.9872736" lon="4.6510689" />
+      <trkpt lat="50.9872092" lon="4.6508310" />
+      <trkpt lat="50.9871610" lon="4.6507132" />
+      <trkpt lat="50.9870913" lon="4.6505905" />
+      <trkpt lat="50.9870276" lon="4.6505050" />
+      <trkpt lat="50.9869390" lon="4.6504262" />
+      <trkpt lat="50.9868306" lon="4.6503705" />
+      <trkpt lat="50.9867183" lon="4.6503325" />
+      <trkpt lat="50.9865889" lon="4.6503083" />
+      <trkpt lat="50.9860641" lon="4.6503015" />
+      <trkpt lat="50.9859791" lon="4.6502912" />
+      <trkpt lat="50.9858560" lon="4.6502389" />
+      <trkpt lat="50.9857909" lon="4.6501850" />
+      <trkpt lat="50.9857441" lon="4.6501168" />
+      <trkpt lat="50.9857031" lon="4.6500121" />
+      <trkpt lat="50.9857004" lon="4.6499048" />
+      <trkpt lat="50.9857207" lon="4.6497928" />
+      <trkpt lat="50.9857678" lon="4.6496966" />
+      <trkpt lat="50.9858408" lon="4.6496059" />
+      <trkpt lat="50.9859449" lon="4.6495534" />
+      <trkpt lat="50.9861810" lon="4.6494678" />
+      <trkpt lat="50.9863497" lon="4.6493945" />
+      <trkpt lat="50.9864183" lon="4.6493402" />
+      <trkpt lat="50.9864933" lon="4.6492641" />
+      <trkpt lat="50.9865612" lon="4.6491695" />
+      <trkpt lat="50.9866214" lon="4.6490266" />
+      <trkpt lat="50.9866604" lon="4.6489013" />
+      <trkpt lat="50.9866797" lon="4.6487347" />
+      <trkpt lat="50.9866817" lon="4.6485806" />
+      <trkpt lat="50.9866614" lon="4.6484193" />
+      <trkpt lat="50.9866179" lon="4.6482992" />
+      <trkpt lat="50.9865388" lon="4.6481555" />
+      <trkpt lat="50.9864797" lon="4.6480835" />
+      <trkpt lat="50.9863846" lon="4.6480063" />
+      <trkpt lat="50.9861794" lon="4.6479117" />
+      <trkpt lat="50.9860842" lon="4.6478472" />
+      <trkpt lat="50.9860013" lon="4.6477703" />
+      <trkpt lat="50.9858638" lon="4.6475677" />
+      <trkpt lat="50.9857507" lon="4.6473246" />
+      <trkpt lat="50.9856969" lon="4.6471513" />
+      <trkpt lat="50.9856613" lon="4.6469831" />
+      <trkpt lat="50.9856461" lon="4.6468437" />
+      <trkpt lat="50.9856494" lon="4.6466689" />
+      <trkpt lat="50.9857097" lon="4.6461169" />
+      <trkpt lat="50.9857382" lon="4.6459021" />
+      <trkpt lat="50.9857517" lon="4.6456680" />
+      <trkpt lat="50.9857371" lon="4.6454163" />
+      <trkpt lat="50.9856841" lon="4.6451522" />
+      <trkpt lat="50.9856081" lon="4.6448223" />
+      <trkpt lat="50.9855670" lon="4.6446267" />
+      <trkpt lat="50.9855626" lon="4.6444967" />
+      <trkpt lat="50.9855823" lon="4.6443313" />
+      <trkpt lat="50.9856449" lon="4.6441655" />
+      <trkpt lat="50.9857462" lon="4.6439874" />
+      <trkpt lat="50.9859362" lon="4.6437090" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136165363</name>
+    <desc>gemeente=Keerbergen, osm_way_id=136165363, highway=footway, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9982421" lon="4.6195867" />
+      <trkpt lat="50.9981524" lon="4.6196344" />
+      <trkpt lat="50.9980010" lon="4.6197667" />
+      <trkpt lat="50.9979452" lon="4.6197455" />
+      <trkpt lat="50.9977736" lon="4.6197144" />
+      <trkpt lat="50.9975986" lon="4.6197335" />
+      <trkpt lat="50.9974907" lon="4.6197495" />
+      <trkpt lat="50.9974179" lon="4.6197554" />
+      <trkpt lat="50.9972928" lon="4.6196959" />
+      <trkpt lat="50.9970292" lon="4.6194183" />
+      <trkpt lat="50.9968220" lon="4.6195151" />
+      <trkpt lat="50.9967545" lon="4.6198598" />
+      <trkpt lat="50.9966978" lon="4.6202810" />
+      <trkpt lat="50.9966740" lon="4.6205636" />
+      <trkpt lat="50.9966980" lon="4.6207590" />
+      <trkpt lat="50.9968054" lon="4.6209067" />
+      <trkpt lat="50.9969614" lon="4.6211421" />
+      <trkpt lat="50.9969609" lon="4.6213115" />
+      <trkpt lat="50.9968723" lon="4.6214403" />
+      <trkpt lat="50.9966529" lon="4.6214240" />
+      <trkpt lat="50.9963695" lon="4.6213878" />
+      <trkpt lat="50.9960664" lon="4.6213453" />
+      <trkpt lat="50.9958271" lon="4.6213036" />
+      <trkpt lat="50.9957106" lon="4.6212647" />
+      <trkpt lat="50.9955803" lon="4.6212121" />
+      <trkpt lat="50.9955895" lon="4.6210175" />
+      <trkpt lat="50.9956093" lon="4.6208134" />
+      <trkpt lat="50.9955927" lon="4.6205881" />
+      <trkpt lat="50.9956248" lon="4.6204402" />
+      <trkpt lat="50.9956620" lon="4.6201109" />
+      <trkpt lat="50.9956947" lon="4.6196598" />
+      <trkpt lat="50.9957106" lon="4.6192929" />
+      <trkpt lat="50.9957124" lon="4.6190004" />
+      <trkpt lat="50.9957217" lon="4.6187259" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164106462</name>
+    <desc>gemeente=Keerbergen, osm_way_id=164106462, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0054437" lon="4.6049213" />
+      <trkpt lat="51.0051360" lon="4.6049091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nindsebaan</name>
+    <desc>gemeente=Keerbergen, osm_way_id=164107783, highway=residential, surface=compacted, tracktype=grade2, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.9985389" lon="4.6482016" />
+      <trkpt lat="50.9985689" lon="4.6480971" />
+      <trkpt lat="50.9986483" lon="4.6478056" />
+      <trkpt lat="50.9990949" lon="4.6461235" />
+      <trkpt lat="50.9991367" lon="4.6460043" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pater Damiaandijk</name>
+    <desc>gemeente=Keerbergen, osm_way_id=164108543, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9941068" lon="4.6013438" />
+      <trkpt lat="50.9943342" lon="4.6012045" />
+      <trkpt lat="50.9944856" lon="4.6010962" />
+      <trkpt lat="50.9946431" lon="4.6009549" />
+      <trkpt lat="50.9947772" lon="4.6008148" />
+      <trkpt lat="50.9948649" lon="4.6006834" />
+      <trkpt lat="50.9949531" lon="4.6005054" />
+      <trkpt lat="50.9951239" lon="4.6000756" />
+      <trkpt lat="50.9953586" lon="4.5993841" />
+      <trkpt lat="50.9954319" lon="4.5992669" />
+      <trkpt lat="50.9954903" lon="4.5992265" />
+      <trkpt lat="50.9955416" lon="4.5992367" />
+      <trkpt lat="50.9956135" lon="4.5993042" />
+      <trkpt lat="50.9957881" lon="4.5994507" />
+      <trkpt lat="50.9958843" lon="4.5995137" />
+      <trkpt lat="50.9959800" lon="4.5995510" />
+      <trkpt lat="50.9960746" lon="4.5995638" />
+      <trkpt lat="50.9961729" lon="4.5995467" />
+      <trkpt lat="50.9962878" lon="4.5994842" />
+      <trkpt lat="50.9963975" lon="4.5993930" />
+      <trkpt lat="50.9966153" lon="4.5992060" />
+      <trkpt lat="50.9967599" lon="4.5991420" />
+      <trkpt lat="50.9968950" lon="4.5991243" />
+      <trkpt lat="50.9970733" lon="4.5991342" />
+      <trkpt lat="50.9972449" lon="4.5991302" />
+      <trkpt lat="50.9973696" lon="4.5991155" />
+      <trkpt lat="50.9975472" lon="4.5990800" />
+      <trkpt lat="50.9977179" lon="4.5990344" />
+      <trkpt lat="50.9979421" lon="4.5989636" />
+      <trkpt lat="50.9981507" lon="4.5988970" />
+      <trkpt lat="50.9983641" lon="4.5988214" />
+      <trkpt lat="50.9984860" lon="4.5987657" />
+      <trkpt lat="50.9986148" lon="4.5986967" />
+      <trkpt lat="50.9987999" lon="4.5985720" />
+      <trkpt lat="50.9989570" lon="4.5984364" />
+      <trkpt lat="50.9991001" lon="4.5982958" />
+      <trkpt lat="50.9992179" lon="4.5981490" />
+      <trkpt lat="50.9993079" lon="4.5980182" />
+      <trkpt lat="50.9993975" lon="4.5978440" />
+      <trkpt lat="50.9995734" lon="4.5974659" />
+      <trkpt lat="50.9997020" lon="4.5972474" />
+      <trkpt lat="50.9999110" lon="4.5969889" />
+      <trkpt lat="51.0001607" lon="4.5966710" />
+      <trkpt lat="51.0002487" lon="4.5965383" />
+      <trkpt lat="51.0003030" lon="4.5964070" />
+      <trkpt lat="51.0003381" lon="4.5962560" />
+      <trkpt lat="51.0003502" lon="4.5960377" />
+      <trkpt lat="51.0003374" lon="4.5958372" />
+      <trkpt lat="51.0002861" lon="4.5956248" />
+      <trkpt lat="51.0002357" lon="4.5955273" />
+      <trkpt lat="51.0001523" lon="4.5954013" />
+      <trkpt lat="51.0000645" lon="4.5952788" />
+      <trkpt lat="50.9999542" lon="4.5951531" />
+      <trkpt lat="50.9997571" lon="4.5949365" />
+      <trkpt lat="50.9997219" lon="4.5948822" />
+      <trkpt lat="50.9997039" lon="4.5948259" />
+      <trkpt lat="50.9997003" lon="4.5947625" />
+      <trkpt lat="50.9997080" lon="4.5947077" />
+      <trkpt lat="50.9997267" lon="4.5946629" />
+      <trkpt lat="50.9997596" lon="4.5946227" />
+      <trkpt lat="50.9999072" lon="4.5945032" />
+      <trkpt lat="51.0001766" lon="4.5942536" />
+      <trkpt lat="51.0002935" lon="4.5941300" />
+      <trkpt lat="51.0004234" lon="4.5939703" />
+      <trkpt lat="51.0004883" lon="4.5938767" />
+      <trkpt lat="51.0005657" lon="4.5937443" />
+      <trkpt lat="51.0006181" lon="4.5936217" />
+      <trkpt lat="51.0006512" lon="4.5934754" />
+      <trkpt lat="51.0006632" lon="4.5933316" />
+      <trkpt lat="51.0006441" lon="4.5931659" />
+      <trkpt lat="51.0006014" lon="4.5929806" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 200019609</name>
+    <desc>gemeente=Keerbergen, osm_way_id=200019609, highway=track, surface=sand, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0120691" lon="4.7079871" />
+      <trkpt lat="51.0121134" lon="4.7078575" />
+      <trkpt lat="51.0122449" lon="4.7074372" />
+      <trkpt lat="51.0123502" lon="4.7071465" />
+      <trkpt lat="51.0126177" lon="4.7064288" />
+      <trkpt lat="51.0126123" lon="4.7063564" />
+      <trkpt lat="51.0125776" lon="4.7062947" />
+      <trkpt lat="51.0123304" lon="4.7061483" />
+      <trkpt lat="51.0122046" lon="4.7060453" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 208960497</name>
+    <desc>gemeente=Keerbergen, osm_way_id=208960497, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9873418" lon="4.6495793" />
+      <trkpt lat="50.9875625" lon="4.6502925" />
+      <trkpt lat="50.9877343" lon="4.6508315" />
+      <trkpt lat="50.9878055" lon="4.6509646" />
+      <trkpt lat="50.9878767" lon="4.6510045" />
+      <trkpt lat="50.9879647" lon="4.6509979" />
+      <trkpt lat="50.9880359" lon="4.6509646" />
+      <trkpt lat="50.9881281" lon="4.6509047" />
+      <trkpt lat="50.9882328" lon="4.6508648" />
+      <trkpt lat="50.9883752" lon="4.6506851" />
+      <trkpt lat="50.9883928" lon="4.6506346" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 231608654</name>
+    <desc>gemeente=Keerbergen, osm_way_id=231608654, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0113602" lon="4.6178304" />
+      <trkpt lat="51.0113268" lon="4.6179532" />
+      <trkpt lat="51.0112595" lon="4.6181787" />
+      <trkpt lat="51.0111415" lon="4.6185458" />
+      <trkpt lat="51.0110412" lon="4.6188760" />
+      <trkpt lat="51.0108119" lon="4.6194702" />
+      <trkpt lat="51.0105309" lon="4.6209465" />
+      <trkpt lat="51.0103222" lon="4.6223463" />
+      <trkpt lat="51.0102603" lon="4.6229732" />
+      <trkpt lat="51.0101273" lon="4.6244313" />
+      <trkpt lat="51.0098635" lon="4.6243730" />
+      <trkpt lat="51.0098176" lon="4.6244605" />
+      <trkpt lat="51.0101731" lon="4.6257545" />
+      <trkpt lat="51.0100814" lon="4.6262612" />
+      <trkpt lat="51.0100309" lon="4.6265856" />
+      <trkpt lat="51.0099553" lon="4.6267169" />
+      <trkpt lat="51.0095345" lon="4.6268958" />
+      <trkpt lat="51.0095183" lon="4.6271362" />
+      <trkpt lat="51.0094502" lon="4.6279661" />
+      <trkpt lat="51.0094745" lon="4.6288116" />
+      <trkpt lat="51.0095624" lon="4.6297185" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 263088535</name>
+    <desc>gemeente=Keerbergen, osm_way_id=263088535, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0126955" lon="4.6480855" />
+      <trkpt lat="51.0133425" lon="4.6480008" />
+      <trkpt lat="51.0133772" lon="4.6480166" />
+      <trkpt lat="51.0134181" lon="4.6480835" />
+      <trkpt lat="51.0134169" lon="4.6481899" />
+      <trkpt lat="51.0134243" lon="4.6484264" />
+      <trkpt lat="51.0134380" lon="4.6485840" />
+      <trkpt lat="51.0134342" lon="4.6487219" />
+      <trkpt lat="51.0133871" lon="4.6489386" />
+      <trkpt lat="51.0133152" lon="4.6492145" />
+      <trkpt lat="51.0132917" lon="4.6493090" />
+      <trkpt lat="51.0132880" lon="4.6493988" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276032706</name>
+    <desc>gemeente=Keerbergen, osm_way_id=276032706, highway=track, surface=grass, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9934436" lon="4.6072802" />
+      <trkpt lat="50.9936829" lon="4.6072157" />
+      <trkpt lat="50.9939006" lon="4.6071372" />
+      <trkpt lat="50.9939521" lon="4.6071480" />
+      <trkpt lat="50.9939762" lon="4.6071811" />
+      <trkpt lat="50.9940082" lon="4.6073952" />
+      <trkpt lat="50.9940323" lon="4.6076627" />
+      <trkpt lat="50.9940483" lon="4.6079684" />
+      <trkpt lat="50.9940647" lon="4.6081511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 279322553</name>
+    <desc>gemeente=Keerbergen, osm_way_id=279322553, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0111391" lon="4.6492964" />
+      <trkpt lat="51.0111321" lon="4.6494484" />
+      <trkpt lat="51.0111307" lon="4.6496042" />
+      <trkpt lat="51.0112175" lon="4.6502228" />
+      <trkpt lat="51.0116796" lon="4.6532694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 44</name>
+    <desc>gemeente=Keerbergen, osm_way_id=308769860, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="51.0029710" lon="4.6222021" />
+      <trkpt lat="51.0030819" lon="4.6220899" />
+      <trkpt lat="51.0034060" lon="4.6216178" />
+      <trkpt lat="51.0037260" lon="4.6212383" />
+      <trkpt lat="51.0038874" lon="4.6215456" />
+      <trkpt lat="51.0040386" lon="4.6219112" />
+      <trkpt lat="51.0041231" lon="4.6221021" />
+      <trkpt lat="51.0042526" lon="4.6223498" />
+      <trkpt lat="51.0044348" lon="4.6225676" />
+      <trkpt lat="51.0045343" lon="4.6226795" />
+      <trkpt lat="51.0048910" lon="4.6230525" />
+      <trkpt lat="51.0056327" lon="4.6238163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 308781478</name>
+    <desc>gemeente=Keerbergen, osm_way_id=308781478, highway=track, tracktype=grade3, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9953892" lon="4.6349730" />
+      <trkpt lat="50.9954392" lon="4.6350459" />
+      <trkpt lat="50.9957408" lon="4.6355569" />
+      <trkpt lat="50.9961612" lon="4.6361752" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 312110714</name>
+    <desc>gemeente=Keerbergen, osm_way_id=312110714, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0154356" lon="4.6694733" />
+      <trkpt lat="51.0157417" lon="4.6694507" />
+      <trkpt lat="51.0157624" lon="4.6694502" />
+      <trkpt lat="51.0163446" lon="4.6693864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kempervendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=312713317, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9942194" lon="4.6491345" />
+      <trkpt lat="50.9944407" lon="4.6494860" />
+      <trkpt lat="50.9946423" lon="4.6496807" />
+      <trkpt lat="50.9956077" lon="4.6505415" />
+      <trkpt lat="50.9966889" lon="4.6515974" />
+      <trkpt lat="50.9975305" lon="4.6524659" />
+      <trkpt lat="50.9976458" lon="4.6525775" />
+      <trkpt lat="50.9992129" lon="4.6541764" />
+      <trkpt lat="50.9993254" lon="4.6542912" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 339696538</name>
+    <desc>gemeente=Keerbergen, osm_way_id=339696538, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9909914" lon="4.6455679" />
+      <trkpt lat="50.9909572" lon="4.6454380" />
+      <trkpt lat="50.9909049" lon="4.6449017" />
+      <trkpt lat="50.9908567" lon="4.6445362" />
+      <trkpt lat="50.9908358" lon="4.6443765" />
+      <trkpt lat="50.9907769" lon="4.6441988" />
+      <trkpt lat="50.9908004" lon="4.6439940" />
+      <trkpt lat="50.9909638" lon="4.6438405" />
+      <trkpt lat="50.9910858" lon="4.6437006" />
+      <trkpt lat="50.9912136" lon="4.6435779" />
+      <trkpt lat="50.9914034" lon="4.6435076" />
+      <trkpt lat="50.9915903" lon="4.6435058" />
+      <trkpt lat="50.9917433" lon="4.6436138" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mwami Mutaradreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=346345277, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0000520" lon="4.6905462" />
+      <trkpt lat="50.9998266" lon="4.6901955" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 346886713</name>
+    <desc>gemeente=Keerbergen, osm_way_id=346886713, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0118744" lon="4.6450113" />
+      <trkpt lat="51.0118262" lon="4.6450107" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 346886714</name>
+    <desc>gemeente=Keerbergen, osm_way_id=346886714, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0118262" lon="4.6450107" />
+      <trkpt lat="51.0116404" lon="4.6450738" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 346886715</name>
+    <desc>gemeente=Keerbergen, osm_way_id=346886715, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0123691" lon="4.6448806" />
+      <trkpt lat="51.0122048" lon="4.6449157" />
+      <trkpt lat="51.0119441" lon="4.6449895" />
+      <trkpt lat="51.0119007" lon="4.6450031" />
+      <trkpt lat="51.0118744" lon="4.6450113" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heideveld</name>
+    <desc>gemeente=Keerbergen, osm_way_id=346907450, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0066297" lon="4.6460459" />
+      <trkpt lat="51.0070089" lon="4.6458707" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraat</name>
+    <desc>gemeente=Keerbergen, osm_way_id=346907452, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0070089" lon="4.6458707" />
+      <trkpt lat="51.0071520" lon="4.6458099" />
+      <trkpt lat="51.0072478" lon="4.6457446" />
+      <trkpt lat="51.0073419" lon="4.6456521" />
+      <trkpt lat="51.0080983" lon="4.6448537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>'t Voorbroek</name>
+    <desc>gemeente=Keerbergen, osm_way_id=366862196, highway=cycleway, surface=gravel, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0023903" lon="4.6275557" />
+      <trkpt lat="51.0024267" lon="4.6275805" />
+      <trkpt lat="51.0026098" lon="4.6275805" />
+      <trkpt lat="51.0027619" lon="4.6276404" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379625911</name>
+    <desc>gemeente=Keerbergen, osm_way_id=379625911, highway=track, surface=sand, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0121508" lon="4.7059905" />
+      <trkpt lat="51.0121581" lon="4.7059425" />
+      <trkpt lat="51.0128010" lon="4.7039358" />
+      <trkpt lat="51.0129318" lon="4.7035760" />
+      <trkpt lat="51.0129386" lon="4.7035048" />
+      <trkpt lat="51.0128857" lon="4.7031514" />
+      <trkpt lat="51.0128957" lon="4.7030454" />
+      <trkpt lat="51.0133183" lon="4.7021079" />
+      <trkpt lat="51.0133155" lon="4.7019627" />
+      <trkpt lat="51.0131098" lon="4.7013215" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379625912</name>
+    <desc>gemeente=Keerbergen, osm_way_id=379625912, highway=track, surface=sand, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0122046" lon="4.7060453" />
+      <trkpt lat="51.0121508" lon="4.7059905" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379625917</name>
+    <desc>gemeente=Keerbergen, osm_way_id=379625917, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0136475" lon="4.7010025" />
+      <trkpt lat="51.0136800" lon="4.7010689" />
+      <trkpt lat="51.0137028" lon="4.7011670" />
+      <trkpt lat="51.0137075" lon="4.7012127" />
+      <trkpt lat="51.0137666" lon="4.7017848" />
+      <trkpt lat="51.0137860" lon="4.7018696" />
+      <trkpt lat="51.0138290" lon="4.7019258" />
+      <trkpt lat="51.0139114" lon="4.7019566" />
+      <trkpt lat="51.0141117" lon="4.7020018" />
+      <trkpt lat="51.0142585" lon="4.7020139" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 447953596</name>
+    <desc>gemeente=Keerbergen, osm_way_id=447953596, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0145310" lon="4.6538051" />
+      <trkpt lat="51.0147925" lon="4.6533396" />
+      <trkpt lat="51.0148846" lon="4.6532986" />
+      <trkpt lat="51.0154980" lon="4.6531771" />
+      <trkpt lat="51.0157549" lon="4.6531127" />
+      <trkpt lat="51.0158553" lon="4.6530600" />
+      <trkpt lat="51.0158884" lon="4.6530073" />
+      <trkpt lat="51.0159041" lon="4.6529283" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 447953597</name>
+    <desc>gemeente=Keerbergen, osm_way_id=447953597, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0149371" lon="4.6520309" />
+      <trkpt lat="51.0149785" lon="4.6521158" />
+      <trkpt lat="51.0150522" lon="4.6521553" />
+      <trkpt lat="51.0152403" lon="4.6521520" />
+      <trkpt lat="51.0154050" lon="4.6521154" />
+      <trkpt lat="51.0154993" lon="4.6520920" />
+      <trkpt lat="51.0156877" lon="4.6520400" />
+      <trkpt lat="51.0157406" lon="4.6520254" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504287748</name>
+    <desc>gemeente=Keerbergen, osm_way_id=504287748, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0010680" lon="4.6242100" />
+      <trkpt lat="51.0010429" lon="4.6239030" />
+      <trkpt lat="51.0008690" lon="4.6234600" />
+      <trkpt lat="51.0004380" lon="4.6228000" />
+      <trkpt lat="50.9995680" lon="4.6217700" />
+      <trkpt lat="50.9994690" lon="4.6214200" />
+      <trkpt lat="50.9989500" lon="4.6204400" />
+      <trkpt lat="50.9982421" lon="4.6195867" />
+      <trkpt lat="50.9980310" lon="4.6193400" />
+      <trkpt lat="50.9975390" lon="4.6188200" />
+      <trkpt lat="50.9973938" lon="4.6187230" />
+      <trkpt lat="50.9966061" lon="4.6181962" />
+      <trkpt lat="50.9965010" lon="4.6183800" />
+      <trkpt lat="50.9962468" lon="4.6188544" />
+      <trkpt lat="50.9960730" lon="4.6188054" />
+      <trkpt lat="50.9957217" lon="4.6187259" />
+      <trkpt lat="50.9952877" lon="4.6187157" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504316815</name>
+    <desc>gemeente=Keerbergen, osm_way_id=504316815, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="51.0077014" lon="4.7040121" />
+      <trkpt lat="51.0077982" lon="4.7040782" />
+      <trkpt lat="51.0085900" lon="4.7048524" />
+      <trkpt lat="51.0086704" lon="4.7047961" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504316817</name>
+    <desc>gemeente=Keerbergen, osm_way_id=504316817, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0076624" lon="4.7039173" />
+      <trkpt lat="51.0070447" lon="4.7033694" />
+      <trkpt lat="51.0056591" lon="4.7020484" />
+      <trkpt lat="51.0053870" lon="4.7017890" />
+      <trkpt lat="51.0042923" lon="4.7007454" />
+      <trkpt lat="51.0039449" lon="4.7004142" />
+      <trkpt lat="51.0027191" lon="4.6992879" />
+      <trkpt lat="51.0015808" lon="4.6981960" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Burundidreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=504316818, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0001575" lon="4.6951541" />
+      <trkpt lat="51.0000655" lon="4.6952103" />
+      <trkpt lat="50.9994680" lon="4.6953662" />
+      <trkpt lat="50.9993633" lon="4.6953747" />
+      <trkpt lat="50.9992447" lon="4.6954006" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504322464</name>
+    <desc>gemeente=Keerbergen, osm_way_id=504322464, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0013073" lon="4.6261420" />
+      <trkpt lat="51.0004513" lon="4.6267284" />
+      <trkpt lat="51.0001209" lon="4.6270433" />
+      <trkpt lat="51.0000097" lon="4.6271338" />
+      <trkpt lat="50.9994814" lon="4.6272354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504322465</name>
+    <desc>gemeente=Keerbergen, osm_way_id=504322465, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9994814" lon="4.6272354" />
+      <trkpt lat="50.9991142" lon="4.6272883" />
+      <trkpt lat="50.9986839" lon="4.6273781" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504322466</name>
+    <desc>gemeente=Keerbergen, osm_way_id=504322466, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9986839" lon="4.6273781" />
+      <trkpt lat="50.9979554" lon="4.6271394" />
+      <trkpt lat="50.9977720" lon="4.6265597" />
+      <trkpt lat="50.9975125" lon="4.6259975" />
+      <trkpt lat="50.9972015" lon="4.6252981" />
+      <trkpt lat="50.9966145" lon="4.6257248" />
+      <trkpt lat="50.9965225" lon="4.6257916" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 543897335</name>
+    <desc>gemeente=Keerbergen, osm_way_id=543897335, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0053541" lon="4.6276209" />
+      <trkpt lat="51.0053109" lon="4.6277007" />
+      <trkpt lat="51.0050881" lon="4.6281406" />
+      <trkpt lat="51.0049518" lon="4.6284943" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552444798</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552444798, highway=path, surface=ground, smoothness=good</desc>
+    <trkseg>
+      <trkpt lat="51.0162288" lon="4.6437537" />
+      <trkpt lat="51.0161407" lon="4.6437541" />
+      <trkpt lat="51.0154539" lon="4.6439311" />
+      <trkpt lat="51.0148234" lon="4.6440545" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552444976</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552444976, highway=path, surface=ground, tracktype=grade5, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0137977" lon="4.6433938" />
+      <trkpt lat="51.0131396" lon="4.6436830" />
+      <trkpt lat="51.0131691" lon="4.6445373" />
+      <trkpt lat="51.0131607" lon="4.6446151" />
+      <trkpt lat="51.0131320" lon="4.6447009" />
+      <trkpt lat="51.0128805" lon="4.6449476" />
+      <trkpt lat="51.0128535" lon="4.6449423" />
+      <trkpt lat="51.0128181" lon="4.6447679" />
+      <trkpt lat="51.0123691" lon="4.6448806" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552444977</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552444977, highway=path, surface=ground, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0143923" lon="4.6431025" />
+      <trkpt lat="51.0138137" lon="4.6433571" />
+      <trkpt lat="51.0137977" lon="4.6433938" />
+      <trkpt lat="51.0137867" lon="4.6434188" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552444978</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552444978, highway=path, surface=ground, tracktype=grade5, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0137867" lon="4.6434188" />
+      <trkpt lat="51.0139200" lon="4.6448833" />
+      <trkpt lat="51.0139774" lon="4.6454546" />
+      <trkpt lat="51.0137310" lon="4.6455565" />
+      <trkpt lat="51.0134509" lon="4.6458060" />
+      <trkpt lat="51.0124806" lon="4.6460930" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552445137</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552445137, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0122754" lon="4.6419071" />
+      <trkpt lat="51.0115845" lon="4.6419275" />
+      <trkpt lat="51.0115491" lon="4.6417800" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552445138</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552445138, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0143476" lon="4.6418716" />
+      <trkpt lat="51.0141613" lon="4.6419194" />
+      <trkpt lat="51.0135918" lon="4.6421474" />
+      <trkpt lat="51.0135260" lon="4.6421219" />
+      <trkpt lat="51.0131404" lon="4.6420415" />
+      <trkpt lat="51.0126477" lon="4.6420294" />
+      <trkpt lat="51.0125194" lon="4.6419972" />
+      <trkpt lat="51.0123488" lon="4.6419163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552445139</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552445139, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0124806" lon="4.6460930" />
+      <trkpt lat="51.0124350" lon="4.6460688" />
+      <trkpt lat="51.0119693" lon="4.6462512" />
+      <trkpt lat="51.0118343" lon="4.6461466" />
+      <trkpt lat="51.0118022" lon="4.6460420" />
+      <trkpt lat="51.0119007" lon="4.6450031" />
+      <trkpt lat="51.0119642" lon="4.6443897" />
+      <trkpt lat="51.0120250" lon="4.6440598" />
+      <trkpt lat="51.0121498" lon="4.6438667" />
+      <trkpt lat="51.0121667" lon="4.6435851" />
+      <trkpt lat="51.0122005" lon="4.6425873" />
+      <trkpt lat="51.0123094" lon="4.6423033" />
+      <trkpt lat="51.0123357" lon="4.6421388" />
+      <trkpt lat="51.0123488" lon="4.6419163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552445230</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552445230, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0085152" lon="4.6420219" />
+      <trkpt lat="51.0088000" lon="4.6420401" />
+      <trkpt lat="51.0091510" lon="4.6420401" />
+      <trkpt lat="51.0103678" lon="4.6419167" />
+      <trkpt lat="51.0108318" lon="4.6418613" />
+      <trkpt lat="51.0113111" lon="4.6418041" />
+      <trkpt lat="51.0115491" lon="4.6417800" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552445336</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552445336, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0093333" lon="4.6437299" />
+      <trkpt lat="51.0094109" lon="4.6448001" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552445337</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552445337, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0115845" lon="4.6419275" />
+      <trkpt lat="51.0115525" lon="4.6419838" />
+      <trkpt lat="51.0115811" lon="4.6430339" />
+      <trkpt lat="51.0115811" lon="4.6436682" />
+      <trkpt lat="51.0115575" lon="4.6441001" />
+      <trkpt lat="51.0115373" lon="4.6441430" />
+      <trkpt lat="51.0095307" lon="4.6447223" />
+      <trkpt lat="51.0094885" lon="4.6447331" />
+      <trkpt lat="51.0094109" lon="4.6448001" />
+      <trkpt lat="51.0093417" lon="4.6448189" />
+      <trkpt lat="51.0087456" lon="4.6449303" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552445353</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552445353, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0135623" lon="4.6468735" />
+      <trkpt lat="51.0134965" lon="4.6473214" />
+      <trkpt lat="51.0134475" lon="4.6476969" />
+      <trkpt lat="51.0134181" lon="4.6480835" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446535</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446535, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0112150" lon="4.6304855" />
+      <trkpt lat="51.0109028" lon="4.6311396" />
+      <trkpt lat="51.0108386" lon="4.6313327" />
+      <trkpt lat="51.0109196" lon="4.6323305" />
+      <trkpt lat="51.0115541" lon="4.6326685" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446537</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446537, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0109196" lon="4.6323305" />
+      <trkpt lat="51.0109635" lon="4.6324325" />
+      <trkpt lat="51.0111660" lon="4.6330386" />
+      <trkpt lat="51.0113786" lon="4.6334463" />
+      <trkpt lat="51.0116284" lon="4.6339238" />
+      <trkpt lat="51.0119018" lon="4.6343368" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446540</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446540, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0119018" lon="4.6343368" />
+      <trkpt lat="51.0119659" lon="4.6361875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446542</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446542, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0127725" lon="4.6367025" />
+      <trkpt lat="51.0125633" lon="4.6363968" />
+      <trkpt lat="51.0123912" lon="4.6363002" />
+      <trkpt lat="51.0119659" lon="4.6361875" />
+      <trkpt lat="51.0117297" lon="4.6361715" />
+      <trkpt lat="51.0115035" lon="4.6361768" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446545</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446545, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0134048" lon="4.6361511" />
+      <trkpt lat="51.0127725" lon="4.6367025" />
+      <trkpt lat="51.0127152" lon="4.6368581" />
+      <trkpt lat="51.0127624" lon="4.6377808" />
+      <trkpt lat="51.0127843" lon="4.6378559" />
+      <trkpt lat="51.0130122" lon="4.6386391" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446547</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446547, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0084874" lon="4.6376728" />
+      <trkpt lat="51.0086211" lon="4.6376762" />
+      <trkpt lat="51.0092556" lon="4.6374509" />
+      <trkpt lat="51.0097383" lon="4.6372417" />
+      <trkpt lat="51.0099273" lon="4.6372846" />
+      <trkpt lat="51.0103239" lon="4.6375206" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446550</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446550, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0100899" lon="4.6392013" />
+      <trkpt lat="51.0101113" lon="4.6385211" />
+      <trkpt lat="51.0101771" lon="4.6379819" />
+      <trkpt lat="51.0102294" lon="4.6378639" />
+      <trkpt lat="51.0102750" lon="4.6377835" />
+      <trkpt lat="51.0103239" lon="4.6375206" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446552</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446552, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0081882" lon="4.6397132" />
+      <trkpt lat="51.0083899" lon="4.6396396" />
+      <trkpt lat="51.0086110" lon="4.6395645" />
+      <trkpt lat="51.0089586" lon="4.6394813" />
+      <trkpt lat="51.0094734" lon="4.6392962" />
+      <trkpt lat="51.0100899" lon="4.6392013" />
+      <trkpt lat="51.0103897" lon="4.6391648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446555</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446555, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0103897" lon="4.6391648" />
+      <trkpt lat="51.0105585" lon="4.6397871" />
+      <trkpt lat="51.0106530" lon="4.6405864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552446558</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552446558, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0106530" lon="4.6405864" />
+      <trkpt lat="51.0108318" lon="4.6418613" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552455210</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552455210, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0082240" lon="4.6329899" />
+      <trkpt lat="51.0081244" lon="4.6331562" />
+      <trkpt lat="51.0076858" lon="4.6334575" />
+      <trkpt lat="51.0072668" lon="4.6334371" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552455543</name>
+    <desc>gemeente=Keerbergen, osm_way_id=552455543, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0078323" lon="4.6346544" />
+      <trkpt lat="51.0078044" lon="4.6347763" />
+      <trkpt lat="51.0078164" lon="4.6361120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 59</name>
+    <desc>gemeente=Keerbergen, osm_way_id=556509669, highway=track, surface=dirt, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0149718" lon="4.6978119" />
+      <trkpt lat="51.0135468" lon="4.6978900" />
+      <trkpt lat="51.0132660" lon="4.6979865" />
+      <trkpt lat="51.0132338" lon="4.6979976" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 556511927</name>
+    <desc>gemeente=Keerbergen, osm_way_id=556511927, highway=track, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9991274" lon="4.6924421" />
+      <trkpt lat="50.9987173" lon="4.6916274" />
+      <trkpt lat="50.9987071" lon="4.6914733" />
+      <trkpt lat="50.9984723" lon="4.6909785" />
+      <trkpt lat="50.9983344" lon="4.6907370" />
+      <trkpt lat="50.9985744" lon="4.6904270" />
+      <trkpt lat="50.9986901" lon="4.6904963" />
+      <trkpt lat="50.9987989" lon="4.6906784" />
+      <trkpt lat="50.9989623" lon="4.6910677" />
+      <trkpt lat="50.9990187" lon="4.6911374" />
+      <trkpt lat="50.9990542" lon="4.6911813" />
+      <trkpt lat="50.9993910" lon="4.6912786" />
+      <trkpt lat="50.9997075" lon="4.6912705" />
+      <trkpt lat="50.9997683" lon="4.6913874" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 557092692</name>
+    <desc>gemeente=Keerbergen, osm_way_id=557092692, highway=path, surface=woodchips, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="51.0064895" lon="4.6391058" />
+      <trkpt lat="51.0062330" lon="4.6393130" />
+      <trkpt lat="51.0060769" lon="4.6393217" />
+      <trkpt lat="51.0060630" lon="4.6392721" />
+      <trkpt lat="51.0060208" lon="4.6388879" />
+      <trkpt lat="51.0060246" lon="4.6387578" />
+      <trkpt lat="51.0059410" lon="4.6380021" />
+      <trkpt lat="51.0053524" lon="4.6381355" />
+      <trkpt lat="51.0053060" lon="4.6381932" />
+      <trkpt lat="51.0052874" lon="4.6383025" />
+      <trkpt lat="51.0053128" lon="4.6386538" />
+      <trkpt lat="51.0053706" lon="4.6390864" />
+      <trkpt lat="51.0054005" lon="4.6392902" />
+      <trkpt lat="51.0054609" lon="4.6394598" />
+      <trkpt lat="51.0055343" lon="4.6396456" />
+      <trkpt lat="51.0056372" lon="4.6397556" />
+      <trkpt lat="51.0057697" lon="4.6399514" />
+      <trkpt lat="51.0058718" lon="4.6401552" />
+      <trkpt lat="51.0060001" lon="4.6404831" />
+      <trkpt lat="51.0061617" lon="4.6408331" />
+      <trkpt lat="51.0062752" lon="4.6409143" />
+      <trkpt lat="51.0064414" lon="4.6409498" />
+      <trkpt lat="51.0065862" lon="4.6410336" />
+      <trkpt lat="51.0070193" lon="4.6409671" />
+      <trkpt lat="51.0070317" lon="4.6409652" />
+      <trkpt lat="51.0072051" lon="4.6409351" />
+      <trkpt lat="51.0072494" lon="4.6408747" />
+      <trkpt lat="51.0072714" lon="4.6407782" />
+      <trkpt lat="51.0072710" lon="4.6406642" />
+      <trkpt lat="51.0072579" lon="4.6404617" />
+      <trkpt lat="51.0072089" lon="4.6401834" />
+      <trkpt lat="51.0071279" lon="4.6396952" />
+      <trkpt lat="51.0070904" lon="4.6394505" />
+      <trkpt lat="51.0070642" lon="4.6391762" />
+      <trkpt lat="51.0070537" lon="4.6391501" />
+      <trkpt lat="51.0070326" lon="4.6391480" />
+      <trkpt lat="51.0065296" lon="4.6392305" />
+      <trkpt lat="51.0062330" lon="4.6393130" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 557092693</name>
+    <desc>gemeente=Keerbergen, osm_way_id=557092693, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0060618" lon="4.6380299" />
+      <trkpt lat="51.0060524" lon="4.6379471" />
+      <trkpt lat="51.0052890" lon="4.6381203" />
+      <trkpt lat="51.0052669" lon="4.6381133" />
+      <trkpt lat="51.0052551" lon="4.6380867" />
+      <trkpt lat="51.0053451" lon="4.6370456" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 557111318</name>
+    <desc>gemeente=Keerbergen, osm_way_id=557111318, highway=path, surface=ground, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="51.0060001" lon="4.6404831" />
+      <trkpt lat="51.0059566" lon="4.6405925" />
+      <trkpt lat="51.0054018" lon="4.6412372" />
+      <trkpt lat="51.0052219" lon="4.6414525" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 557111747</name>
+    <desc>gemeente=Keerbergen, osm_way_id=557111747, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0062330" lon="4.6393130" />
+      <trkpt lat="51.0060194" lon="4.6396286" />
+      <trkpt lat="51.0059772" lon="4.6398525" />
+      <trkpt lat="51.0059772" lon="4.6401006" />
+      <trkpt lat="51.0060152" lon="4.6403984" />
+      <trkpt lat="51.0060001" lon="4.6404831" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087874</name>
+    <desc>gemeente=Keerbergen, osm_way_id=564087874, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9878055" lon="4.6509646" />
+      <trkpt lat="50.9873156" lon="4.6512578" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087875</name>
+    <desc>gemeente=Keerbergen, osm_way_id=564087875, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9864933" lon="4.6492641" />
+      <trkpt lat="50.9864907" lon="4.6493465" />
+      <trkpt lat="50.9865379" lon="4.6493840" />
+      <trkpt lat="50.9866595" lon="4.6493840" />
+      <trkpt lat="50.9872685" lon="4.6494172" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087877</name>
+    <desc>gemeente=Keerbergen, osm_way_id=564087877, highway=path, surface=grass, mtb:scale=0</desc>
+    <trkseg>
+      <trkpt lat="50.9872099" lon="4.6483755" />
+      <trkpt lat="50.9871931" lon="4.6486276" />
+      <trkpt lat="50.9872640" lon="4.6488637" />
+      <trkpt lat="50.9874429" lon="4.6491480" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087878</name>
+    <desc>gemeente=Keerbergen, osm_way_id=564087878, highway=path, surface=grass, mtb:scale=0</desc>
+    <trkseg>
+      <trkpt lat="50.9871423" lon="4.6475355" />
+      <trkpt lat="50.9870951" lon="4.6477479" />
+      <trkpt lat="50.9870749" lon="4.6478766" />
+      <trkpt lat="50.9870917" lon="4.6480268" />
+      <trkpt lat="50.9871829" lon="4.6482950" />
+      <trkpt lat="50.9872099" lon="4.6483755" />
+      <trkpt lat="50.9872572" lon="4.6483380" />
+      <trkpt lat="50.9873214" lon="4.6483058" />
+      <trkpt lat="50.9873788" lon="4.6482950" />
+      <trkpt lat="50.9874193" lon="4.6483058" />
+      <trkpt lat="50.9874598" lon="4.6483809" />
+      <trkpt lat="50.9874868" lon="4.6484989" />
+      <trkpt lat="50.9874902" lon="4.6485633" />
+      <trkpt lat="50.9874970" lon="4.6486276" />
+      <trkpt lat="50.9874970" lon="4.6487242" />
+      <trkpt lat="50.9874700" lon="4.6488529" />
+      <trkpt lat="50.9874497" lon="4.6489334" />
+      <trkpt lat="50.9874396" lon="4.6490246" />
+      <trkpt lat="50.9874429" lon="4.6491480" />
+      <trkpt lat="50.9874970" lon="4.6492660" />
+      <trkpt lat="50.9875915" lon="4.6493894" />
+      <trkpt lat="50.9876287" lon="4.6494484" />
+      <trkpt lat="50.9876836" lon="4.6495492" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087879</name>
+    <desc>gemeente=Keerbergen, osm_way_id=564087879, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9868988" lon="4.6460156" />
+      <trkpt lat="50.9867169" lon="4.6460098" />
+      <trkpt lat="50.9866190" lon="4.6460849" />
+      <trkpt lat="50.9865278" lon="4.6462619" />
+      <trkpt lat="50.9864907" lon="4.6464121" />
+      <trkpt lat="50.9865143" lon="4.6464980" />
+      <trkpt lat="50.9865953" lon="4.6465409" />
+      <trkpt lat="50.9868606" lon="4.6465156" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087901</name>
+    <desc>gemeente=Keerbergen, osm_way_id=564087901, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9871423" lon="4.6475355" />
+      <trkpt lat="50.9871559" lon="4.6472812" />
+      <trkpt lat="50.9871188" lon="4.6470344" />
+      <trkpt lat="50.9870951" lon="4.6468520" />
+      <trkpt lat="50.9870242" lon="4.6466321" />
+      <trkpt lat="50.9869601" lon="4.6464336" />
+      <trkpt lat="50.9868910" lon="4.6463456" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087902</name>
+    <desc>gemeente=Keerbergen, osm_way_id=564087902, highway=path, surface=ground, mtb:scale=0</desc>
+    <trkseg>
+      <trkpt lat="50.9882656" lon="4.6502752" />
+      <trkpt lat="50.9882264" lon="4.6503121" />
+      <trkpt lat="50.9881555" lon="4.6503335" />
+      <trkpt lat="50.9880947" lon="4.6503496" />
+      <trkpt lat="50.9880170" lon="4.6503389" />
+      <trkpt lat="50.9879225" lon="4.6502155" />
+      <trkpt lat="50.9878380" lon="4.6499956" />
+      <trkpt lat="50.9877874" lon="4.6498990" />
+      <trkpt lat="50.9877300" lon="4.6498400" />
+      <trkpt lat="50.9876287" lon="4.6498185" />
+      <trkpt lat="50.9875746" lon="4.6498561" />
+      <trkpt lat="50.9875442" lon="4.6499526" />
+      <trkpt lat="50.9875949" lon="4.6500117" />
+      <trkpt lat="50.9876827" lon="4.6500707" />
+      <trkpt lat="50.9877198" lon="4.6502262" />
+      <trkpt lat="50.9877198" lon="4.6503872" />
+      <trkpt lat="50.9878076" lon="4.6506125" />
+      <trkpt lat="50.9878448" lon="4.6506876" />
+      <trkpt lat="50.9879461" lon="4.6506983" />
+      <trkpt lat="50.9880474" lon="4.6507090" />
+      <trkpt lat="50.9881149" lon="4.6507573" />
+      <trkpt lat="50.9881622" lon="4.6507949" />
+      <trkpt lat="50.9882328" lon="4.6508648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 601601548</name>
+    <desc>gemeente=Keerbergen, osm_way_id=601601548, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9974973" lon="4.6909074" />
+      <trkpt lat="50.9979260" lon="4.6906069" />
+      <trkpt lat="50.9981218" lon="4.6904647" />
+      <trkpt lat="50.9982459" lon="4.6905854" />
+      <trkpt lat="50.9982966" lon="4.6906632" />
+      <trkpt lat="50.9983143" lon="4.6907061" />
+      <trkpt lat="50.9983344" lon="4.6907370" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 601602010</name>
+    <desc>gemeente=Keerbergen, osm_way_id=601602010, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0013632" lon="4.6876200" />
+      <trkpt lat="51.0008370" lon="4.6877155" />
+      <trkpt lat="51.0000673" lon="4.6879971" />
+      <trkpt lat="51.0000057" lon="4.6880609" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 601602011</name>
+    <desc>gemeente=Keerbergen, osm_way_id=601602011, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9990187" lon="4.6911374" />
+      <trkpt lat="50.9988874" lon="4.6912801" />
+      <trkpt lat="50.9987071" lon="4.6914733" />
+      <trkpt lat="50.9986392" lon="4.6915269" />
+      <trkpt lat="50.9984654" lon="4.6917307" />
+      <trkpt lat="50.9981953" lon="4.6918943" />
+      <trkpt lat="50.9980117" lon="4.6920121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 614907720</name>
+    <desc>gemeente=Keerbergen, osm_way_id=614907720, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0198109" lon="4.6678539" />
+      <trkpt lat="51.0196795" lon="4.6679543" />
+      <trkpt lat="51.0182399" lon="4.6690544" />
+      <trkpt lat="51.0176762" lon="4.6691251" />
+      <trkpt lat="51.0173860" lon="4.6693557" />
+      <trkpt lat="51.0163446" lon="4.6693864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 647768157</name>
+    <desc>gemeente=Keerbergen, osm_way_id=647768157, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0081244" lon="4.6331562" />
+      <trkpt lat="51.0088436" lon="4.6329214" />
+      <trkpt lat="51.0094197" lon="4.6327500" />
+      <trkpt lat="51.0096259" lon="4.6326875" />
+      <trkpt lat="51.0097151" lon="4.6326622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 647768159</name>
+    <desc>gemeente=Keerbergen, osm_way_id=647768159, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0095030" lon="4.6339039" />
+      <trkpt lat="51.0095251" lon="4.6338557" />
+      <trkpt lat="51.0095728" lon="4.6333334" />
+      <trkpt lat="51.0096191" lon="4.6328755" />
+      <trkpt lat="51.0096259" lon="4.6326875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ericadreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=652926151, highway=unclassified, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9962654" lon="4.6889058" />
+      <trkpt lat="50.9957353" lon="4.6882203" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kruisheide</name>
+    <desc>gemeente=Keerbergen, osm_way_id=652926523, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9997491" lon="4.6874680" />
+      <trkpt lat="51.0000057" lon="4.6880609" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664269383</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664269383, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0059819" lon="4.7009334" />
+      <trkpt lat="51.0056609" lon="4.7009629" />
+      <trkpt lat="51.0054982" lon="4.7014725" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664269385</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664269385, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0061846" lon="4.6994562" />
+      <trkpt lat="51.0062414" lon="4.6997720" />
+      <trkpt lat="51.0060153" lon="4.7008181" />
+      <trkpt lat="51.0059819" lon="4.7009334" />
+      <trkpt lat="51.0056591" lon="4.7020484" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664269618</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664269618, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0020612" lon="4.6207228" />
+      <trkpt lat="51.0020962" lon="4.6205986" />
+      <trkpt lat="51.0020388" lon="4.6201265" />
+      <trkpt lat="51.0018784" lon="4.6189275" />
+      <trkpt lat="51.0018152" lon="4.6185611" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664361977</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664361977, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9961206" lon="4.6208507" />
+      <trkpt lat="50.9961581" lon="4.6201815" />
+      <trkpt lat="50.9963300" lon="4.6195364" />
+      <trkpt lat="50.9961814" lon="4.6190644" />
+      <trkpt lat="50.9962468" lon="4.6188544" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664361978</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664361978, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9955927" lon="4.6205881" />
+      <trkpt lat="50.9961206" lon="4.6208507" />
+      <trkpt lat="50.9963975" lon="4.6209633" />
+      <trkpt lat="50.9968054" lon="4.6209067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664361979</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664361979, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9970292" lon="4.6194183" />
+      <trkpt lat="50.9973938" lon="4.6187230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664362679</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664362679, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9989010" lon="4.6154500" />
+      <trkpt lat="50.9988595" lon="4.6153468" />
+      <trkpt lat="50.9987928" lon="4.6152663" />
+      <trkpt lat="50.9986645" lon="4.6151899" />
+      <trkpt lat="50.9984257" lon="4.6150209" />
+      <trkpt lat="50.9984113" lon="4.6149874" />
+      <trkpt lat="50.9984240" lon="4.6149337" />
+      <trkpt lat="50.9984333" lon="4.6148559" />
+      <trkpt lat="50.9984299" lon="4.6147647" />
+      <trkpt lat="50.9984037" lon="4.6147004" />
+      <trkpt lat="50.9984029" lon="4.6146508" />
+      <trkpt lat="50.9983683" lon="4.6145864" />
+      <trkpt lat="50.9975150" lon="4.6139091" />
+      <trkpt lat="50.9973867" lon="4.6138179" />
+      <trkpt lat="50.9972719" lon="4.6136248" />
+      <trkpt lat="50.9972095" lon="4.6135202" />
+      <trkpt lat="50.9971166" lon="4.6133834" />
+      <trkpt lat="50.9966726" lon="4.6129864" />
+      <trkpt lat="50.9965038" lon="4.6128470" />
+      <trkpt lat="50.9964616" lon="4.6127960" />
+      <trkpt lat="50.9963755" lon="4.6127424" />
+      <trkpt lat="50.9963097" lon="4.6126753" />
+      <trkpt lat="50.9962017" lon="4.6124768" />
+      <trkpt lat="50.9961561" lon="4.6124312" />
+      <trkpt lat="50.9961273" lon="4.6124303" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664363205</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664363205, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9961273" lon="4.6124303" />
+      <trkpt lat="50.9961810" lon="4.6116518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rosstal</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664363206, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9961810" lon="4.6116518" />
+      <trkpt lat="50.9964262" lon="4.6117151" />
+      <trkpt lat="50.9971470" lon="4.6119484" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664363372</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664363372, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9992165" lon="4.6126109" />
+      <trkpt lat="50.9991338" lon="4.6132091" />
+      <trkpt lat="50.9991811" lon="4.6132359" />
+      <trkpt lat="50.9998683" lon="4.6138564" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664363373</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664363373, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0002243" lon="4.6157035" />
+      <trkpt lat="51.0007706" lon="4.6173494" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664365001</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664365001, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9932145" lon="4.6059631" />
+      <trkpt lat="50.9932305" lon="4.6059041" />
+      <trkpt lat="50.9931942" lon="4.6057726" />
+      <trkpt lat="50.9930178" lon="4.6052657" />
+      <trkpt lat="50.9930001" lon="4.6051866" />
+      <trkpt lat="50.9930093" lon="4.6051504" />
+      <trkpt lat="50.9930330" lon="4.6051343" />
+      <trkpt lat="50.9941843" lon="4.6046609" />
+      <trkpt lat="50.9942730" lon="4.6046434" />
+      <trkpt lat="50.9943219" lon="4.6047118" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664365002</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664365002, highway=path, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9927933" lon="4.6060972" />
+      <trkpt lat="50.9928616" lon="4.6061039" />
+      <trkpt lat="50.9929021" lon="4.6061160" />
+      <trkpt lat="50.9931942" lon="4.6059470" />
+      <trkpt lat="50.9932145" lon="4.6059631" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664365003</name>
+    <desc>gemeente=Keerbergen, osm_way_id=664365003, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9941109" lon="4.6024202" />
+      <trkpt lat="50.9943126" lon="4.6025589" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 51</name>
+    <desc>gemeente=Keerbergen, osm_way_id=669717660, highway=path, surface=ground, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9988121" lon="4.6767292" />
+      <trkpt lat="50.9997916" lon="4.6756602" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Stuivenberg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=685195556, highway=residential, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0073618" lon="4.6189539" />
+      <trkpt lat="51.0074423" lon="4.6188603" />
+      <trkpt lat="51.0078189" lon="4.6185468" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725412728</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725412728, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0138897" lon="4.6591526" />
+      <trkpt lat="51.0139032" lon="4.6600753" />
+      <trkpt lat="51.0138846" lon="4.6606413" />
+      <trkpt lat="51.0140247" lon="4.6611080" />
+      <trkpt lat="51.0142322" lon="4.6610677" />
+      <trkpt lat="51.0145106" lon="4.6609712" />
+      <trkpt lat="51.0146439" lon="4.6610302" />
+      <trkpt lat="51.0146878" lon="4.6611106" />
+      <trkpt lat="51.0147553" lon="4.6614540" />
+      <trkpt lat="51.0149257" lon="4.6629694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725412729</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725412729, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0159247" lon="4.6595737" />
+      <trkpt lat="51.0157796" lon="4.6585840" />
+      <trkpt lat="51.0157678" lon="4.6583185" />
+      <trkpt lat="51.0158336" lon="4.6582165" />
+      <trkpt lat="51.0161896" lon="4.6577284" />
+      <trkpt lat="51.0164950" lon="4.6565777" />
+      <trkpt lat="51.0165052" lon="4.6562344" />
+      <trkpt lat="51.0163297" lon="4.6554914" />
+      <trkpt lat="51.0161730" lon="4.6547701" />
+      <trkpt lat="51.0161656" lon="4.6547362" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725412730</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725412730, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0123891" lon="4.6594106" />
+      <trkpt lat="51.0130560" lon="4.6593779" />
+      <trkpt lat="51.0137209" lon="4.6591902" />
+      <trkpt lat="51.0137876" lon="4.6591687" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725413211</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725413211, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0187989" lon="4.6606973" />
+      <trkpt lat="51.0186616" lon="4.6606520" />
+      <trkpt lat="51.0185131" lon="4.6606842" />
+      <trkpt lat="51.0178280" lon="4.6611160" />
+      <trkpt lat="51.0174433" lon="4.6613145" />
+      <trkpt lat="51.0168156" lon="4.6618375" />
+      <trkpt lat="51.0165760" lon="4.6620253" />
+      <trkpt lat="51.0164275" lon="4.6622077" />
+      <trkpt lat="51.0160293" lon="4.6628675" />
+      <trkpt lat="51.0157020" lon="4.6634629" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725413305</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725413305, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0175682" lon="4.6651447" />
+      <trkpt lat="51.0175007" lon="4.6647933" />
+      <trkpt lat="51.0174214" lon="4.6643615" />
+      <trkpt lat="51.0172999" lon="4.6638653" />
+      <trkpt lat="51.0173050" lon="4.6635622" />
+      <trkpt lat="51.0173286" lon="4.6633154" />
+      <trkpt lat="51.0172948" lon="4.6630257" />
+      <trkpt lat="51.0171852" lon="4.6626449" />
+      <trkpt lat="51.0168949" lon="4.6620494" />
+      <trkpt lat="51.0168156" lon="4.6618375" />
+      <trkpt lat="51.0164714" lon="4.6594369" />
+      <trkpt lat="51.0159348" lon="4.6596193" />
+      <trkpt lat="51.0159247" lon="4.6595737" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725413640</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725413640, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0196795" lon="4.6679543" />
+      <trkpt lat="51.0195912" lon="4.6677920" />
+      <trkpt lat="51.0181436" lon="4.6658823" />
+      <trkpt lat="51.0175682" lon="4.6651447" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725413843</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725413843, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0175682" lon="4.6651447" />
+      <trkpt lat="51.0172999" lon="4.6649167" />
+      <trkpt lat="51.0170367" lon="4.6647799" />
+      <trkpt lat="51.0168865" lon="4.6646994" />
+      <trkpt lat="51.0168004" lon="4.6646512" />
+      <trkpt lat="51.0166756" lon="4.6645519" />
+      <trkpt lat="51.0164326" lon="4.6642515" />
+      <trkpt lat="51.0161407" lon="4.6639994" />
+      <trkpt lat="51.0159466" lon="4.6638116" />
+      <trkpt lat="51.0157830" lon="4.6635970" />
+      <trkpt lat="51.0157020" lon="4.6634629" />
+      <trkpt lat="51.0152936" lon="4.6632162" />
+      <trkpt lat="51.0151146" lon="4.6630961" />
+      <trkpt lat="51.0149257" lon="4.6629694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725414058</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725414058, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0207690" lon="4.6840577" />
+      <trkpt lat="51.0208329" lon="4.6849056" />
+      <trkpt lat="51.0209377" lon="4.6861544" />
+      <trkpt lat="51.0209547" lon="4.6864143" />
+      <trkpt lat="51.0210507" lon="4.6878737" />
+      <trkpt lat="51.0210798" lon="4.6882582" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441033</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441033, highway=path, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0147427" lon="4.6658927" />
+      <trkpt lat="51.0146709" lon="4.6658877" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441034</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441034, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0152302" lon="4.6658533" />
+      <trkpt lat="51.0147427" lon="4.6658927" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441035</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441035, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0136617" lon="4.6668198" />
+      <trkpt lat="51.0142162" lon="4.6665327" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441036</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441036, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0146709" lon="4.6658877" />
+      <trkpt lat="51.0144381" lon="4.6659923" />
+      <trkpt lat="51.0143368" lon="4.6660620" />
+      <trkpt lat="51.0142930" lon="4.6661720" />
+      <trkpt lat="51.0142575" lon="4.6664563" />
+      <trkpt lat="51.0142356" lon="4.6665180" />
+      <trkpt lat="51.0142162" lon="4.6665327" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441037</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441037, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0157624" lon="4.6694502" />
+      <trkpt lat="51.0157306" lon="4.6690178" />
+      <trkpt lat="51.0156851" lon="4.6687281" />
+      <trkpt lat="51.0156615" lon="4.6684813" />
+      <trkpt lat="51.0156395" lon="4.6682426" />
+      <trkpt lat="51.0156058" lon="4.6681032" />
+      <trkpt lat="51.0155467" lon="4.6679288" />
+      <trkpt lat="51.0155096" lon="4.6677491" />
+      <trkpt lat="51.0154252" lon="4.6672985" />
+      <trkpt lat="51.0154050" lon="4.6671563" />
+      <trkpt lat="51.0153908" lon="4.6671073" />
+      <trkpt lat="51.0153560" lon="4.6669874" />
+      <trkpt lat="51.0153240" lon="4.6666387" />
+      <trkpt lat="51.0152362" lon="4.6659172" />
+      <trkpt lat="51.0152302" lon="4.6658533" />
+      <trkpt lat="51.0152092" lon="4.6656328" />
+      <trkpt lat="51.0151552" lon="4.6651474" />
+      <trkpt lat="51.0151384" lon="4.6647155" />
+      <trkpt lat="51.0151131" lon="4.6632457" />
+      <trkpt lat="51.0151146" lon="4.6630961" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441038</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441038, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0144516" lon="4.6631196" />
+      <trkpt lat="51.0144820" lon="4.6633798" />
+      <trkpt lat="51.0145157" lon="4.6636453" />
+      <trkpt lat="51.0145596" lon="4.6639055" />
+      <trkpt lat="51.0146068" lon="4.6642917" />
+      <trkpt lat="51.0146423" lon="4.6644768" />
+      <trkpt lat="51.0146169" lon="4.6647450" />
+      <trkpt lat="51.0145832" lon="4.6648496" />
+      <trkpt lat="51.0147249" lon="4.6653888" />
+      <trkpt lat="51.0147435" lon="4.6658206" />
+      <trkpt lat="51.0147427" lon="4.6658927" />
+      <trkpt lat="51.0147401" lon="4.6659467" />
+      <trkpt lat="51.0147418" lon="4.6662229" />
+      <trkpt lat="51.0147486" lon="4.6666387" />
+      <trkpt lat="51.0147587" lon="4.6671241" />
+      <trkpt lat="51.0147705" lon="4.6672958" />
+      <trkpt lat="51.0148346" lon="4.6676606" />
+      <trkpt lat="51.0149021" lon="4.6679798" />
+      <trkpt lat="51.0149747" lon="4.6681756" />
+      <trkpt lat="51.0151080" lon="4.6685296" />
+      <trkpt lat="51.0152447" lon="4.6691063" />
+      <trkpt lat="51.0153257" lon="4.6691385" />
+      <trkpt lat="51.0156260" lon="4.6690500" />
+      <trkpt lat="51.0157306" lon="4.6690178" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441039</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441039, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0138441" lon="4.6591593" />
+      <trkpt lat="51.0138897" lon="4.6591526" />
+      <trkpt lat="51.0157796" lon="4.6585840" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441041</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441041, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0144516" lon="4.6631196" />
+      <trkpt lat="51.0147671" lon="4.6629480" />
+      <trkpt lat="51.0148380" lon="4.6629372" />
+      <trkpt lat="51.0149257" lon="4.6629694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441042</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441042, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0143824" lon="4.6631518" />
+      <trkpt lat="51.0144516" lon="4.6631196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441043</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441043, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0126542" lon="4.6644127" />
+      <trkpt lat="51.0129666" lon="4.6641254" />
+      <trkpt lat="51.0141833" lon="4.6632913" />
+      <trkpt lat="51.0143824" lon="4.6631518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schrieksebaan</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441779, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0200097" lon="4.6796635" />
+      <trkpt lat="51.0202114" lon="4.6800381" />
+      <trkpt lat="51.0202307" lon="4.6800739" />
+      <trkpt lat="51.0204652" lon="4.6807283" />
+      <trkpt lat="51.0205445" lon="4.6810099" />
+      <trkpt lat="51.0205614" lon="4.6811521" />
+      <trkpt lat="51.0206019" lon="4.6814793" />
+      <trkpt lat="51.0207116" lon="4.6827158" />
+      <trkpt lat="51.0208003" lon="4.6836652" />
+      <trkpt lat="51.0207763" lon="4.6838237" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725441780</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725441780, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0173860" lon="4.6693557" />
+      <trkpt lat="51.0176222" lon="4.6696830" />
+      <trkpt lat="51.0179307" lon="4.6700773" />
+      <trkpt lat="51.0181756" lon="4.6703374" />
+      <trkpt lat="51.0183444" lon="4.6704984" />
+      <trkpt lat="51.0183950" lon="4.6706217" />
+      <trkpt lat="51.0183950" lon="4.6708524" />
+      <trkpt lat="51.0185749" lon="4.6717565" />
+      <trkpt lat="51.0184962" lon="4.6718341" />
+      <trkpt lat="51.0184591" lon="4.6719843" />
+      <trkpt lat="51.0186109" lon="4.6728265" />
+      <trkpt lat="51.0184996" lon="4.6730250" />
+      <trkpt lat="51.0183410" lon="4.6732396" />
+      <trkpt lat="51.0183306" lon="4.6733038" />
+      <trkpt lat="51.0183496" lon="4.6734484" />
+      <trkpt lat="51.0187172" lon="4.6749241" />
+      <trkpt lat="51.0190649" lon="4.6746933" />
+      <trkpt lat="51.0192653" lon="4.6754317" />
+      <trkpt lat="51.0194280" lon="4.6759214" />
+      <trkpt lat="51.0196208" lon="4.6764928" />
+      <trkpt lat="51.0196368" lon="4.6767211" />
+      <trkpt lat="51.0196156" lon="4.6772637" />
+      <trkpt lat="51.0196368" lon="4.6777672" />
+      <trkpt lat="51.0196705" lon="4.6780944" />
+      <trkpt lat="51.0197463" lon="4.6784160" />
+      <trkpt lat="51.0199540" lon="4.6786362" />
+      <trkpt lat="51.0200509" lon="4.6786744" />
+      <trkpt lat="51.0200978" lon="4.6787241" />
+      <trkpt lat="51.0203158" lon="4.6789869" />
+      <trkpt lat="51.0204028" lon="4.6793926" />
+      <trkpt lat="51.0205148" lon="4.6798235" />
+      <trkpt lat="51.0205310" lon="4.6798861" />
+      <trkpt lat="51.0206896" lon="4.6805137" />
+      <trkpt lat="51.0206795" lon="4.6807605" />
+      <trkpt lat="51.0207200" lon="4.6810234" />
+      <trkpt lat="51.0206660" lon="4.6811038" />
+      <trkpt lat="51.0205614" lon="4.6811521" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442695</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442695, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0184844" lon="4.6775177" />
+      <trkpt lat="51.0183089" lon="4.6768686" />
+      <trkpt lat="51.0182752" lon="4.6768633" />
+      <trkpt lat="51.0171413" lon="4.6774694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442696</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442696, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0170907" lon="4.6774963" />
+      <trkpt lat="51.0167414" lon="4.6777323" />
+      <trkpt lat="51.0165988" lon="4.6777712" />
+      <trkpt lat="51.0164562" lon="4.6778557" />
+      <trkpt lat="51.0161106" lon="4.6780559" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442697</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442697, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0210237" lon="4.6787274" />
+      <trkpt lat="51.0210574" lon="4.6788561" />
+      <trkpt lat="51.0210811" lon="4.6791780" />
+      <trkpt lat="51.0210929" lon="4.6793926" />
+      <trkpt lat="51.0211001" lon="4.6796043" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442698</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442698, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0202172" lon="4.6781883" />
+      <trkpt lat="51.0204804" lon="4.6784216" />
+      <trkpt lat="51.0208135" lon="4.6787411" />
+      <trkpt lat="51.0210237" lon="4.6787274" />
+      <trkpt lat="51.0212683" lon="4.6787086" />
+      <trkpt lat="51.0213679" lon="4.6787274" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442699</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442699, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0196156" lon="4.6772637" />
+      <trkpt lat="51.0198629" lon="4.6773004" />
+      <trkpt lat="51.0201666" lon="4.6773031" />
+      <trkpt lat="51.0202961" lon="4.6773513" />
+      <trkpt lat="51.0205567" lon="4.6774089" />
+      <trkpt lat="51.0210406" lon="4.6778423" />
+      <trkpt lat="51.0214725" lon="4.6783519" />
+      <trkpt lat="51.0214995" lon="4.6785557" />
+      <trkpt lat="51.0213679" lon="4.6787274" />
+      <trkpt lat="51.0213713" lon="4.6789259" />
+      <trkpt lat="51.0214084" lon="4.6792531" />
+      <trkpt lat="51.0213645" lon="4.6795052" />
+      <trkpt lat="51.0211001" lon="4.6796043" />
+      <trkpt lat="51.0205148" lon="4.6798235" />
+      <trkpt lat="51.0202813" lon="4.6799558" />
+      <trkpt lat="51.0202114" lon="4.6800381" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442700</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442700, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0194280" lon="4.6759214" />
+      <trkpt lat="51.0198096" lon="4.6753960" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442701</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442701, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0190649" lon="4.6746933" />
+      <trkpt lat="51.0195203" lon="4.6744760" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442702</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442702, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0192612" lon="4.6734173" />
+      <trkpt lat="51.0198209" lon="4.6730045" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442703</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442703, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0188149" lon="4.6728137" />
+      <trkpt lat="51.0186497" lon="4.6719146" />
+      <trkpt lat="51.0185749" lon="4.6717565" />
+      <trkpt lat="51.0186413" lon="4.6717107" />
+      <trkpt lat="51.0190412" lon="4.6715069" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442704</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442704, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0191067" lon="4.6726442" />
+      <trkpt lat="51.0191296" lon="4.6728277" />
+      <trkpt lat="51.0192612" lon="4.6734173" />
+      <trkpt lat="51.0193677" lon="4.6737106" />
+      <trkpt lat="51.0194023" lon="4.6739292" />
+      <trkpt lat="51.0195180" lon="4.6743490" />
+      <trkpt lat="51.0195203" lon="4.6744760" />
+      <trkpt lat="51.0198096" lon="4.6753960" />
+      <trkpt lat="51.0201109" lon="4.6764234" />
+      <trkpt lat="51.0201666" lon="4.6773031" />
+      <trkpt lat="51.0202172" lon="4.6781883" />
+      <trkpt lat="51.0200978" lon="4.6787241" />
+      <trkpt lat="51.0200097" lon="4.6790841" />
+      <trkpt lat="51.0199540" lon="4.6793953" />
+      <trkpt lat="51.0199523" lon="4.6795508" />
+      <trkpt lat="51.0200097" lon="4.6796635" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442705</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442705, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0184519" lon="4.6733105" />
+      <trkpt lat="51.0188939" lon="4.6728088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442706</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442706, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0198907" lon="4.6732168" />
+      <trkpt lat="51.0200215" lon="4.6737036" />
+      <trkpt lat="51.0200586" lon="4.6739531" />
+      <trkpt lat="51.0200417" lon="4.6740738" />
+      <trkpt lat="51.0199768" lon="4.6742045" />
+      <trkpt lat="51.0195203" lon="4.6744760" />
+      <trkpt lat="51.0193668" lon="4.6744359" />
+      <trkpt lat="51.0191880" lon="4.6742964" />
+      <trkpt lat="51.0186059" lon="4.6735588" />
+      <trkpt lat="51.0185475" lon="4.6733812" />
+      <trkpt lat="51.0184519" lon="4.6733105" />
+      <trkpt lat="51.0183846" lon="4.6733674" />
+      <trkpt lat="51.0183306" lon="4.6733038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442707</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442707, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0198907" lon="4.6732168" />
+      <trkpt lat="51.0198209" lon="4.6730045" />
+      <trkpt lat="51.0196098" lon="4.6723625" />
+      <trkpt lat="51.0195541" lon="4.6723303" />
+      <trkpt lat="51.0191067" lon="4.6726442" />
+      <trkpt lat="51.0188939" lon="4.6728088" />
+      <trkpt lat="51.0188149" lon="4.6728137" />
+      <trkpt lat="51.0186109" lon="4.6728265" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442708</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442708, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0182279" lon="4.6752942" />
+      <trkpt lat="51.0182920" lon="4.6753263" />
+      <trkpt lat="51.0185148" lon="4.6752110" />
+      <trkpt lat="51.0187425" lon="4.6750608" />
+      <trkpt lat="51.0187172" lon="4.6749241" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442709</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442709, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0158288" lon="4.6768916" />
+      <trkpt lat="51.0164883" lon="4.6764609" />
+      <trkpt lat="51.0165558" lon="4.6764073" />
+      <trkpt lat="51.0178348" lon="4.6756080" />
+      <trkpt lat="51.0180046" lon="4.6755194" />
+      <trkpt lat="51.0181638" lon="4.6754363" />
+      <trkpt lat="51.0182178" lon="4.6753827" />
+      <trkpt lat="51.0182279" lon="4.6752942" />
+      <trkpt lat="51.0181959" lon="4.6751708" />
+      <trkpt lat="51.0181385" lon="4.6749830" />
+      <trkpt lat="51.0179580" lon="4.6739772" />
+      <trkpt lat="51.0179343" lon="4.6738109" />
+      <trkpt lat="51.0178820" lon="4.6736473" />
+      <trkpt lat="51.0178550" lon="4.6733442" />
+      <trkpt lat="51.0178635" lon="4.6732584" />
+      <trkpt lat="51.0179242" lon="4.6732637" />
+      <trkpt lat="51.0180997" lon="4.6732905" />
+      <trkpt lat="51.0182161" lon="4.6732718" />
+      <trkpt lat="51.0183410" lon="4.6732396" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725442822</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725442822, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0228241" lon="4.6796059" />
+      <trkpt lat="51.0228340" lon="4.6803313" />
+      <trkpt lat="51.0226493" lon="4.6804825" />
+      <trkpt lat="51.0223869" lon="4.6808758" />
+      <trkpt lat="51.0221828" lon="4.6810555" />
+      <trkpt lat="51.0220326" lon="4.6811601" />
+      <trkpt lat="51.0219112" lon="4.6812192" />
+      <trkpt lat="51.0218184" lon="4.6812218" />
+      <trkpt lat="51.0216699" lon="4.6812460" />
+      <trkpt lat="51.0215910" lon="4.6813040" />
+      <trkpt lat="51.0214742" lon="4.6811977" />
+      <trkpt lat="51.0213595" lon="4.6812004" />
+      <trkpt lat="51.0212802" lon="4.6811897" />
+      <trkpt lat="51.0211988" lon="4.6811738" />
+      <trkpt lat="51.0211435" lon="4.6810099" />
+      <trkpt lat="51.0210811" lon="4.6809161" />
+      <trkpt lat="51.0209579" lon="4.6809456" />
+      <trkpt lat="51.0207504" lon="4.6810341" />
+      <trkpt lat="51.0207200" lon="4.6810234" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725443029</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725443029, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0092384" lon="4.6606120" />
+      <trkpt lat="51.0092320" lon="4.6608746" />
+      <trkpt lat="51.0088591" lon="4.6612743" />
+      <trkpt lat="51.0088456" lon="4.6615317" />
+      <trkpt lat="51.0082734" lon="4.6624517" />
+      <trkpt lat="51.0077556" lon="4.6626915" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725443030</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725443030, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0091259" lon="4.6603771" />
+      <trkpt lat="51.0086237" lon="4.6606311" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725443265</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725443265, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0046287" lon="4.6533511" />
+      <trkpt lat="51.0046333" lon="4.6533964" />
+      <trkpt lat="51.0047568" lon="4.6546015" />
+      <trkpt lat="51.0048230" lon="4.6554097" />
+      <trkpt lat="51.0049089" lon="4.6560866" />
+      <trkpt lat="51.0049284" lon="4.6562773" />
+      <trkpt lat="51.0049284" lon="4.6567386" />
+      <trkpt lat="51.0047699" lon="4.6570062" />
+      <trkpt lat="51.0046808" lon="4.6570522" />
+      <trkpt lat="51.0045586" lon="4.6571932" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725443266</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725443266, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0063031" lon="4.6594644" />
+      <trkpt lat="51.0074398" lon="4.6592603" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725443414</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725443414, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0013245" lon="4.6587944" />
+      <trkpt lat="51.0014244" lon="4.6605581" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 725443457</name>
+    <desc>gemeente=Keerbergen, osm_way_id=725443457, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0061501" lon="4.6462622" />
+      <trkpt lat="51.0060811" lon="4.6461949" />
+      <trkpt lat="51.0060457" lon="4.6461064" />
+      <trkpt lat="51.0060153" lon="4.6459562" />
+      <trkpt lat="51.0060136" lon="4.6457630" />
+      <trkpt lat="51.0060355" lon="4.6452776" />
+      <trkpt lat="51.0060828" lon="4.6449208" />
+      <trkpt lat="51.0061047" lon="4.6446526" />
+      <trkpt lat="51.0060862" lon="4.6445560" />
+      <trkpt lat="51.0060389" lon="4.6444273" />
+      <trkpt lat="51.0059468" lon="4.6443790" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pater Damiaandijk</name>
+    <desc>gemeente=Keerbergen, osm_way_id=731578217, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9936970" lon="4.6121947" />
+      <trkpt lat="50.9937778" lon="4.6120263" />
+      <trkpt lat="50.9938428" lon="4.6117942" />
+      <trkpt lat="50.9938694" lon="4.6116468" />
+      <trkpt lat="50.9938829" lon="4.6114715" />
+      <trkpt lat="50.9938859" lon="4.6112998" />
+      <trkpt lat="50.9938431" lon="4.6110986" />
+      <trkpt lat="50.9937702" lon="4.6109491" />
+      <trkpt lat="50.9936327" lon="4.6107768" />
+      <trkpt lat="50.9934491" lon="4.6105608" />
+      <trkpt lat="50.9933619" lon="4.6103926" />
+      <trkpt lat="50.9933274" lon="4.6102658" />
+      <trkpt lat="50.9931937" lon="4.6097739" />
+      <trkpt lat="50.9930306" lon="4.6091802" />
+      <trkpt lat="50.9929887" lon="4.6090734" />
+      <trkpt lat="50.9929151" lon="4.6089505" />
+      <trkpt lat="50.9928163" lon="4.6088708" />
+      <trkpt lat="50.9926701" lon="4.6088087" />
+      <trkpt lat="50.9924574" lon="4.6087470" />
+      <trkpt lat="50.9923786" lon="4.6086961" />
+      <trkpt lat="50.9923181" lon="4.6086157" />
+      <trkpt lat="50.9922788" lon="4.6085168" />
+      <trkpt lat="50.9922544" lon="4.6083925" />
+      <trkpt lat="50.9922432" lon="4.6082317" />
+      <trkpt lat="50.9922591" lon="4.6081187" />
+      <trkpt lat="50.9922948" lon="4.6080018" />
+      <trkpt lat="50.9924312" lon="4.6077142" />
+      <trkpt lat="50.9924821" lon="4.6075911" />
+      <trkpt lat="50.9925395" lon="4.6074522" />
+      <trkpt lat="50.9926158" lon="4.6072248" />
+      <trkpt lat="50.9927296" lon="4.6068068" />
+      <trkpt lat="50.9927731" lon="4.6065561" />
+      <trkpt lat="50.9927951" lon="4.6063312" />
+      <trkpt lat="50.9927933" lon="4.6060972" />
+      <trkpt lat="50.9927682" lon="4.6059455" />
+      <trkpt lat="50.9927291" lon="4.6057793" />
+      <trkpt lat="50.9926465" lon="4.6056278" />
+      <trkpt lat="50.9925424" lon="4.6055078" />
+      <trkpt lat="50.9923911" lon="4.6053931" />
+      <trkpt lat="50.9920221" lon="4.6051703" />
+      <trkpt lat="50.9918580" lon="4.6050676" />
+      <trkpt lat="50.9918128" lon="4.6049601" />
+      <trkpt lat="50.9918110" lon="4.6048539" />
+      <trkpt lat="50.9918471" lon="4.6047763" />
+      <trkpt lat="50.9919697" lon="4.6046070" />
+      <trkpt lat="50.9921213" lon="4.6043813" />
+      <trkpt lat="50.9922060" lon="4.6042436" />
+      <trkpt lat="50.9922988" lon="4.6040461" />
+      <trkpt lat="50.9923429" lon="4.6039041" />
+      <trkpt lat="50.9923788" lon="4.6036806" />
+      <trkpt lat="50.9923807" lon="4.6035233" />
+      <trkpt lat="50.9923568" lon="4.6033472" />
+      <trkpt lat="50.9921966" lon="4.6027020" />
+      <trkpt lat="50.9921393" lon="4.6024457" />
+      <trkpt lat="50.9920856" lon="4.6021128" />
+      <trkpt lat="50.9920615" lon="4.6019302" />
+      <trkpt lat="50.9920667" lon="4.6017639" />
+      <trkpt lat="50.9921222" lon="4.6015764" />
+      <trkpt lat="50.9921940" lon="4.6014023" />
+      <trkpt lat="50.9922804" lon="4.6012744" />
+      <trkpt lat="50.9923744" lon="4.6011771" />
+      <trkpt lat="50.9924456" lon="4.6011431" />
+      <trkpt lat="50.9925329" lon="4.6011106" />
+      <trkpt lat="50.9926770" lon="4.6011262" />
+      <trkpt lat="50.9927865" lon="4.6011692" />
+      <trkpt lat="50.9929369" lon="4.6012448" />
+      <trkpt lat="50.9933124" lon="4.6014484" />
+      <trkpt lat="50.9934143" lon="4.6014817" />
+      <trkpt lat="50.9936012" lon="4.6015090" />
+      <trkpt lat="50.9937266" lon="4.6014976" />
+      <trkpt lat="50.9938392" lon="4.6014755" />
+      <trkpt lat="50.9939782" lon="4.6014236" />
+      <trkpt lat="50.9941068" lon="4.6013438" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pater Damiaandijk</name>
+    <desc>gemeente=Keerbergen, osm_way_id=731580378, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9934063" lon="4.6185246" />
+      <trkpt lat="50.9933144" lon="4.6182368" />
+      <trkpt lat="50.9932126" lon="4.6178894" />
+      <trkpt lat="50.9929174" lon="4.6168621" />
+      <trkpt lat="50.9926403" lon="4.6159469" />
+      <trkpt lat="50.9924701" lon="4.6153427" />
+      <trkpt lat="50.9924079" lon="4.6150793" />
+      <trkpt lat="50.9923984" lon="4.6149400" />
+      <trkpt lat="50.9924043" lon="4.6148017" />
+      <trkpt lat="50.9924360" lon="4.6146864" />
+      <trkpt lat="50.9925050" lon="4.6145857" />
+      <trkpt lat="50.9927991" lon="4.6142828" />
+      <trkpt lat="50.9929195" lon="4.6141883" />
+      <trkpt lat="50.9930052" lon="4.6140852" />
+      <trkpt lat="50.9930643" lon="4.6139501" />
+      <trkpt lat="50.9931042" lon="4.6138000" />
+      <trkpt lat="50.9931138" lon="4.6136313" />
+      <trkpt lat="50.9931027" lon="4.6134369" />
+      <trkpt lat="50.9930643" lon="4.6132505" />
+      <trkpt lat="50.9929984" lon="4.6130227" />
+      <trkpt lat="50.9929815" lon="4.6129348" />
+      <trkpt lat="50.9929760" lon="4.6128664" />
+      <trkpt lat="50.9929895" lon="4.6127685" />
+      <trkpt lat="50.9930148" lon="4.6127041" />
+      <trkpt lat="50.9930499" lon="4.6126579" />
+      <trkpt lat="50.9930921" lon="4.6126203" />
+      <trkpt lat="50.9931461" lon="4.6125922" />
+      <trkpt lat="50.9932479" lon="4.6125538" />
+      <trkpt lat="50.9934261" lon="4.6124642" />
+      <trkpt lat="50.9935906" lon="4.6123352" />
+      <trkpt lat="50.9936970" lon="4.6121947" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 746785068</name>
+    <desc>gemeente=Keerbergen, osm_way_id=746785068, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0004224" lon="4.6046578" />
+      <trkpt lat="51.0003331" lon="4.6045160" />
+      <trkpt lat="51.0002656" lon="4.6042827" />
+      <trkpt lat="51.0002074" lon="4.6040547" />
+      <trkpt lat="51.0000534" lon="4.6034217" />
+      <trkpt lat="50.9998715" lon="4.6027136" />
+      <trkpt lat="50.9996824" lon="4.6020725" />
+      <trkpt lat="50.9993043" lon="4.6010908" />
+      <trkpt lat="50.9995845" lon="4.6007180" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 761088297</name>
+    <desc>gemeente=Keerbergen, osm_way_id=761088297, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0194189" lon="4.6568064" />
+      <trkpt lat="51.0193511" lon="4.6567782" />
+      <trkpt lat="51.0191250" lon="4.6566120" />
+      <trkpt lat="51.0187909" lon="4.6562150" />
+      <trkpt lat="51.0183355" lon="4.6557753" />
+      <trkpt lat="51.0182409" lon="4.6556839" />
+      <trkpt lat="51.0161730" lon="4.6547701" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 766697591</name>
+    <desc>gemeente=Keerbergen, osm_way_id=766697591, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0233961" lon="4.6813122" />
+      <trkpt lat="51.0239448" lon="4.6811953" />
+      <trkpt lat="51.0242825" lon="4.6811513" />
+      <trkpt lat="51.0245500" lon="4.6811953" />
+      <trkpt lat="51.0259131" lon="4.6810994" />
+      <trkpt lat="51.0264053" lon="4.6810457" />
+      <trkpt lat="51.0264232" lon="4.6803685" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rosstal</name>
+    <desc>gemeente=Keerbergen, osm_way_id=771063329, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9961447" lon="4.6116425" />
+      <trkpt lat="50.9961810" lon="4.6116518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 771063330</name>
+    <desc>gemeente=Keerbergen, osm_way_id=771063330, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9961273" lon="4.6124303" />
+      <trkpt lat="50.9960734" lon="4.6124285" />
+      <trkpt lat="50.9960160" lon="4.6125010" />
+      <trkpt lat="50.9959771" lon="4.6126243" />
+      <trkpt lat="50.9959265" lon="4.6127316" />
+      <trkpt lat="50.9958556" lon="4.6128282" />
+      <trkpt lat="50.9957847" lon="4.6129006" />
+      <trkpt lat="50.9955636" lon="4.6131071" />
+      <trkpt lat="50.9954589" lon="4.6131179" />
+      <trkpt lat="50.9949761" lon="4.6130615" />
+      <trkpt lat="50.9943342" lon="4.6130287" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pater Damiaandijk</name>
+    <desc>gemeente=Keerbergen, osm_way_id=771074941, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9868618" lon="4.6426160" />
+      <trkpt lat="50.9869297" lon="4.6423915" />
+      <trkpt lat="50.9870436" lon="4.6420737" />
+      <trkpt lat="50.9871002" lon="4.6418081" />
+      <trkpt lat="50.9871618" lon="4.6415775" />
+      <trkpt lat="50.9872567" lon="4.6412355" />
+      <trkpt lat="50.9873450" lon="4.6409482" />
+      <trkpt lat="50.9874083" lon="4.6408023" />
+      <trkpt lat="50.9874885" lon="4.6406682" />
+      <trkpt lat="50.9875738" lon="4.6405770" />
+      <trkpt lat="50.9876709" lon="4.6405274" />
+      <trkpt lat="50.9877561" lon="4.6404979" />
+      <trkpt lat="50.9879647" lon="4.6404710" />
+      <trkpt lat="50.9882340" lon="4.6404684" />
+      <trkpt lat="50.9884982" lon="4.6404536" />
+      <trkpt lat="50.9887565" lon="4.6404080" />
+      <trkpt lat="50.9892056" lon="4.6403088" />
+      <trkpt lat="50.9894741" lon="4.6402377" />
+      <trkpt lat="50.9897180" lon="4.6401921" />
+      <trkpt lat="50.9899316" lon="4.6401693" />
+      <trkpt lat="50.9902600" lon="4.6401425" />
+      <trkpt lat="50.9903891" lon="4.6401210" />
+      <trkpt lat="50.9904964" lon="4.6400848" />
+      <trkpt lat="50.9906100" lon="4.6400234" />
+      <trkpt lat="50.9907597" lon="4.6399118" />
+      <trkpt lat="50.9909091" lon="4.6397576" />
+      <trkpt lat="50.9910155" lon="4.6396033" />
+      <trkpt lat="50.9911388" lon="4.6393767" />
+      <trkpt lat="50.9911894" lon="4.6392721" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 771076005</name>
+    <desc>gemeente=Keerbergen, osm_way_id=771076005, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9986839" lon="4.6273781" />
+      <trkpt lat="50.9987398" lon="4.6278182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 771076006</name>
+    <desc>gemeente=Keerbergen, osm_way_id=771076006, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9994814" lon="4.6272354" />
+      <trkpt lat="50.9993958" lon="4.6274231" />
+      <trkpt lat="50.9994254" lon="4.6279198" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 771076796</name>
+    <desc>gemeente=Keerbergen, osm_way_id=771076796, highway=footway, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0017480" lon="4.6171376" />
+      <trkpt lat="51.0018709" lon="4.6179415" />
+      <trkpt lat="51.0018152" lon="4.6185611" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 771076797</name>
+    <desc>gemeente=Keerbergen, osm_way_id=771076797, highway=footway, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0011480" lon="4.6193200" />
+      <trkpt lat="51.0014405" lon="4.6201264" />
+      <trkpt lat="51.0020612" lon="4.6207228" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825367829</name>
+    <desc>gemeente=Keerbergen, osm_way_id=825367829, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9982421" lon="4.6195867" />
+      <trkpt lat="50.9986498" lon="4.6187986" />
+      <trkpt lat="50.9987206" lon="4.6184607" />
+      <trkpt lat="50.9993201" lon="4.6177494" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mwami Mutaradreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=829231594, highway=residential, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9987633" lon="4.6929070" />
+      <trkpt lat="50.9988141" lon="4.6929852" />
+      <trkpt lat="50.9994954" lon="4.6940118" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 856277681</name>
+    <desc>gemeente=Keerbergen, osm_way_id=856277681, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0069883" lon="4.6378612" />
+      <trkpt lat="51.0069378" lon="4.6377354" />
+      <trkpt lat="51.0068446" lon="4.6377237" />
+      <trkpt lat="51.0066393" lon="4.6377592" />
+      <trkpt lat="51.0064759" lon="4.6377940" />
+      <trkpt lat="51.0064782" lon="4.6378369" />
+      <trkpt lat="51.0064338" lon="4.6378430" />
+      <trkpt lat="51.0064463" lon="4.6380641" />
+      <trkpt lat="51.0063293" lon="4.6380878" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 59</name>
+    <desc>gemeente=Keerbergen, osm_way_id=882376833, highway=path, surface=wood, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0161993" lon="4.6977845" />
+      <trkpt lat="51.0161339" lon="4.6977838" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 911452639</name>
+    <desc>gemeente=Keerbergen, osm_way_id=911452639, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0073280" lon="4.6414066" />
+      <trkpt lat="51.0073259" lon="4.6410736" />
+      <trkpt lat="51.0070221" lon="4.6410507" />
+      <trkpt lat="51.0070193" lon="4.6409671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 911452640</name>
+    <desc>gemeente=Keerbergen, osm_way_id=911452640, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0074059" lon="4.6414403" />
+      <trkpt lat="51.0073649" lon="4.6414225" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 911452641</name>
+    <desc>gemeente=Keerbergen, osm_way_id=911452641, highway=path, bicycle=no, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="51.0073649" lon="4.6414225" />
+      <trkpt lat="51.0073280" lon="4.6414066" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 911452642</name>
+    <desc>gemeente=Keerbergen, osm_way_id=911452642, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0073649" lon="4.6414225" />
+      <trkpt lat="51.0073145" lon="4.6415490" />
+      <trkpt lat="51.0072460" lon="4.6415745" />
+      <trkpt lat="51.0071979" lon="4.6416436" />
+      <trkpt lat="51.0071838" lon="4.6417973" />
+      <trkpt lat="51.0072068" lon="4.6419111" />
+      <trkpt lat="51.0072598" lon="4.6419888" />
+      <trkpt lat="51.0073237" lon="4.6419386" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 947772810</name>
+    <desc>gemeente=Keerbergen, osm_way_id=947772810, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0180046" lon="4.6755194" />
+      <trkpt lat="51.0183089" lon="4.6768686" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 947849932</name>
+    <desc>gemeente=Keerbergen, osm_way_id=947849932, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0158759" lon="4.6770988" />
+      <trkpt lat="51.0156041" lon="4.6772079" />
+      <trkpt lat="51.0134712" lon="4.6778879" />
+      <trkpt lat="51.0134425" lon="4.6779549" />
+      <trkpt lat="51.0135058" lon="4.6783774" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 947849933</name>
+    <desc>gemeente=Keerbergen, osm_way_id=947849933, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0147705" lon="4.6672958" />
+      <trkpt lat="51.0148161" lon="4.6672904" />
+      <trkpt lat="51.0148684" lon="4.6672368" />
+      <trkpt lat="51.0150979" lon="4.6671939" />
+      <trkpt lat="51.0152497" lon="4.6671510" />
+      <trkpt lat="51.0153908" lon="4.6671073" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 947849934</name>
+    <desc>gemeente=Keerbergen, osm_way_id=947849934, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0152447" lon="4.6691063" />
+      <trkpt lat="51.0152902" lon="4.6693598" />
+      <trkpt lat="51.0153071" lon="4.6693879" />
+      <trkpt lat="51.0153746" lon="4.6694255" />
+      <trkpt lat="51.0154356" lon="4.6694733" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 947851075</name>
+    <desc>gemeente=Keerbergen, osm_way_id=947851075, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0144800" lon="4.6906743" />
+      <trkpt lat="51.0145208" lon="4.6908483" />
+      <trkpt lat="51.0144922" lon="4.6916198" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 962170605</name>
+    <desc>gemeente=Keerbergen, osm_way_id=962170605, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9924821" lon="4.6075911" />
+      <trkpt lat="50.9934436" lon="4.6072802" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 962221611</name>
+    <desc>gemeente=Keerbergen, osm_way_id=962221611, highway=path, surface=dirt, mtb:scale=0</desc>
+    <trkseg>
+      <trkpt lat="50.9872741" lon="4.6461868" />
+      <trkpt lat="50.9874497" lon="4.6458435" />
+      <trkpt lat="50.9877637" lon="4.6456182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 962221612</name>
+    <desc>gemeente=Keerbergen, osm_way_id=962221612, highway=path, surface=dirt, mtb:scale=0</desc>
+    <trkseg>
+      <trkpt lat="50.9874666" lon="4.6462887" />
+      <trkpt lat="50.9874835" lon="4.6462244" />
+      <trkpt lat="50.9877469" lon="4.6459401" />
+      <trkpt lat="50.9877637" lon="4.6456182" />
+      <trkpt lat="50.9877705" lon="4.6451461" />
+      <trkpt lat="50.9877930" lon="4.6449782" />
+      <trkpt lat="50.9878111" lon="4.6448368" />
+      <trkpt lat="50.9878232" lon="4.6447417" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Reigersweg</name>
+    <desc>gemeente=Keerbergen, osm_way_id=966232467, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9876836" lon="4.6495492" />
+      <trkpt lat="50.9877435" lon="4.6495986" />
+      <trkpt lat="50.9878516" lon="4.6496442" />
+      <trkpt lat="50.9879444" lon="4.6496871" />
+      <trkpt lat="50.9880120" lon="4.6497499" />
+      <trkpt lat="50.9880964" lon="4.6498968" />
+      <trkpt lat="50.9882168" lon="4.6501510" />
+      <trkpt lat="50.9882475" lon="4.6502275" />
+      <trkpt lat="50.9882656" lon="4.6502752" />
+      <trkpt lat="50.9883633" lon="4.6505654" />
+      <trkpt lat="50.9883928" lon="4.6506346" />
+      <trkpt lat="50.9884459" lon="4.6507600" />
+      <trkpt lat="50.9885725" lon="4.6509933" />
+      <trkpt lat="50.9885995" lon="4.6510577" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 966238364</name>
+    <desc>gemeente=Keerbergen, osm_way_id=966238364, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0160639" lon="4.6731283" />
+      <trkpt lat="51.0164714" lon="4.6728694" />
+      <trkpt lat="51.0171717" lon="4.6724644" />
+      <trkpt lat="51.0172003" lon="4.6724644" />
+      <trkpt lat="51.0173066" lon="4.6725798" />
+      <trkpt lat="51.0176087" lon="4.6730331" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 966243778</name>
+    <desc>gemeente=Keerbergen, osm_way_id=966243778, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9949724" lon="4.6212846" />
+      <trkpt lat="50.9947904" lon="4.6211404" />
+      <trkpt lat="50.9946469" lon="4.6209472" />
+      <trkpt lat="50.9945878" lon="4.6207380" />
+      <trkpt lat="50.9942738" lon="4.6196035" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 966243779</name>
+    <desc>gemeente=Keerbergen, osm_way_id=966243779, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9955197" lon="4.6220389" />
+      <trkpt lat="50.9951989" lon="4.6216124" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 966243780</name>
+    <desc>gemeente=Keerbergen, osm_way_id=966243780, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9951989" lon="4.6216124" />
+      <trkpt lat="50.9951314" lon="4.6216258" />
+      <trkpt lat="50.9950470" lon="4.6217921" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019210831</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1019210831, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0034221" lon="4.6121650" />
+      <trkpt lat="51.0035410" lon="4.6120396" />
+      <trkpt lat="51.0038990" lon="4.6118086" />
+      <trkpt lat="51.0045030" lon="4.6114495" />
+      <trkpt lat="51.0045280" lon="4.6113884" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019211296</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1019211296, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9979974" lon="4.6353597" />
+      <trkpt lat="50.9974525" lon="4.6364048" />
+      <trkpt lat="50.9973648" lon="4.6367910" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019211496</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1019211496, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9988221" lon="4.6512222" />
+      <trkpt lat="50.9988891" lon="4.6510094" />
+      <trkpt lat="50.9990275" lon="4.6501350" />
+      <trkpt lat="50.9991558" lon="4.6496147" />
+      <trkpt lat="50.9993191" lon="4.6488234" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1079317422</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1079317422, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0029381" lon="4.6279307" />
+      <trkpt lat="51.0030032" lon="4.6279474" />
+      <trkpt lat="51.0030153" lon="4.6279677" />
+      <trkpt lat="51.0030217" lon="4.6279934" />
+      <trkpt lat="51.0029806" lon="4.6283264" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1080313183</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1080313183, highway=track, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9955803" lon="4.6212121" />
+      <trkpt lat="50.9953955" lon="4.6211956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1080545593</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1080545593, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9909638" lon="4.6438405" />
+      <trkpt lat="50.9907753" lon="4.6434900" />
+      <trkpt lat="50.9906558" lon="4.6423581" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1080545594</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1080545594, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9906558" lon="4.6423581" />
+      <trkpt lat="50.9906438" lon="4.6422442" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1080545595</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1080545595, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9908358" lon="4.6443765" />
+      <trkpt lat="50.9914431" lon="4.6445499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1080546392</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1080546392, highway=path, surface=dirt, mtb:scale=0</desc>
+    <trkseg>
+      <trkpt lat="50.9868910" lon="4.6463456" />
+      <trkpt lat="50.9870411" lon="4.6462673" />
+      <trkpt lat="50.9871829" lon="4.6461922" />
+      <trkpt lat="50.9872741" lon="4.6461868" />
+      <trkpt lat="50.9873585" lon="4.6461868" />
+      <trkpt lat="50.9874193" lon="4.6462297" />
+      <trkpt lat="50.9874666" lon="4.6462887" />
+      <trkpt lat="50.9874902" lon="4.6463960" />
+      <trkpt lat="50.9875037" lon="4.6465999" />
+      <trkpt lat="50.9875037" lon="4.6467930" />
+      <trkpt lat="50.9874666" lon="4.6470880" />
+      <trkpt lat="50.9874396" lon="4.6473134" />
+      <trkpt lat="50.9874280" lon="4.6474589" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mwami Mutaradreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1082750604, highway=path, surface=ground, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9974973" lon="4.6909074" />
+      <trkpt lat="50.9975452" lon="4.6909617" />
+      <trkpt lat="50.9978854" lon="4.6916876" />
+      <trkpt lat="50.9980117" lon="4.6920121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mwami Mutaradreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1082750605, highway=path, surface=ground, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9980117" lon="4.6920121" />
+      <trkpt lat="50.9984420" lon="4.6925397" />
+      <trkpt lat="50.9987633" lon="4.6929070" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1083751051</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1083751051, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0027916" lon="4.6084711" />
+      <trkpt lat="51.0027651" lon="4.6083799" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1154871504</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1154871504, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0094000" lon="4.6326389" />
+      <trkpt lat="51.0094197" lon="4.6327500" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Jachthoorndreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1190206159, highway=residential, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="51.0043646" lon="4.6507446" />
+      <trkpt lat="51.0046287" lon="4.6533511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bremstraat</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1191244775, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9971548" lon="4.6315138" />
+      <trkpt lat="50.9971011" lon="4.6313375" />
+      <trkpt lat="50.9970348" lon="4.6312482" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1191545009</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1191545009, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0024090" lon="4.6690392" />
+      <trkpt lat="51.0024585" lon="4.6691019" />
+      <trkpt lat="51.0024646" lon="4.6691604" />
+      <trkpt lat="51.0024753" lon="4.6692078" />
+      <trkpt lat="51.0025006" lon="4.6692358" />
+      <trkpt lat="51.0025412" lon="4.6692650" />
+      <trkpt lat="51.0026001" lon="4.6692882" />
+      <trkpt lat="51.0026499" lon="4.6692942" />
+      <trkpt lat="51.0027035" lon="4.6693003" />
+      <trkpt lat="51.0027579" lon="4.6692930" />
+      <trkpt lat="51.0028200" lon="4.6692821" />
+      <trkpt lat="51.0028529" lon="4.6692711" />
+      <trkpt lat="51.0028805" lon="4.6692565" />
+      <trkpt lat="51.0029203" lon="4.6691579" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1191613396</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1191613396, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9997227" lon="4.6349631" />
+      <trkpt lat="50.9997197" lon="4.6348888" />
+      <trkpt lat="50.9997321" lon="4.6348088" />
+      <trkpt lat="50.9997531" lon="4.6347506" />
+      <trkpt lat="50.9997871" lon="4.6347111" />
+      <trkpt lat="50.9998165" lon="4.6346852" />
+      <trkpt lat="50.9998567" lon="4.6346674" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1212502127</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1212502127, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9957353" lon="4.6882203" />
+      <trkpt lat="50.9956741" lon="4.6880823" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nachtegalendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1257421376, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0068615" lon="4.6579237" />
+      <trkpt lat="51.0075044" lon="4.6580639" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1267139128</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1267139128, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0157406" lon="4.6520254" />
+      <trkpt lat="51.0159041" lon="4.6529283" />
+      <trkpt lat="51.0161730" lon="4.6547701" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1267142546</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1267142546, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="51.0031928" lon="4.6509001" />
+      <trkpt lat="51.0033911" lon="4.6512245" />
+      <trkpt lat="51.0034231" lon="4.6512768" />
+      <trkpt lat="51.0035021" lon="4.6514060" />
+      <trkpt lat="51.0035240" lon="4.6515432" />
+      <trkpt lat="51.0036228" lon="4.6521637" />
+      <trkpt lat="51.0036614" lon="4.6524059" />
+      <trkpt lat="51.0038370" lon="4.6529209" />
+      <trkpt lat="51.0039074" lon="4.6530814" />
+      <trkpt lat="51.0039430" lon="4.6531451" />
+      <trkpt lat="51.0039855" lon="4.6532213" />
+      <trkpt lat="51.0040287" lon="4.6533930" />
+      <trkpt lat="51.0040206" lon="4.6536333" />
+      <trkpt lat="51.0039119" lon="4.6551673" />
+      <trkpt lat="51.0043506" lon="4.6552812" />
+      <trkpt lat="51.0048230" lon="4.6554097" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1298052963</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1298052963, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="51.0040221" lon="4.6743099" />
+      <trkpt lat="51.0040854" lon="4.6745843" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1298129906</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1298129906, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="51.0053112" lon="4.6829865" />
+      <trkpt lat="51.0053668" lon="4.6830794" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1298129907</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1298129907, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="51.0048978" lon="4.6834100" />
+      <trkpt lat="51.0049646" lon="4.6835699" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 59</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1314693861, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0161339" lon="4.6977838" />
+      <trkpt lat="51.0153016" lon="4.6977938" />
+      <trkpt lat="51.0149718" lon="4.6978119" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Raymond Lambertslaan</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1328207744, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9999360" lon="4.6525512" />
+      <trkpt lat="50.9993414" lon="4.6518624" />
+      <trkpt lat="50.9988221" lon="4.6512222" />
+      <trkpt lat="50.9987844" lon="4.6511757" />
+      <trkpt lat="50.9984097" lon="4.6507895" />
+      <trkpt lat="50.9980195" lon="4.6505479" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaleken</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1329386426, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0143674" lon="4.6867086" />
+      <trkpt lat="51.0153553" lon="4.6866554" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaleken</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1329386427, highway=track, tracktype=grade3, bicycle=yes, foot=yes, access=private</desc>
+    <trkseg>
+      <trkpt lat="51.0129175" lon="4.6867867" />
+      <trkpt lat="51.0143674" lon="4.6867086" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1349273691</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1349273691, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0088719" lon="4.6363629" />
+      <trkpt lat="51.0088692" lon="4.6362372" />
+      <trkpt lat="51.0088928" lon="4.6362050" />
+      <trkpt lat="51.0090848" lon="4.6361435" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1349273692</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1349273692, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0095728" lon="4.6333334" />
+      <trkpt lat="51.0094236" lon="4.6333728" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1349273693</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1349273693, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0088788" lon="4.6340644" />
+      <trkpt lat="51.0089433" lon="4.6340673" />
+      <trkpt lat="51.0095030" lon="4.6339039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1364253167</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1364253167, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9958961" lon="4.6075249" />
+      <trkpt lat="50.9962489" lon="4.6086091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1364254108</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1364254108, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0082216" lon="4.6269432" />
+      <trkpt lat="51.0084877" lon="4.6269893" />
+      <trkpt lat="51.0085039" lon="4.6269738" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1364254856</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1364254856, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0098032" lon="4.6316593" />
+      <trkpt lat="51.0097151" lon="4.6326622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1413006411</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1413006411, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9939544" lon="4.6085853" />
+      <trkpt lat="50.9929466" lon="4.6089071" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1418678495</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1418678495, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0123488" lon="4.6419163" />
+      <trkpt lat="51.0123251" lon="4.6419056" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blaasberg / Fazantendreef</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1462190717, highway=unclassified, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9943653" lon="4.6589933" />
+      <trkpt lat="50.9941362" lon="4.6575397" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475039398</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475039398, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0042504" lon="4.6508657" />
+      <trkpt lat="51.0042060" lon="4.6509391" />
+      <trkpt lat="51.0041980" lon="4.6510187" />
+      <trkpt lat="51.0042000" lon="4.6512417" />
+      <trkpt lat="51.0042141" lon="4.6513723" />
+      <trkpt lat="51.0041980" lon="4.6515443" />
+      <trkpt lat="51.0041740" lon="4.6516844" />
+      <trkpt lat="51.0041519" lon="4.6518182" />
+      <trkpt lat="51.0041239" lon="4.6519520" />
+      <trkpt lat="51.0041239" lon="4.6519831" />
+      <trkpt lat="51.0041239" lon="4.6520635" />
+      <trkpt lat="51.0041519" lon="4.6522514" />
+      <trkpt lat="51.0041559" lon="4.6524521" />
+      <trkpt lat="51.0041343" lon="4.6525960" />
+      <trkpt lat="51.0040948" lon="4.6527215" />
+      <trkpt lat="51.0040565" lon="4.6527960" />
+      <trkpt lat="51.0039985" lon="4.6528940" />
+      <trkpt lat="51.0039212" lon="4.6530087" />
+      <trkpt lat="51.0039074" lon="4.6530814" />
+      <trkpt lat="51.0038756" lon="4.6530643" />
+      <trkpt lat="51.0037692" lon="4.6529972" />
+      <trkpt lat="51.0037310" lon="4.6529770" />
+      <trkpt lat="51.0036221" lon="4.6529226" />
+      <trkpt lat="51.0035321" lon="4.6528558" />
+      <trkpt lat="51.0034166" lon="4.6527822" />
+      <trkpt lat="51.0033290" lon="4.6527545" />
+      <trkpt lat="51.0032692" lon="4.6527302" />
+      <trkpt lat="51.0032383" lon="4.6527303" />
+      <trkpt lat="51.0031891" lon="4.6527149" />
+      <trkpt lat="51.0031687" lon="4.6527194" />
+      <trkpt lat="51.0030951" lon="4.6527174" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475039399</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475039399, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0042060" lon="4.6509391" />
+      <trkpt lat="51.0041722" lon="4.6509062" />
+      <trkpt lat="51.0041461" lon="4.6509062" />
+      <trkpt lat="51.0041139" lon="4.6509062" />
+      <trkpt lat="51.0040832" lon="4.6508989" />
+      <trkpt lat="51.0040342" lon="4.6509062" />
+      <trkpt lat="51.0039452" lon="4.6508989" />
+      <trkpt lat="51.0038884" lon="4.6509257" />
+      <trkpt lat="51.0038532" lon="4.6509769" />
+      <trkpt lat="51.0038300" lon="4.6510146" />
+      <trkpt lat="51.0038088" lon="4.6510183" />
+      <trkpt lat="51.0037734" lon="4.6510146" />
+      <trkpt lat="51.0037462" lon="4.6509921" />
+      <trkpt lat="51.0037073" lon="4.6509790" />
+      <trkpt lat="51.0036731" lon="4.6509883" />
+      <trkpt lat="51.0036306" lon="4.6510033" />
+      <trkpt lat="51.0036058" lon="4.6510277" />
+      <trkpt lat="51.0035574" lon="4.6510709" />
+      <trkpt lat="51.0035137" lon="4.6511253" />
+      <trkpt lat="51.0034783" lon="4.6511722" />
+      <trkpt lat="51.0034464" lon="4.6512115" />
+      <trkpt lat="51.0033911" lon="4.6512245" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475039400</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475039400, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0034231" lon="4.6512768" />
+      <trkpt lat="51.0034063" lon="4.6513203" />
+      <trkpt lat="51.0033768" lon="4.6513560" />
+      <trkpt lat="51.0033579" lon="4.6514066" />
+      <trkpt lat="51.0033406" lon="4.6514686" />
+      <trkpt lat="51.0033355" lon="4.6515229" />
+      <trkpt lat="51.0033190" lon="4.6516111" />
+      <trkpt lat="51.0032989" lon="4.6516673" />
+      <trkpt lat="51.0032783" lon="4.6517127" />
+      <trkpt lat="51.0032847" lon="4.6517667" />
+      <trkpt lat="51.0032918" lon="4.6518361" />
+      <trkpt lat="51.0032824" lon="4.6518868" />
+      <trkpt lat="51.0032647" lon="4.6519506" />
+      <trkpt lat="51.0032505" lon="4.6520275" />
+      <trkpt lat="51.0032482" lon="4.6521006" />
+      <trkpt lat="51.0032623" lon="4.6521550" />
+      <trkpt lat="51.0032729" lon="4.6522432" />
+      <trkpt lat="51.0032800" lon="4.6523407" />
+      <trkpt lat="51.0032977" lon="4.6524195" />
+      <trkpt lat="51.0032977" lon="4.6524788" />
+      <trkpt lat="51.0032977" lon="4.6525133" />
+      <trkpt lat="51.0032883" lon="4.6526014" />
+      <trkpt lat="51.0032753" lon="4.6526521" />
+      <trkpt lat="51.0032692" lon="4.6527302" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475039401</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475039401, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0032977" lon="4.6524788" />
+      <trkpt lat="51.0033243" lon="4.6524589" />
+      <trkpt lat="51.0033555" lon="4.6524564" />
+      <trkpt lat="51.0033914" lon="4.6524564" />
+      <trkpt lat="51.0034210" lon="4.6524366" />
+      <trkpt lat="51.0034475" lon="4.6524193" />
+      <trkpt lat="51.0034694" lon="4.6523895" />
+      <trkpt lat="51.0034881" lon="4.6523400" />
+      <trkpt lat="51.0035224" lon="4.6522681" />
+      <trkpt lat="51.0035957" lon="4.6521937" />
+      <trkpt lat="51.0036228" lon="4.6521637" />
+      <trkpt lat="51.0036815" lon="4.6521020" />
+      <trkpt lat="51.0037454" lon="4.6520376" />
+      <trkpt lat="51.0037969" lon="4.6519979" />
+      <trkpt lat="51.0038406" lon="4.6519657" />
+      <trkpt lat="51.0038873" lon="4.6519508" />
+      <trkpt lat="51.0039357" lon="4.6519682" />
+      <trkpt lat="51.0039716" lon="4.6519831" />
+      <trkpt lat="51.0040168" lon="4.6519831" />
+      <trkpt lat="51.0040792" lon="4.6519855" />
+      <trkpt lat="51.0041239" lon="4.6519831" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475039402</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475039402, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0038249" lon="4.6510332" />
+      <trkpt lat="51.0037828" lon="4.6511330" />
+      <trkpt lat="51.0037485" lon="4.6512420" />
+      <trkpt lat="51.0037283" lon="4.6513337" />
+      <trkpt lat="51.0036924" lon="4.6513783" />
+      <trkpt lat="51.0036331" lon="4.6514304" />
+      <trkpt lat="51.0035661" lon="4.6515023" />
+      <trkpt lat="51.0035240" lon="4.6515432" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475039403</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475039403, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0037969" lon="4.6519979" />
+      <trkpt lat="51.0040308" lon="4.6513709" />
+      <trkpt lat="51.0041088" lon="4.6511454" />
+      <trkpt lat="51.0042060" lon="4.6509391" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475040684</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475040684, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0039074" lon="4.6530814" />
+      <trkpt lat="51.0038490" lon="4.6531401" />
+      <trkpt lat="51.0037351" lon="4.6531854" />
+      <trkpt lat="51.0035851" lon="4.6532412" />
+      <trkpt lat="51.0035300" lon="4.6533830" />
+      <trkpt lat="51.0035566" lon="4.6534932" />
+      <trkpt lat="51.0036231" lon="4.6535746" />
+      <trkpt lat="51.0036762" lon="4.6537964" />
+      <trkpt lat="51.0037133" lon="4.6540273" />
+      <trkpt lat="51.0037446" lon="4.6541887" />
+      <trkpt lat="51.0036785" lon="4.6551238" />
+      <trkpt lat="51.0037256" lon="4.6552803" />
+      <trkpt lat="51.0038145" lon="4.6554201" />
+      <trkpt lat="51.0039756" lon="4.6555985" />
+      <trkpt lat="51.0041536" lon="4.6557003" />
+      <trkpt lat="51.0043222" lon="4.6558347" />
+      <trkpt lat="51.0044571" lon="4.6560177" />
+      <trkpt lat="51.0045943" lon="4.6562352" />
+      <trkpt lat="51.0046332" lon="4.6563197" />
+      <trkpt lat="51.0047190" lon="4.6564488" />
+      <trkpt lat="51.0047588" lon="4.6565682" />
+      <trkpt lat="51.0047771" lon="4.6567680" />
+      <trkpt lat="51.0047699" lon="4.6570062" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475042551</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475042551, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0049089" lon="4.6560866" />
+      <trkpt lat="51.0049641" lon="4.6559942" />
+      <trkpt lat="51.0050754" lon="4.6559513" />
+      <trkpt lat="51.0051801" lon="4.6558708" />
+      <trkpt lat="51.0052476" lon="4.6556991" />
+      <trkpt lat="51.0053185" lon="4.6554738" />
+      <trkpt lat="51.0053894" lon="4.6553558" />
+      <trkpt lat="51.0054771" lon="4.6552164" />
+      <trkpt lat="51.0055717" lon="4.6551144" />
+      <trkpt lat="51.0055075" lon="4.6547014" />
+      <trkpt lat="51.0054704" lon="4.6543098" />
+      <trkpt lat="51.0054299" lon="4.6541596" />
+      <trkpt lat="51.0053455" lon="4.6542508" />
+      <trkpt lat="51.0051835" lon="4.6544546" />
+      <trkpt lat="51.0050316" lon="4.6544922" />
+      <trkpt lat="51.0048594" lon="4.6545673" />
+      <trkpt lat="51.0047568" lon="4.6546015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475042552</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475042552, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0054299" lon="4.6541596" />
+      <trkpt lat="51.0054265" lon="4.6539611" />
+      <trkpt lat="51.0053826" lon="4.6538109" />
+      <trkpt lat="51.0052881" lon="4.6536929" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475042553</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1475042553, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0039430" lon="4.6531451" />
+      <trkpt lat="51.0040147" lon="4.6531718" />
+      <trkpt lat="51.0041223" lon="4.6532322" />
+      <trkpt lat="51.0042712" lon="4.6532977" />
+      <trkpt lat="51.0043916" lon="4.6533430" />
+      <trkpt lat="51.0044992" lon="4.6533681" />
+      <trkpt lat="51.0046333" lon="4.6533964" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1531234361</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1531234361, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9963165" lon="4.6238520" />
+      <trkpt lat="50.9963554" lon="4.6238310" />
+      <trkpt lat="50.9964017" lon="4.6238055" />
+      <trkpt lat="50.9967886" lon="4.6236024" />
+      <trkpt lat="50.9969740" lon="4.6237089" />
+      <trkpt lat="50.9970454" lon="4.6236611" />
+      <trkpt lat="50.9974901" lon="4.6227897" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1591163358</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1591163358, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0051037" lon="4.6356162" />
+      <trkpt lat="51.0051429" lon="4.6356603" />
+      <trkpt lat="51.0053932" lon="4.6356219" />
+      <trkpt lat="51.0054085" lon="4.6356247" />
+      <trkpt lat="51.0054173" lon="4.6356472" />
+      <trkpt lat="51.0054368" lon="4.6359139" />
+      <trkpt lat="51.0054556" lon="4.6359626" />
+      <trkpt lat="51.0054715" lon="4.6359925" />
+      <trkpt lat="51.0054915" lon="4.6360225" />
+      <trkpt lat="51.0055068" lon="4.6360374" />
+      <trkpt lat="51.0055275" lon="4.6360440" />
+      <trkpt lat="51.0055846" lon="4.6360468" />
+      <trkpt lat="51.0056423" lon="4.6360421" />
+      <trkpt lat="51.0056882" lon="4.6360384" />
+      <trkpt lat="51.0058207" lon="4.6360094" />
+      <trkpt lat="51.0059226" lon="4.6359897" />
+      <trkpt lat="51.0060292" lon="4.6359776" />
+      <trkpt lat="51.0061022" lon="4.6359738" />
+      <trkpt lat="51.0061576" lon="4.6359691" />
+      <trkpt lat="51.0061964" lon="4.6359588" />
+      <trkpt lat="51.0062306" lon="4.6359429" />
+      <trkpt lat="51.0062618" lon="4.6358999" />
+      <trkpt lat="51.0062783" lon="4.6358409" />
+      <trkpt lat="51.0062877" lon="4.6357754" />
+      <trkpt lat="51.0062971" lon="4.6356902" />
+      <trkpt lat="51.0062983" lon="4.6356126" />
+      <trkpt lat="51.0062942" lon="4.6355564" />
+      <trkpt lat="51.0062801" lon="4.6355012" />
+      <trkpt lat="51.0062606" lon="4.6354647" />
+      <trkpt lat="51.0062377" lon="4.6354404" />
+      <trkpt lat="51.0062064" lon="4.6354226" />
+      <trkpt lat="51.0061776" lon="4.6354029" />
+      <trkpt lat="51.0061534" lon="4.6353608" />
+      <trkpt lat="51.0061293" lon="4.6352850" />
+      <trkpt lat="51.0061187" lon="4.6352148" />
+      <trkpt lat="51.0061116" lon="4.6351502" />
+      <trkpt lat="51.0061024" lon="4.6350131" />
+      <trkpt lat="51.0061004" lon="4.6349837" />
+      <trkpt lat="51.0063425" lon="4.6341797" />
+      <trkpt lat="51.0063244" lon="4.6341556" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1591163359</name>
+    <desc>gemeente=Keerbergen, osm_way_id=1591163359, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0061024" lon="4.6350131" />
+      <trkpt lat="51.0061529" lon="4.6350136" />
+      <trkpt lat="51.0063271" lon="4.6350366" />
+      <trkpt lat="51.0063912" lon="4.6350149" />
+    </trkseg>
+  </trk>
+</gpx>

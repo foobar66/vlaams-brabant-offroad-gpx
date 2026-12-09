@@ -1,0 +1,3948 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Buurtweg 4 - Tisseltstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=4831222, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="51.0262113" lon="4.3358214" />
+      <trkpt lat="51.0256922" lon="4.3358534" />
+      <trkpt lat="51.0252821" lon="4.3358884" />
+      <trkpt lat="51.0249746" lon="4.3359085" />
+      <trkpt lat="51.0242591" lon="4.3359552" />
+      <trkpt lat="51.0241211" lon="4.3359948" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 80 - Armenbos</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=4925387, highway=unclassified, surface=asphalt</desc>
+    <trkseg>
+      <trkpt lat="50.9901725" lon="4.3582915" />
+      <trkpt lat="50.9902029" lon="4.3582409" />
+      <trkpt lat="50.9902126" lon="4.3582247" />
+      <trkpt lat="50.9905368" lon="4.3576858" />
+      <trkpt lat="50.9906732" lon="4.3574545" />
+      <trkpt lat="50.9907715" lon="4.3572833" />
+      <trkpt lat="50.9908651" lon="4.3571217" />
+      <trkpt lat="50.9910111" lon="4.3568502" />
+      <trkpt lat="50.9910473" lon="4.3567849" />
+      <trkpt lat="50.9911480" lon="4.3565925" />
+      <trkpt lat="50.9911972" lon="4.3564895" />
+      <trkpt lat="50.9912603" lon="4.3563544" />
+      <trkpt lat="50.9913063" lon="4.3562395" />
+      <trkpt lat="50.9913219" lon="4.3562045" />
+      <trkpt lat="50.9913785" lon="4.3560819" />
+      <trkpt lat="50.9914563" lon="4.3558995" />
+      <trkpt lat="50.9915930" lon="4.3555814" />
+      <trkpt lat="50.9917234" lon="4.3553054" />
+      <trkpt lat="50.9918288" lon="4.3550855" />
+      <trkpt lat="50.9918817" lon="4.3549901" />
+      <trkpt lat="50.9920012" lon="4.3548360" />
+      <trkpt lat="50.9920373" lon="4.3547791" />
+      <trkpt lat="50.9920677" lon="4.3547348" />
+      <trkpt lat="50.9921241" lon="4.3546553" />
+      <trkpt lat="50.9926635" lon="4.3538264" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 86 - Sint Nicolaaswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=4925388, highway=track, surface=unpaved, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9851765" lon="4.3469714" />
+      <trkpt lat="50.9878168" lon="4.3498810" />
+      <trkpt lat="50.9886820" lon="4.3508564" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 86 - Sint-Nicolaaswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=4925389, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9915587" lon="4.3535873" />
+      <trkpt lat="50.9915502" lon="4.3535402" />
+      <trkpt lat="50.9915199" lon="4.3534834" />
+      <trkpt lat="50.9914627" lon="4.3534025" />
+      <trkpt lat="50.9912352" lon="4.3531338" />
+      <trkpt lat="50.9910199" lon="4.3528811" />
+      <trkpt lat="50.9910015" lon="4.3528578" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 34 - Hoftenboschweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=10933951, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9999902" lon="4.3338804" />
+      <trkpt lat="51.0001785" lon="4.3343218" />
+      <trkpt lat="51.0005491" lon="4.3351793" />
+      <trkpt lat="51.0006067" lon="4.3352860" />
+      <trkpt lat="51.0006470" lon="4.3353524" />
+      <trkpt lat="51.0008141" lon="4.3356285" />
+      <trkpt lat="51.0010557" lon="4.3359362" />
+      <trkpt lat="51.0013493" lon="4.3362854" />
+      <trkpt lat="51.0016394" lon="4.3365940" />
+      <trkpt lat="51.0017008" lon="4.3366592" />
+      <trkpt lat="51.0020722" lon="4.3370369" />
+      <trkpt lat="51.0022809" lon="4.3372507" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Haas</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=30021468, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9717574" lon="4.3548144" />
+      <trkpt lat="50.9718641" lon="4.3546381" />
+      <trkpt lat="50.9719030" lon="4.3545688" />
+      <trkpt lat="50.9722374" lon="4.3540314" />
+      <trkpt lat="50.9723195" lon="4.3539066" />
+      <trkpt lat="50.9730451" lon="4.3527535" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 104 - Haas</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=30021472, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9719513" lon="4.3485787" />
+      <trkpt lat="50.9719748" lon="4.3487275" />
+      <trkpt lat="50.9720125" lon="4.3488648" />
+      <trkpt lat="50.9734909" lon="4.3516547" />
+      <trkpt lat="50.9735324" lon="4.3517584" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 64</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=32847965, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9985830" lon="4.3347983" />
+      <trkpt lat="50.9979850" lon="4.3337002" />
+      <trkpt lat="50.9972905" lon="4.3324999" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 31 - 't hoftenboschlosgat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=32871200, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0022809" lon="4.3372507" />
+      <trkpt lat="51.0022564" lon="4.3373142" />
+      <trkpt lat="51.0020751" lon="4.3376302" />
+      <trkpt lat="51.0019878" lon="4.3379044" />
+      <trkpt lat="51.0019829" lon="4.3379558" />
+      <trkpt lat="51.0019862" lon="4.3380511" />
+      <trkpt lat="51.0018589" lon="4.3382513" />
+      <trkpt lat="51.0013859" lon="4.3390613" />
+      <trkpt lat="51.0007007" lon="4.3402345" />
+      <trkpt lat="50.9997605" lon="4.3418896" />
+      <trkpt lat="50.9993639" lon="4.3425922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 100 - Roosbemtwegeltje</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=33939495, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9837783" lon="4.3649656" />
+      <trkpt lat="50.9837315" lon="4.3648727" />
+      <trkpt lat="50.9837061" lon="4.3648123" />
+      <trkpt lat="50.9836315" lon="4.3646234" />
+      <trkpt lat="50.9835979" lon="4.3645191" />
+      <trkpt lat="50.9835602" lon="4.3643966" />
+      <trkpt lat="50.9835402" lon="4.3643324" />
+      <trkpt lat="50.9833695" lon="4.3637228" />
+      <trkpt lat="50.9833438" lon="4.3636240" />
+      <trkpt lat="50.9832479" lon="4.3631725" />
+      <trkpt lat="50.9832187" lon="4.3630199" />
+      <trkpt lat="50.9829525" lon="4.3614845" />
+      <trkpt lat="50.9828913" lon="4.3610872" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 33939627</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=33939627, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9828913" lon="4.3610872" />
+      <trkpt lat="50.9829087" lon="4.3604164" />
+      <trkpt lat="50.9830385" lon="4.3600219" />
+      <trkpt lat="50.9830664" lon="4.3598832" />
+      <trkpt lat="50.9830578" lon="4.3598174" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 76 - Brusselwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=33939632, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9830578" lon="4.3598174" />
+      <trkpt lat="50.9834605" lon="4.3596464" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 76 - Brusselwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=33939658, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9830578" lon="4.3598174" />
+      <trkpt lat="50.9823959" lon="4.3600106" />
+      <trkpt lat="50.9820919" lon="4.3601178" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 33940360</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=33940360, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9828493" lon="4.3563480" />
+      <trkpt lat="50.9828507" lon="4.3562274" />
+      <trkpt lat="50.9828423" lon="4.3561866" />
+      <trkpt lat="50.9828294" lon="4.3561528" />
+      <trkpt lat="50.9828111" lon="4.3561075" />
+      <trkpt lat="50.9827872" lon="4.3560637" />
+      <trkpt lat="50.9827423" lon="4.3560049" />
+      <trkpt lat="50.9827059" lon="4.3559556" />
+      <trkpt lat="50.9826713" lon="4.3559081" />
+      <trkpt lat="50.9826557" lon="4.3558625" />
+      <trkpt lat="50.9826414" lon="4.3557986" />
+      <trkpt lat="50.9826227" lon="4.3556547" />
+      <trkpt lat="50.9826033" lon="4.3555712" />
+      <trkpt lat="50.9825756" lon="4.3554796" />
+      <trkpt lat="50.9825563" lon="4.3554235" />
+      <trkpt lat="50.9825284" lon="4.3552252" />
+      <trkpt lat="50.9824945" lon="4.3550386" />
+      <trkpt lat="50.9824843" lon="4.3549946" />
+      <trkpt lat="50.9824714" lon="4.3549592" />
+      <trkpt lat="50.9824432" lon="4.3549184" />
+      <trkpt lat="50.9823869" lon="4.3548386" />
+      <trkpt lat="50.9823439" lon="4.3548143" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 74</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=40026013, highway=path, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9757406" lon="4.3524816" />
+      <trkpt lat="50.9750181" lon="4.3521071" />
+      <trkpt lat="50.9749265" lon="4.3520807" />
+      <trkpt lat="50.9748763" lon="4.3520610" />
+      <trkpt lat="50.9743439" lon="4.3518463" />
+      <trkpt lat="50.9741222" lon="4.3517423" />
+      <trkpt lat="50.9738191" lon="4.3516064" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Notenstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=48284312, highway=unclassified, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="51.0220841" lon="4.3246955" />
+      <trkpt lat="51.0220183" lon="4.3246058" />
+      <trkpt lat="51.0218598" lon="4.3242746" />
+      <trkpt lat="51.0217918" lon="4.3241467" />
+      <trkpt lat="51.0211962" lon="4.3230748" />
+      <trkpt lat="51.0211580" lon="4.3230088" />
+      <trkpt lat="51.0211218" lon="4.3229761" />
+      <trkpt lat="51.0210790" lon="4.3229570" />
+      <trkpt lat="51.0210275" lon="4.3229538" />
+      <trkpt lat="51.0209759" lon="4.3229586" />
+      <trkpt lat="51.0209313" lon="4.3229700" />
+      <trkpt lat="51.0204364" lon="4.3231545" />
+      <trkpt lat="51.0197132" lon="4.3234586" />
+      <trkpt lat="51.0194841" lon="4.3235704" />
+      <trkpt lat="51.0190588" lon="4.3224569" />
+      <trkpt lat="51.0184573" lon="4.3208084" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 5 - Palingstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=48287917, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0263285" lon="4.3286481" />
+      <trkpt lat="51.0263088" lon="4.3286370" />
+      <trkpt lat="51.0262579" lon="4.3285628" />
+      <trkpt lat="51.0262273" lon="4.3284632" />
+      <trkpt lat="51.0261498" lon="4.3281416" />
+      <trkpt lat="51.0261072" lon="4.3279499" />
+      <trkpt lat="51.0260607" lon="4.3277292" />
+      <trkpt lat="51.0260042" lon="4.3274748" />
+      <trkpt lat="51.0259559" lon="4.3271894" />
+      <trkpt lat="51.0259183" lon="4.3268255" />
+      <trkpt lat="51.0259160" lon="4.3267142" />
+      <trkpt lat="51.0259004" lon="4.3264030" />
+      <trkpt lat="51.0258775" lon="4.3259583" />
+      <trkpt lat="51.0258567" lon="4.3256887" />
+      <trkpt lat="51.0258383" lon="4.3253734" />
+      <trkpt lat="51.0258238" lon="4.3251736" />
+      <trkpt lat="51.0258096" lon="4.3250671" />
+      <trkpt lat="51.0257928" lon="4.3249850" />
+      <trkpt lat="51.0257178" lon="4.3248046" />
+      <trkpt lat="51.0256548" lon="4.3246709" />
+      <trkpt lat="51.0252643" lon="4.3239585" />
+      <trkpt lat="51.0247498" lon="4.3230130" />
+      <trkpt lat="51.0246647" lon="4.3228456" />
+      <trkpt lat="51.0245519" lon="4.3226175" />
+      <trkpt lat="51.0245214" lon="4.3225326" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 59</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=48288106, highway=footway, surface=ground, foot=permissive</desc>
+    <trkseg>
+      <trkpt lat="51.0208802" lon="4.3277945" />
+      <trkpt lat="51.0198105" lon="4.3246977" />
+      <trkpt lat="51.0198197" lon="4.3236900" />
+      <trkpt lat="51.0197132" lon="4.3234586" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 7 - Stichelaarstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=48344123, highway=footway, surface=concrete, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0215969" lon="4.3283684" />
+      <trkpt lat="51.0215369" lon="4.3283440" />
+      <trkpt lat="51.0213494" lon="4.3285203" />
+      <trkpt lat="51.0211718" lon="4.3286877" />
+      <trkpt lat="51.0204025" lon="4.3294167" />
+      <trkpt lat="51.0202607" lon="4.3295884" />
+      <trkpt lat="51.0198288" lon="4.3299531" />
+      <trkpt lat="51.0183834" lon="4.3313176" />
+      <trkpt lat="51.0182318" lon="4.3314595" />
+      <trkpt lat="51.0182070" lon="4.3314891" />
+      <trkpt lat="51.0181898" lon="4.3315034" />
+      <trkpt lat="51.0181683" lon="4.3315137" />
+      <trkpt lat="51.0181453" lon="4.3315135" />
+      <trkpt lat="51.0181227" lon="4.3315051" />
+      <trkpt lat="51.0180994" lon="4.3314871" />
+      <trkpt lat="51.0180735" lon="4.3314600" />
+      <trkpt lat="51.0180188" lon="4.3314067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 59</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=48607514, highway=footway, surface=ground, foot=permissive</desc>
+    <trkseg>
+      <trkpt lat="51.0211718" lon="4.3286877" />
+      <trkpt lat="51.0208802" lon="4.3277945" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 86 - Mennaertstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=52769200, highway=unclassified</desc>
+    <trkseg>
+      <trkpt lat="50.9886820" lon="4.3508564" />
+      <trkpt lat="50.9888861" lon="4.3510729" />
+      <trkpt lat="50.9891790" lon="4.3513969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 80 - Armboschwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=56297874, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9996266" lon="4.3429655" />
+      <trkpt lat="50.9995919" lon="4.3429994" />
+      <trkpt lat="50.9984311" lon="4.3445154" />
+      <trkpt lat="50.9977435" lon="4.3453360" />
+      <trkpt lat="50.9971546" lon="4.3460466" />
+      <trkpt lat="50.9970704" lon="4.3461511" />
+      <trkpt lat="50.9970612" lon="4.3461625" />
+      <trkpt lat="50.9965704" lon="4.3468181" />
+      <trkpt lat="50.9965304" lon="4.3468544" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Capelleweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=56297876, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9929212" lon="4.3448966" />
+      <trkpt lat="50.9928547" lon="4.3450352" />
+      <trkpt lat="50.9924033" lon="4.3460092" />
+      <trkpt lat="50.9923678" lon="4.3460868" />
+      <trkpt lat="50.9922297" lon="4.3460355" />
+      <trkpt lat="50.9921568" lon="4.3460091" />
+      <trkpt lat="50.9921058" lon="4.3460018" />
+      <trkpt lat="50.9920386" lon="4.3459886" />
+      <trkpt lat="50.9917201" lon="4.3459606" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 82 - Kluisswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=56298129, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9905838" lon="4.3486646" />
+      <trkpt lat="50.9904923" lon="4.3488938" />
+      <trkpt lat="50.9903227" lon="4.3492859" />
+      <trkpt lat="50.9901538" lon="4.3496344" />
+      <trkpt lat="50.9899238" lon="4.3501207" />
+      <trkpt lat="50.9894145" lon="4.3510060" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Capelle wegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=56298130, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9965304" lon="4.3468544" />
+      <trkpt lat="50.9964797" lon="4.3468311" />
+      <trkpt lat="50.9964300" lon="4.3467683" />
+      <trkpt lat="50.9963978" lon="4.3467313" />
+      <trkpt lat="50.9957864" lon="4.3460423" />
+      <trkpt lat="50.9948154" lon="4.3449443" />
+      <trkpt lat="50.9947883" lon="4.3449359" />
+      <trkpt lat="50.9947562" lon="4.3449380" />
+      <trkpt lat="50.9947376" lon="4.3449498" />
+      <trkpt lat="50.9947026" lon="4.3449876" />
+      <trkpt lat="50.9946804" lon="4.3450349" />
+      <trkpt lat="50.9945915" lon="4.3452206" />
+      <trkpt lat="50.9943560" lon="4.3456987" />
+      <trkpt lat="50.9943389" lon="4.3457200" />
+      <trkpt lat="50.9943131" lon="4.3457316" />
+      <trkpt lat="50.9942823" lon="4.3457354" />
+      <trkpt lat="50.9942437" lon="4.3457273" />
+      <trkpt lat="50.9939064" lon="4.3455851" />
+      <trkpt lat="50.9934405" lon="4.3453276" />
+      <trkpt lat="50.9933486" lon="4.3452822" />
+      <trkpt lat="50.9929475" lon="4.3449306" />
+      <trkpt lat="50.9929212" lon="4.3448966" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 83 - Kluisswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=56434707, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9910476" lon="4.3465599" />
+      <trkpt lat="50.9909785" lon="4.3465405" />
+      <trkpt lat="50.9902811" lon="4.3462810" />
+      <trkpt lat="50.9902473" lon="4.3462917" />
+      <trkpt lat="50.9899859" lon="4.3461893" />
+      <trkpt lat="50.9898783" lon="4.3461447" />
+      <trkpt lat="50.9896960" lon="4.3460928" />
+      <trkpt lat="50.9896930" lon="4.3460675" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Capelle wegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=56435312, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9929212" lon="4.3448966" />
+      <trkpt lat="50.9925389" lon="4.3444911" />
+      <trkpt lat="50.9922221" lon="4.3441741" />
+      <trkpt lat="50.9915385" lon="4.3435002" />
+      <trkpt lat="50.9910107" lon="4.3429377" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oxdonkstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57393410, highway=service, surface=sand, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0027793" lon="4.3807522" />
+      <trkpt lat="51.0028145" lon="4.3808772" />
+      <trkpt lat="51.0028754" lon="4.3810938" />
+      <trkpt lat="51.0030510" lon="4.3815556" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 57697727</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57697727, highway=service, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="51.0147880" lon="4.3602126" />
+      <trkpt lat="51.0147450" lon="4.3610441" />
+      <trkpt lat="51.0147426" lon="4.3611011" />
+      <trkpt lat="51.0147428" lon="4.3611545" />
+      <trkpt lat="51.0147484" lon="4.3616902" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 57697734</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57697734, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0067794" lon="4.3756572" />
+      <trkpt lat="51.0067048" lon="4.3753326" />
+      <trkpt lat="51.0065631" lon="4.3748391" />
+      <trkpt lat="51.0065023" lon="4.3745709" />
+      <trkpt lat="51.0063935" lon="4.3741534" />
+      <trkpt lat="51.0063700" lon="4.3739937" />
+      <trkpt lat="51.0063688" lon="4.3737922" />
+      <trkpt lat="51.0063954" lon="4.3735756" />
+      <trkpt lat="51.0064087" lon="4.3735070" />
+      <trkpt lat="51.0064242" lon="4.3734269" />
+      <trkpt lat="51.0064711" lon="4.3732663" />
+      <trkpt lat="51.0065892" lon="4.3728932" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 50</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57697741, highway=service, surface=paved</desc>
+    <trkseg>
+      <trkpt lat="51.0151649" lon="4.3571993" />
+      <trkpt lat="51.0151341" lon="4.3576951" />
+      <trkpt lat="51.0151238" lon="4.3580105" />
+      <trkpt lat="51.0151021" lon="4.3587814" />
+      <trkpt lat="51.0150983" lon="4.3589484" />
+      <trkpt lat="51.0150993" lon="4.3590646" />
+      <trkpt lat="51.0151033" lon="4.3592079" />
+      <trkpt lat="51.0151078" lon="4.3592896" />
+      <trkpt lat="51.0151259" lon="4.3595298" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 77 - Kinderenboswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57834567, highway=footway, surface=unpaved, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9856568" lon="4.3534132" />
+      <trkpt lat="50.9856324" lon="4.3534710" />
+      <trkpt lat="50.9852543" lon="4.3543687" />
+      <trkpt lat="50.9842171" lon="4.3566965" />
+      <trkpt lat="50.9842570" lon="4.3568250" />
+      <trkpt lat="50.9841375" lon="4.3573553" />
+      <trkpt lat="50.9839900" lon="4.3580001" />
+      <trkpt lat="50.9839551" lon="4.3581480" />
+      <trkpt lat="50.9834596" lon="4.3589544" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 76 - Brusselwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57834990, highway=track, tracktype=grade5, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9820004" lon="4.3602672" />
+      <trkpt lat="50.9815680" lon="4.3604540" />
+      <trkpt lat="50.9815118" lon="4.3604481" />
+      <trkpt lat="50.9813735" lon="4.3604522" />
+      <trkpt lat="50.9812520" lon="4.3604515" />
+      <trkpt lat="50.9808759" lon="4.3604496" />
+      <trkpt lat="50.9806177" lon="4.3604069" />
+      <trkpt lat="50.9805603" lon="4.3603566" />
+      <trkpt lat="50.9803496" lon="4.3600528" />
+      <trkpt lat="50.9802835" lon="4.3599935" />
+      <trkpt lat="50.9799579" lon="4.3595036" />
+      <trkpt lat="50.9796455" lon="4.3590198" />
+      <trkpt lat="50.9796052" lon="4.3589621" />
+      <trkpt lat="50.9790484" lon="4.3581770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 57835021</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57835021, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9776037" lon="4.3586669" />
+      <trkpt lat="50.9761307" lon="4.3563243" />
+      <trkpt lat="50.9761098" lon="4.3562919" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 57836179</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57836179, highway=track, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9767462" lon="4.3552428" />
+      <trkpt lat="50.9767102" lon="4.3551726" />
+      <trkpt lat="50.9764009" lon="4.3541058" />
+      <trkpt lat="50.9763713" lon="4.3540011" />
+      <trkpt lat="50.9760394" lon="4.3528418" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nieuwenhovewegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57836184, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9768958" lon="4.3521077" />
+      <trkpt lat="50.9767305" lon="4.3515149" />
+      <trkpt lat="50.9771180" lon="4.3511889" />
+      <trkpt lat="50.9772891" lon="4.3510261" />
+      <trkpt lat="50.9773776" lon="4.3509769" />
+      <trkpt lat="50.9774477" lon="4.3509378" />
+      <trkpt lat="50.9774629" lon="4.3509041" />
+      <trkpt lat="50.9776976" lon="4.3506900" />
+      <trkpt lat="50.9777457" lon="4.3506931" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 57836331</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=57836331, highway=service, surface=unhewn_cobblestone, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.9830329" lon="4.3598921" />
+      <trkpt lat="50.9828939" lon="4.3602960" />
+      <trkpt lat="50.9828558" lon="4.3604421" />
+      <trkpt lat="50.9828407" lon="4.3605922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Capelle wegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=60363368, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9977435" lon="4.3453360" />
+      <trkpt lat="50.9977485" lon="4.3454229" />
+      <trkpt lat="50.9977783" lon="4.3454975" />
+      <trkpt lat="50.9978581" lon="4.3456890" />
+      <trkpt lat="50.9980412" lon="4.3460816" />
+      <trkpt lat="50.9982354" lon="4.3465113" />
+      <trkpt lat="50.9983287" lon="4.3466968" />
+      <trkpt lat="50.9983560" lon="4.3467495" />
+      <trkpt lat="50.9984631" lon="4.3468689" />
+      <trkpt lat="50.9986014" lon="4.3470621" />
+      <trkpt lat="50.9987981" lon="4.3472543" />
+      <trkpt lat="50.9989318" lon="4.3473667" />
+      <trkpt lat="50.9990397" lon="4.3474424" />
+      <trkpt lat="50.9991074" lon="4.3474969" />
+      <trkpt lat="50.9991787" lon="4.3475619" />
+      <trkpt lat="50.9992856" lon="4.3476685" />
+      <trkpt lat="50.9994091" lon="4.3478014" />
+      <trkpt lat="50.9994985" lon="4.3478732" />
+      <trkpt lat="50.9995933" lon="4.3479636" />
+      <trkpt lat="50.9997236" lon="4.3480822" />
+      <trkpt lat="50.9997614" lon="4.3481368" />
+      <trkpt lat="50.9998203" lon="4.3482185" />
+      <trkpt lat="50.9999264" lon="4.3483287" />
+      <trkpt lat="51.0000287" lon="4.3484415" />
+      <trkpt lat="51.0001224" lon="4.3485429" />
+      <trkpt lat="51.0002551" lon="4.3486720" />
+      <trkpt lat="51.0003161" lon="4.3487392" />
+      <trkpt lat="51.0003535" lon="4.3487544" />
+      <trkpt lat="51.0003838" lon="4.3487915" />
+      <trkpt lat="51.0004027" lon="4.3487631" />
+      <trkpt lat="51.0005058" lon="4.3488684" />
+      <trkpt lat="51.0006677" lon="4.3490505" />
+      <trkpt lat="51.0008391" lon="4.3492393" />
+      <trkpt lat="51.0008691" lon="4.3492697" />
+      <trkpt lat="51.0009758" lon="4.3493780" />
+      <trkpt lat="51.0010820" lon="4.3494850" />
+      <trkpt lat="51.0011861" lon="4.3495919" />
+      <trkpt lat="51.0012208" lon="4.3496337" />
+      <trkpt lat="51.0013126" lon="4.3497111" />
+      <trkpt lat="51.0013524" lon="4.3497510" />
+      <trkpt lat="51.0013811" lon="4.3497537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 37 - Espenbosweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=60366614, highway=track, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0094777" lon="4.3437283" />
+      <trkpt lat="51.0095243" lon="4.3437671" />
+      <trkpt lat="51.0095968" lon="4.3438157" />
+      <trkpt lat="51.0096613" lon="4.3438439" />
+      <trkpt lat="51.0097950" lon="4.3438767" />
+      <trkpt lat="51.0098876" lon="4.3438890" />
+      <trkpt lat="51.0099494" lon="4.3438984" />
+      <trkpt lat="51.0100051" lon="4.3439025" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 37 - Espenbosweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=60366615, highway=track, tracktype=grade4, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0082841" lon="4.3428943" />
+      <trkpt lat="51.0085966" lon="4.3431063" />
+      <trkpt lat="51.0090008" lon="4.3433895" />
+      <trkpt lat="51.0091743" lon="4.3435119" />
+      <trkpt lat="51.0093310" lon="4.3436198" />
+      <trkpt lat="51.0094777" lon="4.3437283" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 10</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=60366616, highway=footway, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0073151" lon="4.3443511" />
+      <trkpt lat="51.0073537" lon="4.3442900" />
+      <trkpt lat="51.0074445" lon="4.3441465" />
+      <trkpt lat="51.0075917" lon="4.3439127" />
+      <trkpt lat="51.0081632" lon="4.3430087" />
+      <trkpt lat="51.0082320" lon="4.3428987" />
+      <trkpt lat="51.0082671" lon="4.3428942" />
+      <trkpt lat="51.0082841" lon="4.3428943" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 10 - Bellemansgat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=60366617, highway=track, tracktype=grade3, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0055252" lon="4.3478649" />
+      <trkpt lat="51.0060667" lon="4.3466754" />
+      <trkpt lat="51.0063997" lon="4.3460010" />
+      <trkpt lat="51.0065420" lon="4.3457234" />
+      <trkpt lat="51.0066388" lon="4.3455396" />
+      <trkpt lat="51.0068344" lon="4.3451941" />
+      <trkpt lat="51.0070343" lon="4.3448391" />
+      <trkpt lat="51.0071295" lon="4.3446692" />
+      <trkpt lat="51.0071559" lon="4.3446202" />
+      <trkpt lat="51.0071834" lon="4.3445980" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kammensboschwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=60366618, highway=track, tracktype=grade4, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0034736" lon="4.3480727" />
+      <trkpt lat="51.0033990" lon="4.3481657" />
+      <trkpt lat="51.0032421" lon="4.3483058" />
+      <trkpt lat="51.0029400" lon="4.3485414" />
+      <trkpt lat="51.0027296" lon="4.3485456" />
+      <trkpt lat="51.0022899" lon="4.3489133" />
+      <trkpt lat="51.0014014" lon="4.3496850" />
+      <trkpt lat="51.0013811" lon="4.3497537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 74 - Nieuwenhovewegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=61295181, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9738191" lon="4.3516064" />
+      <trkpt lat="50.9737419" lon="4.3516038" />
+      <trkpt lat="50.9736144" lon="4.3516843" />
+      <trkpt lat="50.9735324" lon="4.3517584" />
+      <trkpt lat="50.9726142" lon="4.3521110" />
+      <trkpt lat="50.9716310" lon="4.3524648" />
+      <trkpt lat="50.9710362" lon="4.3526962" />
+      <trkpt lat="50.9704609" lon="4.3529272" />
+      <trkpt lat="50.9699189" lon="4.3531277" />
+      <trkpt lat="50.9694793" lon="4.3532959" />
+      <trkpt lat="50.9690463" lon="4.3534571" />
+      <trkpt lat="50.9687776" lon="4.3535570" />
+      <trkpt lat="50.9686836" lon="4.3535961" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Capelle wegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=67810210, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0066840" lon="4.3522395" />
+      <trkpt lat="51.0063685" lon="4.3523118" />
+      <trkpt lat="51.0059536" lon="4.3523930" />
+      <trkpt lat="51.0057205" lon="4.3524594" />
+      <trkpt lat="51.0056701" lon="4.3524693" />
+      <trkpt lat="51.0056473" lon="4.3524733" />
+      <trkpt lat="51.0054382" lon="4.3525103" />
+      <trkpt lat="51.0053903" lon="4.3525199" />
+      <trkpt lat="51.0053155" lon="4.3525348" />
+      <trkpt lat="51.0052307" lon="4.3525430" />
+      <trkpt lat="51.0050806" lon="4.3525385" />
+      <trkpt lat="51.0048338" lon="4.3525456" />
+      <trkpt lat="51.0046794" lon="4.3525453" />
+      <trkpt lat="51.0045220" lon="4.3525476" />
+      <trkpt lat="51.0042353" lon="4.3518207" />
+      <trkpt lat="51.0041967" lon="4.3518600" />
+      <trkpt lat="51.0034690" lon="4.3521600" />
+      <trkpt lat="51.0034275" lon="4.3521750" />
+      <trkpt lat="51.0034121" lon="4.3521756" />
+      <trkpt lat="51.0033738" lon="4.3521770" />
+      <trkpt lat="51.0030417" lon="4.3517164" />
+      <trkpt lat="51.0028550" lon="4.3514688" />
+      <trkpt lat="51.0027403" lon="4.3513241" />
+      <trkpt lat="51.0024085" lon="4.3509027" />
+      <trkpt lat="51.0020710" lon="4.3505274" />
+      <trkpt lat="51.0020356" lon="4.3504925" />
+      <trkpt lat="51.0017851" lon="4.3502372" />
+      <trkpt lat="51.0014918" lon="4.3499086" />
+      <trkpt lat="51.0014807" lon="4.3498932" />
+      <trkpt lat="51.0013811" lon="4.3497537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 86 - Sint-Nicolaaswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=67810497, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9920012" lon="4.3548360" />
+      <trkpt lat="50.9921480" lon="4.3549932" />
+      <trkpt lat="50.9926402" lon="4.3554774" />
+      <trkpt lat="50.9931066" lon="4.3559615" />
+      <trkpt lat="50.9934854" lon="4.3563466" />
+      <trkpt lat="50.9940389" lon="4.3569619" />
+      <trkpt lat="50.9942416" lon="4.3572169" />
+      <trkpt lat="50.9943531" lon="4.3573434" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 78 - Adrianusboswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=67812323, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9913646" lon="4.3601771" />
+      <trkpt lat="50.9913279" lon="4.3602140" />
+      <trkpt lat="50.9911741" lon="4.3603684" />
+      <trkpt lat="50.9899983" lon="4.3610182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 78 - Adrianusboswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=67812324, highway=track, tracktype=grade4, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9899983" lon="4.3610182" />
+      <trkpt lat="50.9898340" lon="4.3611070" />
+      <trkpt lat="50.9886554" lon="4.3617934" />
+      <trkpt lat="50.9886200" lon="4.3618303" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 87</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=67812362, highway=track, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9911805" lon="4.3655538" />
+      <trkpt lat="50.9912050" lon="4.3657058" />
+      <trkpt lat="50.9911808" lon="4.3658420" />
+      <trkpt lat="50.9907990" lon="4.3664214" />
+      <trkpt lat="50.9907903" lon="4.3664745" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 78 - Adrianusboswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=67821679, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9886200" lon="4.3618303" />
+      <trkpt lat="50.9885972" lon="4.3618425" />
+      <trkpt lat="50.9881410" lon="4.3620858" />
+      <trkpt lat="50.9873475" lon="4.3625491" />
+      <trkpt lat="50.9872770" lon="4.3625874" />
+      <trkpt lat="50.9865585" lon="4.3629790" />
+      <trkpt lat="50.9862151" lon="4.3631406" />
+      <trkpt lat="50.9861742" lon="4.3631642" />
+      <trkpt lat="50.9861180" lon="4.3632085" />
+      <trkpt lat="50.9857818" lon="4.3634796" />
+      <trkpt lat="50.9857543" lon="4.3635065" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 93 - Cauwenbergwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=67821870, highway=footway, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9912485" lon="4.3677413" />
+      <trkpt lat="50.9902981" lon="4.3692102" />
+      <trkpt lat="50.9902875" lon="4.3692292" />
+      <trkpt lat="50.9901474" lon="4.3694795" />
+      <trkpt lat="50.9898658" lon="4.3700135" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 67822716</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=67822716, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9935537" lon="4.3716841" />
+      <trkpt lat="50.9935683" lon="4.3717059" />
+      <trkpt lat="50.9936789" lon="4.3719343" />
+      <trkpt lat="50.9939228" lon="4.3724232" />
+      <trkpt lat="50.9939888" lon="4.3725507" />
+      <trkpt lat="50.9945011" lon="4.3735591" />
+      <trkpt lat="50.9947564" lon="4.3740785" />
+      <trkpt lat="50.9948244" lon="4.3742194" />
+      <trkpt lat="50.9948651" lon="4.3743501" />
+      <trkpt lat="50.9949209" lon="4.3744504" />
+      <trkpt lat="50.9949282" lon="4.3745484" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 46</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=98495687, highway=path, surface=paving_stones, tracktype=grade1, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0144329" lon="4.3365335" />
+      <trkpt lat="51.0142750" lon="4.3361260" />
+      <trkpt lat="51.0141779" lon="4.3358793" />
+      <trkpt lat="51.0140687" lon="4.3354206" />
+      <trkpt lat="51.0140063" lon="4.3350183" />
+      <trkpt lat="51.0139868" lon="4.3348962" />
+      <trkpt lat="51.0139483" lon="4.3347924" />
+      <trkpt lat="51.0137590" lon="4.3344818" />
+      <trkpt lat="51.0136989" lon="4.3343871" />
+      <trkpt lat="51.0136585" lon="4.3343242" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 102</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=100985204, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9780416" lon="4.3531442" />
+      <trkpt lat="50.9778332" lon="4.3523970" />
+      <trkpt lat="50.9776920" lon="4.3518616" />
+      <trkpt lat="50.9776075" lon="4.3515606" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 101334654</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=101334654, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9789394" lon="4.3509932" />
+      <trkpt lat="50.9789908" lon="4.3511748" />
+      <trkpt lat="50.9790517" lon="4.3513854" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 101334655</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=101334655, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9789394" lon="4.3509932" />
+      <trkpt lat="50.9789130" lon="4.3510538" />
+      <trkpt lat="50.9788423" lon="4.3512272" />
+      <trkpt lat="50.9786562" lon="4.3514145" />
+      <trkpt lat="50.9785182" lon="4.3515276" />
+      <trkpt lat="50.9785144" lon="4.3516711" />
+      <trkpt lat="50.9785121" lon="4.3517147" />
+      <trkpt lat="50.9783665" lon="4.3518794" />
+      <trkpt lat="50.9783469" lon="4.3519032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 104306787</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=104306787, highway=track, surface=ground, smoothness=bad, mtb:scale=1, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0276961" lon="4.3437256" />
+      <trkpt lat="51.0276310" lon="4.3437110" />
+      <trkpt lat="51.0268994" lon="4.3433962" />
+      <trkpt lat="51.0258579" lon="4.3429259" />
+      <trkpt lat="51.0255993" lon="4.3428472" />
+      <trkpt lat="51.0251854" lon="4.3426827" />
+      <trkpt lat="51.0242427" lon="4.3422562" />
+      <trkpt lat="51.0240672" lon="4.3421738" />
+      <trkpt lat="51.0230950" lon="4.3417171" />
+      <trkpt lat="51.0219927" lon="4.3412096" />
+      <trkpt lat="51.0218509" lon="4.3411482" />
+      <trkpt lat="51.0216482" lon="4.3410715" />
+      <trkpt lat="51.0215619" lon="4.3410547" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 22</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=104306861, highway=track, surface=ground, tracktype=grade1, mtb:scale=1, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0215619" lon="4.3410547" />
+      <trkpt lat="51.0216752" lon="4.3407455" />
+      <trkpt lat="51.0219025" lon="4.3405145" />
+      <trkpt lat="51.0223572" lon="4.3402124" />
+      <trkpt lat="51.0227708" lon="4.3398628" />
+      <trkpt lat="51.0227894" lon="4.3397858" />
+      <trkpt lat="51.0226851" lon="4.3393770" />
+      <trkpt lat="51.0225660" lon="4.3387186" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 22</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=104306927, highway=path, surface=unpaved, mtb:scale=1, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0214591" lon="4.3416282" />
+      <trkpt lat="51.0212839" lon="4.3420429" />
+      <trkpt lat="51.0210330" lon="4.3426742" />
+      <trkpt lat="51.0210007" lon="4.3427479" />
+      <trkpt lat="51.0209411" lon="4.3437965" />
+      <trkpt lat="51.0207785" lon="4.3445760" />
+      <trkpt lat="51.0207526" lon="4.3449110" />
+      <trkpt lat="51.0207585" lon="4.3449528" />
+      <trkpt lat="51.0207426" lon="4.3449936" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 58</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=106256277, highway=footway, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0147514" lon="4.3316778" />
+      <trkpt lat="51.0148164" lon="4.3318571" />
+      <trkpt lat="51.0148080" lon="4.3334319" />
+      <trkpt lat="51.0148078" lon="4.3334415" />
+      <trkpt lat="51.0147997" lon="4.3334829" />
+      <trkpt lat="51.0147883" lon="4.3335052" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 25</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=106256279, highway=footway, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0240520" lon="4.3359630" />
+      <trkpt lat="51.0240582" lon="4.3360606" />
+      <trkpt lat="51.0240701" lon="4.3361041" />
+      <trkpt lat="51.0250469" lon="4.3381788" />
+      <trkpt lat="51.0257235" lon="4.3394537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 28</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=106256282, highway=footway, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0266606" lon="4.3394246" />
+      <trkpt lat="51.0266190" lon="4.3395069" />
+      <trkpt lat="51.0266028" lon="4.3397124" />
+      <trkpt lat="51.0265840" lon="4.3397915" />
+      <trkpt lat="51.0265571" lon="4.3398600" />
+      <trkpt lat="51.0264586" lon="4.3399070" />
+      <trkpt lat="51.0259841" lon="4.3400836" />
+      <trkpt lat="51.0259447" lon="4.3401296" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 15</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=106256287, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0133102" lon="4.3459221" />
+      <trkpt lat="51.0128715" lon="4.3465580" />
+      <trkpt lat="51.0123345" lon="4.3474228" />
+      <trkpt lat="51.0122515" lon="4.3476040" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 33 - Krombaan</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=106259331, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0075601" lon="4.3381229" />
+      <trkpt lat="51.0075387" lon="4.3380568" />
+      <trkpt lat="51.0072581" lon="4.3372568" />
+      <trkpt lat="51.0069071" lon="4.3368491" />
+      <trkpt lat="51.0048509" lon="4.3374272" />
+      <trkpt lat="51.0042877" lon="4.3376001" />
+      <trkpt lat="51.0041256" lon="4.3376645" />
+      <trkpt lat="51.0038151" lon="4.3374499" />
+      <trkpt lat="51.0034605" lon="4.3369850" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 106259334</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=106259334, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0104740" lon="4.3377866" />
+      <trkpt lat="51.0104698" lon="4.3376569" />
+      <trkpt lat="51.0104020" lon="4.3373457" />
+      <trkpt lat="51.0103468" lon="4.3372296" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 129536442</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=129536442, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0217025" lon="4.3690994" />
+      <trkpt lat="51.0221606" lon="4.3686162" />
+      <trkpt lat="51.0231299" lon="4.3675940" />
+      <trkpt lat="51.0233181" lon="4.3672734" />
+      <trkpt lat="51.0234618" lon="4.3670935" />
+      <trkpt lat="51.0237676" lon="4.3667283" />
+      <trkpt lat="51.0238462" lon="4.3665305" />
+      <trkpt lat="51.0239698" lon="4.3660845" />
+      <trkpt lat="51.0240876" lon="4.3657778" />
+      <trkpt lat="51.0243056" lon="4.3652697" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 129536445</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=129536445, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0227688" lon="4.3650412" />
+      <trkpt lat="51.0226339" lon="4.3653550" />
+      <trkpt lat="51.0226303" lon="4.3653598" />
+      <trkpt lat="51.0225265" lon="4.3654980" />
+      <trkpt lat="51.0225090" lon="4.3655213" />
+      <trkpt lat="51.0223369" lon="4.3655696" />
+      <trkpt lat="51.0220927" lon="4.3655949" />
+      <trkpt lat="51.0220265" lon="4.3656018" />
+      <trkpt lat="51.0219853" lon="4.3656198" />
+      <trkpt lat="51.0218334" lon="4.3656860" />
+      <trkpt lat="51.0218173" lon="4.3656930" />
+      <trkpt lat="51.0215709" lon="4.3658754" />
+      <trkpt lat="51.0213854" lon="4.3662509" />
+      <trkpt lat="51.0212706" lon="4.3665191" />
+      <trkpt lat="51.0211391" lon="4.3663536" />
+      <trkpt lat="51.0211204" lon="4.3663051" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 129536446</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=129536446, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0213699" lon="4.3634443" />
+      <trkpt lat="51.0212397" lon="4.3631709" />
+      <trkpt lat="51.0211334" lon="4.3629966" />
+      <trkpt lat="51.0211542" lon="4.3629357" />
+      <trkpt lat="51.0210665" lon="4.3627479" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 129536447</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=129536447, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0211706" lon="4.3636182" />
+      <trkpt lat="51.0211424" lon="4.3636626" />
+      <trkpt lat="51.0210479" lon="4.3638476" />
+      <trkpt lat="51.0210429" lon="4.3639201" />
+      <trkpt lat="51.0210867" lon="4.3640273" />
+      <trkpt lat="51.0213246" lon="4.3646925" />
+      <trkpt lat="51.0213432" lon="4.3648776" />
+      <trkpt lat="51.0213516" lon="4.3649420" />
+      <trkpt lat="51.0215372" lon="4.3648240" />
+      <trkpt lat="51.0219152" lon="4.3645046" />
+      <trkpt lat="51.0219982" lon="4.3643702" />
+      <trkpt lat="51.0222220" lon="4.3641892" />
+      <trkpt lat="51.0224857" lon="4.3640321" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 45</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=129536448, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0209982" lon="4.3714923" />
+      <trkpt lat="51.0211476" lon="4.3714754" />
+      <trkpt lat="51.0217009" lon="4.3714346" />
+      <trkpt lat="51.0218426" lon="4.3713974" />
+      <trkpt lat="51.0220582" lon="4.3712992" />
+      <trkpt lat="51.0221498" lon="4.3712037" />
+      <trkpt lat="51.0222302" lon="4.3710934" />
+      <trkpt lat="51.0222951" lon="4.3709513" />
+      <trkpt lat="51.0223803" lon="4.3706585" />
+      <trkpt lat="51.0224393" lon="4.3704626" />
+      <trkpt lat="51.0225012" lon="4.3703215" />
+      <trkpt lat="51.0225754" lon="4.3702001" />
+      <trkpt lat="51.0226544" lon="4.3701066" />
+      <trkpt lat="51.0227386" lon="4.3700414" />
+      <trkpt lat="51.0229468" lon="4.3699232" />
+      <trkpt lat="51.0230494" lon="4.3698649" />
+      <trkpt lat="51.0231911" lon="4.3697534" />
+      <trkpt lat="51.0240291" lon="4.3689126" />
+      <trkpt lat="51.0241045" lon="4.3687706" />
+      <trkpt lat="51.0241264" lon="4.3686714" />
+      <trkpt lat="51.0241354" lon="4.3685446" />
+      <trkpt lat="51.0241287" lon="4.3683069" />
+      <trkpt lat="51.0241468" lon="4.3681829" />
+      <trkpt lat="51.0241943" lon="4.3680368" />
+      <trkpt lat="51.0245205" lon="4.3673636" />
+      <trkpt lat="51.0248134" lon="4.3667931" />
+      <trkpt lat="51.0248414" lon="4.3667474" />
+      <trkpt lat="51.0248756" lon="4.3667119" />
+      <trkpt lat="51.0248902" lon="4.3667003" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 129536451</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=129536451, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0218662" lon="4.3671333" />
+      <trkpt lat="51.0224753" lon="4.3665352" />
+      <trkpt lat="51.0230270" lon="4.3660578" />
+      <trkpt lat="51.0230405" lon="4.3660095" />
+      <trkpt lat="51.0227688" lon="4.3650412" />
+      <trkpt lat="51.0225360" lon="4.3640676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144127186</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=144127186, highway=track, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9906806" lon="4.3757498" />
+      <trkpt lat="50.9895439" lon="4.3741793" />
+      <trkpt lat="50.9884194" lon="4.3724691" />
+      <trkpt lat="50.9883254" lon="4.3724174" />
+      <trkpt lat="50.9881262" lon="4.3726534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 95 - Brandhofstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=144127188, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9905417" lon="4.3759452" />
+      <trkpt lat="50.9906806" lon="4.3757498" />
+      <trkpt lat="50.9910708" lon="4.3752477" />
+      <trkpt lat="50.9912653" lon="4.3750031" />
+      <trkpt lat="50.9912843" lon="4.3749743" />
+      <trkpt lat="50.9913602" lon="4.3748577" />
+      <trkpt lat="50.9916991" lon="4.3743797" />
+      <trkpt lat="50.9923329" lon="4.3735078" />
+      <trkpt lat="50.9923590" lon="4.3734707" />
+      <trkpt lat="50.9924018" lon="4.3733919" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144131587</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=144131587, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0072071" lon="4.3761893" />
+      <trkpt lat="51.0075245" lon="4.3759205" />
+      <trkpt lat="51.0076807" lon="4.3757881" />
+      <trkpt lat="51.0077641" lon="4.3757633" />
+      <trkpt lat="51.0078752" lon="4.3758019" />
+      <trkpt lat="51.0079897" lon="4.3758874" />
+      <trkpt lat="51.0081060" lon="4.3759978" />
+      <trkpt lat="51.0082692" lon="4.3762047" />
+      <trkpt lat="51.0086008" lon="4.3766682" />
+      <trkpt lat="51.0089063" lon="4.3770710" />
+      <trkpt lat="51.0094306" lon="4.3777001" />
+      <trkpt lat="51.0096840" lon="4.3779870" />
+      <trkpt lat="51.0099187" lon="4.3783353" />
+      <trkpt lat="51.0106713" lon="4.3794592" />
+      <trkpt lat="51.0107238" lon="4.3795247" />
+      <trkpt lat="51.0107796" lon="4.3795206" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144155876</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=144155876, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9989699" lon="4.3667247" />
+      <trkpt lat="50.9984204" lon="4.3676045" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 145417303</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=145417303, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9799549" lon="4.3540794" />
+      <trkpt lat="50.9799388" lon="4.3541165" />
+      <trkpt lat="50.9798073" lon="4.3543659" />
+      <trkpt lat="50.9797272" lon="4.3545304" />
+      <trkpt lat="50.9796600" lon="4.3546639" />
+      <trkpt lat="50.9795365" lon="4.3548730" />
+      <trkpt lat="50.9794327" lon="4.3550439" />
+      <trkpt lat="50.9794020" lon="4.3551242" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 15</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147165986, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0123722" lon="4.3489066" />
+      <trkpt lat="51.0123077" lon="4.3489947" />
+      <trkpt lat="51.0118576" lon="4.3494151" />
+      <trkpt lat="51.0112729" lon="4.3499672" />
+      <trkpt lat="51.0112645" lon="4.3499982" />
+      <trkpt lat="51.0112718" lon="4.3500417" />
+      <trkpt lat="51.0114428" lon="4.3505595" />
+      <trkpt lat="51.0114560" lon="4.3506757" />
+      <trkpt lat="51.0116180" lon="4.3512470" />
+      <trkpt lat="51.0116956" lon="4.3514884" />
+      <trkpt lat="51.0117151" lon="4.3515884" />
+      <trkpt lat="51.0117395" lon="4.3517137" />
+      <trkpt lat="51.0117515" lon="4.3518976" />
+      <trkpt lat="51.0117445" lon="4.3522475" />
+      <trkpt lat="51.0117301" lon="4.3524823" />
+      <trkpt lat="51.0117161" lon="4.3527103" />
+      <trkpt lat="51.0117072" lon="4.3531290" />
+      <trkpt lat="51.0116930" lon="4.3534514" />
+      <trkpt lat="51.0116652" lon="4.3540499" />
+      <trkpt lat="51.0116569" lon="4.3542682" />
+      <trkpt lat="51.0116348" lon="4.3544693" />
+      <trkpt lat="51.0116216" lon="4.3545815" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 15</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147166255, highway=track, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0122515" lon="4.3476040" />
+      <trkpt lat="51.0122069" lon="4.3479584" />
+      <trkpt lat="51.0122043" lon="4.3483291" />
+      <trkpt lat="51.0122424" lon="4.3486592" />
+      <trkpt lat="51.0123235" lon="4.3488213" />
+      <trkpt lat="51.0123528" lon="4.3488913" />
+      <trkpt lat="51.0123722" lon="4.3489066" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147222667</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147222667, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9865780" lon="4.3654162" />
+      <trkpt lat="50.9866173" lon="4.3655043" />
+      <trkpt lat="50.9866697" lon="4.3656036" />
+      <trkpt lat="50.9867203" lon="4.3656599" />
+      <trkpt lat="50.9867710" lon="4.3656760" />
+      <trkpt lat="50.9869172" lon="4.3656694" />
+      <trkpt lat="50.9869854" lon="4.3656411" />
+      <trkpt lat="50.9870693" lon="4.3655601" />
+      <trkpt lat="50.9871407" lon="4.3653219" />
+      <trkpt lat="50.9871627" lon="4.3651610" />
+      <trkpt lat="50.9871801" lon="4.3649665" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147224721</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147224721, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0085225" lon="4.3523601" />
+      <trkpt lat="51.0085597" lon="4.3524394" />
+      <trkpt lat="51.0086176" lon="4.3525670" />
+      <trkpt lat="51.0087805" lon="4.3529314" />
+      <trkpt lat="51.0087874" lon="4.3529554" />
+      <trkpt lat="51.0088171" lon="4.3530280" />
+      <trkpt lat="51.0088541" lon="4.3531208" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147225242</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147225242, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9960133" lon="4.3531406" />
+      <trkpt lat="50.9961890" lon="4.3536897" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147225363</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147225363, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9962497" lon="4.3544227" />
+      <trkpt lat="50.9963763" lon="4.3543717" />
+      <trkpt lat="50.9964809" lon="4.3543905" />
+      <trkpt lat="50.9965690" lon="4.3544086" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147287916</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147287916, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9916268" lon="4.3642608" />
+      <trkpt lat="50.9916486" lon="4.3642384" />
+      <trkpt lat="50.9921483" lon="4.3636170" />
+      <trkpt lat="50.9927864" lon="4.3628187" />
+      <trkpt lat="50.9928325" lon="4.3627448" />
+      <trkpt lat="50.9928527" lon="4.3627118" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 80</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147290100, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9925537" lon="4.3534262" />
+      <trkpt lat="50.9926635" lon="4.3538264" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147290101</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147290101, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9932662" lon="4.3528576" />
+      <trkpt lat="50.9926905" lon="4.3537507" />
+      <trkpt lat="50.9926635" lon="4.3538264" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147669644</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=147669644, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9902557" lon="4.3645522" />
+      <trkpt lat="50.9898424" lon="4.3650584" />
+      <trkpt lat="50.9898167" lon="4.3651181" />
+      <trkpt lat="50.9898119" lon="4.3651943" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 150134073</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=150134073, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9872925" lon="4.3582196" />
+      <trkpt lat="50.9872570" lon="4.3583114" />
+      <trkpt lat="50.9871980" lon="4.3584377" />
+      <trkpt lat="50.9870367" lon="4.3587727" />
+      <trkpt lat="50.9870042" lon="4.3588563" />
+      <trkpt lat="50.9868752" lon="4.3590631" />
+      <trkpt lat="50.9865587" lon="4.3595802" />
+      <trkpt lat="50.9865042" lon="4.3596668" />
+      <trkpt lat="50.9863323" lon="4.3599050" />
+      <trkpt lat="50.9862451" lon="4.3600220" />
+      <trkpt lat="50.9861916" lon="4.3600944" />
+      <trkpt lat="50.9861469" lon="4.3602699" />
+      <trkpt lat="50.9861387" lon="4.3602903" />
+      <trkpt lat="50.9860891" lon="4.3603289" />
+      <trkpt lat="50.9860446" lon="4.3603792" />
+      <trkpt lat="50.9859858" lon="4.3605084" />
+      <trkpt lat="50.9859567" lon="4.3606145" />
+      <trkpt lat="50.9859195" lon="4.3606821" />
+      <trkpt lat="50.9858268" lon="4.3608106" />
+      <trkpt lat="50.9856775" lon="4.3610080" />
+      <trkpt lat="50.9856207" lon="4.3610773" />
+      <trkpt lat="50.9855738" lon="4.3611232" />
+      <trkpt lat="50.9855371" lon="4.3611452" />
+      <trkpt lat="50.9854929" lon="4.3611587" />
+      <trkpt lat="50.9853767" lon="4.3611774" />
+      <trkpt lat="50.9853573" lon="4.3611881" />
+      <trkpt lat="50.9853366" lon="4.3612135" />
+      <trkpt lat="50.9853147" lon="4.3612519" />
+      <trkpt lat="50.9852990" lon="4.3613079" />
+      <trkpt lat="50.9852558" lon="4.3614166" />
+      <trkpt lat="50.9852257" lon="4.3614763" />
+      <trkpt lat="50.9851878" lon="4.3615260" />
+      <trkpt lat="50.9851183" lon="4.3616178" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 151178639</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=151178639, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0048679" lon="4.3555472" />
+      <trkpt lat="51.0051607" lon="4.3556365" />
+      <trkpt lat="51.0052715" lon="4.3556534" />
+      <trkpt lat="51.0052985" lon="4.3556266" />
+      <trkpt lat="51.0053137" lon="4.3555622" />
+      <trkpt lat="51.0053109" lon="4.3551850" />
+      <trkpt lat="51.0053104" lon="4.3551166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 46</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=155586242, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0172428" lon="4.3707737" />
+      <trkpt lat="51.0166978" lon="4.3708989" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pastoriestraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=159678046, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="51.0148263" lon="4.3558293" />
+      <trkpt lat="51.0145967" lon="4.3568023" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159678940</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=159678940, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0161721" lon="4.3547753" />
+      <trkpt lat="51.0161177" lon="4.3546551" />
+      <trkpt lat="51.0161280" lon="4.3545405" />
+      <trkpt lat="51.0161408" lon="4.3543297" />
+      <trkpt lat="51.0161601" lon="4.3542232" />
+      <trkpt lat="51.0162207" lon="4.3540963" />
+      <trkpt lat="51.0162374" lon="4.3539081" />
+      <trkpt lat="51.0162271" lon="4.3537791" />
+      <trkpt lat="51.0161754" lon="4.3537453" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 36</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=163696605, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0060260" lon="4.3882550" />
+      <trkpt lat="51.0058243" lon="4.3883800" />
+      <trkpt lat="51.0053314" lon="4.3887397" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 37</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=163696607, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0060260" lon="4.3882550" />
+      <trkpt lat="51.0059883" lon="4.3881667" />
+      <trkpt lat="51.0058607" lon="4.3878378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 36</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=163696608, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0069093" lon="4.3886028" />
+      <trkpt lat="51.0068221" lon="4.3885987" />
+      <trkpt lat="51.0066787" lon="4.3885555" />
+      <trkpt lat="51.0063685" lon="4.3885104" />
+      <trkpt lat="51.0062667" lon="4.3884872" />
+      <trkpt lat="51.0062006" lon="4.3884452" />
+      <trkpt lat="51.0061199" lon="4.3883674" />
+      <trkpt lat="51.0060260" lon="4.3882550" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163697732</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=163697732, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0053314" lon="4.3887397" />
+      <trkpt lat="51.0052816" lon="4.3887780" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sempstweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924580, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0021306" lon="4.3817252" />
+      <trkpt lat="51.0019501" lon="4.3817557" />
+      <trkpt lat="51.0019197" lon="4.3818200" />
+      <trkpt lat="51.0017743" lon="4.3824743" />
+      <trkpt lat="51.0017591" lon="4.3825647" />
+      <trkpt lat="51.0017534" lon="4.3826500" />
+      <trkpt lat="51.0019719" lon="4.3827713" />
+      <trkpt lat="51.0021088" lon="4.3828435" />
+      <trkpt lat="51.0022337" lon="4.3829249" />
+      <trkpt lat="51.0022960" lon="4.3830099" />
+      <trkpt lat="51.0023246" lon="4.3830715" />
+      <trkpt lat="51.0023420" lon="4.3831428" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oxdonkstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924581, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0030510" lon="4.3815556" />
+      <trkpt lat="51.0030771" lon="4.3815910" />
+      <trkpt lat="51.0031110" lon="4.3816563" />
+      <trkpt lat="51.0032009" lon="4.3817706" />
+      <trkpt lat="51.0033029" lon="4.3818105" />
+      <trkpt lat="51.0034344" lon="4.3818227" />
+      <trkpt lat="51.0036691" lon="4.3817360" />
+      <trkpt lat="51.0041894" lon="4.3814463" />
+      <trkpt lat="51.0047768" lon="4.3809224" />
+      <trkpt lat="51.0049909" lon="4.3807080" />
+      <trkpt lat="51.0052572" lon="4.3804548" />
+      <trkpt lat="51.0053507" lon="4.3803044" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 33</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924582, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0100167" lon="4.3805741" />
+      <trkpt lat="51.0096943" lon="4.3801904" />
+      <trkpt lat="51.0095438" lon="4.3801092" />
+      <trkpt lat="51.0093564" lon="4.3800776" />
+      <trkpt lat="51.0090939" lon="4.3799924" />
+      <trkpt lat="51.0088026" lon="4.3798181" />
+      <trkpt lat="51.0083446" lon="4.3794802" />
+      <trkpt lat="51.0079765" lon="4.3792512" />
+      <trkpt lat="51.0078129" lon="4.3791339" />
+      <trkpt lat="51.0075832" lon="4.3789768" />
+      <trkpt lat="51.0069307" lon="4.3783767" />
+      <trkpt lat="51.0059005" lon="4.3773843" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164924587</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924587, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0023420" lon="4.3831428" />
+      <trkpt lat="51.0022867" lon="4.3832016" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164924590</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924590, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0114685" lon="4.3783977" />
+      <trkpt lat="51.0114841" lon="4.3783385" />
+      <trkpt lat="51.0115079" lon="4.3783248" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 46</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924591, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0181115" lon="4.3719283" />
+      <trkpt lat="51.0180065" lon="4.3716383" />
+      <trkpt lat="51.0176722" lon="4.3707710" />
+      <trkpt lat="51.0176533" lon="4.3707122" />
+      <trkpt lat="51.0172428" lon="4.3707737" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924595, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0107796" lon="4.3795206" />
+      <trkpt lat="51.0108015" lon="4.3794965" />
+      <trkpt lat="51.0111896" lon="4.3790030" />
+      <trkpt lat="51.0112943" lon="4.3788420" />
+      <trkpt lat="51.0114685" lon="4.3783977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164924597</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924597, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0114685" lon="4.3783977" />
+      <trkpt lat="51.0114816" lon="4.3787846" />
+      <trkpt lat="51.0114824" lon="4.3788899" />
+      <trkpt lat="51.0115326" lon="4.3802496" />
+      <trkpt lat="51.0115727" lon="4.3812326" />
+      <trkpt lat="51.0116340" lon="4.3828109" />
+      <trkpt lat="51.0116482" lon="4.3834720" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlierdonkstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=164924602, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0105646" lon="4.3863438" />
+      <trkpt lat="51.0106852" lon="4.3862468" />
+      <trkpt lat="51.0109382" lon="4.3858654" />
+      <trkpt lat="51.0111530" lon="4.3854504" />
+      <trkpt lat="51.0112394" lon="4.3852430" />
+      <trkpt lat="51.0115507" lon="4.3843509" />
+      <trkpt lat="51.0116280" lon="4.3841163" />
+      <trkpt lat="51.0116400" lon="4.3839376" />
+      <trkpt lat="51.0116482" lon="4.3836984" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165120761</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=165120761, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0033245" lon="4.3596468" />
+      <trkpt lat="51.0033096" lon="4.3599919" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165584636</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=165584636, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0194058" lon="4.3626758" />
+      <trkpt lat="51.0193686" lon="4.3624986" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 45</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=165584643, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0202198" lon="4.3678516" />
+      <trkpt lat="51.0202744" lon="4.3679597" />
+      <trkpt lat="51.0203710" lon="4.3682811" />
+      <trkpt lat="51.0203969" lon="4.3683673" />
+      <trkpt lat="51.0209982" lon="4.3714923" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165584644</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=165584644, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0211204" lon="4.3663051" />
+      <trkpt lat="51.0201855" lon="4.3673332" />
+      <trkpt lat="51.0201553" lon="4.3674548" />
+      <trkpt lat="51.0201714" lon="4.3677558" />
+      <trkpt lat="51.0202198" lon="4.3678516" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 45</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=165584646, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0202198" lon="4.3678516" />
+      <trkpt lat="51.0193188" lon="4.3687400" />
+      <trkpt lat="51.0192442" lon="4.3687816" />
+      <trkpt lat="51.0190952" lon="4.3688297" />
+      <trkpt lat="51.0186884" lon="4.3689513" />
+      <trkpt lat="51.0185010" lon="4.3689577" />
+      <trkpt lat="51.0184439" lon="4.3689295" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165584647</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=165584647, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0211204" lon="4.3663051" />
+      <trkpt lat="51.0210547" lon="4.3661919" />
+      <trkpt lat="51.0208522" lon="4.3656930" />
+      <trkpt lat="51.0204675" lon="4.3647113" />
+      <trkpt lat="51.0201874" lon="4.3641159" />
+      <trkpt lat="51.0199411" lon="4.3636331" />
+      <trkpt lat="51.0196408" lon="4.3630644" />
+      <trkpt lat="51.0194513" lon="4.3627364" />
+      <trkpt lat="51.0194058" lon="4.3626758" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 48</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=172529040, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0229468" lon="4.3699232" />
+      <trkpt lat="51.0229798" lon="4.3700365" />
+      <trkpt lat="51.0234380" lon="4.3713068" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 49</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=172529041, highway=path, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0237230" lon="4.3720264" />
+      <trkpt lat="51.0237670" lon="4.3720785" />
+      <trkpt lat="51.0238008" lon="4.3720543" />
+      <trkpt lat="51.0239458" lon="4.3718639" />
+      <trkpt lat="51.0239858" lon="4.3719113" />
+      <trkpt lat="51.0244102" lon="4.3729769" />
+      <trkpt lat="51.0244326" lon="4.3730568" />
+      <trkpt lat="51.0248870" lon="4.3742860" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 208042908</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=208042908, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0116482" lon="4.3836984" />
+      <trkpt lat="51.0116530" lon="4.3835598" />
+      <trkpt lat="51.0116482" lon="4.3834720" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 219037252</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=219037252, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0069305" lon="4.3296321" />
+      <trkpt lat="51.0071115" lon="4.3301081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 259424559</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=259424559, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0047025" lon="4.3665597" />
+      <trkpt lat="51.0046751" lon="4.3667202" />
+      <trkpt lat="51.0046586" lon="4.3667654" />
+      <trkpt lat="51.0042911" lon="4.3672445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 302950680</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=302950680, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9978562" lon="4.3645829" />
+      <trkpt lat="50.9978734" lon="4.3646268" />
+      <trkpt lat="50.9978856" lon="4.3646578" />
+      <trkpt lat="50.9979369" lon="4.3647701" />
+      <trkpt lat="50.9979755" lon="4.3648804" />
+      <trkpt lat="50.9980128" lon="4.3650112" />
+      <trkpt lat="50.9980411" lon="4.3651543" />
+      <trkpt lat="50.9980784" lon="4.3654036" />
+      <trkpt lat="50.9980939" lon="4.3656488" />
+      <trkpt lat="50.9980797" lon="4.3658532" />
+      <trkpt lat="50.9980437" lon="4.3660187" />
+      <trkpt lat="50.9980051" lon="4.3661045" />
+      <trkpt lat="50.9979434" lon="4.3661842" />
+      <trkpt lat="50.9978842" lon="4.3661740" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 303200217</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=303200217, highway=service, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0016796" lon="4.3724388" />
+      <trkpt lat="51.0020067" lon="4.3717984" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 21</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=307291370, highway=unclassified</desc>
+    <trkseg>
+      <trkpt lat="51.0107358" lon="4.3672210" />
+      <trkpt lat="51.0107240" lon="4.3673770" />
+      <trkpt lat="51.0106962" lon="4.3675384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 307291373</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=307291373, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0106984" lon="4.3712045" />
+      <trkpt lat="51.0105770" lon="4.3713324" />
+      <trkpt lat="51.0104874" lon="4.3714268" />
+      <trkpt lat="51.0103584" lon="4.3715258" />
+      <trkpt lat="51.0102798" lon="4.3715902" />
+      <trkpt lat="51.0101620" lon="4.3716936" />
+      <trkpt lat="51.0100591" lon="4.3718093" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 21</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=307291375, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0106962" lon="4.3675384" />
+      <trkpt lat="51.0106589" lon="4.3676681" />
+      <trkpt lat="51.0105929" lon="4.3679881" />
+      <trkpt lat="51.0105226" lon="4.3682723" />
+      <trkpt lat="51.0104949" lon="4.3683330" />
+      <trkpt lat="51.0104688" lon="4.3683477" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 37 - Espenbosweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=320400199, highway=track, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0102775" lon="4.3438426" />
+      <trkpt lat="51.0105427" lon="4.3437445" />
+      <trkpt lat="51.0110784" lon="4.3435527" />
+      <trkpt lat="51.0116063" lon="4.3433657" />
+      <trkpt lat="51.0124706" lon="4.3430644" />
+      <trkpt lat="51.0128370" lon="4.3429230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 79 - Schrikbeekwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=320411718, highway=track, tracktype=grade4, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9886200" lon="4.3618303" />
+      <trkpt lat="50.9886236" lon="4.3619273" />
+      <trkpt lat="50.9887444" lon="4.3624445" />
+      <trkpt lat="50.9890047" lon="4.3634826" />
+      <trkpt lat="50.9891727" lon="4.3638287" />
+      <trkpt lat="50.9896922" lon="4.3649629" />
+      <trkpt lat="50.9898119" lon="4.3651943" />
+      <trkpt lat="50.9898603" lon="4.3653987" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321701844</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=321701844, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0175686" lon="4.3632809" />
+      <trkpt lat="51.0175930" lon="4.3634593" />
+      <trkpt lat="51.0176099" lon="4.3636744" />
+      <trkpt lat="51.0176779" lon="4.3641582" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332874535</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=332874535, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0161754" lon="4.3537453" />
+      <trkpt lat="51.0159021" lon="4.3538258" />
+      <trkpt lat="51.0156422" lon="4.3538741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332874536</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=332874536, highway=path, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0160262" lon="4.3583676" />
+      <trkpt lat="51.0159821" lon="4.3584078" />
+      <trkpt lat="51.0157819" lon="4.3583362" />
+      <trkpt lat="51.0156291" lon="4.3582780" />
+      <trkpt lat="51.0155801" lon="4.3582569" />
+      <trkpt lat="51.0154224" lon="4.3581885" />
+      <trkpt lat="51.0152607" lon="4.3581002" />
+      <trkpt lat="51.0151238" lon="4.3580105" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332874538</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=332874538, highway=footway, surface=gravel, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0148080" lon="4.3334319" />
+      <trkpt lat="51.0150447" lon="4.3336653" />
+      <trkpt lat="51.0152763" lon="4.3338502" />
+      <trkpt lat="51.0153957" lon="4.3339436" />
+      <trkpt lat="51.0155176" lon="4.3340684" />
+      <trkpt lat="51.0155889" lon="4.3342152" />
+      <trkpt lat="51.0156612" lon="4.3343759" />
+      <trkpt lat="51.0157745" lon="4.3347484" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 109 - Boschdreeftweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=332874982, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0050358" lon="4.3753610" />
+      <trkpt lat="51.0046763" lon="4.3760165" />
+      <trkpt lat="51.0043696" lon="4.3766453" />
+      <trkpt lat="51.0041206" lon="4.3774084" />
+      <trkpt lat="51.0038583" lon="4.3781432" />
+      <trkpt lat="51.0038271" lon="4.3782704" />
+      <trkpt lat="51.0039339" lon="4.3787650" />
+      <trkpt lat="51.0040450" lon="4.3791818" />
+      <trkpt lat="51.0041073" lon="4.3792808" />
+      <trkpt lat="51.0036182" lon="4.3798389" />
+      <trkpt lat="51.0027793" lon="4.3807522" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332874985</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=332874985, highway=path, surface=ground, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="51.0142612" lon="4.3618946" />
+      <trkpt lat="51.0143231" lon="4.3619219" />
+      <trkpt lat="51.0145260" lon="4.3619219" />
+      <trkpt lat="51.0145571" lon="4.3618886" />
+      <trkpt lat="51.0147000" lon="4.3618750" />
+      <trkpt lat="51.0147065" lon="4.3619962" />
+      <trkpt lat="51.0147103" lon="4.3620712" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332874987</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=332874987, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0114841" lon="4.3783385" />
+      <trkpt lat="51.0114383" lon="4.3772106" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332875350</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=332875350, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0114383" lon="4.3772106" />
+      <trkpt lat="51.0113627" lon="4.3749990" />
+      <trkpt lat="51.0113271" lon="4.3737273" />
+      <trkpt lat="51.0112884" lon="4.3728336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370302850</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=370302850, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="51.0111918" lon="4.3593546" />
+      <trkpt lat="51.0112626" lon="4.3593622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370302851</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=370302851, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="51.0112626" lon="4.3593622" />
+      <trkpt lat="51.0113359" lon="4.3593686" />
+      <trkpt lat="51.0113501" lon="4.3593717" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 385174876</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=385174876, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0217918" lon="4.3241467" />
+      <trkpt lat="51.0211490" lon="4.3246005" />
+      <trkpt lat="51.0207669" lon="4.3248958" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 385672122</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=385672122, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0045079" lon="4.3744261" />
+      <trkpt lat="51.0044763" lon="4.3744816" />
+      <trkpt lat="51.0041052" lon="4.3753448" />
+      <trkpt lat="51.0038470" lon="4.3759687" />
+      <trkpt lat="51.0036453" lon="4.3766910" />
+      <trkpt lat="51.0035700" lon="4.3769175" />
+      <trkpt lat="51.0034732" lon="4.3770585" />
+      <trkpt lat="51.0031425" lon="4.3774303" />
+      <trkpt lat="51.0028762" lon="4.3777123" />
+      <trkpt lat="51.0027471" lon="4.3778662" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 31 - 't hoftenboschlosgat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=448354621, highway=track, tracktype=grade3, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0095262" lon="4.3335511" />
+      <trkpt lat="51.0094118" lon="4.3335631" />
+      <trkpt lat="51.0093550" lon="4.3335687" />
+      <trkpt lat="51.0093050" lon="4.3335807" />
+      <trkpt lat="51.0092365" lon="4.3335971" />
+      <trkpt lat="51.0091768" lon="4.3336151" />
+      <trkpt lat="51.0090889" lon="4.3336458" />
+      <trkpt lat="51.0089714" lon="4.3336963" />
+      <trkpt lat="51.0088988" lon="4.3337308" />
+      <trkpt lat="51.0088347" lon="4.3337623" />
+      <trkpt lat="51.0087464" lon="4.3338072" />
+      <trkpt lat="51.0083815" lon="4.3339883" />
+      <trkpt lat="51.0079863" lon="4.3341769" />
+      <trkpt lat="51.0075063" lon="4.3344043" />
+      <trkpt lat="51.0070271" lon="4.3346257" />
+      <trkpt lat="51.0065367" lon="4.3348648" />
+      <trkpt lat="51.0061430" lon="4.3350558" />
+      <trkpt lat="51.0058488" lon="4.3351472" />
+      <trkpt lat="51.0054388" lon="4.3352386" />
+      <trkpt lat="51.0054278" lon="4.3352444" />
+      <trkpt lat="51.0053039" lon="4.3352702" />
+      <trkpt lat="51.0050215" lon="4.3353276" />
+      <trkpt lat="51.0048379" lon="4.3353722" />
+      <trkpt lat="51.0047081" lon="4.3354038" />
+      <trkpt lat="51.0042804" lon="4.3355069" />
+      <trkpt lat="51.0041908" lon="4.3355356" />
+      <trkpt lat="51.0041433" lon="4.3355598" />
+      <trkpt lat="51.0041104" lon="4.3355855" />
+      <trkpt lat="51.0040629" lon="4.3356604" />
+      <trkpt lat="51.0039343" lon="4.3358354" />
+      <trkpt lat="51.0038830" lon="4.3359206" />
+      <trkpt lat="51.0038208" lon="4.3360292" />
+      <trkpt lat="51.0037594" lon="4.3361657" />
+      <trkpt lat="51.0036124" lon="4.3365768" />
+      <trkpt lat="51.0035054" lon="4.3369012" />
+      <trkpt lat="51.0034605" lon="4.3369850" />
+      <trkpt lat="51.0032592" lon="4.3372107" />
+      <trkpt lat="51.0030107" lon="4.3374802" />
+      <trkpt lat="51.0029317" lon="4.3375624" />
+      <trkpt lat="51.0028664" lon="4.3376113" />
+      <trkpt lat="51.0027644" lon="4.3374560" />
+      <trkpt lat="51.0026045" lon="4.3372591" />
+      <trkpt lat="51.0025310" lon="4.3371931" />
+      <trkpt lat="51.0024770" lon="4.3371631" />
+      <trkpt lat="51.0024030" lon="4.3371573" />
+      <trkpt lat="51.0023725" lon="4.3371678" />
+      <trkpt lat="51.0022809" lon="4.3372507" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 464823415</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=464823415, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0078609" lon="4.3296116" />
+      <trkpt lat="51.0078576" lon="4.3295111" />
+      <trkpt lat="51.0078784" lon="4.3291550" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlierdoncklosgat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=471821649, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0082045" lon="4.3838955" />
+      <trkpt lat="51.0082507" lon="4.3837112" />
+      <trkpt lat="51.0083423" lon="4.3833961" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=471821650, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="51.0090853" lon="4.3817559" />
+      <trkpt lat="51.0094591" lon="4.3814072" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=471821652, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="51.0094861" lon="4.3813804" />
+      <trkpt lat="51.0100075" lon="4.3806911" />
+      <trkpt lat="51.0100167" lon="4.3805741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=471821654, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="51.0094591" lon="4.3814072" />
+      <trkpt lat="51.0094861" lon="4.3813804" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19 - Vlierdoncklosgat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=471821655, highway=track, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="51.0083423" lon="4.3833961" />
+      <trkpt lat="51.0083992" lon="4.3832258" />
+      <trkpt lat="51.0086625" lon="4.3825579" />
+      <trkpt lat="51.0089258" lon="4.3820054" />
+      <trkpt lat="51.0090853" lon="4.3817559" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471826754</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=471826754, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0081150" lon="4.3882075" />
+      <trkpt lat="51.0081317" lon="4.3883488" />
+      <trkpt lat="51.0083292" lon="4.3887726" />
+      <trkpt lat="51.0085823" lon="4.3892930" />
+      <trkpt lat="51.0087587" lon="4.3896551" />
+      <trkpt lat="51.0087924" lon="4.3897677" />
+      <trkpt lat="51.0087933" lon="4.3899166" />
+      <trkpt lat="51.0087931" lon="4.3899501" />
+      <trkpt lat="51.0087814" lon="4.3900078" />
+      <trkpt lat="51.0087635" lon="4.3900540" />
+      <trkpt lat="51.0087486" lon="4.3900842" />
+      <trkpt lat="51.0086152" lon="4.3904436" />
+      <trkpt lat="51.0084144" lon="4.3909398" />
+      <trkpt lat="51.0083579" lon="4.3910874" />
+      <trkpt lat="51.0083477" lon="4.3911544" />
+      <trkpt lat="51.0083646" lon="4.3912268" />
+      <trkpt lat="51.0084085" lon="4.3912845" />
+      <trkpt lat="51.0087216" lon="4.3915171" />
+      <trkpt lat="51.0087703" lon="4.3915668" />
+      <trkpt lat="51.0089798" lon="4.3917700" />
+      <trkpt lat="51.0090160" lon="4.3918370" />
+      <trkpt lat="51.0090220" lon="4.3919028" />
+      <trkpt lat="51.0090076" lon="4.3919551" />
+      <trkpt lat="51.0087927" lon="4.3922201" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Landbeekbrug</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544562805, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0009012" lon="4.3513450" />
+      <trkpt lat="51.0009299" lon="4.3512967" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544562807</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544562807, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9972820" lon="4.3507737" />
+      <trkpt lat="50.9971673" lon="4.3507039" />
+      <trkpt lat="50.9955230" lon="4.3500709" />
+      <trkpt lat="50.9951381" lon="4.3499744" />
+      <trkpt lat="50.9949356" lon="4.3498671" />
+      <trkpt lat="50.9944798" lon="4.3495506" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544562808</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544562808, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9970271" lon="4.3496364" />
+      <trkpt lat="50.9971808" lon="4.3502828" />
+      <trkpt lat="50.9972820" lon="4.3507737" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544562809</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544562809, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9972820" lon="4.3507737" />
+      <trkpt lat="50.9976589" lon="4.3517249" />
+      <trkpt lat="50.9981901" lon="4.3531200" />
+      <trkpt lat="50.9982030" lon="4.3531642" />
+      <trkpt lat="50.9986713" lon="4.3549038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544563083</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544563083, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0009299" lon="4.3512967" />
+      <trkpt lat="51.0011357" lon="4.3516695" />
+      <trkpt lat="51.0012191" lon="4.3515454" />
+      <trkpt lat="51.0013332" lon="4.3513048" />
+      <trkpt lat="51.0017851" lon="4.3502372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 87</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544608068, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9936813" lon="4.3623313" />
+      <trkpt lat="50.9932007" lon="4.3630277" />
+      <trkpt lat="50.9931718" lon="4.3630696" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544608069</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544608069, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9929097" lon="4.3579084" />
+      <trkpt lat="50.9913219" lon="4.3562045" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544608071</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544608071, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9939832" lon="4.3549362" />
+      <trkpt lat="50.9933432" lon="4.3544378" />
+      <trkpt lat="50.9931022" lon="4.3542391" />
+      <trkpt lat="50.9929604" lon="4.3541265" />
+      <trkpt lat="50.9929455" lon="4.3540805" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544608073</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544608073, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9958607" lon="4.3478072" />
+      <trkpt lat="50.9964300" lon="4.3467683" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544609467</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544609467, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9992908" lon="4.3597537" />
+      <trkpt lat="50.9997432" lon="4.3594158" />
+      <trkpt lat="50.9997972" lon="4.3594211" />
+      <trkpt lat="50.9998445" lon="4.3594909" />
+      <trkpt lat="51.0000061" lon="4.3602433" />
+      <trkpt lat="51.0001686" lon="4.3610173" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544610169</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=544610169, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0035410" lon="4.3565297" />
+      <trkpt lat="51.0041722" lon="4.3564546" />
+      <trkpt lat="51.0043747" lon="4.3552894" />
+      <trkpt lat="51.0043832" lon="4.3552406" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 105 - Scherswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=552582575, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9719748" lon="4.3487275" />
+      <trkpt lat="50.9719463" lon="4.3487609" />
+      <trkpt lat="50.9716454" lon="4.3491199" />
+      <trkpt lat="50.9712545" lon="4.3495868" />
+      <trkpt lat="50.9695156" lon="4.3517005" />
+      <trkpt lat="50.9691863" lon="4.3521030" />
+      <trkpt lat="50.9686880" lon="4.3526953" />
+      <trkpt lat="50.9683875" lon="4.3530557" />
+      <trkpt lat="50.9683208" lon="4.3531954" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 95 - Cluyswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=552582906, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9894266" lon="4.3776457" />
+      <trkpt lat="50.9894940" lon="4.3775511" />
+      <trkpt lat="50.9895390" lon="4.3774889" />
+      <trkpt lat="50.9896805" lon="4.3772889" />
+      <trkpt lat="50.9898302" lon="4.3770794" />
+      <trkpt lat="50.9898755" lon="4.3770154" />
+      <trkpt lat="50.9898977" lon="4.3769843" />
+      <trkpt lat="50.9899169" lon="4.3769562" />
+      <trkpt lat="50.9899813" lon="4.3767751" />
+      <trkpt lat="50.9905417" lon="4.3759452" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558493116</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=558493116, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0084710" lon="4.3522596" />
+      <trkpt lat="51.0085225" lon="4.3523601" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564717186</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=564717186, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9945102" lon="4.3575141" />
+      <trkpt lat="50.9943583" lon="4.3577606" />
+      <trkpt lat="50.9932335" lon="4.3592143" />
+      <trkpt lat="50.9929165" lon="4.3593085" />
+      <trkpt lat="50.9925822" lon="4.3596357" />
+      <trkpt lat="50.9923459" lon="4.3597645" />
+      <trkpt lat="50.9921335" lon="4.3598140" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564717187</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=564717187, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9973367" lon="4.3595131" />
+      <trkpt lat="50.9972877" lon="4.3594845" />
+      <trkpt lat="50.9967638" lon="4.3586084" />
+      <trkpt lat="50.9966693" lon="4.3587479" />
+      <trkpt lat="50.9959079" lon="4.3578681" />
+      <trkpt lat="50.9955129" lon="4.3578520" />
+      <trkpt lat="50.9953914" lon="4.3579218" />
+      <trkpt lat="50.9953086" lon="4.3580210" />
+      <trkpt lat="50.9952377" lon="4.3581068" />
+      <trkpt lat="50.9951989" lon="4.3581739" />
+      <trkpt lat="50.9951668" lon="4.3582463" />
+      <trkpt lat="50.9951407" lon="4.3582417" />
+      <trkpt lat="50.9951274" lon="4.3582334" />
+      <trkpt lat="50.9951162" lon="4.3582034" />
+      <trkpt lat="50.9948193" lon="4.3578785" />
+      <trkpt lat="50.9947094" lon="4.3577582" />
+      <trkpt lat="50.9945751" lon="4.3576476" />
+      <trkpt lat="50.9945473" lon="4.3575999" />
+      <trkpt lat="50.9945102" lon="4.3575141" />
+      <trkpt lat="50.9944961" lon="4.3574887" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 32 - Cauterlogat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=597362036, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0025061" lon="4.3320257" />
+      <trkpt lat="51.0032270" lon="4.3339777" />
+      <trkpt lat="51.0032979" lon="4.3341440" />
+      <trkpt lat="51.0034161" lon="4.3341011" />
+      <trkpt lat="51.0037098" lon="4.3339616" />
+      <trkpt lat="51.0038110" lon="4.3340260" />
+      <trkpt lat="51.0038515" lon="4.3341494" />
+      <trkpt lat="51.0041104" lon="4.3355855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 622374196</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=622374196, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0111335" lon="4.3374390" />
+      <trkpt lat="51.0110902" lon="4.3372297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 624285027</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=624285027, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9760264" lon="4.3456808" />
+      <trkpt lat="50.9759315" lon="4.3459131" />
+      <trkpt lat="50.9758532" lon="4.3460672" />
+      <trkpt lat="50.9758474" lon="4.3460788" />
+      <trkpt lat="50.9757208" lon="4.3463312" />
+      <trkpt lat="50.9754876" lon="4.3467985" />
+      <trkpt lat="50.9753312" lon="4.3471149" />
+      <trkpt lat="50.9752986" lon="4.3471426" />
+      <trkpt lat="50.9752925" lon="4.3472213" />
+      <trkpt lat="50.9750582" lon="4.3477805" />
+      <trkpt lat="50.9750480" lon="4.3478717" />
+      <trkpt lat="50.9750585" lon="4.3479437" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 74</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=635755546, highway=track, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9760394" lon="4.3528418" />
+      <trkpt lat="50.9759879" lon="4.3526623" />
+      <trkpt lat="50.9759713" lon="4.3525769" />
+      <trkpt lat="50.9757406" lon="4.3524816" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 666878710</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=666878710, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0181216" lon="4.3720543" />
+      <trkpt lat="51.0181115" lon="4.3719283" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 46</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=666878712, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0197785" lon="4.3724567" />
+      <trkpt lat="51.0196773" lon="4.3724728" />
+      <trkpt lat="51.0191998" lon="4.3717700" />
+      <trkpt lat="51.0191137" lon="4.3717271" />
+      <trkpt lat="51.0190564" lon="4.3717298" />
+      <trkpt lat="51.0186649" lon="4.3718103" />
+      <trkpt lat="51.0181115" lon="4.3719283" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 792137051</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=792137051, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0108547" lon="4.3392940" />
+      <trkpt lat="51.0108493" lon="4.3392123" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 792137052</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=792137052, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0111272" lon="4.3403050" />
+      <trkpt lat="51.0111069" lon="4.3400891" />
+      <trkpt lat="51.0110901" lon="4.3398155" />
+      <trkpt lat="51.0110648" lon="4.3396707" />
+      <trkpt lat="51.0110268" lon="4.3395111" />
+      <trkpt lat="51.0108547" lon="4.3392940" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 43</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=792137053, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0115760" lon="4.3392733" />
+      <trkpt lat="51.0114656" lon="4.3392758" />
+      <trkpt lat="51.0108547" lon="4.3392940" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 43</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=792137054, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0124130" lon="4.3392157" />
+      <trkpt lat="51.0123701" lon="4.3392268" />
+      <trkpt lat="51.0121515" lon="4.3392375" />
+      <trkpt lat="51.0115760" lon="4.3392733" />
+      <trkpt lat="51.0115753" lon="4.3391904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813602104</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=813602104, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0139437" lon="4.3325736" />
+      <trkpt lat="51.0135623" lon="4.3324700" />
+      <trkpt lat="51.0134685" lon="4.3324701" />
+      <trkpt lat="51.0133815" lon="4.3325239" />
+      <trkpt lat="51.0132988" lon="4.3326124" />
+      <trkpt lat="51.0131822" lon="4.3327802" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 58</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=813602105, highway=footway, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0147514" lon="4.3316778" />
+      <trkpt lat="51.0140228" lon="4.3306249" />
+      <trkpt lat="51.0138641" lon="4.3303137" />
+      <trkpt lat="51.0134167" lon="4.3290991" />
+      <trkpt lat="51.0133916" lon="4.3290310" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kasteel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=813602106, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0147514" lon="4.3316778" />
+      <trkpt lat="51.0139437" lon="4.3325736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813622981</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=813622981, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0134167" lon="4.3290991" />
+      <trkpt lat="51.0136970" lon="4.3290327" />
+      <trkpt lat="51.0139400" lon="4.3289093" />
+      <trkpt lat="51.0148276" lon="4.3279812" />
+      <trkpt lat="51.0152427" lon="4.3273912" />
+      <trkpt lat="51.0152845" lon="4.3273199" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813622982</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=813622982, highway=footway, surface=ground, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0152845" lon="4.3273199" />
+      <trkpt lat="51.0158097" lon="4.3264363" />
+      <trkpt lat="51.0160830" lon="4.3257443" />
+      <trkpt lat="51.0164222" lon="4.3248431" />
+      <trkpt lat="51.0167276" lon="4.3238560" />
+      <trkpt lat="51.0167221" lon="4.3236826" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 843272111</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=843272111, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9747476" lon="4.3507388" />
+      <trkpt lat="50.9752070" lon="4.3510339" />
+      <trkpt lat="50.9754126" lon="4.3512000" />
+      <trkpt lat="50.9754615" lon="4.3512443" />
+      <trkpt lat="50.9755115" lon="4.3513040" />
+      <trkpt lat="50.9755846" lon="4.3514152" />
+      <trkpt lat="50.9756183" lon="4.3514690" />
+      <trkpt lat="50.9758724" lon="4.3519217" />
+      <trkpt lat="50.9759180" lon="4.3520772" />
+      <trkpt lat="50.9759484" lon="4.3524483" />
+      <trkpt lat="50.9759713" lon="4.3525769" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 917217171</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=917217171, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9915287" lon="4.3602295" />
+      <trkpt lat="50.9914685" lon="4.3602303" />
+      <trkpt lat="50.9914504" lon="4.3602411" />
+      <trkpt lat="50.9914149" lon="4.3602623" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Leireke</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=926161684, highway=track, surface=ground, tracktype=grade3, smoothness=bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0177938" lon="4.3394111" />
+      <trkpt lat="51.0179491" lon="4.3394863" />
+      <trkpt lat="51.0181190" lon="4.3395708" />
+      <trkpt lat="51.0182592" lon="4.3396237" />
+      <trkpt lat="51.0184810" lon="4.3397143" />
+      <trkpt lat="51.0192486" lon="4.3400375" />
+      <trkpt lat="51.0195460" lon="4.3401386" />
+      <trkpt lat="51.0199707" lon="4.3403490" />
+      <trkpt lat="51.0202352" lon="4.3404612" />
+      <trkpt lat="51.0205033" lon="4.3405672" />
+      <trkpt lat="51.0206098" lon="4.3406391" />
+      <trkpt lat="51.0209073" lon="4.3407556" />
+      <trkpt lat="51.0211110" lon="4.3408488" />
+      <trkpt lat="51.0212983" lon="4.3409400" />
+      <trkpt lat="51.0214388" lon="4.3409903" />
+      <trkpt lat="51.0215619" lon="4.3410547" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluisstegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=931815993, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9914350" lon="4.3489510" />
+      <trkpt lat="50.9911581" lon="4.3485433" />
+      <trkpt lat="50.9910735" lon="4.3485158" />
+      <trkpt lat="50.9905838" lon="4.3486646" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 44</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=946579451, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0150717" lon="4.3372232" />
+      <trkpt lat="51.0149494" lon="4.3367565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 44 - Gemeenteplein</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=946579452, highway=path, surface=paving_stones, tracktype=grade1, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0148359" lon="4.3363159" />
+      <trkpt lat="51.0149494" lon="4.3367565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946580450</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=946580450, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0169683" lon="4.3496367" />
+      <trkpt lat="51.0167067" lon="4.3497314" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946580451</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=946580451, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0167616" lon="4.3501197" />
+      <trkpt lat="51.0169118" lon="4.3500616" />
+      <trkpt lat="51.0169160" lon="4.3500052" />
+      <trkpt lat="51.0169354" lon="4.3500012" />
+      <trkpt lat="51.0169721" lon="4.3499462" />
+      <trkpt lat="51.0169924" lon="4.3497773" />
+      <trkpt lat="51.0169789" lon="4.3496887" />
+      <trkpt lat="51.0169683" lon="4.3496367" />
+      <trkpt lat="51.0169569" lon="4.3495808" />
+      <trkpt lat="51.0169337" lon="4.3494312" />
+      <trkpt lat="51.0169456" lon="4.3493468" />
+      <trkpt lat="51.0170341" lon="4.3491523" />
+      <trkpt lat="51.0170620" lon="4.3490168" />
+      <trkpt lat="51.0170544" lon="4.3487708" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946580453</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=946580453, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0174719" lon="4.3487485" />
+      <trkpt lat="51.0174720" lon="4.3489203" />
+      <trkpt lat="51.0174214" lon="4.3491510" />
+      <trkpt lat="51.0173962" lon="4.3492273" />
+      <trkpt lat="51.0174012" lon="4.3493571" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946611981</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=946611981, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0176533" lon="4.3707122" />
+      <trkpt lat="51.0175513" lon="4.3692085" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 87 - Dalemans en Sterbeekwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=947015186, highway=track, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9881262" lon="4.3726534" />
+      <trkpt lat="50.9880735" lon="4.3727702" />
+      <trkpt lat="50.9878212" lon="4.3731685" />
+      <trkpt lat="50.9874567" lon="4.3737463" />
+      <trkpt lat="50.9871638" lon="4.3741990" />
+      <trkpt lat="50.9871175" lon="4.3742294" />
+      <trkpt lat="50.9870763" lon="4.3742540" />
+      <trkpt lat="50.9869790" lon="4.3742850" />
+      <trkpt lat="50.9869383" lon="4.3743257" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 104 - Haezewegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1009982490, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9713808" lon="4.3573596" />
+      <trkpt lat="50.9716326" lon="4.3569511" />
+      <trkpt lat="50.9718281" lon="4.3566483" />
+      <trkpt lat="50.9721045" lon="4.3562248" />
+      <trkpt lat="50.9724931" lon="4.3555981" />
+      <trkpt lat="50.9735329" lon="4.3539185" />
+      <trkpt lat="50.9733681" lon="4.3535249" />
+      <trkpt lat="50.9733360" lon="4.3534483" />
+      <trkpt lat="50.9730451" lon="4.3527535" />
+      <trkpt lat="50.9736140" lon="4.3518238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 74</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1009992181, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9760394" lon="4.3528418" />
+      <trkpt lat="50.9761083" lon="4.3527839" />
+      <trkpt lat="50.9761877" lon="4.3527170" />
+      <trkpt lat="50.9763373" lon="4.3525898" />
+      <trkpt lat="50.9763769" lon="4.3525564" />
+      <trkpt lat="50.9764518" lon="4.3524930" />
+      <trkpt lat="50.9766540" lon="4.3523055" />
+      <trkpt lat="50.9766844" lon="4.3522771" />
+      <trkpt lat="50.9767627" lon="4.3522087" />
+      <trkpt lat="50.9768440" lon="4.3521475" />
+      <trkpt lat="50.9768958" lon="4.3521077" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 38</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1009992182, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9701848" lon="4.3466736" />
+      <trkpt lat="50.9710299" lon="4.3474414" />
+      <trkpt lat="50.9713227" lon="4.3477279" />
+      <trkpt lat="50.9720142" lon="4.3483890" />
+      <trkpt lat="50.9720767" lon="4.3484522" />
+      <trkpt lat="50.9721054" lon="4.3484743" />
+      <trkpt lat="50.9721289" lon="4.3485438" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1018368461</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1018368461, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0009012" lon="4.3513450" />
+      <trkpt lat="50.9982679" lon="4.3530214" />
+      <trkpt lat="50.9982030" lon="4.3531642" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1018521136</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1018521136, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0162892" lon="4.3602929" />
+      <trkpt lat="51.0162267" lon="4.3603586" />
+      <trkpt lat="51.0161811" lon="4.3602685" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1018521637</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1018521637, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0162892" lon="4.3602929" />
+      <trkpt lat="51.0162976" lon="4.3602848" />
+      <trkpt lat="51.0163373" lon="4.3602459" />
+      <trkpt lat="51.0163856" lon="4.3603987" />
+      <trkpt lat="51.0164010" lon="4.3604404" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 46</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1036302876, highway=footway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0204528" lon="4.3730163" />
+      <trkpt lat="51.0204127" lon="4.3729850" />
+      <trkpt lat="51.0203013" lon="4.3729713" />
+      <trkpt lat="51.0201696" lon="4.3729811" />
+      <trkpt lat="51.0199965" lon="4.3730350" />
+      <trkpt lat="51.0199306" lon="4.3730092" />
+      <trkpt lat="51.0198627" lon="4.3729326" />
+      <trkpt lat="51.0197747" lon="4.3728200" />
+      <trkpt lat="51.0197634" lon="4.3727270" />
+      <trkpt lat="51.0197796" lon="4.3725910" />
+      <trkpt lat="51.0197785" lon="4.3724567" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 46</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1036302877, highway=footway, surface=wood, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="51.0204344" lon="4.3730803" />
+      <trkpt lat="51.0204528" lon="4.3730163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 10</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1052642303, highway=track, tracktype=grade2, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0044677" lon="4.3494206" />
+      <trkpt lat="51.0046632" lon="4.3490306" />
+      <trkpt lat="51.0048777" lon="4.3485555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 10</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1052642304, highway=track, tracktype=grade1, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0048777" lon="4.3485555" />
+      <trkpt lat="51.0050859" lon="4.3480908" />
+      <trkpt lat="51.0051101" lon="4.3480531" />
+      <trkpt lat="51.0051420" lon="4.3480238" />
+      <trkpt lat="51.0051834" lon="4.3479992" />
+      <trkpt lat="51.0052221" lon="4.3479924" />
+      <trkpt lat="51.0052647" lon="4.3479988" />
+      <trkpt lat="51.0053537" lon="4.3480271" />
+      <trkpt lat="51.0054223" lon="4.3480307" />
+      <trkpt lat="51.0054645" lon="4.3479926" />
+      <trkpt lat="51.0055252" lon="4.3478649" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 10 - Bellemansgat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1052642305, highway=track, tracktype=grade3, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0072788" lon="4.3445268" />
+      <trkpt lat="51.0072930" lon="4.3444882" />
+      <trkpt lat="51.0073156" lon="4.3444620" />
+      <trkpt lat="51.0073173" lon="4.3444461" />
+      <trkpt lat="51.0073151" lon="4.3443511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 10 - Bellemansgat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1052642306, highway=track, tracktype=grade3, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0071834" lon="4.3445980" />
+      <trkpt lat="51.0072379" lon="4.3445787" />
+      <trkpt lat="51.0072788" lon="4.3445268" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 98 - Coppenswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1061868449, highway=footway, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.9838089" lon="4.3649413" />
+      <trkpt lat="50.9838522" lon="4.3650376" />
+      <trkpt lat="50.9838721" lon="4.3650863" />
+      <trkpt lat="50.9838869" lon="4.3651144" />
+      <trkpt lat="50.9838982" lon="4.3651442" />
+      <trkpt lat="50.9839098" lon="4.3651779" />
+      <trkpt lat="50.9839204" lon="4.3652220" />
+      <trkpt lat="50.9839325" lon="4.3652607" />
+      <trkpt lat="50.9839582" lon="4.3653813" />
+      <trkpt lat="50.9839660" lon="4.3654314" />
+      <trkpt lat="50.9839676" lon="4.3654797" />
+      <trkpt lat="50.9839725" lon="4.3655329" />
+      <trkpt lat="50.9839834" lon="4.3655941" />
+      <trkpt lat="50.9839939" lon="4.3656460" />
+      <trkpt lat="50.9840221" lon="4.3657471" />
+      <trkpt lat="50.9840430" lon="4.3658079" />
+      <trkpt lat="50.9840581" lon="4.3658619" />
+      <trkpt lat="50.9840870" lon="4.3659625" />
+      <trkpt lat="50.9841743" lon="4.3661747" />
+      <trkpt lat="50.9842572" lon="4.3663507" />
+      <trkpt lat="50.9845768" lon="4.3669253" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 99 - Drieswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1063212783, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9857322" lon="4.3699169" />
+      <trkpt lat="50.9857505" lon="4.3698997" />
+      <trkpt lat="50.9858467" lon="4.3698175" />
+      <trkpt lat="50.9861846" lon="4.3695576" />
+      <trkpt lat="50.9872540" lon="4.3686966" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 98 - Coppenswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1063214524, highway=footway, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.9845768" lon="4.3669253" />
+      <trkpt lat="50.9845673" lon="4.3670330" />
+      <trkpt lat="50.9842283" lon="4.3676287" />
+      <trkpt lat="50.9841673" lon="4.3677342" />
+      <trkpt lat="50.9841450" lon="4.3677469" />
+      <trkpt lat="50.9840996" lon="4.3678196" />
+      <trkpt lat="50.9840612" lon="4.3678440" />
+      <trkpt lat="50.9840635" lon="4.3678775" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 82 - Kluisswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1068905166, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9905838" lon="4.3486646" />
+      <trkpt lat="50.9909453" lon="4.3478167" />
+      <trkpt lat="50.9910972" lon="4.3474224" />
+      <trkpt lat="50.9911995" lon="4.3471795" />
+      <trkpt lat="50.9913008" lon="4.3469354" />
+      <trkpt lat="50.9913048" lon="4.3468699" />
+      <trkpt lat="50.9911612" lon="4.3466840" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Capelle wegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1068905167, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9910107" lon="4.3429377" />
+      <trkpt lat="50.9908093" lon="4.3426127" />
+      <trkpt lat="50.9905799" lon="4.3421745" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 82 - Kluiswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1068905168, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9901366" lon="4.3439063" />
+      <trkpt lat="50.9898507" lon="4.3435095" />
+      <trkpt lat="50.9896242" lon="4.3432275" />
+      <trkpt lat="50.9895810" lon="4.3431292" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 94 - Brandhofwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1068907639, highway=footway, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9958533" lon="4.3726082" />
+      <trkpt lat="50.9956172" lon="4.3722788" />
+      <trkpt lat="50.9953453" lon="4.3718994" />
+      <trkpt lat="50.9950625" lon="4.3715049" />
+      <trkpt lat="50.9949289" lon="4.3713189" />
+      <trkpt lat="50.9943046" lon="4.3704501" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1070271809</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1070271809, highway=track, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.9815118" lon="4.3604481" />
+      <trkpt lat="50.9815122" lon="4.3606165" />
+      <trkpt lat="50.9808624" lon="4.3622721" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1070271810</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1070271810, highway=track, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.9796052" lon="4.3589621" />
+      <trkpt lat="50.9795766" lon="4.3590077" />
+      <trkpt lat="50.9795423" lon="4.3590564" />
+      <trkpt lat="50.9793759" lon="4.3593788" />
+      <trkpt lat="50.9792076" lon="4.3596783" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1071734355</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1071734355, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9841662" lon="4.3675402" />
+      <trkpt lat="50.9842283" lon="4.3676287" />
+      <trkpt lat="50.9842720" lon="4.3676866" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1076971314</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1076971314, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9790484" lon="4.3581770" />
+      <trkpt lat="50.9783079" lon="4.3594440" />
+      <trkpt lat="50.9783060" lon="4.3594472" />
+      <trkpt lat="50.9782639" lon="4.3595017" />
+      <trkpt lat="50.9782278" lon="4.3595112" />
+      <trkpt lat="50.9781716" lon="4.3594944" />
+      <trkpt lat="50.9780912" lon="4.3594301" />
+      <trkpt lat="50.9780006" lon="4.3592959" />
+      <trkpt lat="50.9776037" lon="4.3586669" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1076971315</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1076971315, highway=track, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.9776037" lon="4.3586669" />
+      <trkpt lat="50.9772994" lon="4.3591780" />
+      <trkpt lat="50.9762300" lon="4.3609159" />
+      <trkpt lat="50.9761760" lon="4.3609972" />
+      <trkpt lat="50.9761355" lon="4.3610444" />
+      <trkpt lat="50.9760778" lon="4.3610688" />
+      <trkpt lat="50.9760443" lon="4.3610719" />
+      <trkpt lat="50.9759942" lon="4.3610635" />
+      <trkpt lat="50.9759659" lon="4.3610682" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 33 - Grote Kouterweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1078321604, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0097015" lon="4.3373217" />
+      <trkpt lat="51.0093201" lon="4.3374629" />
+      <trkpt lat="51.0085938" lon="4.3376988" />
+      <trkpt lat="51.0083650" lon="4.3377770" />
+      <trkpt lat="51.0079829" lon="4.3379360" />
+      <trkpt lat="51.0079453" lon="4.3379551" />
+      <trkpt lat="51.0077240" lon="4.3380471" />
+      <trkpt lat="51.0075601" lon="4.3381229" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085280135</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085280135, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9944606" lon="4.3574250" />
+      <trkpt lat="50.9943531" lon="4.3573434" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085280136</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085280136, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9944961" lon="4.3574887" />
+      <trkpt lat="50.9944606" lon="4.3574250" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085406031</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085406031, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9939832" lon="4.3549362" />
+      <trkpt lat="50.9940104" lon="4.3549876" />
+      <trkpt lat="50.9940042" lon="4.3550458" />
+      <trkpt lat="50.9939620" lon="4.3550955" />
+      <trkpt lat="50.9938792" lon="4.3551930" />
+      <trkpt lat="50.9937743" lon="4.3553887" />
+      <trkpt lat="50.9935543" lon="4.3558200" />
+      <trkpt lat="50.9934603" lon="4.3560024" />
+      <trkpt lat="50.9934539" lon="4.3560815" />
+      <trkpt lat="50.9934933" lon="4.3562129" />
+      <trkpt lat="50.9935728" lon="4.3563367" />
+      <trkpt lat="50.9936394" lon="4.3564209" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 86 - Sint-Nicolaaswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085407134, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9920373" lon="4.3547791" />
+      <trkpt lat="50.9919800" lon="4.3547090" />
+      <trkpt lat="50.9918117" lon="4.3545361" />
+      <trkpt lat="50.9917250" lon="4.3544980" />
+      <trkpt lat="50.9916801" lon="4.3544691" />
+      <trkpt lat="50.9913930" lon="4.3541404" />
+      <trkpt lat="50.9913823" lon="4.3541249" />
+      <trkpt lat="50.9913576" lon="4.3540797" />
+      <trkpt lat="50.9913555" lon="4.3540641" />
+      <trkpt lat="50.9913551" lon="4.3540522" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 84 - Bokkenboswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085407135, highway=footway, smoothness=horrible, bicycle=no, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9907889" lon="4.3546329" />
+      <trkpt lat="50.9910438" lon="4.3543641" />
+      <trkpt lat="50.9912354" lon="4.3541643" />
+      <trkpt lat="50.9913551" lon="4.3540522" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 81 - Minnaertwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085407136, highway=footway, smoothness=horrible, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9913063" lon="4.3562395" />
+      <trkpt lat="50.9909602" lon="4.3558369" />
+      <trkpt lat="50.9902760" lon="4.3550438" />
+      <trkpt lat="50.9899077" lon="4.3546169" />
+      <trkpt lat="50.9894420" lon="4.3540884" />
+      <trkpt lat="50.9892279" lon="4.3538309" />
+      <trkpt lat="50.9883429" lon="4.3527817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 84 - Bokkenboswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085410646, highway=footway, smoothness=horrible, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9902760" lon="4.3550438" />
+      <trkpt lat="50.9907889" lon="4.3546329" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 84 - Bokkenboswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085410647, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9913551" lon="4.3540522" />
+      <trkpt lat="50.9913554" lon="4.3540277" />
+      <trkpt lat="50.9913589" lon="4.3540058" />
+      <trkpt lat="50.9913781" lon="4.3539491" />
+      <trkpt lat="50.9915418" lon="4.3536831" />
+      <trkpt lat="50.9915562" lon="4.3536250" />
+      <trkpt lat="50.9915587" lon="4.3535873" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085548634</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1085548634, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9758474" lon="4.3460788" />
+      <trkpt lat="50.9759640" lon="4.3461013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 33</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1104774100, highway=path, surface=paving_stones, tracktype=grade1, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0148359" lon="4.3363159" />
+      <trkpt lat="51.0144329" lon="4.3365335" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 83 - Capelleweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1104776527, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9917201" lon="4.3459606" />
+      <trkpt lat="50.9915649" lon="4.3461725" />
+      <trkpt lat="50.9911612" lon="4.3466840" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 82 - Kluisswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1104776637, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9911612" lon="4.3466840" />
+      <trkpt lat="50.9910476" lon="4.3465599" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1104780371</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1104780371, highway=footway, surface=ground, foot=permissive</desc>
+    <trkseg>
+      <trkpt lat="51.0219509" lon="4.3273224" />
+      <trkpt lat="51.0218716" lon="4.3273398" />
+      <trkpt lat="51.0209973" lon="4.3277424" />
+      <trkpt lat="51.0208802" lon="4.3277945" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 17 - Palingstraat</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1104780947, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0245214" lon="4.3225326" />
+      <trkpt lat="51.0244536" lon="4.3224607" />
+      <trkpt lat="51.0242781" lon="4.3223320" />
+      <trkpt lat="51.0236640" lon="4.3220960" />
+      <trkpt lat="51.0232996" lon="4.3219458" />
+      <trkpt lat="51.0229723" lon="4.3218066" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 49</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1104782522, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0234380" lon="4.3713068" />
+      <trkpt lat="51.0237230" lon="4.3720264" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1104783348, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0107796" lon="4.3795206" />
+      <trkpt lat="51.0100167" lon="4.3805741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 94 - Brandhofwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137056308, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9912485" lon="4.3677413" />
+      <trkpt lat="50.9921298" lon="4.3689483" />
+      <trkpt lat="50.9926498" lon="4.3696055" />
+      <trkpt lat="50.9932423" lon="4.3704222" />
+      <trkpt lat="50.9938298" lon="4.3711651" />
+      <trkpt lat="50.9938577" lon="4.3712080" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 94 - Brandhofwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137057464, highway=track, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9907903" lon="4.3664745" />
+      <trkpt lat="50.9907944" lon="4.3665114" />
+      <trkpt lat="50.9908049" lon="4.3665469" />
+      <trkpt lat="50.9913535" lon="4.3674958" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1137059851</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137059851, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9993062" lon="4.3700552" />
+      <trkpt lat="50.9994478" lon="4.3707602" />
+      <trkpt lat="50.9995305" lon="4.3709332" />
+      <trkpt lat="50.9996309" lon="4.3708929" />
+      <trkpt lat="50.9997280" lon="4.3708017" />
+      <trkpt lat="51.0000647" lon="4.3705040" />
+      <trkpt lat="51.0002150" lon="4.3700185" />
+      <trkpt lat="51.0007036" lon="4.3695988" />
+      <trkpt lat="51.0011670" lon="4.3691683" />
+      <trkpt lat="51.0014965" lon="4.3688645" />
+      <trkpt lat="51.0014408" lon="4.3686863" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 94 - Brandhofwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137077172, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9907903" lon="4.3664745" />
+      <trkpt lat="50.9907603" lon="4.3664763" />
+      <trkpt lat="50.9906149" lon="4.3666827" />
+      <trkpt lat="50.9899060" lon="4.3654092" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 94 - Brandhofwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137077176, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9913535" lon="4.3674958" />
+      <trkpt lat="50.9913650" lon="4.3675402" />
+      <trkpt lat="50.9912485" lon="4.3677413" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 74</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137163654, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9776075" lon="4.3515606" />
+      <trkpt lat="50.9775956" lon="4.3515699" />
+      <trkpt lat="50.9774102" lon="4.3517095" />
+      <trkpt lat="50.9772378" lon="4.3518502" />
+      <trkpt lat="50.9768958" lon="4.3521077" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 102</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137166095, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9722902" lon="4.3581887" />
+      <trkpt lat="50.9723320" lon="4.3580954" />
+      <trkpt lat="50.9723808" lon="4.3580054" />
+      <trkpt lat="50.9725323" lon="4.3577449" />
+      <trkpt lat="50.9731036" lon="4.3568144" />
+      <trkpt lat="50.9733752" lon="4.3563796" />
+      <trkpt lat="50.9734138" lon="4.3563272" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1137166340</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137166340, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9734138" lon="4.3563272" />
+      <trkpt lat="50.9734343" lon="4.3563290" />
+      <trkpt lat="50.9734877" lon="4.3564012" />
+      <trkpt lat="50.9737524" lon="4.3567855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 91</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137247540, highway=footway, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9830182" lon="4.3513035" />
+      <trkpt lat="50.9830631" lon="4.3512084" />
+      <trkpt lat="50.9830905" lon="4.3511494" />
+      <trkpt lat="50.9832550" lon="4.3508387" />
+      <trkpt lat="50.9832899" lon="4.3507724" />
+      <trkpt lat="50.9833642" lon="4.3506492" />
+      <trkpt lat="50.9834844" lon="4.3504996" />
+      <trkpt lat="50.9837092" lon="4.3502259" />
+      <trkpt lat="50.9837882" lon="4.3501329" />
+      <trkpt lat="50.9838259" lon="4.3500871" />
+      <trkpt lat="50.9849092" lon="4.3488168" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 81- Minnaertwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1137247541, highway=footway, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9849092" lon="4.3488168" />
+      <trkpt lat="50.9873836" lon="4.3516735" />
+      <trkpt lat="50.9874264" lon="4.3517229" />
+      <trkpt lat="50.9883429" lon="4.3527817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 109 - Boschdreeftweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1146776368, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="51.0048829" lon="4.3750902" />
+      <trkpt lat="51.0049141" lon="4.3750425" />
+      <trkpt lat="51.0052704" lon="4.3746489" />
+      <trkpt lat="51.0053436" lon="4.3745620" />
+      <trkpt lat="51.0064087" lon="4.3735070" />
+      <trkpt lat="51.0064389" lon="4.3734771" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 22 - Klein Oxdonkse weg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1146776369, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="51.0064596" lon="4.3734757" />
+      <trkpt lat="51.0064662" lon="4.3734766" />
+      <trkpt lat="51.0072601" lon="4.3733034" />
+      <trkpt lat="51.0073118" lon="4.3733249" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 22</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1146778846, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="51.0064389" lon="4.3734771" />
+      <trkpt lat="51.0064596" lon="4.3734757" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 98 - Coppenswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1146985448, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9845768" lon="4.3669253" />
+      <trkpt lat="50.9845988" lon="4.3669268" />
+      <trkpt lat="50.9846199" lon="4.3669157" />
+      <trkpt lat="50.9846895" lon="4.3668588" />
+      <trkpt lat="50.9851894" lon="4.3664068" />
+      <trkpt lat="50.9854637" lon="4.3661660" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 98 - Coppenswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1156651414, highway=footway, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.9840635" lon="4.3678775" />
+      <trkpt lat="50.9840649" lon="4.3678968" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 64 - Candelebosvoetweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1156651415, highway=footway, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.9840649" lon="4.3678968" />
+      <trkpt lat="50.9840685" lon="4.3679342" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1192478624</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1192478624, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9954232" lon="4.3438213" />
+      <trkpt lat="50.9956163" lon="4.3435534" />
+      <trkpt lat="50.9958738" lon="4.3432501" />
+      <trkpt lat="50.9961205" lon="4.3429782" />
+      <trkpt lat="50.9964232" lon="4.3426577" />
+      <trkpt lat="50.9969242" lon="4.3421412" />
+      <trkpt lat="50.9973485" lon="4.3417172" />
+      <trkpt lat="50.9974265" lon="4.3416365" />
+      <trkpt lat="50.9975015" lon="4.3415555" />
+      <trkpt lat="50.9977620" lon="4.3412906" />
+      <trkpt lat="50.9979339" lon="4.3411171" />
+      <trkpt lat="50.9979842" lon="4.3410334" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220795299</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220795299, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0192955" lon="4.3248910" />
+      <trkpt lat="51.0192444" lon="4.3251461" />
+      <trkpt lat="51.0191832" lon="4.3254914" />
+      <trkpt lat="51.0188456" lon="4.3274296" />
+      <trkpt lat="51.0186145" lon="4.3287987" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220795300</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220795300, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0180939" lon="4.3255797" />
+      <trkpt lat="51.0188456" lon="4.3274296" />
+      <trkpt lat="51.0192845" lon="4.3285050" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220795301</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220795301, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0182260" lon="4.3289720" />
+      <trkpt lat="51.0186145" lon="4.3287987" />
+      <trkpt lat="51.0192845" lon="4.3285050" />
+      <trkpt lat="51.0193196" lon="4.3284928" />
+      <trkpt lat="51.0203444" lon="4.3280361" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220795303</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220795303, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0208802" lon="4.3277945" />
+      <trkpt lat="51.0203444" lon="4.3280361" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220795310</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220795310, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0180939" lon="4.3255797" />
+      <trkpt lat="51.0179995" lon="4.3269051" />
+      <trkpt lat="51.0179218" lon="4.3280394" />
+      <trkpt lat="51.0179217" lon="4.3281318" />
+      <trkpt lat="51.0179410" lon="4.3282624" />
+      <trkpt lat="51.0179705" lon="4.3283543" />
+      <trkpt lat="51.0180647" lon="4.3285534" />
+      <trkpt lat="51.0181315" lon="4.3287028" />
+      <trkpt lat="51.0181869" lon="4.3288418" />
+      <trkpt lat="51.0182118" lon="4.3289251" />
+      <trkpt lat="51.0182260" lon="4.3289720" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220795311</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220795311, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0182078" lon="4.3293356" />
+      <trkpt lat="51.0181884" lon="4.3294037" />
+      <trkpt lat="51.0181690" lon="4.3294533" />
+      <trkpt lat="51.0181395" lon="4.3295029" />
+      <trkpt lat="51.0181041" lon="4.3295586" />
+      <trkpt lat="51.0180636" lon="4.3296048" />
+      <trkpt lat="51.0179893" lon="4.3296746" />
+      <trkpt lat="51.0179328" lon="4.3297135" />
+      <trkpt lat="51.0178754" lon="4.3297557" />
+      <trkpt lat="51.0178577" lon="4.3297666" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220795312</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220795312, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0182260" lon="4.3289720" />
+      <trkpt lat="51.0182391" lon="4.3290355" />
+      <trkpt lat="51.0182445" lon="4.3291019" />
+      <trkpt lat="51.0182414" lon="4.3291577" />
+      <trkpt lat="51.0182394" lon="4.3291707" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220795314</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220795314, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0182394" lon="4.3291707" />
+      <trkpt lat="51.0182294" lon="4.3292377" />
+      <trkpt lat="51.0182078" lon="4.3293356" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220848143</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220848143, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0194873" lon="4.3326047" />
+      <trkpt lat="51.0194250" lon="4.3322614" />
+      <trkpt lat="51.0193782" lon="4.3321623" />
+      <trkpt lat="51.0193682" lon="4.3321588" />
+      <trkpt lat="51.0193460" lon="4.3321535" />
+      <trkpt lat="51.0192179" lon="4.3322844" />
+      <trkpt lat="51.0188022" lon="4.3326988" />
+      <trkpt lat="51.0186876" lon="4.3328156" />
+      <trkpt lat="51.0186631" lon="4.3328138" />
+      <trkpt lat="51.0186364" lon="4.3327961" />
+      <trkpt lat="51.0186058" lon="4.3327510" />
+      <trkpt lat="51.0183403" lon="4.3321652" />
+      <trkpt lat="51.0181549" lon="4.3317582" />
+      <trkpt lat="51.0181243" lon="4.3316636" />
+      <trkpt lat="51.0181025" lon="4.3315594" />
+      <trkpt lat="51.0180735" lon="4.3314600" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220980210</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220980210, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0180939" lon="4.3255797" />
+      <trkpt lat="51.0179749" lon="4.3252412" />
+      <trkpt lat="51.0174380" lon="4.3258222" />
+      <trkpt lat="51.0168795" lon="4.3265115" />
+      <trkpt lat="51.0170838" lon="4.3268976" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220980213</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1220980213, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0168795" lon="4.3265115" />
+      <trkpt lat="51.0164816" lon="4.3270163" />
+      <trkpt lat="51.0157890" lon="4.3278881" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1227672234</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1227672234, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0116025" lon="4.3739016" />
+      <trkpt lat="51.0116507" lon="4.3739369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1227672239</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1227672239, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="51.0127961" lon="4.3434384" />
+      <trkpt lat="51.0128483" lon="4.3433495" />
+      <trkpt lat="51.0129054" lon="4.3431643" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1227672244</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1227672244, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="51.0111918" lon="4.3593546" />
+      <trkpt lat="51.0111025" lon="4.3593599" />
+      <trkpt lat="51.0110559" lon="4.3593604" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 98 - Coppenswegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1233426848, highway=footway, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9854637" lon="4.3661660" />
+      <trkpt lat="50.9857182" lon="4.3659425" />
+      <trkpt lat="50.9857606" lon="4.3658977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 93</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1236324591, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9913535" lon="4.3674958" />
+      <trkpt lat="50.9914383" lon="4.3674311" />
+      <trkpt lat="50.9918943" lon="4.3668031" />
+      <trkpt lat="50.9926371" lon="4.3657389" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1251970730</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1251970730, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9787840" lon="4.3505050" />
+      <trkpt lat="50.9789394" lon="4.3509932" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1251970731</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1251970731, highway=service, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9790517" lon="4.3513854" />
+      <trkpt lat="50.9791988" lon="4.3517079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1259587183</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1259587183, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0126966" lon="4.3415876" />
+      <trkpt lat="51.0126243" lon="4.3415825" />
+      <trkpt lat="51.0124641" lon="4.3415738" />
+      <trkpt lat="51.0123374" lon="4.3415627" />
+      <trkpt lat="51.0122355" lon="4.3415579" />
+      <trkpt lat="51.0121001" lon="4.3415500" />
+      <trkpt lat="51.0119497" lon="4.3415425" />
+      <trkpt lat="51.0118406" lon="4.3415354" />
+      <trkpt lat="51.0117285" lon="4.3415304" />
+      <trkpt lat="51.0116091" lon="4.3415214" />
+      <trkpt lat="51.0115065" lon="4.3415182" />
+      <trkpt lat="51.0113886" lon="4.3415110" />
+      <trkpt lat="51.0112802" lon="4.3415097" />
+      <trkpt lat="51.0111738" lon="4.3415087" />
+      <trkpt lat="51.0109981" lon="4.3415068" />
+      <trkpt lat="51.0108673" lon="4.3415055" />
+      <trkpt lat="51.0107583" lon="4.3415044" />
+      <trkpt lat="51.0106387" lon="4.3415044" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1285594411</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1285594411, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0107939" lon="4.3522567" />
+      <trkpt lat="51.0109989" lon="4.3522623" />
+      <trkpt lat="51.0112082" lon="4.3522865" />
+      <trkpt lat="51.0117301" lon="4.3524823" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1286370512</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1286370512, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0228201" lon="4.3221944" />
+      <trkpt lat="51.0218639" lon="4.3226239" />
+      <trkpt lat="51.0211722" lon="4.3228412" />
+      <trkpt lat="51.0210790" lon="4.3229570" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1287402054</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1287402054, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0197785" lon="4.3724567" />
+      <trkpt lat="51.0198578" lon="4.3720128" />
+      <trkpt lat="51.0209982" lon="4.3714923" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 27</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1307900419, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0223187" lon="4.3423057" />
+      <trkpt lat="51.0219930" lon="4.3419575" />
+      <trkpt lat="51.0216623" lon="4.3415986" />
+      <trkpt lat="51.0215336" lon="4.3414580" />
+      <trkpt lat="51.0215153" lon="4.3414356" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 22</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1320174201, highway=track, surface=ground, smoothness=bad, mtb:scale=1, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0215619" lon="4.3410547" />
+      <trkpt lat="51.0215153" lon="4.3414356" />
+      <trkpt lat="51.0215128" lon="4.3414464" />
+      <trkpt lat="51.0214591" lon="4.3416282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1378093921</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1378093921, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9913941" lon="4.3601453" />
+      <trkpt lat="50.9913646" lon="4.3601771" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1419075983</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1419075983, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0055000" lon="4.3829010" />
+      <trkpt lat="51.0057034" lon="4.3830257" />
+      <trkpt lat="51.0058603" lon="4.3831099" />
+      <trkpt lat="51.0059910" lon="4.3831805" />
+      <trkpt lat="51.0061490" lon="4.3832414" />
+      <trkpt lat="51.0062757" lon="4.3832852" />
+      <trkpt lat="51.0064290" lon="4.3833461" />
+      <trkpt lat="51.0065744" lon="4.3834042" />
+      <trkpt lat="51.0067177" lon="4.3834588" />
+      <trkpt lat="51.0067456" lon="4.3834702" />
+      <trkpt lat="51.0068391" lon="4.3834776" />
+      <trkpt lat="51.0068935" lon="4.3834651" />
+      <trkpt lat="51.0069480" lon="4.3834480" />
+      <trkpt lat="51.0070497" lon="4.3834099" />
+      <trkpt lat="51.0071840" lon="4.3833433" />
+      <trkpt lat="51.0073212" lon="4.3832664" />
+      <trkpt lat="51.0074744" lon="4.3831788" />
+      <trkpt lat="51.0075189" lon="4.3831532" />
+      <trkpt lat="51.0076103" lon="4.3830532" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 29</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1422245509, highway=footway, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0259447" lon="4.3401296" />
+      <trkpt lat="51.0259835" lon="4.3407623" />
+      <trkpt lat="51.0259986" lon="4.3409780" />
+      <trkpt lat="51.0260454" lon="4.3418656" />
+      <trkpt lat="51.0260528" lon="4.3421789" />
+      <trkpt lat="51.0260588" lon="4.3422945" />
+      <trkpt lat="51.0259894" lon="4.3425275" />
+      <trkpt lat="51.0255993" lon="4.3428472" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 28</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1422245510, highway=footway, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0257235" lon="4.3394537" />
+      <trkpt lat="51.0257757" lon="4.3395521" />
+      <trkpt lat="51.0259447" lon="4.3401296" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 87 - Dalemans en Sterbeekwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1424329238, highway=track, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9881262" lon="4.3726534" />
+      <trkpt lat="50.9879337" lon="4.3722672" />
+      <trkpt lat="50.9877581" lon="4.3719185" />
+      <trkpt lat="50.9871300" lon="4.3706150" />
+      <trkpt lat="50.9871199" lon="4.3705111" />
+      <trkpt lat="50.9871218" lon="4.3704736" />
+      <trkpt lat="50.9871276" lon="4.3704511" />
+      <trkpt lat="50.9871620" lon="4.3703912" />
+      <trkpt lat="50.9871990" lon="4.3703530" />
+      <trkpt lat="50.9877466" lon="4.3698507" />
+      <trkpt lat="50.9878098" lon="4.3697931" />
+      <trkpt lat="50.9878708" lon="4.3697349" />
+      <trkpt lat="50.9879562" lon="4.3696263" />
+      <trkpt lat="50.9879769" lon="4.3695861" />
+      <trkpt lat="50.9879891" lon="4.3695537" />
+      <trkpt lat="50.9879950" lon="4.3694839" />
+      <trkpt lat="50.9879920" lon="4.3694581" />
+      <trkpt lat="50.9879835" lon="4.3694187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 92</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1436917753, highway=footway, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9912976" lon="4.3639617" />
+      <trkpt lat="50.9911937" lon="4.3637590" />
+      <trkpt lat="50.9910558" lon="4.3634897" />
+      <trkpt lat="50.9909881" lon="4.3633562" />
+      <trkpt lat="50.9905950" lon="4.3625918" />
+      <trkpt lat="50.9904296" lon="4.3622690" />
+      <trkpt lat="50.9904273" lon="4.3622644" />
+      <trkpt lat="50.9900444" lon="4.3615171" />
+      <trkpt lat="50.9898340" lon="4.3611070" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 79 - Schrikbeekwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1436917761, highway=footway, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9885972" lon="4.3618425" />
+      <trkpt lat="50.9881141" lon="4.3592826" />
+      <trkpt lat="50.9883134" lon="4.3581962" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1451100418</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1451100418, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0097199" lon="4.3291881" />
+      <trkpt lat="51.0096816" lon="4.3291628" />
+      <trkpt lat="51.0096631" lon="4.3291240" />
+      <trkpt lat="51.0096300" lon="4.3285800" />
+      <trkpt lat="51.0096682" lon="4.3284828" />
+      <trkpt lat="51.0097009" lon="4.3284055" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1457416990</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1457416990, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0135230" lon="4.3369615" />
+      <trkpt lat="51.0136297" lon="4.3375416" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 76 - Brusselwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473238816, highway=path, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9820919" lon="4.3601178" />
+      <trkpt lat="50.9820004" lon="4.3602672" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 76 - Brusselwegel</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473238818, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9834605" lon="4.3596464" />
+      <trkpt lat="50.9837669" lon="4.3595163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240880</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240880, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9769707" lon="4.3472574" />
+      <trkpt lat="50.9770306" lon="4.3474416" />
+      <trkpt lat="50.9770791" lon="4.3475972" />
+      <trkpt lat="50.9771132" lon="4.3477133" />
+      <trkpt lat="50.9771501" lon="4.3478302" />
+      <trkpt lat="50.9771666" lon="4.3478870" />
+      <trkpt lat="50.9771632" lon="4.3479247" />
+      <trkpt lat="50.9771528" lon="4.3479581" />
+      <trkpt lat="50.9771317" lon="4.3479931" />
+      <trkpt lat="50.9771672" lon="4.3480822" />
+      <trkpt lat="50.9771981" lon="4.3480931" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240881</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240881, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9766783" lon="4.3474594" />
+      <trkpt lat="50.9767174" lon="4.3476019" />
+      <trkpt lat="50.9767733" lon="4.3477770" />
+      <trkpt lat="50.9768276" lon="4.3479148" />
+      <trkpt lat="50.9768865" lon="4.3479638" />
+      <trkpt lat="50.9769564" lon="4.3479776" />
+      <trkpt lat="50.9770586" lon="4.3479723" />
+      <trkpt lat="50.9770995" lon="4.3479781" />
+      <trkpt lat="50.9771317" lon="4.3479931" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240882</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240882, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9776749" lon="4.3492216" />
+      <trkpt lat="50.9777011" lon="4.3491421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240883</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240883, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9780430" lon="4.3498912" />
+      <trkpt lat="50.9780032" lon="4.3498226" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240884</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240884, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9771981" lon="4.3480931" />
+      <trkpt lat="50.9772495" lon="4.3481112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240887</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240887, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9780430" lon="4.3498912" />
+      <trkpt lat="50.9780702" lon="4.3499131" />
+      <trkpt lat="50.9780974" lon="4.3499398" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240888</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240888, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9779269" lon="4.3502154" />
+      <trkpt lat="50.9779858" lon="4.3501632" />
+      <trkpt lat="50.9780766" lon="4.3501732" />
+      <trkpt lat="50.9781201" lon="4.3501684" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240889</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240889, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9781710" lon="4.3502812" />
+      <trkpt lat="50.9781445" lon="4.3502192" />
+      <trkpt lat="50.9781201" lon="4.3501684" />
+      <trkpt lat="50.9781128" lon="4.3500947" />
+      <trkpt lat="50.9781029" lon="4.3499845" />
+      <trkpt lat="50.9780974" lon="4.3499398" />
+      <trkpt lat="50.9781138" lon="4.3498664" />
+      <trkpt lat="50.9781225" lon="4.3498155" />
+      <trkpt lat="50.9781225" lon="4.3497775" />
+      <trkpt lat="50.9781184" lon="4.3497392" />
+      <trkpt lat="50.9781101" lon="4.3497084" />
+      <trkpt lat="50.9780950" lon="4.3496760" />
+      <trkpt lat="50.9780535" lon="4.3496428" />
+      <trkpt lat="50.9780145" lon="4.3496261" />
+      <trkpt lat="50.9779890" lon="4.3496080" />
+      <trkpt lat="50.9779704" lon="4.3495804" />
+      <trkpt lat="50.9779616" lon="4.3495559" />
+      <trkpt lat="50.9779594" lon="4.3495234" />
+      <trkpt lat="50.9779659" lon="4.3494971" />
+      <trkpt lat="50.9779785" lon="4.3494218" />
+      <trkpt lat="50.9779669" lon="4.3493661" />
+      <trkpt lat="50.9779541" lon="4.3493179" />
+      <trkpt lat="50.9779331" lon="4.3492705" />
+      <trkpt lat="50.9778987" lon="4.3492281" />
+      <trkpt lat="50.9778627" lon="4.3491855" />
+      <trkpt lat="50.9778271" lon="4.3491529" />
+      <trkpt lat="50.9777853" lon="4.3491318" />
+      <trkpt lat="50.9777403" lon="4.3491167" />
+      <trkpt lat="50.9777116" lon="4.3491048" />
+      <trkpt lat="50.9776735" lon="4.3490818" />
+      <trkpt lat="50.9776398" lon="4.3490261" />
+      <trkpt lat="50.9776054" lon="4.3489501" />
+      <trkpt lat="50.9775884" lon="4.3489030" />
+      <trkpt lat="50.9775772" lon="4.3488559" />
+      <trkpt lat="50.9775691" lon="4.3487912" />
+      <trkpt lat="50.9775590" lon="4.3487322" />
+      <trkpt lat="50.9775489" lon="4.3486825" />
+      <trkpt lat="50.9775369" lon="4.3486432" />
+      <trkpt lat="50.9775226" lon="4.3486085" />
+      <trkpt lat="50.9774905" lon="4.3485593" />
+      <trkpt lat="50.9774444" lon="4.3485045" />
+      <trkpt lat="50.9773970" lon="4.3484780" />
+      <trkpt lat="50.9773522" lon="4.3484394" />
+      <trkpt lat="50.9773219" lon="4.3484180" />
+      <trkpt lat="50.9773031" lon="4.3483867" />
+      <trkpt lat="50.9772879" lon="4.3483144" />
+      <trkpt lat="50.9772795" lon="4.3482359" />
+      <trkpt lat="50.9772846" lon="4.3481886" />
+      <trkpt lat="50.9772872" lon="4.3481497" />
+      <trkpt lat="50.9772826" lon="4.3481303" />
+      <trkpt lat="50.9772741" lon="4.3481188" />
+      <trkpt lat="50.9772495" lon="4.3481112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240890</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240890, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9777011" lon="4.3491421" />
+      <trkpt lat="50.9777116" lon="4.3491048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1473240891</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1473240891, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9780032" lon="4.3498226" />
+      <trkpt lat="50.9779841" lon="4.3498043" />
+      <trkpt lat="50.9779495" lon="4.3497941" />
+      <trkpt lat="50.9779214" lon="4.3497778" />
+      <trkpt lat="50.9778804" lon="4.3497209" />
+      <trkpt lat="50.9778497" lon="4.3496410" />
+      <trkpt lat="50.9778217" lon="4.3495765" />
+      <trkpt lat="50.9777912" lon="4.3494931" />
+      <trkpt lat="50.9777666" lon="4.3494243" />
+      <trkpt lat="50.9777540" lon="4.3493987" />
+      <trkpt lat="50.9777011" lon="4.3493534" />
+      <trkpt lat="50.9776801" lon="4.3493313" />
+      <trkpt lat="50.9776663" lon="4.3493062" />
+      <trkpt lat="50.9776622" lon="4.3492703" />
+      <trkpt lat="50.9776749" lon="4.3492216" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1474255059</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1474255059, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9761214" lon="4.3544993" />
+      <trkpt lat="50.9763160" lon="4.3542257" />
+      <trkpt lat="50.9764009" lon="4.3541058" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1485413044</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1485413044, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0132155" lon="4.3686090" />
+      <trkpt lat="51.0131809" lon="4.3681222" />
+      <trkpt lat="51.0132020" lon="4.3679693" />
+      <trkpt lat="51.0132239" lon="4.3674704" />
+      <trkpt lat="51.0132104" lon="4.3673345" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1485413045</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1485413045, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0126863" lon="4.3693381" />
+      <trkpt lat="51.0127169" lon="4.3691911" />
+      <trkpt lat="51.0127211" lon="4.3690006" />
+      <trkpt lat="51.0127304" lon="4.3688947" />
+      <trkpt lat="51.0128358" lon="4.3687378" />
+      <trkpt lat="51.0129160" lon="4.3687056" />
+      <trkpt lat="51.0130265" lon="4.3687056" />
+      <trkpt lat="51.0130906" lon="4.3687338" />
+      <trkpt lat="51.0131624" lon="4.3687418" />
+      <trkpt lat="51.0131919" lon="4.3687136" />
+      <trkpt lat="51.0132050" lon="4.3686721" />
+      <trkpt lat="51.0132155" lon="4.3686090" />
+      <trkpt lat="51.0132944" lon="4.3685876" />
+      <trkpt lat="51.0136393" lon="4.3685001" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1485413242</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1485413242, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0221606" lon="4.3686162" />
+      <trkpt lat="51.0220259" lon="4.3681913" />
+      <trkpt lat="51.0219964" lon="4.3680981" />
+      <trkpt lat="51.0217260" lon="4.3682154" />
+      <trkpt lat="51.0215509" lon="4.3682885" />
+      <trkpt lat="51.0214126" lon="4.3676716" />
+      <trkpt lat="51.0213645" lon="4.3677387" />
+      <trkpt lat="51.0203710" lon="4.3682811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1485685590</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1485685590, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0145614" lon="4.3348519" />
+      <trkpt lat="51.0145722" lon="4.3349584" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1485685591</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1485685591, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0147216" lon="4.3349433" />
+      <trkpt lat="51.0145722" lon="4.3349584" />
+      <trkpt lat="51.0145359" lon="4.3349621" />
+      <trkpt lat="51.0145376" lon="4.3353604" />
+      <trkpt lat="51.0145341" lon="4.3355877" />
+      <trkpt lat="51.0145309" lon="4.3356206" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1547183971</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1547183971, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0125708" lon="4.3587684" />
+      <trkpt lat="51.0124237" lon="4.3586881" />
+      <trkpt lat="51.0123956" lon="4.3586638" />
+      <trkpt lat="51.0122798" lon="4.3586913" />
+      <trkpt lat="51.0122662" lon="4.3586898" />
+      <trkpt lat="51.0122472" lon="4.3586812" />
+      <trkpt lat="51.0121322" lon="4.3585240" />
+      <trkpt lat="51.0121178" lon="4.3585054" />
+      <trkpt lat="51.0120974" lon="4.3584910" />
+      <trkpt lat="51.0119409" lon="4.3584256" />
+      <trkpt lat="51.0119136" lon="4.3584098" />
+      <trkpt lat="51.0117143" lon="4.3582568" />
+      <trkpt lat="51.0115876" lon="4.3583207" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1547620590</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1547620590, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0133932" lon="4.3602233" />
+      <trkpt lat="51.0133659" lon="4.3602005" />
+      <trkpt lat="51.0132450" lon="4.3600998" />
+      <trkpt lat="51.0131572" lon="4.3601185" />
+      <trkpt lat="51.0131083" lon="4.3599617" />
+      <trkpt lat="51.0130038" lon="4.3598444" />
+      <trkpt lat="51.0129511" lon="4.3597398" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1547620591</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1547620591, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0131083" lon="4.3599617" />
+      <trkpt lat="51.0130608" lon="4.3601509" />
+      <trkpt lat="51.0130658" lon="4.3601718" />
+      <trkpt lat="51.0130798" lon="4.3601948" />
+      <trkpt lat="51.0130975" lon="4.3601998" />
+      <trkpt lat="51.0131174" lon="4.3601955" />
+      <trkpt lat="51.0131341" lon="4.3601761" />
+      <trkpt lat="51.0131572" lon="4.3601185" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1547620592</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1547620592, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0130038" lon="4.3598444" />
+      <trkpt lat="51.0130346" lon="4.3598063" />
+      <trkpt lat="51.0131092" lon="4.3597984" />
+      <trkpt lat="51.0131314" lon="4.3598098" />
+      <trkpt lat="51.0131648" lon="4.3598269" />
+      <trkpt lat="51.0132061" lon="4.3598480" />
+      <trkpt lat="51.0133871" lon="4.3598250" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1547620593</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1547620593, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0134315" lon="4.3594504" />
+      <trkpt lat="51.0133840" lon="4.3595955" />
+      <trkpt lat="51.0133871" lon="4.3598250" />
+      <trkpt lat="51.0134016" lon="4.3600897" />
+      <trkpt lat="51.0133659" lon="4.3602005" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1547620594</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1547620594, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0132061" lon="4.3598480" />
+      <trkpt lat="51.0132400" lon="4.3599703" />
+      <trkpt lat="51.0132450" lon="4.3600998" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1547620595</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1547620595, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0131083" lon="4.3599617" />
+      <trkpt lat="51.0131314" lon="4.3598098" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555034235</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1555034235, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0133155" lon="4.3593580" />
+      <trkpt lat="51.0131648" lon="4.3598269" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 37 - Espenbosweg</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1580165165, highway=track, tracktype=grade4, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="51.0082841" lon="4.3428943" />
+      <trkpt lat="51.0081148" lon="4.3427002" />
+      <trkpt lat="51.0075106" lon="4.3419626" />
+      <trkpt lat="51.0072051" lon="4.3415737" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 45</name>
+    <desc>gemeente=Kapelle-op-den-Bos, osm_way_id=1588281003, highway=track, surface=unpaved, tracktype=grade5, access=private</desc>
+    <trkseg>
+      <trkpt lat="51.0184439" lon="4.3689295" />
+      <trkpt lat="51.0178472" lon="4.3686541" />
+      <trkpt lat="51.0176598" lon="4.3685669" />
+      <trkpt lat="51.0175874" lon="4.3685685" />
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,2184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Way 39018808</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39018808, highway=cycleway, surface=compacted, smoothness=good, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8841969" lon="4.0851204" />
+      <trkpt lat="50.8841411" lon="4.0853227" />
+      <trkpt lat="50.8839385" lon="4.0858514" />
+      <trkpt lat="50.8837616" lon="4.0863149" />
+      <trkpt lat="50.8836249" lon="4.0867143" />
+      <trkpt lat="50.8834808" lon="4.0871493" />
+      <trkpt lat="50.8831852" lon="4.0882252" />
+      <trkpt lat="50.8829992" lon="4.0889596" />
+      <trkpt lat="50.8828401" lon="4.0897529" />
+      <trkpt lat="50.8827432" lon="4.0902857" />
+      <trkpt lat="50.8826401" lon="4.0909827" />
+      <trkpt lat="50.8825698" lon="4.0915189" />
+      <trkpt lat="50.8825359" lon="4.0917399" />
+      <trkpt lat="50.8824976" lon="4.0918827" />
+      <trkpt lat="50.8823759" lon="4.0920600" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heuvelkouterweg</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39783353, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8649098" lon="4.0828994" />
+      <trkpt lat="50.8649009" lon="4.0827964" />
+      <trkpt lat="50.8648382" lon="4.0826825" />
+      <trkpt lat="50.8647222" lon="4.0825015" />
+      <trkpt lat="50.8654762" lon="4.0813047" />
+      <trkpt lat="50.8662397" lon="4.0801123" />
+      <trkpt lat="50.8662625" lon="4.0801049" />
+      <trkpt lat="50.8663686" lon="4.0802387" />
+      <trkpt lat="50.8664034" lon="4.0802202" />
+      <trkpt lat="50.8664698" lon="4.0801099" />
+      <trkpt lat="50.8665320" lon="4.0799986" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 49</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39783354, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8587574" lon="4.0709979" />
+      <trkpt lat="50.8586444" lon="4.0708968" />
+      <trkpt lat="50.8584818" lon="4.0706393" />
+      <trkpt lat="50.8582879" lon="4.0704185" />
+      <trkpt lat="50.8577055" lon="4.0697857" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39783358</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39783358, highway=path, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8605471" lon="4.0706619" />
+      <trkpt lat="50.8603797" lon="4.0712331" />
+      <trkpt lat="50.8602100" lon="4.0713107" />
+      <trkpt lat="50.8601268" lon="4.0713138" />
+      <trkpt lat="50.8600304" lon="4.0712857" />
+      <trkpt lat="50.8596681" lon="4.0710927" />
+      <trkpt lat="50.8594658" lon="4.0710003" />
+      <trkpt lat="50.8589322" lon="4.0704811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39783362</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39783362, highway=footway, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8577449" lon="4.0639928" />
+      <trkpt lat="50.8581742" lon="4.0634032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekenbospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39812780, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8635918" lon="4.0796457" />
+      <trkpt lat="50.8637534" lon="4.0804299" />
+      <trkpt lat="50.8638510" lon="4.0807186" />
+      <trkpt lat="50.8639370" lon="4.0809058" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39813065</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39813065, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8512495" lon="4.0906056" />
+      <trkpt lat="50.8513883" lon="4.0907819" />
+      <trkpt lat="50.8517411" lon="4.0912184" />
+      <trkpt lat="50.8528645" lon="4.0925142" />
+      <trkpt lat="50.8532587" lon="4.0929687" />
+      <trkpt lat="50.8536014" lon="4.0933875" />
+      <trkpt lat="50.8543348" lon="4.0942817" />
+      <trkpt lat="50.8544971" lon="4.0944763" />
+      <trkpt lat="50.8548431" lon="4.0948911" />
+      <trkpt lat="50.8550909" lon="4.0950155" />
+      <trkpt lat="50.8553809" lon="4.0949688" />
+      <trkpt lat="50.8555972" lon="4.0949340" />
+      <trkpt lat="50.8561499" lon="4.0946937" />
+      <trkpt lat="50.8562247" lon="4.0941584" />
+      <trkpt lat="50.8567290" lon="4.0924002" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39813977</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39813977, highway=service, surface=gravel, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8522351" lon="4.0702253" />
+      <trkpt lat="50.8523641" lon="4.0700394" />
+      <trkpt lat="50.8525220" lon="4.0698875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39970552</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39970552, highway=track, surface=gravel, bicycle=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8589322" lon="4.0704811" />
+      <trkpt lat="50.8587574" lon="4.0709979" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 63</name>
+    <desc>gemeente=Liedekerke, osm_way_id=39971212, highway=footway, surface=grass, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8570992" lon="4.0907792" />
+      <trkpt lat="50.8573295" lon="4.0907536" />
+      <trkpt lat="50.8574493" lon="4.0905100" />
+      <trkpt lat="50.8576239" lon="4.0904293" />
+      <trkpt lat="50.8578609" lon="4.0904129" />
+      <trkpt lat="50.8580769" lon="4.0905330" />
+      <trkpt lat="50.8584868" lon="4.0905246" />
+      <trkpt lat="50.8588787" lon="4.0904299" />
+      <trkpt lat="50.8590625" lon="4.0902644" />
+      <trkpt lat="50.8593915" lon="4.0896850" />
+      <trkpt lat="50.8597612" lon="4.0890223" />
+      <trkpt lat="50.8598798" lon="4.0887487" />
+      <trkpt lat="50.8600031" lon="4.0885874" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83597565</name>
+    <desc>gemeente=Liedekerke, osm_way_id=83597565, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8736581" lon="4.0950390" />
+      <trkpt lat="50.8740485" lon="4.0942055" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83598701</name>
+    <desc>gemeente=Liedekerke, osm_way_id=83598701, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8639382" lon="4.1060348" />
+      <trkpt lat="50.8639700" lon="4.1060614" />
+      <trkpt lat="50.8643457" lon="4.1064395" />
+      <trkpt lat="50.8644878" lon="4.1067671" />
+      <trkpt lat="50.8645048" lon="4.1068114" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83598702</name>
+    <desc>gemeente=Liedekerke, osm_way_id=83598702, highway=track, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8683424" lon="4.0994879" />
+      <trkpt lat="50.8683703" lon="4.0996797" />
+      <trkpt lat="50.8684059" lon="4.0998443" />
+      <trkpt lat="50.8684591" lon="4.0999568" />
+      <trkpt lat="50.8685125" lon="4.1000403" />
+      <trkpt lat="50.8688378" lon="4.1003667" />
+      <trkpt lat="50.8693124" lon="4.1008038" />
+      <trkpt lat="50.8698454" lon="4.1013019" />
+      <trkpt lat="50.8699368" lon="4.1013962" />
+      <trkpt lat="50.8714350" lon="4.1029433" />
+      <trkpt lat="50.8716240" lon="4.1031385" />
+      <trkpt lat="50.8720509" lon="4.1033142" />
+      <trkpt lat="50.8725313" lon="4.1035212" />
+      <trkpt lat="50.8727841" lon="4.1036355" />
+      <trkpt lat="50.8729888" lon="4.1037167" />
+      <trkpt lat="50.8733682" lon="4.1014840" />
+      <trkpt lat="50.8733941" lon="4.1012882" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83598703</name>
+    <desc>gemeente=Liedekerke, osm_way_id=83598703, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8645048" lon="4.1068114" />
+      <trkpt lat="50.8644330" lon="4.1069408" />
+      <trkpt lat="50.8644613" lon="4.1070080" />
+      <trkpt lat="50.8649279" lon="4.1079617" />
+      <trkpt lat="50.8657353" lon="4.1096130" />
+      <trkpt lat="50.8673209" lon="4.1128286" />
+      <trkpt lat="50.8684637" lon="4.1151524" />
+      <trkpt lat="50.8689026" lon="4.1160581" />
+      <trkpt lat="50.8690755" lon="4.1163869" />
+      <trkpt lat="50.8691880" lon="4.1166158" />
+      <trkpt lat="50.8692104" lon="4.1166764" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83600372</name>
+    <desc>gemeente=Liedekerke, osm_way_id=83600372, highway=footway, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8799809" lon="4.1071410" />
+      <trkpt lat="50.8800560" lon="4.1071491" />
+      <trkpt lat="50.8808141" lon="4.1070571" />
+      <trkpt lat="50.8809999" lon="4.1069314" />
+      <trkpt lat="50.8810657" lon="4.1067921" />
+      <trkpt lat="50.8811237" lon="4.1067145" />
+      <trkpt lat="50.8816126" lon="4.1065781" />
+      <trkpt lat="50.8816921" lon="4.1065207" />
+      <trkpt lat="50.8817526" lon="4.1064460" />
+      <trkpt lat="50.8818035" lon="4.1063349" />
+      <trkpt lat="50.8818856" lon="4.1059810" />
+      <trkpt lat="50.8819285" lon="4.1057924" />
+      <trkpt lat="50.8819785" lon="4.1055745" />
+      <trkpt lat="50.8820560" lon="4.1052405" />
+      <trkpt lat="50.8821573" lon="4.1048304" />
+      <trkpt lat="50.8822347" lon="4.1044649" />
+      <trkpt lat="50.8822165" lon="4.1037327" />
+      <trkpt lat="50.8821766" lon="4.1036627" />
+      <trkpt lat="50.8815449" lon="4.1036272" />
+      <trkpt lat="50.8813487" lon="4.1036071" />
+      <trkpt lat="50.8808928" lon="4.1036985" />
+      <trkpt lat="50.8798400" lon="4.1039240" />
+      <trkpt lat="50.8797285" lon="4.1039454" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meregrachtstraat</name>
+    <desc>gemeente=Liedekerke, osm_way_id=83600858, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8742652" lon="4.0944968" />
+      <trkpt lat="50.8745017" lon="4.0941329" />
+      <trkpt lat="50.8745523" lon="4.0941026" />
+      <trkpt lat="50.8746024" lon="4.0940899" />
+      <trkpt lat="50.8747898" lon="4.0941055" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94337735</name>
+    <desc>gemeente=Liedekerke, osm_way_id=94337735, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8546493" lon="4.0720771" />
+      <trkpt lat="50.8546186" lon="4.0721668" />
+      <trkpt lat="50.8544612" lon="4.0725562" />
+      <trkpt lat="50.8543236" lon="4.0728677" />
+      <trkpt lat="50.8542732" lon="4.0730017" />
+      <trkpt lat="50.8542121" lon="4.0730624" />
+      <trkpt lat="50.8541687" lon="4.0730877" />
+      <trkpt lat="50.8538135" lon="4.0733934" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94337737</name>
+    <desc>gemeente=Liedekerke, osm_way_id=94337737, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8542121" lon="4.0730624" />
+      <trkpt lat="50.8542990" lon="4.0731559" />
+      <trkpt lat="50.8544073" lon="4.0732433" />
+      <trkpt lat="50.8545388" lon="4.0733697" />
+      <trkpt lat="50.8547136" lon="4.0735157" />
+      <trkpt lat="50.8549247" lon="4.0736910" />
+      <trkpt lat="50.8550931" lon="4.0738390" />
+      <trkpt lat="50.8552830" lon="4.0739988" />
+      <trkpt lat="50.8554448" lon="4.0741482" />
+      <trkpt lat="50.8555140" lon="4.0742246" />
+      <trkpt lat="50.8555245" lon="4.0742648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94337738</name>
+    <desc>gemeente=Liedekerke, osm_way_id=94337738, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8551797" lon="4.0753733" />
+      <trkpt lat="50.8551311" lon="4.0755383" />
+      <trkpt lat="50.8550720" lon="4.0757152" />
+      <trkpt lat="50.8550279" lon="4.0758573" />
+      <trkpt lat="50.8549826" lon="4.0760607" />
+      <trkpt lat="50.8549297" lon="4.0763278" />
+      <trkpt lat="50.8548517" lon="4.0766747" />
+      <trkpt lat="50.8547862" lon="4.0769778" />
+      <trkpt lat="50.8547435" lon="4.0772609" />
+      <trkpt lat="50.8546881" lon="4.0775560" />
+      <trkpt lat="50.8546428" lon="4.0778151" />
+      <trkpt lat="50.8546075" lon="4.0779906" />
+      <trkpt lat="50.8547510" lon="4.0781182" />
+      <trkpt lat="50.8550833" lon="4.0784172" />
+      <trkpt lat="50.8555338" lon="4.0788319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94338025</name>
+    <desc>gemeente=Liedekerke, osm_way_id=94338025, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8567796" lon="4.0899494" />
+      <trkpt lat="50.8563028" lon="4.0895392" />
+      <trkpt lat="50.8540102" lon="4.0874230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 50</name>
+    <desc>gemeente=Liedekerke, osm_way_id=94338027, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8559945" lon="4.0855871" />
+      <trkpt lat="50.8560711" lon="4.0857430" />
+      <trkpt lat="50.8561770" lon="4.0859753" />
+      <trkpt lat="50.8562264" lon="4.0860897" />
+      <trkpt lat="50.8562490" lon="4.0861790" />
+      <trkpt lat="50.8562922" lon="4.0866967" />
+      <trkpt lat="50.8563343" lon="4.0870828" />
+      <trkpt lat="50.8563985" lon="4.0876551" />
+      <trkpt lat="50.8564494" lon="4.0879133" />
+      <trkpt lat="50.8564883" lon="4.0880609" />
+      <trkpt lat="50.8565278" lon="4.0882340" />
+      <trkpt lat="50.8565760" lon="4.0886536" />
+      <trkpt lat="50.8566443" lon="4.0891582" />
+      <trkpt lat="50.8567197" lon="4.0896289" />
+      <trkpt lat="50.8567796" lon="4.0899494" />
+      <trkpt lat="50.8569024" lon="4.0900988" />
+      <trkpt lat="50.8569930" lon="4.0901895" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94338573</name>
+    <desc>gemeente=Liedekerke, osm_way_id=94338573, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8561499" lon="4.0946937" />
+      <trkpt lat="50.8563548" lon="4.0948296" />
+      <trkpt lat="50.8568267" lon="4.0953981" />
+      <trkpt lat="50.8574586" lon="4.0960600" />
+      <trkpt lat="50.8580262" lon="4.0966598" />
+      <trkpt lat="50.8587406" lon="4.0974165" />
+      <trkpt lat="50.8591581" lon="4.0978511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Looyeweg</name>
+    <desc>gemeente=Liedekerke, osm_way_id=94343973, highway=footway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8506059" lon="4.1043144" />
+      <trkpt lat="50.8506033" lon="4.1042305" />
+      <trkpt lat="50.8505901" lon="4.1041137" />
+      <trkpt lat="50.8505629" lon="4.1039533" />
+      <trkpt lat="50.8504924" lon="4.1036708" />
+      <trkpt lat="50.8504129" lon="4.1033317" />
+      <trkpt lat="50.8502897" lon="4.1030500" />
+      <trkpt lat="50.8502472" lon="4.1029515" />
+      <trkpt lat="50.8501878" lon="4.1026227" />
+      <trkpt lat="50.8501590" lon="4.1024670" />
+      <trkpt lat="50.8499829" lon="4.1022834" />
+      <trkpt lat="50.8498153" lon="4.1021338" />
+      <trkpt lat="50.8497376" lon="4.1021164" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 96237261</name>
+    <desc>gemeente=Liedekerke, osm_way_id=96237261, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8575146" lon="4.0666587" />
+      <trkpt lat="50.8574804" lon="4.0667669" />
+      <trkpt lat="50.8570060" lon="4.0685840" />
+      <trkpt lat="50.8569647" lon="4.0696104" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 107876240</name>
+    <desc>gemeente=Liedekerke, osm_way_id=107876240, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8668453" lon="4.0794202" />
+      <trkpt lat="50.8668275" lon="4.0792660" />
+      <trkpt lat="50.8667044" lon="4.0786308" />
+      <trkpt lat="50.8665797" lon="4.0782077" />
+      <trkpt lat="50.8665193" lon="4.0779879" />
+      <trkpt lat="50.8664674" lon="4.0777783" />
+      <trkpt lat="50.8664234" lon="4.0774201" />
+      <trkpt lat="50.8665531" lon="4.0771136" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 107877375</name>
+    <desc>gemeente=Liedekerke, osm_way_id=107877375, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8738706" lon="4.1094548" />
+      <trkpt lat="50.8743006" lon="4.1099043" />
+      <trkpt lat="50.8743349" lon="4.1099391" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Graesbaan</name>
+    <desc>gemeente=Liedekerke, osm_way_id=108132286, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8614677" lon="4.0828412" />
+      <trkpt lat="50.8613701" lon="4.0826650" />
+      <trkpt lat="50.8612701" lon="4.0824634" />
+      <trkpt lat="50.8612291" lon="4.0823536" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 108132289</name>
+    <desc>gemeente=Liedekerke, osm_way_id=108132289, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8604238" lon="4.0802059" />
+      <trkpt lat="50.8603307" lon="4.0802234" />
+      <trkpt lat="50.8601946" lon="4.0802266" />
+      <trkpt lat="50.8601307" lon="4.0802115" />
+      <trkpt lat="50.8600276" lon="4.0801284" />
+      <trkpt lat="50.8598557" lon="4.0799908" />
+      <trkpt lat="50.8596293" lon="4.0798543" />
+      <trkpt lat="50.8594416" lon="4.0797227" />
+      <trkpt lat="50.8592838" lon="4.0796647" />
+      <trkpt lat="50.8591242" lon="4.0796341" />
+      <trkpt lat="50.8589826" lon="4.0796397" />
+      <trkpt lat="50.8588416" lon="4.0796485" />
+      <trkpt lat="50.8587214" lon="4.0796564" />
+      <trkpt lat="50.8585620" lon="4.0796987" />
+      <trkpt lat="50.8584139" lon="4.0797566" />
+      <trkpt lat="50.8582172" lon="4.0798728" />
+      <trkpt lat="50.8580929" lon="4.0800323" />
+      <trkpt lat="50.8579068" lon="4.0802963" />
+      <trkpt lat="50.8577590" lon="4.0805066" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekenbospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=108243674, highway=track, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8635918" lon="4.0796457" />
+      <trkpt lat="50.8635936" lon="4.0795039" />
+      <trkpt lat="50.8635604" lon="4.0793178" />
+      <trkpt lat="50.8635132" lon="4.0791167" />
+      <trkpt lat="50.8634627" lon="4.0789770" />
+      <trkpt lat="50.8634254" lon="4.0788780" />
+      <trkpt lat="50.8633326" lon="4.0786585" />
+      <trkpt lat="50.8633228" lon="4.0786394" />
+      <trkpt lat="50.8632784" lon="4.0785201" />
+      <trkpt lat="50.8632729" lon="4.0784644" />
+      <trkpt lat="50.8632852" lon="4.0784034" />
+      <trkpt lat="50.8634384" lon="4.0779468" />
+      <trkpt lat="50.8634503" lon="4.0778878" />
+      <trkpt lat="50.8634507" lon="4.0778274" />
+      <trkpt lat="50.8634452" lon="4.0777711" />
+      <trkpt lat="50.8632674" lon="4.0771146" />
+      <trkpt lat="50.8632561" lon="4.0770593" />
+      <trkpt lat="50.8632027" lon="4.0767995" />
+      <trkpt lat="50.8631769" lon="4.0764343" />
+      <trkpt lat="50.8631710" lon="4.0761120" />
+      <trkpt lat="50.8631609" lon="4.0758302" />
+      <trkpt lat="50.8631310" lon="4.0755679" />
+      <trkpt lat="50.8630955" lon="4.0754307" />
+      <trkpt lat="50.8630593" lon="4.0753484" />
+      <trkpt lat="50.8628785" lon="4.0749633" />
+      <trkpt lat="50.8628209" lon="4.0747644" />
+      <trkpt lat="50.8627748" lon="4.0743454" />
+      <trkpt lat="50.8627461" lon="4.0738782" />
+      <trkpt lat="50.8627063" lon="4.0735522" />
+      <trkpt lat="50.8626597" lon="4.0732220" />
+      <trkpt lat="50.8625910" lon="4.0728394" />
+      <trkpt lat="50.8626756" lon="4.0726285" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 108254352</name>
+    <desc>gemeente=Liedekerke, osm_way_id=108254352, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8626450" lon="4.1020980" />
+      <trkpt lat="50.8623728" lon="4.1017344" />
+      <trkpt lat="50.8623583" lon="4.1016461" />
+      <trkpt lat="50.8623744" lon="4.1015241" />
+      <trkpt lat="50.8623939" lon="4.1014449" />
+      <trkpt lat="50.8623998" lon="4.1013806" />
+      <trkpt lat="50.8623905" lon="4.1013403" />
+      <trkpt lat="50.8623212" lon="4.1008499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 109153203</name>
+    <desc>gemeente=Liedekerke, osm_way_id=109153203, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8614288" lon="4.0841650" />
+      <trkpt lat="50.8618802" lon="4.0844864" />
+      <trkpt lat="50.8619330" lon="4.0845662" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraat</name>
+    <desc>gemeente=Liedekerke, osm_way_id=109295343, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8762099" lon="4.0929584" />
+      <trkpt lat="50.8762242" lon="4.0930246" />
+      <trkpt lat="50.8763559" lon="4.0931591" />
+      <trkpt lat="50.8765043" lon="4.0932039" />
+      <trkpt lat="50.8766549" lon="4.0932103" />
+      <trkpt lat="50.8769451" lon="4.0932893" />
+      <trkpt lat="50.8771377" lon="4.0933397" />
+      <trkpt lat="50.8772851" lon="4.0934174" />
+      <trkpt lat="50.8774290" lon="4.0935337" />
+      <trkpt lat="50.8776061" lon="4.0936652" />
+      <trkpt lat="50.8776159" lon="4.0937391" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>8ste Zijweg</name>
+    <desc>gemeente=Liedekerke, osm_way_id=111401434, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8688157" lon="4.0906945" />
+      <trkpt lat="50.8692182" lon="4.0908838" />
+      <trkpt lat="50.8693946" lon="4.0909588" />
+      <trkpt lat="50.8696565" lon="4.0910705" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122665530</name>
+    <desc>gemeente=Liedekerke, osm_way_id=122665530, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8643226" lon="4.0867518" />
+      <trkpt lat="50.8638654" lon="4.0861411" />
+      <trkpt lat="50.8634100" lon="4.0854228" />
+      <trkpt lat="50.8632214" lon="4.0851320" />
+      <trkpt lat="50.8628363" lon="4.0855388" />
+      <trkpt lat="50.8626753" lon="4.0851296" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122665532</name>
+    <desc>gemeente=Liedekerke, osm_way_id=122665532, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8567290" lon="4.0924002" />
+      <trkpt lat="50.8567868" lon="4.0922153" />
+      <trkpt lat="50.8568706" lon="4.0919872" />
+      <trkpt lat="50.8569820" lon="4.0917053" />
+      <trkpt lat="50.8570319" lon="4.0915529" />
+      <trkpt lat="50.8570630" lon="4.0914334" />
+      <trkpt lat="50.8570817" lon="4.0913028" />
+      <trkpt lat="50.8571039" lon="4.0910364" />
+      <trkpt lat="50.8570992" lon="4.0907792" />
+      <trkpt lat="50.8570199" lon="4.0903306" />
+      <trkpt lat="50.8569930" lon="4.0901895" />
+      <trkpt lat="50.8575550" lon="4.0891283" />
+      <trkpt lat="50.8582376" lon="4.0880193" />
+      <trkpt lat="50.8585363" lon="4.0874558" />
+      <trkpt lat="50.8588999" lon="4.0869581" />
+      <trkpt lat="50.8593157" lon="4.0863260" />
+      <trkpt lat="50.8593405" lon="4.0862885" />
+      <trkpt lat="50.8595317" lon="4.0859017" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Aldriezen</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123033062, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8551076" lon="4.0845539" />
+      <trkpt lat="50.8553313" lon="4.0841585" />
+      <trkpt lat="50.8553552" lon="4.0837446" />
+      <trkpt lat="50.8554796" lon="4.0828165" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123033065</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123033065, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8577590" lon="4.0805066" />
+      <trkpt lat="50.8575682" lon="4.0811012" />
+      <trkpt lat="50.8574893" lon="4.0813150" />
+      <trkpt lat="50.8574705" lon="4.0813660" />
+      <trkpt lat="50.8570886" lon="4.0822518" />
+      <trkpt lat="50.8569763" lon="4.0823705" />
+      <trkpt lat="50.8568118" lon="4.0824561" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123033067</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123033067, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8568118" lon="4.0824561" />
+      <trkpt lat="50.8563688" lon="4.0825991" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123035120</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123035120, highway=footway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8525220" lon="4.0698875" />
+      <trkpt lat="50.8526225" lon="4.0697752" />
+      <trkpt lat="50.8527074" lon="4.0696437" />
+      <trkpt lat="50.8527694" lon="4.0695108" />
+      <trkpt lat="50.8528333" lon="4.0693793" />
+      <trkpt lat="50.8529272" lon="4.0691136" />
+      <trkpt lat="50.8530489" lon="4.0687160" />
+      <trkpt lat="50.8530613" lon="4.0686434" />
+      <trkpt lat="50.8530489" lon="4.0685543" />
+      <trkpt lat="50.8530327" lon="4.0684820" />
+      <trkpt lat="50.8530412" lon="4.0684228" />
+      <trkpt lat="50.8530660" lon="4.0683533" />
+      <trkpt lat="50.8531471" lon="4.0682306" />
+      <trkpt lat="50.8531866" lon="4.0681681" />
+      <trkpt lat="50.8533102" lon="4.0679723" />
+      <trkpt lat="50.8535698" lon="4.0675611" />
+      <trkpt lat="50.8539142" lon="4.0674683" />
+      <trkpt lat="50.8547371" lon="4.0674091" />
+      <trkpt lat="50.8551880" lon="4.0670909" />
+      <trkpt lat="50.8557757" lon="4.0666237" />
+      <trkpt lat="50.8560297" lon="4.0666170" />
+      <trkpt lat="50.8566019" lon="4.0666078" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123035121</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123035121, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8576004" lon="4.0642333" />
+      <trkpt lat="50.8575557" lon="4.0642108" />
+      <trkpt lat="50.8574066" lon="4.0641721" />
+      <trkpt lat="50.8571378" lon="4.0642569" />
+      <trkpt lat="50.8570299" lon="4.0643128" />
+      <trkpt lat="50.8569662" lon="4.0642883" />
+      <trkpt lat="50.8568341" lon="4.0642363" />
+      <trkpt lat="50.8566728" lon="4.0640531" />
+      <trkpt lat="50.8564781" lon="4.0639726" />
+      <trkpt lat="50.8562025" lon="4.0637622" />
+      <trkpt lat="50.8559907" lon="4.0636010" />
+      <trkpt lat="50.8556354" lon="4.0632682" />
+      <trkpt lat="50.8550422" lon="4.0632430" />
+      <trkpt lat="50.8548782" lon="4.0630639" />
+      <trkpt lat="50.8546630" lon="4.0631009" />
+      <trkpt lat="50.8543378" lon="4.0632403" />
+      <trkpt lat="50.8541499" lon="4.0632779" />
+      <trkpt lat="50.8538587" lon="4.0632860" />
+      <trkpt lat="50.8536436" lon="4.0633101" />
+      <trkpt lat="50.8535014" lon="4.0632806" />
+      <trkpt lat="50.8532156" lon="4.0632032" />
+      <trkpt lat="50.8531619" lon="4.0632103" />
+      <trkpt lat="50.8531404" lon="4.0632316" />
+      <trkpt lat="50.8531178" lon="4.0632772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123035122</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123035122, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8531178" lon="4.0632772" />
+      <trkpt lat="50.8528417" lon="4.0647460" />
+      <trkpt lat="50.8527246" lon="4.0654232" />
+      <trkpt lat="50.8525525" lon="4.0662996" />
+      <trkpt lat="50.8524044" lon="4.0671233" />
+      <trkpt lat="50.8523272" lon="4.0675650" />
+      <trkpt lat="50.8522578" lon="4.0679622" />
+      <trkpt lat="50.8521432" lon="4.0684224" />
+      <trkpt lat="50.8521021" lon="4.0685580" />
+      <trkpt lat="50.8520558" lon="4.0686300" />
+      <trkpt lat="50.8520291" lon="4.0686601" />
+      <trkpt lat="50.8518490" lon="4.0688814" />
+      <trkpt lat="50.8517706" lon="4.0689396" />
+      <trkpt lat="50.8517134" lon="4.0689743" />
+      <trkpt lat="50.8514804" lon="4.0689881" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123593234</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123593234, highway=footway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8605110" lon="4.0873390" />
+      <trkpt lat="50.8606502" lon="4.0868488" />
+      <trkpt lat="50.8614288" lon="4.0841650" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123593235</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123593235, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8588999" lon="4.0869581" />
+      <trkpt lat="50.8589387" lon="4.0870588" />
+      <trkpt lat="50.8600031" lon="4.0885874" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123593526</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123593526, highway=footway, surface=grass, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8600031" lon="4.0885874" />
+      <trkpt lat="50.8601066" lon="4.0884217" />
+      <trkpt lat="50.8603136" lon="4.0880129" />
+      <trkpt lat="50.8605110" lon="4.0873390" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123597091</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123597091, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8621230" lon="4.0845859" />
+      <trkpt lat="50.8621825" lon="4.0846293" />
+      <trkpt lat="50.8623789" lon="4.0847366" />
+      <trkpt lat="50.8626753" lon="4.0851296" />
+      <trkpt lat="50.8629670" lon="4.0847854" />
+      <trkpt lat="50.8632320" lon="4.0844462" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123597093</name>
+    <desc>gemeente=Liedekerke, osm_way_id=123597093, highway=footway, surface=unpaved, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8619330" lon="4.0845662" />
+      <trkpt lat="50.8619780" lon="4.0845964" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124811187</name>
+    <desc>gemeente=Liedekerke, osm_way_id=124811187, highway=footway, surface=wood, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8692104" lon="4.1166764" />
+      <trkpt lat="50.8692465" lon="4.1168098" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 128989560</name>
+    <desc>gemeente=Liedekerke, osm_way_id=128989560, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8758332" lon="4.1007660" />
+      <trkpt lat="50.8757849" lon="4.1006965" />
+      <trkpt lat="50.8754392" lon="4.1003025" />
+      <trkpt lat="50.8749586" lon="4.1005724" />
+      <trkpt lat="50.8745202" lon="4.1008821" />
+      <trkpt lat="50.8740717" lon="4.1011254" />
+      <trkpt lat="50.8736161" lon="4.1014015" />
+      <trkpt lat="50.8733941" lon="4.1012882" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588287</name>
+    <desc>gemeente=Liedekerke, osm_way_id=135588287, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8531438" lon="4.0740551" />
+      <trkpt lat="50.8531739" lon="4.0740585" />
+      <trkpt lat="50.8538135" lon="4.0733934" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136217307</name>
+    <desc>gemeente=Liedekerke, osm_way_id=136217307, highway=footway, surface=gravel, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8672867" lon="4.1071492" />
+      <trkpt lat="50.8679753" lon="4.1060606" />
+      <trkpt lat="50.8680584" lon="4.1059917" />
+      <trkpt lat="50.8681457" lon="4.1059819" />
+      <trkpt lat="50.8693374" lon="4.1065935" />
+      <trkpt lat="50.8694123" lon="4.1066932" />
+      <trkpt lat="50.8694690" lon="4.1068192" />
+      <trkpt lat="50.8696137" lon="4.1083686" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136217308</name>
+    <desc>gemeente=Liedekerke, osm_way_id=136217308, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8716965" lon="4.1125975" />
+      <trkpt lat="50.8698655" lon="4.1115609" />
+      <trkpt lat="50.8697910" lon="4.1117004" />
+      <trkpt lat="50.8697098" lon="4.1117862" />
+      <trkpt lat="50.8696014" lon="4.1118184" />
+      <trkpt lat="50.8690323" lon="4.1111743" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136224384</name>
+    <desc>gemeente=Liedekerke, osm_way_id=136224384, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8589411" lon="4.1099110" />
+      <trkpt lat="50.8584613" lon="4.1105526" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 140714032</name>
+    <desc>gemeente=Liedekerke, osm_way_id=140714032, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8553313" lon="4.0841585" />
+      <trkpt lat="50.8561524" lon="4.0850689" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zijweg 10</name>
+    <desc>gemeente=Liedekerke, osm_way_id=161536119, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8693651" lon="4.0914566" />
+      <trkpt lat="50.8696719" lon="4.0916986" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>6de Zijweg</name>
+    <desc>gemeente=Liedekerke, osm_way_id=161536124, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8691919" lon="4.0905001" />
+      <trkpt lat="50.8693101" lon="4.0905553" />
+      <trkpt lat="50.8694727" lon="4.0906620" />
+      <trkpt lat="50.8696149" lon="4.0907234" />
+      <trkpt lat="50.8696378" lon="4.0907244" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162533701</name>
+    <desc>gemeente=Liedekerke, osm_way_id=162533701, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8792714" lon="4.1074593" />
+      <trkpt lat="50.8792601" lon="4.1070378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162533703</name>
+    <desc>gemeente=Liedekerke, osm_way_id=162533703, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8785293" lon="4.1042170" />
+      <trkpt lat="50.8784362" lon="4.1039152" />
+      <trkpt lat="50.8783235" lon="4.1035355" />
+      <trkpt lat="50.8782467" lon="4.1032923" />
+      <trkpt lat="50.8781447" lon="4.1030060" />
+      <trkpt lat="50.8780885" lon="4.1027780" />
+      <trkpt lat="50.8779237" lon="4.1022684" />
+      <trkpt lat="50.8779258" lon="4.1021882" />
+      <trkpt lat="50.8779402" lon="4.1020696" />
+      <trkpt lat="50.8780170" lon="4.1016240" />
+      <trkpt lat="50.8780297" lon="4.1015059" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162533704</name>
+    <desc>gemeente=Liedekerke, osm_way_id=162533704, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8729888" lon="4.1037167" />
+      <trkpt lat="50.8732972" lon="4.1038332" />
+      <trkpt lat="50.8738050" lon="4.1040424" />
+      <trkpt lat="50.8744109" lon="4.1042999" />
+      <trkpt lat="50.8746072" lon="4.1043854" />
+      <trkpt lat="50.8751251" lon="4.1046111" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162533794</name>
+    <desc>gemeente=Liedekerke, osm_way_id=162533794, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8820640" lon="4.1056334" />
+      <trkpt lat="50.8821247" lon="4.1057001" />
+      <trkpt lat="50.8821479" lon="4.1057246" />
+      <trkpt lat="50.8822291" lon="4.1057642" />
+      <trkpt lat="50.8823239" lon="4.1058099" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163131475</name>
+    <desc>gemeente=Liedekerke, osm_way_id=163131475, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8587962" lon="4.0730743" />
+      <trkpt lat="50.8588567" lon="4.0751155" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163131476</name>
+    <desc>gemeente=Liedekerke, osm_way_id=163131476, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8587574" lon="4.0709979" />
+      <trkpt lat="50.8586271" lon="4.0713904" />
+      <trkpt lat="50.8587100" lon="4.0720545" />
+      <trkpt lat="50.8587837" lon="4.0726972" />
+      <trkpt lat="50.8587960" lon="4.0730215" />
+      <trkpt lat="50.8584306" lon="4.0740604" />
+      <trkpt lat="50.8581085" lon="4.0749021" />
+      <trkpt lat="50.8578622" lon="4.0755145" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163988695</name>
+    <desc>gemeente=Liedekerke, osm_way_id=163988695, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8597003" lon="4.0738089" />
+      <trkpt lat="50.8594806" lon="4.0737180" />
+      <trkpt lat="50.8593787" lon="4.0736480" />
+      <trkpt lat="50.8592635" lon="4.0735407" />
+      <trkpt lat="50.8589249" lon="4.0732188" />
+      <trkpt lat="50.8587962" lon="4.0730743" />
+      <trkpt lat="50.8587960" lon="4.0730215" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163988697</name>
+    <desc>gemeente=Liedekerke, osm_way_id=163988697, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8621865" lon="4.0789728" />
+      <trkpt lat="50.8623384" lon="4.0795867" />
+      <trkpt lat="50.8623660" lon="4.0796609" />
+      <trkpt lat="50.8624658" lon="4.0799211" />
+      <trkpt lat="50.8625324" lon="4.0800950" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meregrachtstraat</name>
+    <desc>gemeente=Liedekerke, osm_way_id=211246764, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8731500" lon="4.0939331" />
+      <trkpt lat="50.8732334" lon="4.0939560" />
+      <trkpt lat="50.8733794" lon="4.0939746" />
+      <trkpt lat="50.8736052" lon="4.0940057" />
+      <trkpt lat="50.8736921" lon="4.0940199" />
+      <trkpt lat="50.8738015" lon="4.0940111" />
+      <trkpt lat="50.8738710" lon="4.0939578" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 219639239</name>
+    <desc>gemeente=Liedekerke, osm_way_id=219639239, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8719591" lon="4.1111034" />
+      <trkpt lat="50.8721707" lon="4.1112182" />
+      <trkpt lat="50.8723521" lon="4.1113250" />
+      <trkpt lat="50.8725383" lon="4.1114651" />
+      <trkpt lat="50.8726271" lon="4.1114559" />
+      <trkpt lat="50.8727717" lon="4.1114076" />
+      <trkpt lat="50.8729506" lon="4.1112356" />
+      <trkpt lat="50.8730746" lon="4.1111017" />
+      <trkpt lat="50.8732296" lon="4.1108034" />
+      <trkpt lat="50.8733572" lon="4.1105204" />
+      <trkpt lat="50.8734719" lon="4.1102792" />
+      <trkpt lat="50.8735634" lon="4.1100725" />
+      <trkpt lat="50.8736390" lon="4.1099341" />
+      <trkpt lat="50.8737371" lon="4.1097754" />
+      <trkpt lat="50.8738706" lon="4.1094548" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 221032902</name>
+    <desc>gemeente=Liedekerke, osm_way_id=221032902, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8510699" lon="4.0982182" />
+      <trkpt lat="50.8509868" lon="4.0981470" />
+      <trkpt lat="50.8508253" lon="4.0979494" />
+      <trkpt lat="50.8503330" lon="4.0970529" />
+      <trkpt lat="50.8495713" lon="4.0964303" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Holstraat</name>
+    <desc>gemeente=Liedekerke, osm_way_id=255415794, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8562074" lon="4.0787957" />
+      <trkpt lat="50.8562535" lon="4.0787781" />
+      <trkpt lat="50.8563051" lon="4.0786890" />
+      <trkpt lat="50.8569273" lon="4.0776332" />
+      <trkpt lat="50.8570331" lon="4.0774532" />
+      <trkpt lat="50.8570387" lon="4.0774406" />
+      <trkpt lat="50.8571378" lon="4.0772989" />
+      <trkpt lat="50.8571078" lon="4.0772312" />
+      <trkpt lat="50.8570471" lon="4.0770879" />
+      <trkpt lat="50.8569482" lon="4.0769701" />
+      <trkpt lat="50.8563930" lon="4.0764713" />
+      <trkpt lat="50.8563382" lon="4.0764520" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 255416392</name>
+    <desc>gemeente=Liedekerke, osm_way_id=255416392, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8623353" lon="4.0802736" />
+      <trkpt lat="50.8623107" lon="4.0801072" />
+      <trkpt lat="50.8623203" lon="4.0800301" />
+      <trkpt lat="50.8623660" lon="4.0796609" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 255793843</name>
+    <desc>gemeente=Liedekerke, osm_way_id=255793843, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8797134" lon="4.1038443" />
+      <trkpt lat="50.8796291" lon="4.1038695" />
+      <trkpt lat="50.8791646" lon="4.1040229" />
+      <trkpt lat="50.8785293" lon="4.1042170" />
+      <trkpt lat="50.8778731" lon="4.1045536" />
+      <trkpt lat="50.8777364" lon="4.1046005" />
+      <trkpt lat="50.8777034" lon="4.1046347" />
+      <trkpt lat="50.8776848" lon="4.1047072" />
+      <trkpt lat="50.8776874" lon="4.1047782" />
+      <trkpt lat="50.8777816" lon="4.1056193" />
+      <trkpt lat="50.8777715" lon="4.1056837" />
+      <trkpt lat="50.8777308" lon="4.1057159" />
+      <trkpt lat="50.8776604" lon="4.1056893" />
+      <trkpt lat="50.8769680" lon="4.1053962" />
+      <trkpt lat="50.8751251" lon="4.1046111" />
+      <trkpt lat="50.8754829" lon="4.1028357" />
+      <trkpt lat="50.8756744" lon="4.1012583" />
+      <trkpt lat="50.8756807" lon="4.1012088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 256190534</name>
+    <desc>gemeente=Liedekerke, osm_way_id=256190534, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8571378" lon="4.0772989" />
+      <trkpt lat="50.8572690" lon="4.0771188" />
+      <trkpt lat="50.8573825" lon="4.0768696" />
+      <trkpt lat="50.8574765" lon="4.0766419" />
+      <trkpt lat="50.8575704" lon="4.0763839" />
+      <trkpt lat="50.8578448" lon="4.0756104" />
+      <trkpt lat="50.8578622" lon="4.0755145" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 258007115</name>
+    <desc>gemeente=Liedekerke, osm_way_id=258007115, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8685643" lon="4.0908362" />
+      <trkpt lat="50.8687822" lon="4.0909898" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 325693173</name>
+    <desc>gemeente=Liedekerke, osm_way_id=325693173, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8662397" lon="4.0801123" />
+      <trkpt lat="50.8656613" lon="4.0792962" />
+      <trkpt lat="50.8656711" lon="4.0792754" />
+      <trkpt lat="50.8657762" lon="4.0790691" />
+      <trkpt lat="50.8657816" lon="4.0790431" />
+      <trkpt lat="50.8657795" lon="4.0790136" />
+      <trkpt lat="50.8657718" lon="4.0789928" />
+      <trkpt lat="50.8650704" lon="4.0780428" />
+      <trkpt lat="50.8650616" lon="4.0780237" />
+      <trkpt lat="50.8650595" lon="4.0779907" />
+      <trkpt lat="50.8650770" lon="4.0779405" />
+      <trkpt lat="50.8653374" lon="4.0773857" />
+      <trkpt lat="50.8649891" lon="4.0769181" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 390604290</name>
+    <desc>gemeente=Liedekerke, osm_way_id=390604290, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8597587" lon="4.0954707" />
+      <trkpt lat="50.8599287" lon="4.0957145" />
+      <trkpt lat="50.8602440" lon="4.0960667" />
+      <trkpt lat="50.8604452" lon="4.0962513" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 390604696</name>
+    <desc>gemeente=Liedekerke, osm_way_id=390604696, highway=track, surface=fine_gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8543753" lon="4.1161415" />
+      <trkpt lat="50.8542826" lon="4.1163500" />
+      <trkpt lat="50.8541721" lon="4.1165565" />
+      <trkpt lat="50.8538058" lon="4.1172327" />
+      <trkpt lat="50.8536662" lon="4.1174912" />
+      <trkpt lat="50.8536472" lon="4.1176011" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 390604697</name>
+    <desc>gemeente=Liedekerke, osm_way_id=390604697, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8573255" lon="4.1178507" />
+      <trkpt lat="50.8573044" lon="4.1178062" />
+      <trkpt lat="50.8570354" lon="4.1171819" />
+      <trkpt lat="50.8568920" lon="4.1168502" />
+      <trkpt lat="50.8567454" lon="4.1165159" />
+      <trkpt lat="50.8565968" lon="4.1161884" />
+      <trkpt lat="50.8563979" lon="4.1157011" />
+      <trkpt lat="50.8561337" lon="4.1150900" />
+      <trkpt lat="50.8559390" lon="4.1146452" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 390604838</name>
+    <desc>gemeente=Liedekerke, osm_way_id=390604838, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8559390" lon="4.1146452" />
+      <trkpt lat="50.8555139" lon="4.1136625" />
+      <trkpt lat="50.8552296" lon="4.1130394" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 426006898</name>
+    <desc>gemeente=Liedekerke, osm_way_id=426006898, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8819085" lon="4.0913755" />
+      <trkpt lat="50.8818131" lon="4.0913914" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 426006900</name>
+    <desc>gemeente=Liedekerke, osm_way_id=426006900, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8808863" lon="4.0912742" />
+      <trkpt lat="50.8807829" lon="4.0912347" />
+      <trkpt lat="50.8807325" lon="4.0915032" />
+      <trkpt lat="50.8806925" lon="4.0915759" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 426006902</name>
+    <desc>gemeente=Liedekerke, osm_way_id=426006902, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8823759" lon="4.0920600" />
+      <trkpt lat="50.8823593" lon="4.0920302" />
+      <trkpt lat="50.8821627" lon="4.0918706" />
+      <trkpt lat="50.8821056" lon="4.0918198" />
+      <trkpt lat="50.8819635" lon="4.0914348" />
+      <trkpt lat="50.8819369" lon="4.0913681" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 426006903</name>
+    <desc>gemeente=Liedekerke, osm_way_id=426006903, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8734645" lon="4.0855978" />
+      <trkpt lat="50.8733566" lon="4.0857447" />
+      <trkpt lat="50.8733305" lon="4.0857676" />
+      <trkpt lat="50.8732970" lon="4.0857793" />
+      <trkpt lat="50.8732050" lon="4.0857737" />
+      <trkpt lat="50.8731801" lon="4.0857694" />
+      <trkpt lat="50.8731594" lon="4.0857514" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 439458768</name>
+    <desc>gemeente=Liedekerke, osm_way_id=439458768, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8576374" lon="4.1121811" />
+      <trkpt lat="50.8571122" lon="4.1127333" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477967413</name>
+    <desc>gemeente=Liedekerke, osm_way_id=477967413, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8690596" lon="4.0817704" />
+      <trkpt lat="50.8692750" lon="4.0820030" />
+      <trkpt lat="50.8696372" lon="4.0823892" />
+      <trkpt lat="50.8698040" lon="4.0825582" />
+      <trkpt lat="50.8698319" lon="4.0825072" />
+      <trkpt lat="50.8700011" lon="4.0826777" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vijfhoekstraat</name>
+    <desc>gemeente=Liedekerke, osm_way_id=477967473, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8675527" lon="4.0818199" />
+      <trkpt lat="50.8677888" lon="4.0822108" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477967677</name>
+    <desc>gemeente=Liedekerke, osm_way_id=477967677, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8612291" lon="4.0823536" />
+      <trkpt lat="50.8606515" lon="4.0835350" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477967758</name>
+    <desc>gemeente=Liedekerke, osm_way_id=477967758, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8632301" lon="4.0794817" />
+      <trkpt lat="50.8632288" lon="4.0793972" />
+      <trkpt lat="50.8632339" lon="4.0793167" />
+      <trkpt lat="50.8632458" lon="4.0792939" />
+      <trkpt lat="50.8632872" lon="4.0792725" />
+      <trkpt lat="50.8633609" lon="4.0792054" />
+      <trkpt lat="50.8634117" lon="4.0790941" />
+      <trkpt lat="50.8634627" lon="4.0789770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477967759</name>
+    <desc>gemeente=Liedekerke, osm_way_id=477967759, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8633228" lon="4.0786394" />
+      <trkpt lat="50.8633357" lon="4.0786153" />
+      <trkpt lat="50.8633346" lon="4.0785630" />
+      <trkpt lat="50.8633313" lon="4.0785013" />
+      <trkpt lat="50.8633330" lon="4.0784517" />
+      <trkpt lat="50.8633550" lon="4.0783940" />
+      <trkpt lat="50.8634049" lon="4.0782666" />
+      <trkpt lat="50.8635657" lon="4.0779971" />
+      <trkpt lat="50.8636055" lon="4.0779327" />
+      <trkpt lat="50.8636258" lon="4.0778589" />
+      <trkpt lat="50.8636411" lon="4.0777463" />
+      <trkpt lat="50.8636614" lon="4.0776417" />
+      <trkpt lat="50.8636944" lon="4.0775518" />
+      <trkpt lat="50.8637325" lon="4.0775035" />
+      <trkpt lat="50.8637790" lon="4.0775009" />
+      <trkpt lat="50.8638243" lon="4.0775397" />
+      <trkpt lat="50.8640461" lon="4.0779233" />
+      <trkpt lat="50.8641680" lon="4.0781379" />
+      <trkpt lat="50.8641731" lon="4.0781969" />
+      <trkpt lat="50.8641629" lon="4.0782693" />
+      <trkpt lat="50.8641341" lon="4.0783444" />
+      <trkpt lat="50.8639781" lon="4.0785811" />
+      <trkpt lat="50.8636281" lon="4.0791871" />
+      <trkpt lat="50.8635604" lon="4.0793178" />
+      <trkpt lat="50.8635128" lon="4.0793797" />
+      <trkpt lat="50.8634485" lon="4.0794361" />
+      <trkpt lat="50.8633926" lon="4.0794495" />
+      <trkpt lat="50.8633401" lon="4.0794468" />
+      <trkpt lat="50.8633046" lon="4.0794387" />
+      <trkpt lat="50.8632674" lon="4.0794495" />
+      <trkpt lat="50.8632301" lon="4.0794817" />
+      <trkpt lat="50.8632047" lon="4.0795085" />
+      <trkpt lat="50.8631675" lon="4.0795299" />
+      <trkpt lat="50.8631167" lon="4.0795460" />
+      <trkpt lat="50.8630761" lon="4.0795594" />
+      <trkpt lat="50.8630286" lon="4.0795594" />
+      <trkpt lat="50.8629762" lon="4.0795702" />
+      <trkpt lat="50.8629271" lon="4.0795943" />
+      <trkpt lat="50.8628458" lon="4.0796372" />
+      <trkpt lat="50.8624658" lon="4.0799211" />
+      <trkpt lat="50.8623203" lon="4.0800301" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477968035</name>
+    <desc>gemeente=Liedekerke, osm_way_id=477968035, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8620029" lon="4.0782276" />
+      <trkpt lat="50.8620008" lon="4.0784296" />
+      <trkpt lat="50.8615065" lon="4.0787930" />
+      <trkpt lat="50.8610383" lon="4.0789767" />
+      <trkpt lat="50.8609147" lon="4.0790425" />
+      <trkpt lat="50.8608572" lon="4.0790827" />
+      <trkpt lat="50.8608132" lon="4.0791430" />
+      <trkpt lat="50.8607954" lon="4.0792423" />
+      <trkpt lat="50.8608174" lon="4.0793402" />
+      <trkpt lat="50.8608318" lon="4.0793582" />
+      <trkpt lat="50.8607612" lon="4.0794534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477968082</name>
+    <desc>gemeente=Liedekerke, osm_way_id=477968082, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8601307" lon="4.0802115" />
+      <trkpt lat="50.8602466" lon="4.0803702" />
+      <trkpt lat="50.8603606" lon="4.0805319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478444770</name>
+    <desc>gemeente=Liedekerke, osm_way_id=478444770, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8765106" lon="4.0972292" />
+      <trkpt lat="50.8767034" lon="4.0969266" />
+      <trkpt lat="50.8767119" lon="4.0969427" />
+      <trkpt lat="50.8767220" lon="4.0969280" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478445649</name>
+    <desc>gemeente=Liedekerke, osm_way_id=478445649, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8750289" lon="4.0981686" />
+      <trkpt lat="50.8751648" lon="4.0983805" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478445650</name>
+    <desc>gemeente=Liedekerke, osm_way_id=478445650, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8760939" lon="4.0968895" />
+      <trkpt lat="50.8759886" lon="4.0970796" />
+      <trkpt lat="50.8759649" lon="4.0971708" />
+      <trkpt lat="50.8754859" lon="4.0976939" />
+      <trkpt lat="50.8750899" lon="4.0981016" />
+      <trkpt lat="50.8750289" lon="4.0981686" />
+      <trkpt lat="50.8748847" lon="4.0979312" />
+      <trkpt lat="50.8748364" lon="4.0978508" />
+      <trkpt lat="50.8747679" lon="4.0976804" />
+      <trkpt lat="50.8745961" lon="4.0971225" />
+      <trkpt lat="50.8745929" lon="4.0970955" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 498298399</name>
+    <desc>gemeente=Liedekerke, osm_way_id=498298399, highway=track, surface=compacted, tracktype=grade5, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.8552397" lon="4.1054025" />
+      <trkpt lat="50.8550737" lon="4.1052175" />
+      <trkpt lat="50.8548325" lon="4.1049626" />
+      <trkpt lat="50.8544066" lon="4.1045020" />
+      <trkpt lat="50.8541539" lon="4.1042343" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 498298400</name>
+    <desc>gemeente=Liedekerke, osm_way_id=498298400, highway=track, surface=compacted, tracktype=grade3, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.8556689" lon="4.1104960" />
+      <trkpt lat="50.8546868" lon="4.1094688" />
+      <trkpt lat="50.8540197" lon="4.1087741" />
+      <trkpt lat="50.8535828" lon="4.1082698" />
+      <trkpt lat="50.8533244" lon="4.1079893" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 498316090</name>
+    <desc>gemeente=Liedekerke, osm_way_id=498316090, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8715456" lon="4.0808348" />
+      <trkpt lat="50.8715900" lon="4.0809327" />
+      <trkpt lat="50.8716501" lon="4.0811554" />
+      <trkpt lat="50.8716704" lon="4.0812412" />
+      <trkpt lat="50.8716755" lon="4.0813324" />
+      <trkpt lat="50.8716670" lon="4.0814142" />
+      <trkpt lat="50.8716012" lon="4.0815580" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 542460630</name>
+    <desc>gemeente=Liedekerke, osm_way_id=542460630, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8807795" lon="4.0856388" />
+      <trkpt lat="50.8807239" lon="4.0856060" />
+      <trkpt lat="50.8806810" lon="4.0856060" />
+      <trkpt lat="50.8806365" lon="4.0856060" />
+      <trkpt lat="50.8806190" lon="4.0856136" />
+      <trkpt lat="50.8805745" lon="4.0856715" />
+      <trkpt lat="50.8804744" lon="4.0858226" />
+      <trkpt lat="50.8804220" lon="4.0859007" />
+      <trkpt lat="50.8802615" lon="4.0860745" />
+      <trkpt lat="50.8802027" lon="4.0861349" />
+      <trkpt lat="50.8799913" lon="4.0865279" />
+      <trkpt lat="50.8797768" lon="4.0870140" />
+      <trkpt lat="50.8797148" lon="4.0871475" />
+      <trkpt lat="50.8795479" lon="4.0874069" />
+      <trkpt lat="50.8794065" lon="4.0876159" />
+      <trkpt lat="50.8792158" lon="4.0879031" />
+      <trkpt lat="50.8791634" lon="4.0880340" />
+      <trkpt lat="50.8790076" lon="4.0885176" />
+      <trkpt lat="50.8789838" lon="4.0886058" />
+      <trkpt lat="50.8789536" lon="4.0886914" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552220522</name>
+    <desc>gemeente=Liedekerke, osm_way_id=552220522, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8593157" lon="4.0863260" />
+      <trkpt lat="50.8588504" lon="4.0850928" />
+      <trkpt lat="50.8581189" lon="4.0830705" />
+      <trkpt lat="50.8575128" lon="4.0813726" />
+      <trkpt lat="50.8574893" lon="4.0813150" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552555684</name>
+    <desc>gemeente=Liedekerke, osm_way_id=552555684, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8680779" lon="4.0986800" />
+      <trkpt lat="50.8677180" lon="4.0993595" />
+      <trkpt lat="50.8675147" lon="4.0998315" />
+      <trkpt lat="50.8674488" lon="4.0999845" />
+      <trkpt lat="50.8671153" lon="4.1007945" />
+      <trkpt lat="50.8669748" lon="4.1011003" />
+      <trkpt lat="50.8668750" lon="4.1010598" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552832102</name>
+    <desc>gemeente=Liedekerke, osm_way_id=552832102, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8542280" lon="4.0696299" />
+      <trkpt lat="50.8544142" lon="4.0698016" />
+      <trkpt lat="50.8552270" lon="4.0701556" />
+      <trkpt lat="50.8552570" lon="4.0701959" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 566633521</name>
+    <desc>gemeente=Liedekerke, osm_way_id=566633521, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8625412" lon="4.0882552" />
+      <trkpt lat="50.8627443" lon="4.0888077" />
+      <trkpt lat="50.8628002" lon="4.0889418" />
+      <trkpt lat="50.8629975" lon="4.0891834" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588966155</name>
+    <desc>gemeente=Liedekerke, osm_way_id=588966155, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8604696" lon="4.1028040" />
+      <trkpt lat="50.8599119" lon="4.1020659" />
+      <trkpt lat="50.8597612" lon="4.1020846" />
+      <trkpt lat="50.8596122" lon="4.1022831" />
+      <trkpt lat="50.8594040" lon="4.1022536" />
+      <trkpt lat="50.8592059" lon="4.1024896" />
+      <trkpt lat="50.8590281" lon="4.1026720" />
+      <trkpt lat="50.8587759" lon="4.1033185" />
+      <trkpt lat="50.8587826" lon="4.1034311" />
+      <trkpt lat="50.8588791" lon="4.1036832" />
+      <trkpt lat="50.8588786" lon="4.1037542" />
+      <trkpt lat="50.8588774" lon="4.1039380" />
+      <trkpt lat="50.8588504" lon="4.1041338" />
+      <trkpt lat="50.8588690" lon="4.1042867" />
+      <trkpt lat="50.8589113" lon="4.1044396" />
+      <trkpt lat="50.8595411" lon="4.1054079" />
+      <trkpt lat="50.8606772" lon="4.1071030" />
+      <trkpt lat="50.8607314" lon="4.1070709" />
+      <trkpt lat="50.8608973" lon="4.1068214" />
+      <trkpt lat="50.8609691" lon="4.1067979" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 592158971</name>
+    <desc>gemeente=Liedekerke, osm_way_id=592158971, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8752934" lon="4.0859579" />
+      <trkpt lat="50.8754093" lon="4.0861215" />
+      <trkpt lat="50.8754203" lon="4.0861335" />
+      <trkpt lat="50.8754330" lon="4.0861630" />
+      <trkpt lat="50.8754220" lon="4.0861939" />
+      <trkpt lat="50.8753975" lon="4.0862167" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 592158972</name>
+    <desc>gemeente=Liedekerke, osm_way_id=592158972, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8761811" lon="4.0854871" />
+      <trkpt lat="50.8759644" lon="4.0856212" />
+      <trkpt lat="50.8758629" lon="4.0857232" />
+      <trkpt lat="50.8754330" lon="4.0861630" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 592159029</name>
+    <desc>gemeente=Liedekerke, osm_way_id=592159029, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8826425" lon="4.0903071" />
+      <trkpt lat="50.8824242" lon="4.0917152" />
+      <trkpt lat="50.8823759" lon="4.0920600" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Graesbaan</name>
+    <desc>gemeente=Liedekerke, osm_way_id=704797439, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8612291" lon="4.0823536" />
+      <trkpt lat="50.8608718" lon="4.0813965" />
+      <trkpt lat="50.8607043" lon="4.0810335" />
+      <trkpt lat="50.8603989" lon="4.0805898" />
+      <trkpt lat="50.8603606" lon="4.0805319" />
+      <trkpt lat="50.8603420" lon="4.0804644" />
+      <trkpt lat="50.8603414" lon="4.0803838" />
+      <trkpt lat="50.8603591" lon="4.0803253" />
+      <trkpt lat="50.8604238" lon="4.0802059" />
+      <trkpt lat="50.8605671" lon="4.0800864" />
+      <trkpt lat="50.8606485" lon="4.0800367" />
+      <trkpt lat="50.8607519" lon="4.0800626" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keirekenslos</name>
+    <desc>gemeente=Liedekerke, osm_way_id=704797448, highway=unclassified, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8569647" lon="4.0696104" />
+      <trkpt lat="50.8568851" lon="4.0695684" />
+      <trkpt lat="50.8567755" lon="4.0695254" />
+      <trkpt lat="50.8567185" lon="4.0695152" />
+      <trkpt lat="50.8566498" lon="4.0695196" />
+      <trkpt lat="50.8565625" lon="4.0695492" />
+      <trkpt lat="50.8564117" lon="4.0696143" />
+      <trkpt lat="50.8561804" lon="4.0697192" />
+      <trkpt lat="50.8559432" lon="4.0698446" />
+      <trkpt lat="50.8557731" lon="4.0699295" />
+      <trkpt lat="50.8555311" lon="4.0700448" />
+      <trkpt lat="50.8553270" lon="4.0701460" />
+      <trkpt lat="50.8552667" lon="4.0701738" />
+      <trkpt lat="50.8552570" lon="4.0701959" />
+      <trkpt lat="50.8551857" lon="4.0703584" />
+      <trkpt lat="50.8551197" lon="4.0705348" />
+      <trkpt lat="50.8548478" lon="4.0712722" />
+      <trkpt lat="50.8546516" lon="4.0717860" />
+      <trkpt lat="50.8545618" lon="4.0720094" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kadospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=808335336, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8806563" lon="4.0977592" />
+      <trkpt lat="50.8805836" lon="4.0980440" />
+      <trkpt lat="50.8805421" lon="4.0982385" />
+      <trkpt lat="50.8805559" lon="4.0985388" />
+      <trkpt lat="50.8804476" lon="4.0989384" />
+      <trkpt lat="50.8803156" lon="4.0994329" />
+      <trkpt lat="50.8798028" lon="4.0988204" />
+      <trkpt lat="50.8796539" lon="4.0986916" />
+      <trkpt lat="50.8794491" lon="4.0985978" />
+      <trkpt lat="50.8791374" lon="4.0984341" />
+      <trkpt lat="50.8790499" lon="4.0983174" />
+      <trkpt lat="50.8790224" lon="4.0982146" />
+      <trkpt lat="50.8789845" lon="4.0979788" />
+      <trkpt lat="50.8789871" lon="4.0979004" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 808347227</name>
+    <desc>gemeente=Liedekerke, osm_way_id=808347227, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8754829" lon="4.1028357" />
+      <trkpt lat="50.8753602" lon="4.1027927" />
+      <trkpt lat="50.8751537" lon="4.1027820" />
+      <trkpt lat="50.8750031" lon="4.1028142" />
+      <trkpt lat="50.8749320" lon="4.1028866" />
+      <trkpt lat="50.8749066" lon="4.1029268" />
+      <trkpt lat="50.8748271" lon="4.1033024" />
+      <trkpt lat="50.8746072" lon="4.1043854" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825418962</name>
+    <desc>gemeente=Liedekerke, osm_way_id=825418962, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8508253" lon="4.0979494" />
+      <trkpt lat="50.8504620" lon="4.0982263" />
+      <trkpt lat="50.8504577" lon="4.0982893" />
+      <trkpt lat="50.8492953" lon="4.0990108" />
+      <trkpt lat="50.8492554" lon="4.0989974" />
+      <trkpt lat="50.8487700" lon="4.0992765" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825425724</name>
+    <desc>gemeente=Liedekerke, osm_way_id=825425724, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8572582" lon="4.0748673" />
+      <trkpt lat="50.8573367" lon="4.0746859" />
+      <trkpt lat="50.8576719" lon="4.0741146" />
+      <trkpt lat="50.8582967" lon="4.0723819" />
+      <trkpt lat="50.8586271" lon="4.0713904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825425725</name>
+    <desc>gemeente=Liedekerke, osm_way_id=825425725, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8541687" lon="4.0730877" />
+      <trkpt lat="50.8533501" lon="4.0726126" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825426006</name>
+    <desc>gemeente=Liedekerke, osm_way_id=825426006, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8531866" lon="4.0681681" />
+      <trkpt lat="50.8529461" lon="4.0679428" />
+      <trkpt lat="50.8528395" lon="4.0678248" />
+      <trkpt lat="50.8524195" lon="4.0675780" />
+      <trkpt lat="50.8523272" lon="4.0675650" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825426007</name>
+    <desc>gemeente=Liedekerke, osm_way_id=825426007, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8544820" lon="4.0690935" />
+      <trkpt lat="50.8546716" lon="4.0687931" />
+      <trkpt lat="50.8547190" lon="4.0685731" />
+      <trkpt lat="50.8547371" lon="4.0674091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825426008</name>
+    <desc>gemeente=Liedekerke, osm_way_id=825426008, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8533102" lon="4.0679723" />
+      <trkpt lat="50.8544820" lon="4.0690935" />
+      <trkpt lat="50.8542280" lon="4.0696299" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825427020</name>
+    <desc>gemeente=Liedekerke, osm_way_id=825427020, highway=path, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8730719" lon="4.1001695" />
+      <trkpt lat="50.8731725" lon="4.1002965" />
+      <trkpt lat="50.8735327" lon="4.1008274" />
+      <trkpt lat="50.8734091" lon="4.1012210" />
+      <trkpt lat="50.8733941" lon="4.1012882" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825427022</name>
+    <desc>gemeente=Liedekerke, osm_way_id=825427022, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8699368" lon="4.1013962" />
+      <trkpt lat="50.8697509" lon="4.1019747" />
+      <trkpt lat="50.8694073" lon="4.1028678" />
+      <trkpt lat="50.8693616" lon="4.1030019" />
+      <trkpt lat="50.8693396" lon="4.1030234" />
+      <trkpt lat="50.8693024" lon="4.1030315" />
+      <trkpt lat="50.8692279" lon="4.1029912" />
+      <trkpt lat="50.8691450" lon="4.1029510" />
+      <trkpt lat="50.8689875" lon="4.1027927" />
+      <trkpt lat="50.8685220" lon="4.1024306" />
+      <trkpt lat="50.8680938" lon="4.1020498" />
+      <trkpt lat="50.8678297" lon="4.1018003" />
+      <trkpt lat="50.8673557" lon="4.1013765" />
+      <trkpt lat="50.8672457" lon="4.1012585" />
+      <trkpt lat="50.8671119" lon="4.1011834" />
+      <trkpt lat="50.8669748" lon="4.1011003" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 827800329</name>
+    <desc>gemeente=Liedekerke, osm_way_id=827800329, highway=path, surface=ground, bicycle=no, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8694123" lon="4.1066932" />
+      <trkpt lat="50.8693139" lon="4.1056037" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 827800330</name>
+    <desc>gemeente=Liedekerke, osm_way_id=827800330, highway=path, surface=ground, bicycle=no, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8693503" lon="4.1054835" />
+      <trkpt lat="50.8693780" lon="4.1054054" />
+      <trkpt lat="50.8694412" lon="4.1052577" />
+      <trkpt lat="50.8697815" lon="4.1047702" />
+      <trkpt lat="50.8698390" lon="4.1047347" />
+      <trkpt lat="50.8698931" lon="4.1047293" />
+      <trkpt lat="50.8700675" lon="4.1048768" />
+      <trkpt lat="50.8704213" lon="4.1051531" />
+      <trkpt lat="50.8705579" lon="4.1052021" />
+      <trkpt lat="50.8708374" lon="4.1044005" />
+      <trkpt lat="50.8709090" lon="4.1043758" />
+      <trkpt lat="50.8714350" lon="4.1029433" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 827800331</name>
+    <desc>gemeente=Liedekerke, osm_way_id=827800331, highway=path, surface=wood, bicycle=no, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8693139" lon="4.1056037" />
+      <trkpt lat="50.8693503" lon="4.1054835" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 827806685</name>
+    <desc>gemeente=Liedekerke, osm_way_id=827806685, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8689642" lon="4.1110972" />
+      <trkpt lat="50.8687009" lon="4.1107992" />
+      <trkpt lat="50.8685587" lon="4.1107777" />
+      <trkpt lat="50.8673209" lon="4.1128286" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 827806686</name>
+    <desc>gemeente=Liedekerke, osm_way_id=827806686, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8690323" lon="4.1111743" />
+      <trkpt lat="50.8689642" lon="4.1110972" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946573607</name>
+    <desc>gemeente=Liedekerke, osm_way_id=946573607, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8702825" lon="4.0771843" />
+      <trkpt lat="50.8702257" lon="4.0772259" />
+      <trkpt lat="50.8701580" lon="4.0772487" />
+      <trkpt lat="50.8700616" lon="4.0772970" />
+      <trkpt lat="50.8700192" lon="4.0773694" />
+      <trkpt lat="50.8699541" lon="4.0774311" />
+      <trkpt lat="50.8698965" lon="4.0774459" />
+      <trkpt lat="50.8698601" lon="4.0775317" />
+      <trkpt lat="50.8698203" lon="4.0775773" />
+      <trkpt lat="50.8697484" lon="4.0776014" />
+      <trkpt lat="50.8697044" lon="4.0775505" />
+      <trkpt lat="50.8696824" lon="4.0774754" />
+      <trkpt lat="50.8696435" lon="4.0773989" />
+      <trkpt lat="50.8695893" lon="4.0773185" />
+      <trkpt lat="50.8695478" lon="4.0772487" />
+      <trkpt lat="50.8695563" lon="4.0771991" />
+      <trkpt lat="50.8695876" lon="4.0771535" />
+      <trkpt lat="50.8696604" lon="4.0771052" />
+      <trkpt lat="50.8697196" lon="4.0770395" />
+      <trkpt lat="50.8697374" lon="4.0770449" />
+      <trkpt lat="50.8697662" lon="4.0772970" />
+      <trkpt lat="50.8697950" lon="4.0773211" />
+      <trkpt lat="50.8698635" lon="4.0773439" />
+      <trkpt lat="50.8698965" lon="4.0774459" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946573608</name>
+    <desc>gemeente=Liedekerke, osm_way_id=946573608, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8706641" lon="4.0763153" />
+      <trkpt lat="50.8708061" lon="4.0766508" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946573609</name>
+    <desc>gemeente=Liedekerke, osm_way_id=946573609, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8706701" lon="4.0767767" />
+      <trkpt lat="50.8704077" lon="4.0762255" />
+      <trkpt lat="50.8703620" lon="4.0761611" />
+      <trkpt lat="50.8701767" lon="4.0759546" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006563929</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006563929, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8621218" lon="4.0946483" />
+      <trkpt lat="50.8630107" lon="4.0957500" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006563930</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006563930, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8607146" lon="4.0932865" />
+      <trkpt lat="50.8619859" lon="4.0946808" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006563931</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006563931, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8627765" lon="4.0928692" />
+      <trkpt lat="50.8627799" lon="4.0929390" />
+      <trkpt lat="50.8627697" lon="4.0930335" />
+      <trkpt lat="50.8627595" lon="4.0931140" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006563932</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006563932, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8628577" lon="4.0925387" />
+      <trkpt lat="50.8627587" lon="4.0925601" />
+      <trkpt lat="50.8627452" lon="4.0924314" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006563933</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006563933, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8623833" lon="4.0926694" />
+      <trkpt lat="50.8624447" lon="4.0926030" />
+      <trkpt lat="50.8625027" lon="4.0925561" />
+      <trkpt lat="50.8625666" lon="4.0925266" />
+      <trkpt lat="50.8626127" lon="4.0929148" />
+      <trkpt lat="50.8627765" lon="4.0928692" />
+      <trkpt lat="50.8628527" lon="4.0928417" />
+      <trkpt lat="50.8628815" lon="4.0927961" />
+      <trkpt lat="50.8628781" lon="4.0926915" />
+      <trkpt lat="50.8628671" lon="4.0925816" />
+      <trkpt lat="50.8627680" lon="4.0926097" />
+      <trkpt lat="50.8627629" lon="4.0925843" />
+      <trkpt lat="50.8628603" lon="4.0925601" />
+      <trkpt lat="50.8628577" lon="4.0925387" />
+      <trkpt lat="50.8629779" lon="4.0923442" />
+      <trkpt lat="50.8629919" lon="4.0922896" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006563935</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006563935, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8622517" lon="4.0917689" />
+      <trkpt lat="50.8623203" lon="4.0917635" />
+      <trkpt lat="50.8623668" lon="4.0921490" />
+      <trkpt lat="50.8626046" lon="4.0920854" />
+      <trkpt lat="50.8626296" lon="4.0920472" />
+      <trkpt lat="50.8626411" lon="4.0919901" />
+      <trkpt lat="50.8626207" lon="4.0918158" />
+      <trkpt lat="50.8625225" lon="4.0918426" />
+      <trkpt lat="50.8625200" lon="4.0918151" />
+      <trkpt lat="50.8626178" lon="4.0917876" />
+      <trkpt lat="50.8626144" lon="4.0917642" />
+      <trkpt lat="50.8625416" lon="4.0917863" />
+      <trkpt lat="50.8625259" lon="4.0916656" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006563938</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006563938, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8628245" lon="4.0931167" />
+      <trkpt lat="50.8626783" lon="4.0935096" />
+      <trkpt lat="50.8631108" lon="4.0940930" />
+      <trkpt lat="50.8631041" lon="4.0941614" />
+      <trkpt lat="50.8630939" lon="4.0942459" />
+      <trkpt lat="50.8630830" lon="4.0943798" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006563939</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006563939, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8623312" lon="4.0908918" />
+      <trkpt lat="50.8622838" lon="4.0911546" />
+      <trkpt lat="50.8622517" lon="4.0917689" />
+      <trkpt lat="50.8622584" lon="4.0919318" />
+      <trkpt lat="50.8622720" lon="4.0920934" />
+      <trkpt lat="50.8622940" lon="4.0922349" />
+      <trkpt lat="50.8623198" lon="4.0923811" />
+      <trkpt lat="50.8623833" lon="4.0926694" />
+      <trkpt lat="50.8624108" lon="4.0927465" />
+      <trkpt lat="50.8624523" lon="4.0928277" />
+      <trkpt lat="50.8625442" lon="4.0929732" />
+      <trkpt lat="50.8626495" lon="4.0930577" />
+      <trkpt lat="50.8627033" lon="4.0930898" />
+      <trkpt lat="50.8627595" lon="4.0931140" />
+      <trkpt lat="50.8628245" lon="4.0931167" />
+      <trkpt lat="50.8629001" lon="4.0931261" />
+      <trkpt lat="50.8630554" lon="4.0930013" />
+      <trkpt lat="50.8632742" lon="4.0927881" />
+      <trkpt lat="50.8635637" lon="4.0923053" />
+      <trkpt lat="50.8635694" lon="4.0922197" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006564846</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006564846, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8687225" lon="4.0914255" />
+      <trkpt lat="50.8688775" lon="4.0915422" />
+      <trkpt lat="50.8690789" lon="4.0916911" />
+      <trkpt lat="50.8691001" lon="4.0917434" />
+      <trkpt lat="50.8691213" lon="4.0917943" />
+      <trkpt lat="50.8692321" lon="4.0918319" />
+      <trkpt lat="50.8692643" lon="4.0918614" />
+      <trkpt lat="50.8692744" lon="4.0919258" />
+      <trkpt lat="50.8692668" lon="4.0919915" />
+      <trkpt lat="50.8692154" lon="4.0921411" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kadospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1006570705, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8789871" lon="4.0979004" />
+      <trkpt lat="50.8790144" lon="4.0977813" />
+      <trkpt lat="50.8790207" lon="4.0976804" />
+      <trkpt lat="50.8789734" lon="4.0975449" />
+      <trkpt lat="50.8789253" lon="4.0974279" />
+      <trkpt lat="50.8789168" lon="4.0973993" />
+      <trkpt lat="50.8788942" lon="4.0972965" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010712963</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1010712963, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8675147" lon="4.0998315" />
+      <trkpt lat="50.8675233" lon="4.0998638" />
+      <trkpt lat="50.8675876" lon="4.1000167" />
+      <trkpt lat="50.8676249" lon="4.1001883" />
+      <trkpt lat="50.8675978" lon="4.1004056" />
+      <trkpt lat="50.8675233" lon="4.1005343" />
+      <trkpt lat="50.8674827" lon="4.1006282" />
+      <trkpt lat="50.8674827" lon="4.1007596" />
+      <trkpt lat="50.8674420" lon="4.1008991" />
+      <trkpt lat="50.8673625" lon="4.1010332" />
+      <trkpt lat="50.8673117" lon="4.1010681" />
+      <trkpt lat="50.8672457" lon="4.1011646" />
+      <trkpt lat="50.8672457" lon="4.1012585" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010713274</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1010713274, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8645879" lon="4.1066296" />
+      <trkpt lat="50.8646116" lon="4.1066632" />
+      <trkpt lat="50.8646514" lon="4.1067114" />
+      <trkpt lat="50.8647200" lon="4.1067865" />
+      <trkpt lat="50.8648368" lon="4.1068777" />
+      <trkpt lat="50.8648918" lon="4.1068791" />
+      <trkpt lat="50.8649536" lon="4.1068268" />
+      <trkpt lat="50.8650162" lon="4.1066430" />
+      <trkpt lat="50.8651152" lon="4.1065317" />
+      <trkpt lat="50.8652490" lon="4.1064191" />
+      <trkpt lat="50.8653616" lon="4.1063319" />
+      <trkpt lat="50.8654538" lon="4.1061924" />
+      <trkpt lat="50.8654411" lon="4.1060878" />
+      <trkpt lat="50.8653776" lon="4.1059846" />
+      <trkpt lat="50.8652735" lon="4.1058840" />
+      <trkpt lat="50.8651990" lon="4.1058773" />
+      <trkpt lat="50.8651000" lon="4.1059189" />
+      <trkpt lat="50.8647352" lon="4.1063802" />
+      <trkpt lat="50.8646387" lon="4.1065559" />
+      <trkpt lat="50.8645879" lon="4.1066296" />
+      <trkpt lat="50.8645564" lon="4.1066977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1182437619</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1182437619, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8592247" lon="4.1123501" />
+      <trkpt lat="50.8588783" lon="4.1125426" />
+      <trkpt lat="50.8585865" lon="4.1131647" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1225725308</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1225725308, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8701449" lon="4.0712654" />
+      <trkpt lat="50.8700793" lon="4.0712541" />
+      <trkpt lat="50.8700778" lon="4.0710611" />
+      <trkpt lat="50.8700927" lon="4.0708782" />
+      <trkpt lat="50.8701278" lon="4.0706009" />
+      <trkpt lat="50.8701456" lon="4.0703963" />
+      <trkpt lat="50.8701510" lon="4.0702360" />
+      <trkpt lat="50.8701468" lon="4.0700936" />
+      <trkpt lat="50.8701212" lon="4.0699719" />
+      <trkpt lat="50.8700772" lon="4.0698069" />
+      <trkpt lat="50.8700391" lon="4.0696805" />
+      <trkpt lat="50.8699754" lon="4.0695353" />
+      <trkpt lat="50.8697689" lon="4.0691052" />
+      <trkpt lat="50.8696433" lon="4.0688978" />
+      <trkpt lat="50.8695511" lon="4.0687968" />
+      <trkpt lat="50.8694660" lon="4.0687535" />
+      <trkpt lat="50.8693743" lon="4.0687346" />
+      <trkpt lat="50.8692720" lon="4.0687450" />
+      <trkpt lat="50.8692107" lon="4.0687733" />
+      <trkpt lat="50.8691142" lon="4.0688355" />
+      <trkpt lat="50.8689547" lon="4.0689723" />
+      <trkpt lat="50.8683810" lon="4.0694617" />
+      <trkpt lat="50.8682655" lon="4.0695334" />
+      <trkpt lat="50.8681001" lon="4.0695909" />
+      <trkpt lat="50.8679299" lon="4.0695994" />
+      <trkpt lat="50.8677590" lon="4.0695532" />
+      <trkpt lat="50.8676787" lon="4.0695098" />
+      <trkpt lat="50.8675478" lon="4.0694070" />
+      <trkpt lat="50.8674507" lon="4.0692957" />
+      <trkpt lat="50.8659620" lon="4.0671659" />
+      <trkpt lat="50.8651475" lon="4.0660068" />
+      <trkpt lat="50.8643108" lon="4.0647866" />
+      <trkpt lat="50.8641525" lon="4.0646070" />
+      <trkpt lat="50.8640175" lon="4.0645328" />
+      <trkpt lat="50.8638160" lon="4.0644302" />
+      <trkpt lat="50.8636342" lon="4.0644017" />
+      <trkpt lat="50.8634741" lon="4.0644103" />
+      <trkpt lat="50.8626668" lon="4.0645524" />
+      <trkpt lat="50.8626486" lon="4.0645607" />
+      <trkpt lat="50.8626324" lon="4.0644637" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294926936</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1294926936, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8798595" lon="4.1011493" />
+      <trkpt lat="50.8802195" lon="4.1020107" />
+      <trkpt lat="50.8808928" lon="4.1036985" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraat</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1311483686, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8776159" lon="4.0937391" />
+      <trkpt lat="50.8778646" lon="4.0939347" />
+      <trkpt lat="50.8779761" lon="4.0940228" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1324208404</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1324208404, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8559390" lon="4.1146452" />
+      <trkpt lat="50.8558033" lon="4.1147503" />
+      <trkpt lat="50.8552808" lon="4.1151965" />
+      <trkpt lat="50.8549012" lon="4.1155437" />
+      <trkpt lat="50.8545679" lon="4.1158564" />
+      <trkpt lat="50.8545395" lon="4.1158920" />
+      <trkpt lat="50.8543753" lon="4.1161415" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1324208407</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1324208407, highway=footway, surface=grass, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8591405" lon="4.1183898" />
+      <trkpt lat="50.8591255" lon="4.1183282" />
+      <trkpt lat="50.8590993" lon="4.1182855" />
+      <trkpt lat="50.8590620" lon="4.1182249" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1324208408</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1324208408, highway=footway, surface=grass, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8591415" lon="4.1182879" />
+      <trkpt lat="50.8590993" lon="4.1182855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kadospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458487743, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8823401" lon="4.0949512" />
+      <trkpt lat="50.8823023" lon="4.0950599" />
+      <trkpt lat="50.8822127" lon="4.0951645" />
+      <trkpt lat="50.8821788" lon="4.0952262" />
+      <trkpt lat="50.8821720" lon="4.0952852" />
+      <trkpt lat="50.8822279" lon="4.0954784" />
+      <trkpt lat="50.8822617" lon="4.0957358" />
+      <trkpt lat="50.8822871" lon="4.0959290" />
+      <trkpt lat="50.8822567" lon="4.0959853" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kadospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458487744, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8822567" lon="4.0959853" />
+      <trkpt lat="50.8822194" lon="4.0960336" />
+      <trkpt lat="50.8821433" lon="4.0961489" />
+      <trkpt lat="50.8820942" lon="4.0962186" />
+      <trkpt lat="50.8820671" lon="4.0962857" />
+      <trkpt lat="50.8820332" lon="4.0964660" />
+      <trkpt lat="50.8819293" lon="4.0966918" />
+      <trkpt lat="50.8818177" lon="4.0967059" />
+      <trkpt lat="50.8816948" lon="4.0967202" />
+      <trkpt lat="50.8815696" lon="4.0967604" />
+      <trkpt lat="50.8814934" lon="4.0967363" />
+      <trkpt lat="50.8814173" lon="4.0967014" />
+      <trkpt lat="50.8812667" lon="4.0967068" />
+      <trkpt lat="50.8811736" lon="4.0967739" />
+      <trkpt lat="50.8810805" lon="4.0967926" />
+      <trkpt lat="50.8809959" lon="4.0968221" />
+      <trkpt lat="50.8809011" lon="4.0969133" />
+      <trkpt lat="50.8808385" lon="4.0970662" />
+      <trkpt lat="50.8807906" lon="4.0972693" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kadospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458487745, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8807906" lon="4.0972693" />
+      <trkpt lat="50.8806837" lon="4.0976583" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kadospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458487746, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8806837" lon="4.0976583" />
+      <trkpt lat="50.8806563" lon="4.0977592" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1458489227</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458489227, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8819785" lon="4.1055745" />
+      <trkpt lat="50.8820640" lon="4.1056334" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1458490750</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458490750, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8597758" lon="4.1023361" />
+      <trkpt lat="50.8596122" lon="4.1022831" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1458490751</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458490751, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8601690" lon="4.1031151" />
+      <trkpt lat="50.8596346" lon="4.1031220" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1458490752</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458490752, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8597900" lon="4.1023810" />
+      <trkpt lat="50.8596346" lon="4.1031220" />
+      <trkpt lat="50.8594764" lon="4.1034069" />
+      <trkpt lat="50.8591444" lon="4.1039309" />
+      <trkpt lat="50.8591517" lon="4.1039917" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1458490753</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458490753, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8598623" lon="4.1038750" />
+      <trkpt lat="50.8594764" lon="4.1034069" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1458490754</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1458490754, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8591444" lon="4.1039309" />
+      <trkpt lat="50.8588786" lon="4.1037542" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1469227705</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1469227705, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8641629" lon="4.0782693" />
+      <trkpt lat="50.8642739" lon="4.0781785" />
+      <trkpt lat="50.8643712" lon="4.0782591" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1469227706</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1469227706, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8640816" lon="4.0788397" />
+      <trkpt lat="50.8640660" lon="4.0787328" />
+      <trkpt lat="50.8639781" lon="4.0785811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1492353341</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1492353341, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8553809" lon="4.0949688" />
+      <trkpt lat="50.8551863" lon="4.0951592" />
+      <trkpt lat="50.8550712" lon="4.0951806" />
+      <trkpt lat="50.8547563" lon="4.0950465" />
+      <trkpt lat="50.8545734" lon="4.0948373" />
+      <trkpt lat="50.8545497" lon="4.0947273" />
+      <trkpt lat="50.8545281" lon="4.0946120" />
+      <trkpt lat="50.8544971" lon="4.0944763" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekenbospad</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1567296870, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8639370" lon="4.0809058" />
+      <trkpt lat="50.8639254" lon="4.0809695" />
+      <trkpt lat="50.8638375" lon="4.0812784" />
+      <trkpt lat="50.8638107" lon="4.0813728" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1567538602</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1567538602, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8576389" lon="4.0642568" />
+      <trkpt lat="50.8576004" lon="4.0642333" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1567538603</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1567538603, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8578214" lon="4.0642323" />
+      <trkpt lat="50.8576921" lon="4.0642777" />
+      <trkpt lat="50.8576389" lon="4.0642568" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1567538604</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1567538604, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8620773" lon="4.0845886" />
+      <trkpt lat="50.8621230" lon="4.0845859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1567538605</name>
+    <desc>gemeente=Liedekerke, osm_way_id=1567538605, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8619780" lon="4.0845964" />
+      <trkpt lat="50.8620773" lon="4.0845886" />
+    </trkseg>
+  </trk>
+</gpx>

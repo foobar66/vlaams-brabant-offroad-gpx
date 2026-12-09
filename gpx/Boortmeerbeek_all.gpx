@@ -1,0 +1,2795 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="overpass_to_gpx.py">
+  <trk>
+    <name>Way 1023454901</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1023454901, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9826583" lon="4.5380497" />
+      <trkpt lat="50.9833129" lon="4.5387080" />
+      <trkpt lat="50.9839517" lon="4.5397116" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1023455302</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1023455302, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9853028" lon="4.5466003" />
+      <trkpt lat="50.9857089" lon="4.5473340" />
+      <trkpt lat="50.9856532" lon="4.5491821" />
+      <trkpt lat="50.9856853" lon="4.5493135" />
+      <trkpt lat="50.9858986" lon="4.5499132" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1023456141</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1023456141, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9960274" lon="4.5482564" />
+      <trkpt lat="50.9967002" lon="4.5486957" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 102712922</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=102712922, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9598272" lon="4.5751793" />
+      <trkpt lat="50.9596998" lon="4.5750232" />
+      <trkpt lat="50.9594650" lon="4.5747994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 107104070</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=107104070, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9879399" lon="4.5775868" />
+      <trkpt lat="50.9881639" lon="4.5770797" />
+      <trkpt lat="50.9881842" lon="4.5770717" />
+      <trkpt lat="50.9884139" lon="4.5770744" />
+      <trkpt lat="50.9885793" lon="4.5772649" />
+      <trkpt lat="50.9887499" lon="4.5774473" />
+      <trkpt lat="50.9890268" lon="4.5767553" />
+      <trkpt lat="50.9886790" lon="4.5763690" />
+      <trkpt lat="50.9887229" lon="4.5762403" />
+      <trkpt lat="50.9886500" lon="4.5759741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 107215349</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=107215349, highway=track, surface=unpaved, tracktype=grade5, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9974432" lon="4.5615746" />
+      <trkpt lat="50.9975385" lon="4.5617722" />
+      <trkpt lat="50.9976871" lon="4.5618902" />
+      <trkpt lat="50.9980112" lon="4.5619975" />
+      <trkpt lat="50.9983678" lon="4.5621080" />
+      <trkpt lat="50.9984734" lon="4.5621147" />
+      <trkpt lat="50.9985801" lon="4.5621081" />
+      <trkpt lat="50.9986411" lon="4.5621848" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 107235751</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=107235751, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9637936" lon="4.5673685" />
+      <trkpt lat="50.9637463" lon="4.5673856" />
+      <trkpt lat="50.9634693" lon="4.5674741" />
+      <trkpt lat="50.9633433" lon="4.5674955" />
+      <trkpt lat="50.9632057" lon="4.5675089" />
+      <trkpt lat="50.9631321" lon="4.5674915" />
+      <trkpt lat="50.9630575" lon="4.5674572" />
+      <trkpt lat="50.9622483" lon="4.5669919" />
+      <trkpt lat="50.9598798" lon="4.5658010" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128328744</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1128328744, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9839405" lon="4.5174115" />
+      <trkpt lat="50.9839532" lon="4.5173892" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128328745</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1128328745, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9839141" lon="4.5174578" />
+      <trkpt lat="50.9839188" lon="4.5174496" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128328746</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1128328746, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9839188" lon="4.5174496" />
+      <trkpt lat="50.9839296" lon="4.5174305" />
+      <trkpt lat="50.9839405" lon="4.5174115" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1146549713</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1146549713, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9810930" lon="4.5431514" />
+      <trkpt lat="50.9810802" lon="4.5430284" />
+      <trkpt lat="50.9811075" lon="4.5429171" />
+      <trkpt lat="50.9811396" lon="4.5428537" />
+      <trkpt lat="50.9812269" lon="4.5428422" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1146549714</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1146549714, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9811280" lon="4.5430716" />
+      <trkpt lat="50.9810930" lon="4.5431514" />
+      <trkpt lat="50.9811077" lon="4.5432933" />
+      <trkpt lat="50.9811550" lon="4.5433278" />
+      <trkpt lat="50.9811591" lon="4.5433790" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1146549729</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1146549729, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9854094" lon="4.5363344" />
+      <trkpt lat="50.9854029" lon="4.5362820" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1151865676</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1151865676, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9812157" lon="4.5756991" />
+      <trkpt lat="50.9812375" lon="4.5757874" />
+      <trkpt lat="50.9812677" lon="4.5758126" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 118215476</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=118215476, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9761757" lon="4.5776652" />
+      <trkpt lat="50.9762391" lon="4.5777785" />
+      <trkpt lat="50.9763674" lon="4.5778965" />
+      <trkpt lat="50.9764687" lon="4.5779662" />
+      <trkpt lat="50.9766517" lon="4.5782455" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1194042392</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1194042392, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9710179" lon="4.5825581" />
+      <trkpt lat="50.9710771" lon="4.5825582" />
+      <trkpt lat="50.9711189" lon="4.5825458" />
+      <trkpt lat="50.9711536" lon="4.5825271" />
+      <trkpt lat="50.9711949" lon="4.5824969" />
+      <trkpt lat="50.9712485" lon="4.5824439" />
+      <trkpt lat="50.9712766" lon="4.5824128" />
+      <trkpt lat="50.9712963" lon="4.5823837" />
+      <trkpt lat="50.9713153" lon="4.5823483" />
+      <trkpt lat="50.9713363" lon="4.5822986" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langedonckstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1240367370, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9657080" lon="4.5659076" />
+      <trkpt lat="50.9657906" lon="4.5658985" />
+      <trkpt lat="50.9658656" lon="4.5658578" />
+      <trkpt lat="50.9660582" lon="4.5657226" />
+      <trkpt lat="50.9661895" lon="4.5656173" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125736630</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=125736630, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9855104" lon="4.5430221" />
+      <trkpt lat="50.9865454" lon="4.5446560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 126429523</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=126429523, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9794449" lon="4.5301153" />
+      <trkpt lat="50.9795547" lon="4.5303843" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 126429529</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=126429529, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9799252" lon="4.5308211" />
+      <trkpt lat="50.9797696" lon="4.5309631" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 126429530</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=126429530, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9795547" lon="4.5303843" />
+      <trkpt lat="50.9796000" lon="4.5303446" />
+      <trkpt lat="50.9797879" lon="4.5301517" />
+      <trkpt lat="50.9801563" lon="4.5297736" />
+      <trkpt lat="50.9802304" lon="4.5296976" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 126429532</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=126429532, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9796344" lon="4.5304516" />
+      <trkpt lat="50.9796000" lon="4.5303446" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 126429563</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=126429563, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9799252" lon="4.5308211" />
+      <trkpt lat="50.9797455" lon="4.5303513" />
+      <trkpt lat="50.9796344" lon="4.5304516" />
+      <trkpt lat="50.9795850" lon="4.5304962" />
+      <trkpt lat="50.9797696" lon="4.5309631" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 42</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1299131117, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9733227" lon="4.5760956" />
+      <trkpt lat="50.9736921" lon="4.5766210" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1306128107</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1306128107, highway=track, surface=compacted, tracktype=grade2, foot=permissive, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9683964" lon="4.5782042" />
+      <trkpt lat="50.9682152" lon="4.5786990" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1306128108</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1306128108, highway=track, surface=grass, tracktype=grade4, access=undefined</desc>
+    <trkseg>
+      <trkpt lat="50.9692295" lon="4.5760843" />
+      <trkpt lat="50.9694991" lon="4.5763188" />
+      <trkpt lat="50.9707831" lon="4.5777492" />
+      <trkpt lat="50.9708687" lon="4.5778249" />
+      <trkpt lat="50.9709011" lon="4.5778765" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1306299527</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1306299527, highway=path, surface=ground, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9727430" lon="4.5746887" />
+      <trkpt lat="50.9726805" lon="4.5747700" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1306299528</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1306299528, highway=path, surface=ground, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9719277" lon="4.5758942" />
+      <trkpt lat="50.9718567" lon="4.5760630" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1306299529</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1306299529, highway=path, surface=grass, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9712223" lon="4.5751536" />
+      <trkpt lat="50.9714081" lon="4.5753360" />
+      <trkpt lat="50.9716770" lon="4.5758406" />
+      <trkpt lat="50.9718567" lon="4.5760630" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 33</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1306299530, highway=path, surface=grass, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9722005" lon="4.5727141" />
+      <trkpt lat="50.9721115" lon="4.5729274" />
+      <trkpt lat="50.9719341" lon="4.5733157" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 33</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1306299531, highway=path, surface=compacted, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9694740" lon="4.5741468" />
+      <trkpt lat="50.9692557" lon="4.5741515" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1313502069</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1313502069, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9663524" lon="4.5723195" />
+      <trkpt lat="50.9662831" lon="4.5724174" />
+      <trkpt lat="50.9663296" lon="4.5724939" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1315551601</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1315551601, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9944272" lon="4.5322751" />
+      <trkpt lat="50.9943253" lon="4.5319717" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136005424</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=136005424, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9757447" lon="4.5590634" />
+      <trkpt lat="50.9764339" lon="4.5604832" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hazenpad</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=136018128, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9864388" lon="4.5700521" />
+      <trkpt lat="50.9854776" lon="4.5708433" />
+      <trkpt lat="50.9850940" lon="4.5711241" />
+      <trkpt lat="50.9848025" lon="4.5713344" />
+      <trkpt lat="50.9844704" lon="4.5716076" />
+      <trkpt lat="50.9844145" lon="4.5716443" />
+      <trkpt lat="50.9843690" lon="4.5716293" />
+      <trkpt lat="50.9842395" lon="4.5714936" />
+      <trkpt lat="50.9841107" lon="4.5714486" />
+      <trkpt lat="50.9840748" lon="4.5713975" />
+      <trkpt lat="50.9839591" lon="4.5711008" />
+      <trkpt lat="50.9839089" lon="4.5710434" />
+      <trkpt lat="50.9838512" lon="4.5710445" />
+      <trkpt lat="50.9835453" lon="4.5712876" />
+      <trkpt lat="50.9833224" lon="4.5714693" />
+      <trkpt lat="50.9832427" lon="4.5715212" />
+      <trkpt lat="50.9831844" lon="4.5715395" />
+      <trkpt lat="50.9831179" lon="4.5715272" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136120084</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=136120084, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9661895" lon="4.5656173" />
+      <trkpt lat="50.9671747" lon="4.5645503" />
+      <trkpt lat="50.9677961" lon="4.5638578" />
+      <trkpt lat="50.9683411" lon="4.5630269" />
+      <trkpt lat="50.9685952" lon="4.5621979" />
+      <trkpt lat="50.9687017" lon="4.5618573" />
+      <trkpt lat="50.9686953" lon="4.5617160" />
+      <trkpt lat="50.9684840" lon="4.5609213" />
+      <trkpt lat="50.9684983" lon="4.5608683" />
+      <trkpt lat="50.9690020" lon="4.5603889" />
+      <trkpt lat="50.9691764" lon="4.5601391" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1376062854</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1376062854, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9895926" lon="4.5287868" />
+      <trkpt lat="50.9897862" lon="4.5287895" />
+      <trkpt lat="50.9899597" lon="4.5287862" />
+      <trkpt lat="50.9901897" lon="4.5287846" />
+      <trkpt lat="50.9902671" lon="4.5287828" />
+      <trkpt lat="50.9903016" lon="4.5287811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1376063150</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1376063150, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9894159" lon="4.5314029" />
+      <trkpt lat="50.9894623" lon="4.5314822" />
+      <trkpt lat="50.9895239" lon="4.5316485" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1376066497</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1376066497, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9891690" lon="4.5675466" />
+      <trkpt lat="50.9892968" lon="4.5676383" />
+      <trkpt lat="50.9894822" lon="4.5677131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 29</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1376067380, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9784982" lon="4.5856479" />
+      <trkpt lat="50.9788365" lon="4.5859863" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1391618769</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1391618769, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9707995" lon="4.5890758" />
+      <trkpt lat="50.9708050" lon="4.5892055" />
+      <trkpt lat="50.9715961" lon="4.5915773" />
+      <trkpt lat="50.9719001" lon="4.5923142" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1443198615</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1443198615, highway=track, surface=fine_gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9819921" lon="4.5447414" />
+      <trkpt lat="50.9820218" lon="4.5447040" />
+      <trkpt lat="50.9820407" lon="4.5446844" />
+      <trkpt lat="50.9822087" lon="4.5445027" />
+      <trkpt lat="50.9823203" lon="4.5443915" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 78</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=145436564, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9774782" lon="4.5803912" />
+      <trkpt lat="50.9770731" lon="4.5817549" />
+      <trkpt lat="50.9767732" lon="4.5824153" />
+      <trkpt lat="50.9762571" lon="4.5833370" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1465123545</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1465123545, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9924851" lon="4.5605870" />
+      <trkpt lat="50.9928610" lon="4.5594901" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1465123546</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1465123546, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9922524" lon="4.5607722" />
+      <trkpt lat="50.9924851" lon="4.5605870" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1466076769</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1466076769, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9879803" lon="4.5328022" />
+      <trkpt lat="50.9881236" lon="4.5328753" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1495806528</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1495806528, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9917747" lon="4.5610835" />
+      <trkpt lat="50.9919336" lon="4.5609448" />
+      <trkpt lat="50.9922524" lon="4.5607722" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1497094643</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1497094643, highway=track, surface=fine_gravel, tracktype=grade2, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0007712" lon="4.5615761" />
+      <trkpt lat="51.0008132" lon="4.5616962" />
+      <trkpt lat="51.0008446" lon="4.5618557" />
+      <trkpt lat="51.0008767" lon="4.5626070" />
+      <trkpt lat="51.0009083" lon="4.5629258" />
+      <trkpt lat="51.0010065" lon="4.5634362" />
+      <trkpt lat="51.0010253" lon="4.5635953" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507503672</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1507503672, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9964015" lon="4.5505042" />
+      <trkpt lat="50.9964473" lon="4.5504574" />
+      <trkpt lat="50.9964844" lon="4.5504172" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1519225866</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1519225866, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9786260" lon="4.5612420" />
+      <trkpt lat="50.9786436" lon="4.5612133" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1519226304</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1519226304, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9786873" lon="4.5611451" />
+      <trkpt lat="50.9786912" lon="4.5611391" />
+      <trkpt lat="50.9792773" lon="4.5605188" />
+      <trkpt lat="50.9793526" lon="4.5604479" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1566462886</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1566462886, highway=track, surface=ground, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9918650" lon="4.5628415" />
+      <trkpt lat="50.9918380" lon="4.5627986" />
+      <trkpt lat="50.9917790" lon="4.5627225" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576478242</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1576478242, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9786513" lon="4.5612013" />
+      <trkpt lat="50.9786873" lon="4.5611451" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576478243</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=1576478243, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9786436" lon="4.5612133" />
+      <trkpt lat="50.9786513" lon="4.5612013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 172795658</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=172795658, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9803323" lon="4.5248268" />
+      <trkpt lat="50.9810927" lon="4.5248660" />
+      <trkpt lat="50.9813285" lon="4.5248845" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 174743200</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=174743200, highway=track, surface=fine_gravel, tracktype=grade2, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0029550" lon="4.5525643" />
+      <trkpt lat="51.0032186" lon="4.5519432" />
+      <trkpt lat="51.0032834" lon="4.5517028" />
+      <trkpt lat="51.0032857" lon="4.5515373" />
+      <trkpt lat="51.0032703" lon="4.5513321" />
+      <trkpt lat="51.0019952" lon="4.5456647" />
+      <trkpt lat="51.0019532" lon="4.5454296" />
+      <trkpt lat="51.0019453" lon="4.5451793" />
+      <trkpt lat="51.0019637" lon="4.5449237" />
+      <trkpt lat="51.0019856" lon="4.5447344" />
+      <trkpt lat="51.0020287" lon="4.5443966" />
+      <trkpt lat="51.0023318" lon="4.5427586" />
+      <trkpt lat="51.0024113" lon="4.5423641" />
+      <trkpt lat="51.0025102" lon="4.5420070" />
+      <trkpt lat="51.0025783" lon="4.5417934" />
+      <trkpt lat="51.0027217" lon="4.5414578" />
+      <trkpt lat="51.0028472" lon="4.5412397" />
+      <trkpt lat="51.0029902" lon="4.5410093" />
+      <trkpt lat="51.0042087" lon="4.5391073" />
+      <trkpt lat="51.0043633" lon="4.5388259" />
+      <trkpt lat="51.0044793" lon="4.5385743" />
+      <trkpt lat="51.0045563" lon="4.5383763" />
+      <trkpt lat="51.0046596" lon="4.5380831" />
+      <trkpt lat="51.0048347" lon="4.5375567" />
+      <trkpt lat="51.0049948" lon="4.5371716" />
+      <trkpt lat="51.0052850" lon="4.5365505" />
+      <trkpt lat="51.0054315" lon="4.5362169" />
+      <trkpt lat="51.0055287" lon="4.5359710" />
+      <trkpt lat="51.0056109" lon="4.5357254" />
+      <trkpt lat="51.0056718" lon="4.5355176" />
+      <trkpt lat="51.0057360" lon="4.5352209" />
+      <trkpt lat="51.0058148" lon="4.5347944" />
+      <trkpt lat="51.0058717" lon="4.5346132" />
+      <trkpt lat="51.0059299" lon="4.5344766" />
+      <trkpt lat="51.0060098" lon="4.5343581" />
+      <trkpt lat="51.0060887" lon="4.5342585" />
+      <trkpt lat="51.0061970" lon="4.5341705" />
+      <trkpt lat="51.0063084" lon="4.5341199" />
+      <trkpt lat="51.0064569" lon="4.5340789" />
+      <trkpt lat="51.0065539" lon="4.5340205" />
+      <trkpt lat="51.0066300" lon="4.5339353" />
+      <trkpt lat="51.0066872" lon="4.5338058" />
+      <trkpt lat="51.0067119" lon="4.5336309" />
+      <trkpt lat="51.0067059" lon="4.5332800" />
+      <trkpt lat="51.0067191" lon="4.5329138" />
+      <trkpt lat="51.0067414" lon="4.5326768" />
+      <trkpt lat="51.0067852" lon="4.5324862" />
+      <trkpt lat="51.0068451" lon="4.5323300" />
+      <trkpt lat="51.0069316" lon="4.5322142" />
+      <trkpt lat="51.0069960" lon="4.5321457" />
+      <trkpt lat="51.0072828" lon="4.5319041" />
+      <trkpt lat="51.0073730" lon="4.5318100" />
+      <trkpt lat="51.0074544" lon="4.5316852" />
+      <trkpt lat="51.0075265" lon="4.5315347" />
+      <trkpt lat="51.0077282" lon="4.5310044" />
+      <trkpt lat="51.0080622" lon="4.5300947" />
+      <trkpt lat="51.0081738" lon="4.5298263" />
+      <trkpt lat="51.0082935" lon="4.5295620" />
+      <trkpt lat="51.0086491" lon="4.5288410" />
+      <trkpt lat="51.0086700" lon="4.5287329" />
+      <trkpt lat="51.0086795" lon="4.5286184" />
+      <trkpt lat="51.0086582" lon="4.5284741" />
+      <trkpt lat="51.0085814" lon="4.5281911" />
+      <trkpt lat="51.0085212" lon="4.5279570" />
+      <trkpt lat="51.0084747" lon="4.5276934" />
+      <trkpt lat="51.0084486" lon="4.5273565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 174743201</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=174743201, highway=track, surface=fine_gravel, tracktype=grade2, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0010253" lon="4.5635953" />
+      <trkpt lat="51.0010365" lon="4.5637691" />
+      <trkpt lat="51.0010432" lon="4.5639401" />
+      <trkpt lat="51.0010410" lon="4.5641552" />
+      <trkpt lat="51.0010300" lon="4.5643964" />
+      <trkpt lat="51.0010074" lon="4.5646344" />
+      <trkpt lat="51.0009471" lon="4.5649312" />
+      <trkpt lat="51.0008911" lon="4.5650769" />
+      <trkpt lat="51.0008084" lon="4.5652127" />
+      <trkpt lat="51.0005724" lon="4.5654328" />
+      <trkpt lat="51.0004833" lon="4.5655016" />
+      <trkpt lat="50.9999391" lon="4.5658277" />
+      <trkpt lat="50.9996267" lon="4.5660331" />
+      <trkpt lat="50.9995073" lon="4.5661643" />
+      <trkpt lat="50.9994599" lon="4.5662556" />
+      <trkpt lat="50.9994166" lon="4.5663700" />
+      <trkpt lat="50.9993730" lon="4.5665858" />
+      <trkpt lat="50.9992927" lon="4.5669817" />
+      <trkpt lat="50.9992317" lon="4.5671891" />
+      <trkpt lat="50.9991445" lon="4.5673539" />
+      <trkpt lat="50.9988590" lon="4.5676413" />
+      <trkpt lat="50.9988003" lon="4.5677240" />
+      <trkpt lat="50.9987372" lon="4.5678366" />
+      <trkpt lat="50.9986819" lon="4.5679891" />
+      <trkpt lat="50.9986613" lon="4.5680722" />
+      <trkpt lat="50.9986264" lon="4.5682229" />
+      <trkpt lat="50.9985995" lon="4.5683977" />
+      <trkpt lat="50.9985684" lon="4.5687646" />
+      <trkpt lat="50.9985338" lon="4.5692268" />
+      <trkpt lat="50.9984676" lon="4.5700943" />
+      <trkpt lat="50.9984296" lon="4.5703501" />
+      <trkpt lat="50.9983827" lon="4.5705269" />
+      <trkpt lat="50.9983281" lon="4.5706667" />
+      <trkpt lat="50.9981617" lon="4.5710626" />
+      <trkpt lat="50.9980941" lon="4.5712428" />
+      <trkpt lat="50.9980200" lon="4.5714884" />
+      <trkpt lat="50.9979809" lon="4.5716905" />
+      <trkpt lat="50.9979552" lon="4.5718303" />
+      <trkpt lat="50.9979405" lon="4.5719819" />
+      <trkpt lat="50.9979180" lon="4.5722676" />
+      <trkpt lat="50.9979123" lon="4.5725952" />
+      <trkpt lat="50.9979185" lon="4.5727782" />
+      <trkpt lat="50.9979405" lon="4.5729679" />
+      <trkpt lat="50.9980399" lon="4.5735207" />
+      <trkpt lat="50.9981326" lon="4.5740414" />
+      <trkpt lat="50.9982101" lon="4.5745533" />
+      <trkpt lat="50.9982567" lon="4.5749840" />
+      <trkpt lat="50.9983098" lon="4.5755008" />
+      <trkpt lat="50.9983352" lon="4.5756603" />
+      <trkpt lat="50.9983736" lon="4.5758548" />
+      <trkpt lat="50.9984762" lon="4.5761527" />
+      <trkpt lat="50.9985630" lon="4.5763261" />
+      <trkpt lat="50.9986596" lon="4.5764877" />
+      <trkpt lat="50.9987309" lon="4.5766425" />
+      <trkpt lat="50.9987578" lon="4.5767596" />
+      <trkpt lat="50.9987444" lon="4.5768679" />
+      <trkpt lat="50.9986900" lon="4.5770197" />
+      <trkpt lat="50.9985312" lon="4.5774358" />
+      <trkpt lat="50.9983115" lon="4.5781078" />
+      <trkpt lat="50.9982467" lon="4.5783894" />
+      <trkpt lat="50.9981959" lon="4.5787184" />
+      <trkpt lat="50.9981420" lon="4.5791248" />
+      <trkpt lat="50.9981090" lon="4.5795703" />
+      <trkpt lat="50.9980821" lon="4.5800543" />
+      <trkpt lat="50.9980681" lon="4.5805406" />
+      <trkpt lat="50.9980791" lon="4.5810603" />
+      <trkpt lat="50.9980933" lon="4.5813617" />
+      <trkpt lat="50.9981281" lon="4.5819303" />
+      <trkpt lat="50.9981665" lon="4.5823764" />
+      <trkpt lat="50.9981937" lon="4.5827174" />
+      <trkpt lat="50.9982231" lon="4.5828947" />
+      <trkpt lat="50.9982612" lon="4.5830772" />
+      <trkpt lat="50.9983271" lon="4.5832568" />
+      <trkpt lat="50.9984096" lon="4.5833803" />
+      <trkpt lat="50.9984769" lon="4.5834387" />
+      <trkpt lat="50.9989015" lon="4.5837361" />
+      <trkpt lat="50.9989790" lon="4.5838010" />
+      <trkpt lat="50.9990445" lon="4.5838582" />
+      <trkpt lat="50.9991297" lon="4.5839460" />
+      <trkpt lat="50.9991808" lon="4.5840109" />
+      <trkpt lat="50.9992312" lon="4.5840968" />
+      <trkpt lat="50.9992726" lon="4.5842174" />
+      <trkpt lat="50.9992925" lon="4.5843248" />
+      <trkpt lat="50.9992919" lon="4.5844479" />
+      <trkpt lat="50.9992726" lon="4.5845679" />
+      <trkpt lat="50.9992429" lon="4.5847180" />
+      <trkpt lat="50.9992438" lon="4.5849214" />
+      <trkpt lat="50.9992253" lon="4.5851120" />
+      <trkpt lat="50.9991624" lon="4.5853972" />
+      <trkpt lat="50.9991152" lon="4.5856325" />
+      <trkpt lat="50.9990718" lon="4.5857232" />
+      <trkpt lat="50.9989607" lon="4.5858717" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 182546254</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=182546254, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9703706" lon="4.6027258" />
+      <trkpt lat="50.9703152" lon="4.6026797" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 182546255</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=182546255, highway=track, surface=mud, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9703152" lon="4.6026797" />
+      <trkpt lat="50.9702993" lon="4.6026714" />
+      <trkpt lat="50.9700753" lon="4.6025269" />
+      <trkpt lat="50.9699420" lon="4.6025119" />
+      <trkpt lat="50.9698520" lon="4.6024879" />
+      <trkpt lat="50.9697940" lon="4.6024246" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 182546256</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=182546256, highway=track, surface=mud, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9702993" lon="4.6026714" />
+      <trkpt lat="50.9703268" lon="4.6026057" />
+      <trkpt lat="50.9703856" lon="4.6025563" />
+      <trkpt lat="50.9704394" lon="4.6025613" />
+      <trkpt lat="50.9705101" lon="4.6026570" />
+      <trkpt lat="50.9706008" lon="4.6028015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 192162759</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=192162759, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9986411" lon="4.5621848" />
+      <trkpt lat="50.9986971" lon="4.5622644" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 216001873</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=216001873, highway=track, surface=grass, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9671074" lon="4.5991712" />
+      <trkpt lat="50.9672057" lon="4.5990548" />
+      <trkpt lat="50.9673413" lon="4.5989098" />
+      <trkpt lat="50.9676284" lon="4.5986255" />
+      <trkpt lat="50.9682159" lon="4.5981617" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 220561457</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=220561457, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9665667" lon="4.5846903" />
+      <trkpt lat="50.9674298" lon="4.5883106" />
+      <trkpt lat="50.9674839" lon="4.5883647" />
+      <trkpt lat="50.9675842" lon="4.5882628" />
+      <trkpt lat="50.9676782" lon="4.5881468" />
+      <trkpt lat="50.9677948" lon="4.5882723" />
+      <trkpt lat="50.9683495" lon="4.5893450" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 220561470</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=220561470, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9665667" lon="4.5846903" />
+      <trkpt lat="50.9668728" lon="4.5841396" />
+      <trkpt lat="50.9674239" lon="4.5830764" />
+      <trkpt lat="50.9674173" lon="4.5829833" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 220561913</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=220561913, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9724107" lon="4.5901776" />
+      <trkpt lat="50.9724267" lon="4.5902931" />
+      <trkpt lat="50.9725294" lon="4.5907993" />
+      <trkpt lat="50.9715961" lon="4.5915773" />
+      <trkpt lat="50.9709329" lon="4.5922684" />
+      <trkpt lat="50.9706452" lon="4.5924433" />
+      <trkpt lat="50.9705077" lon="4.5925452" />
+      <trkpt lat="50.9702442" lon="4.5927689" />
+      <trkpt lat="50.9700010" lon="4.5929924" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 68</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=220561960, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9700848" lon="4.5931888" />
+      <trkpt lat="50.9698123" lon="4.5935114" />
+      <trkpt lat="50.9695282" lon="4.5938905" />
+      <trkpt lat="50.9691065" lon="4.5944373" />
+      <trkpt lat="50.9686749" lon="4.5949475" />
+      <trkpt lat="50.9677897" lon="4.5961833" />
+      <trkpt lat="50.9675631" lon="4.5959490" />
+      <trkpt lat="50.9672810" lon="4.5962500" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 220562036</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=220562036, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9696538" lon="4.5953875" />
+      <trkpt lat="50.9693547" lon="4.5948252" />
+      <trkpt lat="50.9691065" lon="4.5944373" />
+      <trkpt lat="50.9688638" lon="4.5939957" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 245493853</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=245493853, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9785076" lon="4.5820403" />
+      <trkpt lat="50.9786155" lon="4.5820637" />
+      <trkpt lat="50.9788929" lon="4.5822887" />
+      <trkpt lat="50.9792034" lon="4.5825499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 85</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=245493854, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9792034" lon="4.5825499" />
+      <trkpt lat="50.9794646" lon="4.5819486" />
+      <trkpt lat="50.9797414" lon="4.5812470" />
+      <trkpt lat="50.9800331" lon="4.5803147" />
+      <trkpt lat="50.9803699" lon="4.5795343" />
+      <trkpt lat="50.9804844" lon="4.5791994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kasteeldreef</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=24580818, highway=service, surface=fine_gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9773895" lon="4.5284034" />
+      <trkpt lat="50.9773837" lon="4.5283314" />
+      <trkpt lat="50.9766317" lon="4.5261084" />
+      <trkpt lat="50.9760293" lon="4.5243145" />
+      <trkpt lat="50.9757557" lon="4.5234829" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 246877227</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=246877227, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9712439" lon="4.5476224" />
+      <trkpt lat="50.9711552" lon="4.5477048" />
+      <trkpt lat="50.9711003" lon="4.5477274" />
+      <trkpt lat="50.9709420" lon="4.5477598" />
+      <trkpt lat="50.9705267" lon="4.5477881" />
+      <trkpt lat="50.9700724" lon="4.5478338" />
+      <trkpt lat="50.9697450" lon="4.5478628" />
+      <trkpt lat="50.9696878" lon="4.5478802" />
+      <trkpt lat="50.9696861" lon="4.5479092" />
+      <trkpt lat="50.9696911" lon="4.5479578" />
+      <trkpt lat="50.9697035" lon="4.5480191" />
+      <trkpt lat="50.9701375" lon="4.5503369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 248328158</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=248328158, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9836003" lon="4.5412791" />
+      <trkpt lat="50.9829408" lon="4.5401448" />
+      <trkpt lat="50.9829266" lon="4.5400997" />
+      <trkpt lat="50.9829675" lon="4.5397450" />
+      <trkpt lat="50.9829814" lon="4.5392093" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langedonckstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=24884164, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9586012" lon="4.5745617" />
+      <trkpt lat="50.9586435" lon="4.5745412" />
+      <trkpt lat="50.9587383" lon="4.5744408" />
+      <trkpt lat="50.9589058" lon="4.5742337" />
+      <trkpt lat="50.9589973" lon="4.5742030" />
+      <trkpt lat="50.9591230" lon="4.5742003" />
+      <trkpt lat="50.9592256" lon="4.5742380" />
+      <trkpt lat="50.9592914" lon="4.5742705" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 253036000</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=253036000, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0010279" lon="4.5524215" />
+      <trkpt lat="51.0009044" lon="4.5522542" />
+      <trkpt lat="51.0006102" lon="4.5520638" />
+      <trkpt lat="51.0004504" lon="4.5519945" />
+      <trkpt lat="51.0003357" lon="4.5518867" />
+      <trkpt lat="51.0000172" lon="4.5514869" />
+      <trkpt lat="50.9996552" lon="4.5510992" />
+      <trkpt lat="50.9994677" lon="4.5507483" />
+      <trkpt lat="50.9994466" lon="4.5505677" />
+      <trkpt lat="50.9994322" lon="4.5503905" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 253036002</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=253036002, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9997915" lon="4.5505361" />
+      <trkpt lat="50.9997834" lon="4.5501835" />
+      <trkpt lat="50.9998784" lon="4.5499101" />
+      <trkpt lat="50.9999991" lon="4.5496285" />
+      <trkpt lat="51.0000351" lon="4.5494939" />
+      <trkpt lat="51.0000222" lon="4.5494245" />
+      <trkpt lat="50.9999144" lon="4.5493225" />
+      <trkpt lat="50.9998168" lon="4.5492980" />
+      <trkpt lat="50.9992322" lon="4.5488986" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 25524599</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=25524599, highway=bridleway</desc>
+    <trkseg>
+      <trkpt lat="50.9741918" lon="4.5918185" />
+      <trkpt lat="50.9744305" lon="4.5920314" />
+      <trkpt lat="50.9745511" lon="4.5921379" />
+      <trkpt lat="50.9748208" lon="4.5925850" />
+      <trkpt lat="50.9750409" lon="4.5931386" />
+      <trkpt lat="50.9755215" lon="4.5941627" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buukstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=25947235, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9764549" lon="4.5867079" />
+      <trkpt lat="50.9765249" lon="4.5866306" />
+      <trkpt lat="50.9766401" lon="4.5863898" />
+      <trkpt lat="50.9767476" lon="4.5861369" />
+      <trkpt lat="50.9769337" lon="4.5857325" />
+      <trkpt lat="50.9771032" lon="4.5853542" />
+      <trkpt lat="50.9773711" lon="4.5846996" />
+      <trkpt lat="50.9774481" lon="4.5845038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=25948739, highway=track, surface=com, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9804844" lon="4.5791994" />
+      <trkpt lat="50.9805713" lon="4.5791704" />
+      <trkpt lat="50.9806694" lon="4.5791518" />
+      <trkpt lat="50.9807703" lon="4.5792045" />
+      <trkpt lat="50.9808814" lon="4.5793199" />
+      <trkpt lat="50.9810189" lon="4.5794892" />
+      <trkpt lat="50.9816660" lon="4.5803449" />
+      <trkpt lat="50.9817821" lon="4.5804853" />
+      <trkpt lat="50.9821375" lon="4.5809470" />
+      <trkpt lat="50.9823213" lon="4.5811215" />
+      <trkpt lat="50.9824885" lon="4.5813214" />
+      <trkpt lat="50.9829049" lon="4.5818067" />
+      <trkpt lat="50.9831567" lon="4.5821204" />
+      <trkpt lat="50.9834455" lon="4.5825319" />
+      <trkpt lat="50.9843361" lon="4.5836922" />
+      <trkpt lat="50.9847130" lon="4.5841445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 25951914</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=25951914, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9910176" lon="4.5725664" />
+      <trkpt lat="50.9913324" lon="4.5727641" />
+      <trkpt lat="50.9915627" lon="4.5728049" />
+      <trkpt lat="50.9922407" lon="4.5727469" />
+      <trkpt lat="50.9925434" lon="4.5729288" />
+      <trkpt lat="50.9928053" lon="4.5729165" />
+      <trkpt lat="50.9933509" lon="4.5728822" />
+      <trkpt lat="50.9940478" lon="4.5728478" />
+      <trkpt lat="50.9950060" lon="4.5727309" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 259568732</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=259568732, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9723233" lon="4.5961917" />
+      <trkpt lat="50.9724525" lon="4.5963574" />
+      <trkpt lat="50.9727221" lon="4.5966952" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 259568733</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=259568733, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9711361" lon="4.5990163" />
+      <trkpt lat="50.9712115" lon="4.5991147" />
+      <trkpt lat="50.9713329" lon="4.5991809" />
+      <trkpt lat="50.9714245" lon="4.5991927" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 259568734</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=259568734, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9702916" lon="4.6011395" />
+      <trkpt lat="50.9703297" lon="4.6011870" />
+      <trkpt lat="50.9704351" lon="4.6012454" />
+      <trkpt lat="50.9705558" lon="4.6012960" />
+      <trkpt lat="50.9707295" lon="4.6013320" />
+      <trkpt lat="50.9708328" lon="4.6013635" />
+      <trkpt lat="50.9709707" lon="4.6014124" />
+      <trkpt lat="50.9710246" lon="4.6014267" />
+      <trkpt lat="50.9712190" lon="4.6014430" />
+      <trkpt lat="50.9713357" lon="4.6014461" />
+      <trkpt lat="50.9715057" lon="4.6014267" />
+      <trkpt lat="50.9716071" lon="4.6014359" />
+      <trkpt lat="50.9716424" lon="4.6014726" />
+      <trkpt lat="50.9717245" lon="4.6016457" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 259568913</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=259568913, highway=track, surface=gravel, tracktype=grade2, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9804844" lon="4.5791994" />
+      <trkpt lat="50.9804208" lon="4.5791179" />
+      <trkpt lat="50.9802242" lon="4.5789087" />
+      <trkpt lat="50.9800503" lon="4.5786585" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 259568914</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=259568914, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9788929" lon="4.5822887" />
+      <trkpt lat="50.9786756" lon="4.5823722" />
+      <trkpt lat="50.9785686" lon="4.5824298" />
+      <trkpt lat="50.9784362" lon="4.5825220" />
+      <trkpt lat="50.9782959" lon="4.5825682" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 25957831</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=25957831, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9831456" lon="4.5610828" />
+      <trkpt lat="50.9845078" lon="4.5598851" />
+      <trkpt lat="50.9845176" lon="4.5597663" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 84</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=25958088, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9860028" lon="4.5779066" />
+      <trkpt lat="50.9860244" lon="4.5780732" />
+      <trkpt lat="50.9853417" lon="4.5804162" />
+      <trkpt lat="50.9852209" lon="4.5811754" />
+      <trkpt lat="50.9851004" lon="4.5817726" />
+      <trkpt lat="50.9850497" lon="4.5819858" />
+      <trkpt lat="50.9847841" lon="4.5831813" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=25958164, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9906361" lon="4.5815444" />
+      <trkpt lat="50.9906168" lon="4.5816762" />
+      <trkpt lat="50.9905964" lon="4.5817336" />
+      <trkpt lat="50.9905228" lon="4.5818188" />
+      <trkpt lat="50.9904003" lon="4.5819227" />
+      <trkpt lat="50.9903154" lon="4.5820106" />
+      <trkpt lat="50.9902495" lon="4.5821227" />
+      <trkpt lat="50.9901390" lon="4.5824350" />
+      <trkpt lat="50.9900717" lon="4.5825689" />
+      <trkpt lat="50.9899865" lon="4.5826859" />
+      <trkpt lat="50.9898698" lon="4.5828078" />
+      <trkpt lat="50.9895975" lon="4.5830851" />
+      <trkpt lat="50.9889886" lon="4.5837127" />
+      <trkpt lat="50.9879334" lon="4.5847935" />
+      <trkpt lat="50.9867681" lon="4.5859627" />
+      <trkpt lat="50.9866996" lon="4.5860008" />
+      <trkpt lat="50.9866041" lon="4.5860170" />
+      <trkpt lat="50.9864572" lon="4.5860151" />
+      <trkpt lat="50.9863929" lon="4.5860035" />
+      <trkpt lat="50.9863295" lon="4.5860089" />
+      <trkpt lat="50.9862661" lon="4.5860492" />
+      <trkpt lat="50.9862377" lon="4.5861653" />
+      <trkpt lat="50.9861825" lon="4.5865606" />
+      <trkpt lat="50.9860881" lon="4.5870482" />
+      <trkpt lat="50.9860590" lon="4.5871153" />
+      <trkpt lat="50.9860207" lon="4.5871568" />
+      <trkpt lat="50.9856400" lon="4.5870892" />
+      <trkpt lat="50.9853614" lon="4.5870465" />
+      <trkpt lat="50.9851659" lon="4.5869951" />
+      <trkpt lat="50.9849706" lon="4.5869470" />
+      <trkpt lat="50.9848510" lon="4.5869392" />
+      <trkpt lat="50.9847512" lon="4.5869626" />
+      <trkpt lat="50.9845122" lon="4.5870721" />
+      <trkpt lat="50.9844403" lon="4.5871122" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 25961085</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=25961085, highway=track, surface=unpaved, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9758836" lon="4.5867466" />
+      <trkpt lat="50.9754821" lon="4.5863279" />
+      <trkpt lat="50.9754122" lon="4.5863851" />
+      <trkpt lat="50.9749411" lon="4.5854510" />
+      <trkpt lat="50.9745967" lon="4.5847920" />
+      <trkpt lat="50.9744057" lon="4.5844326" />
+      <trkpt lat="50.9738287" lon="4.5834172" />
+      <trkpt lat="50.9735109" lon="4.5829088" />
+      <trkpt lat="50.9731211" lon="4.5821029" />
+      <trkpt lat="50.9728200" lon="4.5814565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26124101</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26124101, highway=path, bicycle=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9777674" lon="4.5709830" />
+      <trkpt lat="50.9776916" lon="4.5709889" />
+      <trkpt lat="50.9773506" lon="4.5705667" />
+      <trkpt lat="50.9771764" lon="4.5706295" />
+      <trkpt lat="50.9764233" lon="4.5708245" />
+      <trkpt lat="50.9763561" lon="4.5708130" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schoolstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26216581, highway=path, surface=gravel, tracktype=grade3, bicycle=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9751329" lon="4.5655855" />
+      <trkpt lat="50.9757437" lon="4.5659574" />
+      <trkpt lat="50.9758893" lon="4.5658120" />
+      <trkpt lat="50.9759146" lon="4.5657366" />
+      <trkpt lat="50.9759374" lon="4.5656522" />
+      <trkpt lat="50.9759991" lon="4.5655543" />
+      <trkpt lat="50.9761174" lon="4.5653333" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 42</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26216790, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9721253" lon="4.5725177" />
+      <trkpt lat="50.9721302" lon="4.5725582" />
+      <trkpt lat="50.9722005" lon="4.5727141" />
+      <trkpt lat="50.9729222" lon="4.5739831" />
+      <trkpt lat="50.9727837" lon="4.5741933" />
+      <trkpt lat="50.9727058" lon="4.5744296" />
+      <trkpt lat="50.9727430" lon="4.5746887" />
+      <trkpt lat="50.9728067" lon="4.5750992" />
+      <trkpt lat="50.9728267" lon="4.5752739" />
+      <trkpt lat="50.9728660" lon="4.5754484" />
+      <trkpt lat="50.9733227" lon="4.5760956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26216824</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26216824, highway=path, surface=grass, foot=permissive, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9689521" lon="4.5756791" />
+      <trkpt lat="50.9689445" lon="4.5757957" />
+      <trkpt lat="50.9690415" lon="4.5759519" />
+      <trkpt lat="50.9692295" lon="4.5760843" />
+      <trkpt lat="50.9690738" lon="4.5764362" />
+      <trkpt lat="50.9688037" lon="4.5771760" />
+      <trkpt lat="50.9685524" lon="4.5777354" />
+      <trkpt lat="50.9683964" lon="4.5782042" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vorstweg</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26216847, highway=unclassified, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9733388" lon="4.5774029" />
+      <trkpt lat="50.9730973" lon="4.5775922" />
+      <trkpt lat="50.9724953" lon="4.5780944" />
+      <trkpt lat="50.9722142" lon="4.5782832" />
+      <trkpt lat="50.9717050" lon="4.5781271" />
+      <trkpt lat="50.9709580" lon="4.5778680" />
+      <trkpt lat="50.9709011" lon="4.5778765" />
+      <trkpt lat="50.9704630" lon="4.5783433" />
+      <trkpt lat="50.9698469" lon="4.5789553" />
+      <trkpt lat="50.9697604" lon="4.5790600" />
+      <trkpt lat="50.9696881" lon="4.5791632" />
+      <trkpt lat="50.9691307" lon="4.5800742" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26294520</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26294520, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9950060" lon="4.5727309" />
+      <trkpt lat="50.9948436" lon="4.5724006" />
+      <trkpt lat="50.9948056" lon="4.5723107" />
+      <trkpt lat="50.9947119" lon="4.5720533" />
+      <trkpt lat="50.9946123" lon="4.5717622" />
+      <trkpt lat="50.9945466" lon="4.5716142" />
+      <trkpt lat="50.9942394" lon="4.5713239" />
+      <trkpt lat="50.9939794" lon="4.5708159" />
+      <trkpt lat="50.9937627" lon="4.5702519" />
+      <trkpt lat="50.9937113" lon="4.5697012" />
+      <trkpt lat="50.9930232" lon="4.5686530" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26401923</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26401923, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9955202" lon="4.5456209" />
+      <trkpt lat="50.9955895" lon="4.5453982" />
+      <trkpt lat="50.9961485" lon="4.5445921" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 39</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26463787, highway=path, surface=ground, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9718567" lon="4.5760630" />
+      <trkpt lat="50.9720037" lon="4.5762421" />
+      <trkpt lat="50.9724215" lon="4.5767409" />
+      <trkpt lat="50.9727859" lon="4.5772078" />
+      <trkpt lat="50.9728978" lon="4.5773590" />
+      <trkpt lat="50.9730973" lon="4.5775922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26465135</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26465135, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9624097" lon="4.5777501" />
+      <trkpt lat="50.9623620" lon="4.5776958" />
+      <trkpt lat="50.9616664" lon="4.5768744" />
+      <trkpt lat="50.9606898" lon="4.5759074" />
+      <trkpt lat="50.9600503" lon="4.5753040" />
+      <trkpt lat="50.9599285" lon="4.5752038" />
+      <trkpt lat="50.9598272" lon="4.5751793" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schoubroekstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26479240, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9879196" lon="4.5680114" />
+      <trkpt lat="50.9879746" lon="4.5677151" />
+      <trkpt lat="50.9880055" lon="4.5674881" />
+      <trkpt lat="50.9880241" lon="4.5670834" />
+      <trkpt lat="50.9880190" lon="4.5668278" />
+      <trkpt lat="50.9880148" lon="4.5665869" />
+      <trkpt lat="50.9879034" lon="4.5660090" />
+      <trkpt lat="50.9875025" lon="4.5645869" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26479264</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26479264, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9875025" lon="4.5645869" />
+      <trkpt lat="50.9872876" lon="4.5647093" />
+      <trkpt lat="50.9870734" lon="4.5646504" />
+      <trkpt lat="50.9870692" lon="4.5644349" />
+      <trkpt lat="50.9869754" lon="4.5634186" />
+      <trkpt lat="50.9869480" lon="4.5632634" />
+      <trkpt lat="50.9869304" lon="4.5631933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nonnenveldweg</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26506065, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9856663" lon="4.5590778" />
+      <trkpt lat="50.9854010" lon="4.5562080" />
+      <trkpt lat="50.9852406" lon="4.5549176" />
+      <trkpt lat="50.9851790" lon="4.5544220" />
+      <trkpt lat="50.9848904" lon="4.5531977" />
+      <trkpt lat="50.9850136" lon="4.5526688" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heverplein</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26506541, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9923029" lon="4.5553467" />
+      <trkpt lat="50.9923552" lon="4.5553879" />
+      <trkpt lat="50.9924827" lon="4.5554947" />
+      <trkpt lat="50.9925348" lon="4.5556378" />
+      <trkpt lat="50.9926278" lon="4.5556614" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26506663</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=26506663, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9974607" lon="4.5549442" />
+      <trkpt lat="50.9975193" lon="4.5549858" />
+      <trkpt lat="50.9975846" lon="4.5549929" />
+      <trkpt lat="50.9979503" lon="4.5549565" />
+      <trkpt lat="50.9980828" lon="4.5549665" />
+      <trkpt lat="50.9981760" lon="4.5549801" />
+      <trkpt lat="50.9982795" lon="4.5550831" />
+      <trkpt lat="50.9993162" lon="4.5576704" />
+      <trkpt lat="50.9993725" lon="4.5578114" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 270183577</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=270183577, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9836354" lon="4.5170927" />
+      <trkpt lat="50.9836827" lon="4.5171284" />
+      <trkpt lat="50.9837643" lon="4.5172469" />
+      <trkpt lat="50.9837882" lon="4.5172880" />
+      <trkpt lat="50.9838158" lon="4.5173177" />
+      <trkpt lat="50.9839141" lon="4.5174578" />
+      <trkpt lat="50.9839600" lon="4.5175380" />
+      <trkpt lat="50.9839899" lon="4.5176097" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 27413930</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=27413930, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9830005" lon="4.5718397" />
+      <trkpt lat="50.9831332" lon="4.5718782" />
+      <trkpt lat="50.9833005" lon="4.5718320" />
+      <trkpt lat="50.9834252" lon="4.5717172" />
+      <trkpt lat="50.9836062" lon="4.5715595" />
+      <trkpt lat="50.9839235" lon="4.5714761" />
+      <trkpt lat="50.9841107" lon="4.5714486" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sint-Antoniusstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=27471327, highway=track, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9916475" lon="4.5533316" />
+      <trkpt lat="50.9916129" lon="4.5533526" />
+      <trkpt lat="50.9915546" lon="4.5534206" />
+      <trkpt lat="50.9914250" lon="4.5536119" />
+      <trkpt lat="50.9913427" lon="4.5537442" />
+      <trkpt lat="50.9912999" lon="4.5538239" />
+      <trkpt lat="50.9912494" lon="4.5539144" />
+      <trkpt lat="50.9911970" lon="4.5540267" />
+      <trkpt lat="50.9911283" lon="4.5541856" />
+      <trkpt lat="50.9910569" lon="4.5543568" />
+      <trkpt lat="50.9903097" lon="4.5561838" />
+      <trkpt lat="50.9901979" lon="4.5564849" />
+      <trkpt lat="50.9901827" lon="4.5565260" />
+      <trkpt lat="50.9900278" lon="4.5570476" />
+      <trkpt lat="50.9900254" lon="4.5570738" />
+      <trkpt lat="50.9900176" lon="4.5571605" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 294686562</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=294686562, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9830610" lon="4.5533398" />
+      <trkpt lat="50.9830748" lon="4.5534554" />
+      <trkpt lat="50.9831053" lon="4.5536743" />
+      <trkpt lat="50.9831500" lon="4.5538198" />
+      <trkpt lat="50.9833995" lon="4.5544398" />
+      <trkpt lat="50.9835232" lon="4.5547308" />
+      <trkpt lat="50.9835820" lon="4.5548550" />
+      <trkpt lat="50.9835992" lon="4.5549485" />
+      <trkpt lat="50.9836811" lon="4.5559376" />
+      <trkpt lat="50.9837139" lon="4.5560985" />
+      <trkpt lat="50.9837660" lon="4.5562156" />
+      <trkpt lat="50.9840063" lon="4.5566443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30767155</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=30767155, highway=track, surface=fine_gravel, tracktype=grade2, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0005188" lon="4.5603841" />
+      <trkpt lat="51.0005543" lon="4.5603047" />
+      <trkpt lat="51.0009917" lon="4.5593989" />
+      <trkpt lat="51.0010965" lon="4.5591395" />
+      <trkpt lat="51.0011717" lon="4.5589223" />
+      <trkpt lat="51.0012583" lon="4.5586353" />
+      <trkpt lat="51.0014088" lon="4.5581291" />
+      <trkpt lat="51.0014997" lon="4.5577928" />
+      <trkpt lat="51.0016709" lon="4.5570967" />
+      <trkpt lat="51.0018786" lon="4.5563191" />
+      <trkpt lat="51.0021221" lon="4.5554388" />
+      <trkpt lat="51.0023760" lon="4.5545867" />
+      <trkpt lat="51.0025102" lon="4.5541764" />
+      <trkpt lat="51.0027156" lon="4.5534655" />
+      <trkpt lat="51.0028183" lon="4.5530791" />
+      <trkpt lat="51.0028946" lon="4.5527317" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 318139865</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=318139865, highway=track, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9928116" lon="4.5592292" />
+      <trkpt lat="50.9928922" lon="4.5592317" />
+      <trkpt lat="50.9930006" lon="4.5592170" />
+      <trkpt lat="50.9935112" lon="4.5592072" />
+      <trkpt lat="50.9940910" lon="4.5592114" />
+      <trkpt lat="50.9945210" lon="4.5592458" />
+      <trkpt lat="50.9948036" lon="4.5593095" />
+      <trkpt lat="50.9949570" lon="4.5594286" />
+      <trkpt lat="50.9953667" lon="4.5600470" />
+      <trkpt lat="50.9955920" lon="4.5606003" />
+      <trkpt lat="50.9959300" lon="4.5613326" />
+      <trkpt lat="50.9961656" lon="4.5615441" />
+      <trkpt lat="50.9965343" lon="4.5613977" />
+      <trkpt lat="50.9967853" lon="4.5613753" />
+      <trkpt lat="50.9970525" lon="4.5614531" />
+      <trkpt lat="50.9974432" lon="4.5615746" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 318139867</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=318139867, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9921684" lon="4.5668091" />
+      <trkpt lat="50.9921267" lon="4.5652314" />
+      <trkpt lat="50.9920752" lon="4.5650293" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 318139870</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=318139870, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9951436" lon="4.5733673" />
+      <trkpt lat="50.9950873" lon="4.5737685" />
+      <trkpt lat="50.9950417" lon="4.5740338" />
+      <trkpt lat="50.9951656" lon="4.5759244" />
+      <trkpt lat="50.9951354" lon="4.5767640" />
+      <trkpt lat="50.9951009" lon="4.5772430" />
+      <trkpt lat="50.9952116" lon="4.5784179" />
+      <trkpt lat="50.9952155" lon="4.5784549" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321564199</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=321564199, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9987149" lon="4.5498056" />
+      <trkpt lat="50.9993730" lon="4.5503551" />
+      <trkpt lat="50.9994322" lon="4.5503905" />
+      <trkpt lat="50.9997144" lon="4.5505282" />
+      <trkpt lat="50.9997915" lon="4.5505361" />
+      <trkpt lat="50.9998269" lon="4.5505859" />
+      <trkpt lat="51.0013849" lon="4.5515987" />
+      <trkpt lat="51.0016841" lon="4.5516484" />
+      <trkpt lat="51.0018933" lon="4.5516564" />
+      <trkpt lat="51.0019877" lon="4.5516621" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 355435665</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=355435665, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9687566" lon="4.5387554" />
+      <trkpt lat="50.9681254" lon="4.5389116" />
+      <trkpt lat="50.9680035" lon="4.5389304" />
+      <trkpt lat="50.9678854" lon="4.5389891" />
+      <trkpt lat="50.9677678" lon="4.5390983" />
+      <trkpt lat="50.9676763" lon="4.5392689" />
+      <trkpt lat="50.9676201" lon="4.5394013" />
+      <trkpt lat="50.9675976" lon="4.5396275" />
+      <trkpt lat="50.9676082" lon="4.5397726" />
+      <trkpt lat="50.9678051" lon="4.5406710" />
+      <trkpt lat="50.9680163" lon="4.5416079" />
+      <trkpt lat="50.9680549" lon="4.5418543" />
+      <trkpt lat="50.9681233" lon="4.5421158" />
+      <trkpt lat="50.9681556" lon="4.5423254" />
+      <trkpt lat="50.9681825" lon="4.5428818" />
+      <trkpt lat="50.9681351" lon="4.5430727" />
+      <trkpt lat="50.9680574" lon="4.5431558" />
+      <trkpt lat="50.9679816" lon="4.5431807" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 71</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37002297, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9678449" lon="4.5696224" />
+      <trkpt lat="50.9679180" lon="4.5697600" />
+      <trkpt lat="50.9680210" lon="4.5698500" />
+      <trkpt lat="50.9681737" lon="4.5698174" />
+      <trkpt lat="50.9698229" lon="4.5696959" />
+      <trkpt lat="50.9701144" lon="4.5696628" />
+      <trkpt lat="50.9704287" lon="4.5696202" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 373476490</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=373476490, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9900310" lon="4.5872400" />
+      <trkpt lat="50.9899691" lon="4.5871714" />
+      <trkpt lat="50.9898851" lon="4.5871110" />
+      <trkpt lat="50.9898221" lon="4.5870127" />
+      <trkpt lat="50.9893267" lon="4.5850352" />
+      <trkpt lat="50.9891153" lon="4.5842155" />
+      <trkpt lat="50.9889886" lon="4.5837127" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schiplakenvoetweg</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=375972558, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9757557" lon="4.5234829" />
+      <trkpt lat="50.9758642" lon="4.5232510" />
+      <trkpt lat="50.9760047" lon="4.5230219" />
+      <trkpt lat="50.9760843" lon="4.5228184" />
+      <trkpt lat="50.9761224" lon="4.5226602" />
+      <trkpt lat="50.9761280" lon="4.5225207" />
+      <trkpt lat="50.9761219" lon="4.5223857" />
+      <trkpt lat="50.9760964" lon="4.5222549" />
+      <trkpt lat="50.9760277" lon="4.5220469" />
+      <trkpt lat="50.9759393" lon="4.5218912" />
+      <trkpt lat="50.9758261" lon="4.5217450" />
+      <trkpt lat="50.9755992" lon="4.5216162" />
+      <trkpt lat="50.9755067" lon="4.5215760" />
+      <trkpt lat="50.9753639" lon="4.5215747" />
+      <trkpt lat="50.9751211" lon="4.5216046" />
+      <trkpt lat="50.9750426" lon="4.5215656" />
+      <trkpt lat="50.9745944" lon="4.5212122" />
+      <trkpt lat="50.9745327" lon="4.5211292" />
+      <trkpt lat="50.9742772" lon="4.5205359" />
+      <trkpt lat="50.9741259" lon="4.5201779" />
+      <trkpt lat="50.9736623" lon="4.5190807" />
+      <trkpt lat="50.9728537" lon="4.5171820" />
+      <trkpt lat="50.9723696" lon="4.5160203" />
+      <trkpt lat="50.9716289" lon="4.5142219" />
+      <trkpt lat="50.9711443" lon="4.5130630" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379119032</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=379119032, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9883942" lon="4.5420659" />
+      <trkpt lat="50.9881733" lon="4.5425425" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379119275</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=379119275, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9878832" lon="4.5431023" />
+      <trkpt lat="50.9876049" lon="4.5436715" />
+      <trkpt lat="50.9869151" lon="4.5450289" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37911995</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37911995, highway=track, surface=fine_gravel, tracktype=grade2, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0005188" lon="4.5603841" />
+      <trkpt lat="51.0005122" lon="4.5605549" />
+      <trkpt lat="51.0005214" lon="4.5607138" />
+      <trkpt lat="51.0005406" lon="4.5608749" />
+      <trkpt lat="51.0006299" lon="4.5611939" />
+      <trkpt lat="51.0006849" lon="4.5613753" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37995456</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37995456, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9860909" lon="4.5387474" />
+      <trkpt lat="50.9861369" lon="4.5385831" />
+      <trkpt lat="50.9861474" lon="4.5384953" />
+      <trkpt lat="50.9861474" lon="4.5383341" />
+      <trkpt lat="50.9861474" lon="4.5381953" />
+      <trkpt lat="50.9861352" lon="4.5381047" />
+      <trkpt lat="50.9861099" lon="4.5380103" />
+      <trkpt lat="50.9854094" lon="4.5363344" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37995464</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37995464, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9844480" lon="4.5388008" />
+      <trkpt lat="50.9845784" lon="4.5385837" />
+      <trkpt lat="50.9846641" lon="4.5384255" />
+      <trkpt lat="50.9847072" lon="4.5383284" />
+      <trkpt lat="50.9847462" lon="4.5382229" />
+      <trkpt lat="50.9847750" lon="4.5381258" />
+      <trkpt lat="50.9848014" lon="4.5380177" />
+      <trkpt lat="50.9848449" lon="4.5378042" />
+      <trkpt lat="50.9849138" lon="4.5375047" />
+      <trkpt lat="50.9850942" lon="4.5370847" />
+      <trkpt lat="50.9853663" lon="4.5364519" />
+      <trkpt lat="50.9853931" lon="4.5363899" />
+      <trkpt lat="50.9854094" lon="4.5363344" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37995468</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37995468, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9839267" lon="4.5406907" />
+      <trkpt lat="50.9839029" lon="4.5406264" />
+      <trkpt lat="50.9838076" lon="4.5404654" />
+      <trkpt lat="50.9837777" lon="4.5403980" />
+      <trkpt lat="50.9837656" lon="4.5403472" />
+      <trkpt lat="50.9837581" lon="4.5402959" />
+      <trkpt lat="50.9837569" lon="4.5402357" />
+      <trkpt lat="50.9837663" lon="4.5401634" />
+      <trkpt lat="50.9837808" lon="4.5401049" />
+      <trkpt lat="50.9838051" lon="4.5400326" />
+      <trkpt lat="50.9839517" lon="4.5397116" />
+      <trkpt lat="50.9841018" lon="4.5394140" />
+      <trkpt lat="50.9842719" lon="4.5391030" />
+      <trkpt lat="50.9844480" lon="4.5388008" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37995515</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37995515, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9823203" lon="4.5443915" />
+      <trkpt lat="50.9824818" lon="4.5442404" />
+      <trkpt lat="50.9825499" lon="4.5441737" />
+      <trkpt lat="50.9825799" lon="4.5441314" />
+      <trkpt lat="50.9826139" lon="4.5440690" />
+      <trkpt lat="50.9826395" lon="4.5440057" />
+      <trkpt lat="50.9826721" lon="4.5438742" />
+      <trkpt lat="50.9827341" lon="4.5436043" />
+      <trkpt lat="50.9828443" lon="4.5432042" />
+      <trkpt lat="50.9829353" lon="4.5428915" />
+      <trkpt lat="50.9830363" lon="4.5425945" />
+      <trkpt lat="50.9832590" lon="4.5420395" />
+      <trkpt lat="50.9833632" lon="4.5417820" />
+      <trkpt lat="50.9834743" lon="4.5415323" />
+      <trkpt lat="50.9836003" lon="4.5412791" />
+      <trkpt lat="50.9836541" lon="4.5411842" />
+      <trkpt lat="50.9837885" lon="4.5409286" />
+      <trkpt lat="50.9839267" lon="4.5406907" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37995542</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37995542, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9844248" lon="4.5413931" />
+      <trkpt lat="50.9839759" lon="4.5407329" />
+      <trkpt lat="50.9839267" lon="4.5406907" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37995584</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37995584, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9844248" lon="4.5413931" />
+      <trkpt lat="50.9851856" lon="4.5425696" />
+      <trkpt lat="50.9852379" lon="4.5426622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37997045</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37997045, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9905395" lon="4.5531288" />
+      <trkpt lat="50.9901935" lon="4.5533364" />
+      <trkpt lat="50.9891197" lon="4.5541372" />
+      <trkpt lat="50.9888712" lon="4.5543518" />
+      <trkpt lat="50.9880674" lon="4.5552856" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37997048</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37997048, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9905395" lon="4.5531288" />
+      <trkpt lat="50.9893682" lon="4.5528926" />
+      <trkpt lat="50.9880553" lon="4.5526351" />
+      <trkpt lat="50.9871260" lon="4.5524892" />
+      <trkpt lat="50.9866492" lon="4.5529221" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37997053</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=37997053, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9905395" lon="4.5531288" />
+      <trkpt lat="50.9906272" lon="4.5531356" />
+      <trkpt lat="50.9907846" lon="4.5532076" />
+      <trkpt lat="50.9908365" lon="4.5532002" />
+      <trkpt lat="50.9908782" lon="4.5531429" />
+      <trkpt lat="50.9912784" lon="4.5521696" />
+      <trkpt lat="50.9915356" lon="4.5516305" />
+      <trkpt lat="50.9920262" lon="4.5505462" />
+      <trkpt lat="50.9925232" lon="4.5493530" />
+      <trkpt lat="50.9930500" lon="4.5481712" />
+      <trkpt lat="50.9933173" lon="4.5474842" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=38147917, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9844403" lon="4.5871122" />
+      <trkpt lat="50.9843513" lon="4.5883071" />
+      <trkpt lat="50.9843424" lon="4.5884107" />
+      <trkpt lat="50.9843369" lon="4.5884501" />
+      <trkpt lat="50.9843193" lon="4.5885771" />
+      <trkpt lat="50.9842638" lon="4.5887639" />
+      <trkpt lat="50.9841080" lon="4.5891948" />
+      <trkpt lat="50.9840291" lon="4.5894364" />
+      <trkpt lat="50.9840179" lon="4.5895674" />
+      <trkpt lat="50.9840169" lon="4.5895786" />
+      <trkpt lat="50.9840356" lon="4.5900707" />
+      <trkpt lat="50.9840392" lon="4.5905068" />
+      <trkpt lat="50.9840517" lon="4.5908092" />
+      <trkpt lat="50.9840611" lon="4.5910045" />
+      <trkpt lat="50.9840605" lon="4.5911032" />
+      <trkpt lat="50.9840450" lon="4.5912665" />
+      <trkpt lat="50.9840417" lon="4.5913551" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 84</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=38147934, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9847841" lon="4.5831813" />
+      <trkpt lat="50.9847130" lon="4.5841445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 38147941</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=38147941, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9843424" lon="4.5884107" />
+      <trkpt lat="50.9841391" lon="4.5883744" />
+      <trkpt lat="50.9840800" lon="4.5882269" />
+      <trkpt lat="50.9840163" lon="4.5879461" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 382402212</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=382402212, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9931249" lon="4.5623482" />
+      <trkpt lat="50.9918650" lon="4.5628415" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 382403601</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=382403601, highway=footway, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9741517" lon="4.5796156" />
+      <trkpt lat="50.9741754" lon="4.5793854" />
+      <trkpt lat="50.9742261" lon="4.5792405" />
+      <trkpt lat="50.9743511" lon="4.5790635" />
+      <trkpt lat="50.9745571" lon="4.5787256" />
+      <trkpt lat="50.9747058" lon="4.5784842" />
+      <trkpt lat="50.9748746" lon="4.5781945" />
+      <trkpt lat="50.9749692" lon="4.5780121" />
+      <trkpt lat="50.9750806" lon="4.5778196" />
+      <trkpt lat="50.9751381" lon="4.5777817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dreef</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=38687358, highway=track, surface=gravel, tracktype=grade2, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9764549" lon="4.5867079" />
+      <trkpt lat="50.9769882" lon="4.5876349" />
+      <trkpt lat="50.9786085" lon="4.5905007" />
+      <trkpt lat="50.9795754" lon="4.5921821" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kouter</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=388999869, highway=cycleway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9949016" lon="4.5396103" />
+      <trkpt lat="50.9949510" lon="4.5395626" />
+      <trkpt lat="50.9949632" lon="4.5395362" />
+      <trkpt lat="50.9950512" lon="4.5394537" />
+      <trkpt lat="50.9952107" lon="4.5393156" />
+      <trkpt lat="50.9955281" lon="4.5390321" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391581892</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=391581892, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9721024" lon="4.5241196" />
+      <trkpt lat="50.9721219" lon="4.5242345" />
+      <trkpt lat="50.9721747" lon="4.5243273" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391585472</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=391585472, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9797685" lon="4.5205767" />
+      <trkpt lat="50.9797898" lon="4.5198026" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391585995</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=391585995, highway=track, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9799151" lon="4.5198685" />
+      <trkpt lat="50.9797898" lon="4.5198026" />
+      <trkpt lat="50.9797165" lon="4.5196353" />
+      <trkpt lat="50.9795790" lon="4.5193151" />
+      <trkpt lat="50.9794645" lon="4.5189803" />
+      <trkpt lat="50.9793820" lon="4.5188420" />
+      <trkpt lat="50.9788054" lon="4.5184145" />
+      <trkpt lat="50.9787446" lon="4.5183746" />
+      <trkpt lat="50.9785068" lon="4.5182380" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39597594</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=39597594, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9721529" lon="4.5870878" />
+      <trkpt lat="50.9729000" lon="4.5876000" />
+      <trkpt lat="50.9732832" lon="4.5874904" />
+      <trkpt lat="50.9735020" lon="4.5876330" />
+      <trkpt lat="50.9742500" lon="4.5882400" />
+      <trkpt lat="50.9746479" lon="4.5886056" />
+      <trkpt lat="50.9749692" lon="4.5888987" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 68</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=39597695, highway=cycleway, surface=unpaved, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9672997" lon="4.5965208" />
+      <trkpt lat="50.9672884" lon="4.5964890" />
+      <trkpt lat="50.9672810" lon="4.5962500" />
+      <trkpt lat="50.9671700" lon="4.5959400" />
+      <trkpt lat="50.9657108" lon="4.5969575" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 41426684</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=41426684, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9753229" lon="4.5372732" />
+      <trkpt lat="50.9746125" lon="4.5381743" />
+      <trkpt lat="50.9740770" lon="4.5388386" />
+      <trkpt lat="50.9740493" lon="4.5389079" />
+      <trkpt lat="50.9740476" lon="4.5389937" />
+      <trkpt lat="50.9740692" lon="4.5390501" />
+      <trkpt lat="50.9741139" lon="4.5391171" />
+      <trkpt lat="50.9741825" lon="4.5391550" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 417922472</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=417922472, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9891277" lon="4.5675921" />
+      <trkpt lat="50.9891690" lon="4.5675466" />
+      <trkpt lat="50.9891909" lon="4.5672543" />
+      <trkpt lat="50.9892770" lon="4.5670960" />
+      <trkpt lat="50.9893969" lon="4.5667581" />
+      <trkpt lat="50.9895168" lon="4.5664228" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 41954947</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=41954947, highway=path, surface=fine_gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9891966" lon="4.5350631" />
+      <trkpt lat="50.9890468" lon="4.5349563" />
+      <trkpt lat="50.9889843" lon="4.5349968" />
+      <trkpt lat="50.9888845" lon="4.5350711" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 41955857</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=41955857, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9777993" lon="4.5534199" />
+      <trkpt lat="50.9774136" lon="4.5525200" />
+      <trkpt lat="50.9773746" lon="4.5524293" />
+      <trkpt lat="50.9772252" lon="4.5520279" />
+      <trkpt lat="50.9771845" lon="4.5519448" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langedonckstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=41956921, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9637936" lon="4.5673685" />
+      <trkpt lat="50.9637491" lon="4.5674732" />
+      <trkpt lat="50.9620497" lon="4.5700698" />
+      <trkpt lat="50.9614094" lon="4.5710716" />
+      <trkpt lat="50.9602412" lon="4.5728525" />
+      <trkpt lat="50.9592914" lon="4.5742705" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 432213371</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=432213371, highway=service, surface=gravel, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.9917033" lon="4.5283518" />
+      <trkpt lat="50.9916088" lon="4.5285089" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 432213372</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=432213372, highway=service, surface=gravel, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.9919400" lon="4.5289619" />
+      <trkpt lat="50.9916088" lon="4.5285089" />
+      <trkpt lat="50.9914949" lon="4.5283531" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 48014477</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=48014477, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9792034" lon="4.5825499" />
+      <trkpt lat="50.9789066" lon="4.5836480" />
+      <trkpt lat="50.9786904" lon="4.5843454" />
+      <trkpt lat="50.9786229" lon="4.5851930" />
+      <trkpt lat="50.9786161" lon="4.5855792" />
+      <trkpt lat="50.9784982" lon="4.5856479" />
+      <trkpt lat="50.9781878" lon="4.5854111" />
+      <trkpt lat="50.9774481" lon="4.5845038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 93</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=523335947, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9705782" lon="4.5618560" />
+      <trkpt lat="50.9707088" lon="4.5617429" />
+      <trkpt lat="50.9707531" lon="4.5617087" />
+      <trkpt lat="50.9708125" lon="4.5616686" />
+      <trkpt lat="50.9708381" lon="4.5616490" />
+      <trkpt lat="50.9708566" lon="4.5616238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 525619136</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=525619136, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9922070" lon="4.5669207" />
+      <trkpt lat="50.9921684" lon="4.5668091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 525619137</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=525619137, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9929579" lon="4.5684403" />
+      <trkpt lat="50.9927317" lon="4.5680783" />
+      <trkpt lat="50.9922415" lon="4.5669675" />
+      <trkpt lat="50.9922070" lon="4.5669207" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 537427302</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=537427302, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9920193" lon="4.5422778" />
+      <trkpt lat="50.9918422" lon="4.5426147" />
+      <trkpt lat="50.9916462" lon="4.5428264" />
+      <trkpt lat="50.9914329" lon="4.5431685" />
+      <trkpt lat="50.9912422" lon="4.5435297" />
+      <trkpt lat="50.9911297" lon="4.5437797" />
+      <trkpt lat="50.9910570" lon="4.5440052" />
+      <trkpt lat="50.9909047" lon="4.5445042" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 55729453</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=55729453, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9971234" lon="4.5303172" />
+      <trkpt lat="50.9971050" lon="4.5305732" />
+      <trkpt lat="50.9970194" lon="4.5310265" />
+      <trkpt lat="50.9970399" lon="4.5310822" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558327709</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=558327709, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9820155" lon="4.5622572" />
+      <trkpt lat="50.9818810" lon="4.5616723" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fabrieksweg</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=56209062, highway=service, surface=gravel, tracktype=grade2, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9690972" lon="4.6022522" />
+      <trkpt lat="50.9690112" lon="4.6029351" />
+      <trkpt lat="50.9689716" lon="4.6032166" />
+      <trkpt lat="50.9689229" lon="4.6034102" />
+      <trkpt lat="50.9688414" lon="4.6036470" />
+      <trkpt lat="50.9685187" lon="4.6047039" />
+      <trkpt lat="50.9684763" lon="4.6048364" />
+      <trkpt lat="50.9684057" lon="4.6049549" />
+      <trkpt lat="50.9681270" lon="4.6050298" />
+      <trkpt lat="50.9676100" lon="4.6052213" />
+      <trkpt lat="50.9674085" lon="4.6052958" />
+      <trkpt lat="50.9673755" lon="4.6053019" />
+      <trkpt lat="50.9673350" lon="4.6052866" />
+      <trkpt lat="50.9672997" lon="4.6052506" />
+      <trkpt lat="50.9667336" lon="4.6045241" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 582865564</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=582865564, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9917747" lon="4.5610835" />
+      <trkpt lat="50.9920760" lon="4.5616765" />
+      <trkpt lat="50.9917790" lon="4.5627225" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 604481906</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=604481906, highway=track, surface=unpaved, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9974432" lon="4.5615746" />
+      <trkpt lat="50.9975585" lon="4.5615757" />
+      <trkpt lat="50.9976878" lon="4.5615027" />
+      <trkpt lat="50.9978607" lon="4.5612675" />
+      <trkpt lat="50.9979682" lon="4.5610396" />
+      <trkpt lat="50.9984495" lon="4.5599005" />
+      <trkpt lat="50.9985774" lon="4.5595781" />
+      <trkpt lat="50.9987465" lon="4.5591519" />
+      <trkpt lat="50.9990128" lon="4.5585661" />
+      <trkpt lat="50.9992586" lon="4.5580290" />
+      <trkpt lat="50.9993725" lon="4.5578114" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 604573532</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=604573532, highway=track, surface=ground, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9909743" lon="4.5615046" />
+      <trkpt lat="50.9905381" lon="4.5609507" />
+      <trkpt lat="50.9905212" lon="4.5607173" />
+      <trkpt lat="50.9904832" lon="4.5606781" />
+      <trkpt lat="50.9901424" lon="4.5607601" />
+      <trkpt lat="50.9898461" lon="4.5600468" />
+      <trkpt lat="50.9897925" lon="4.5598983" />
+      <trkpt lat="50.9891716" lon="4.5587250" />
+      <trkpt lat="50.9891515" lon="4.5586871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 61491716</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=61491716, highway=track, surface=dirt, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9829299" lon="4.5647903" />
+      <trkpt lat="50.9830084" lon="4.5649843" />
+      <trkpt lat="50.9832650" lon="4.5655071" />
+      <trkpt lat="50.9834729" lon="4.5658764" />
+      <trkpt lat="50.9835758" lon="4.5660299" />
+      <trkpt lat="50.9837156" lon="4.5662852" />
+      <trkpt lat="50.9838932" lon="4.5668198" />
+      <trkpt lat="50.9839473" lon="4.5669518" />
+      <trkpt lat="50.9840710" lon="4.5669705" />
+      <trkpt lat="50.9841916" lon="4.5669174" />
+      <trkpt lat="50.9842871" lon="4.5669034" />
+      <trkpt lat="50.9843648" lon="4.5668685" />
+      <trkpt lat="50.9844482" lon="4.5668803" />
+      <trkpt lat="50.9846407" lon="4.5674981" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 617226285</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=617226285, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9865093" lon="4.5208659" />
+      <trkpt lat="50.9865526" lon="4.5207809" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651037299</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=651037299, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9701375" lon="4.5503369" />
+      <trkpt lat="50.9703501" lon="4.5516286" />
+      <trkpt lat="50.9705444" lon="4.5526666" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651037301</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=651037301, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9720825" lon="4.5498154" />
+      <trkpt lat="50.9719807" lon="4.5499116" />
+      <trkpt lat="50.9718068" lon="4.5500987" />
+      <trkpt lat="50.9714749" lon="4.5504246" />
+      <trkpt lat="50.9713862" lon="4.5504849" />
+      <trkpt lat="50.9713283" lon="4.5505037" />
+      <trkpt lat="50.9712498" lon="4.5505057" />
+      <trkpt lat="50.9710779" lon="4.5504776" />
+      <trkpt lat="50.9707266" lon="4.5504192" />
+      <trkpt lat="50.9701375" lon="4.5503369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651600482</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=651600482, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9950060" lon="4.5727309" />
+      <trkpt lat="50.9950782" lon="4.5728593" />
+      <trkpt lat="50.9951252" lon="4.5729989" />
+      <trkpt lat="50.9951452" lon="4.5730951" />
+      <trkpt lat="50.9951649" lon="4.5731849" />
+      <trkpt lat="50.9951579" lon="4.5732447" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651600483</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=651600483, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9920752" lon="4.5650293" />
+      <trkpt lat="50.9919829" lon="4.5639133" />
+      <trkpt lat="50.9918650" lon="4.5628415" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hollestraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=696147998, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9747764" lon="4.5813008" />
+      <trkpt lat="50.9743791" lon="4.5819862" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 71943640</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=71943640, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9674173" lon="4.5829833" />
+      <trkpt lat="50.9672300" lon="4.5827075" />
+      <trkpt lat="50.9671462" lon="4.5825112" />
+      <trkpt lat="50.9670685" lon="4.5822872" />
+      <trkpt lat="50.9669463" lon="4.5818492" />
+      <trkpt lat="50.9665746" lon="4.5805846" />
+      <trkpt lat="50.9664576" lon="4.5801096" />
+      <trkpt lat="50.9660608" lon="4.5787460" />
+      <trkpt lat="50.9658425" lon="4.5779806" />
+      <trkpt lat="50.9656806" lon="4.5773733" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buukstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=731585841, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9774481" lon="4.5845038" />
+      <trkpt lat="50.9778134" lon="4.5835603" />
+      <trkpt lat="50.9782225" lon="4.5827471" />
+      <trkpt lat="50.9782959" lon="4.5825682" />
+      <trkpt lat="50.9784659" lon="4.5821535" />
+      <trkpt lat="50.9785076" lon="4.5820403" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 744097185</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=744097185, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9736022" lon="4.5700775" />
+      <trkpt lat="50.9738057" lon="4.5704417" />
+      <trkpt lat="50.9741929" lon="4.5704233" />
+      <trkpt lat="50.9745197" lon="4.5704299" />
+      <trkpt lat="50.9746494" lon="4.5704325" />
+      <trkpt lat="50.9751694" lon="4.5704325" />
+      <trkpt lat="50.9752507" lon="4.5703855" />
+      <trkpt lat="50.9753041" lon="4.5703703" />
+      <trkpt lat="50.9754422" lon="4.5701587" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 756348781</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=756348781, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9952155" lon="4.5784549" />
+      <trkpt lat="50.9952226" lon="4.5784984" />
+      <trkpt lat="50.9953050" lon="4.5792309" />
+      <trkpt lat="50.9953078" lon="4.5794578" />
+      <trkpt lat="50.9953531" lon="4.5799795" />
+      <trkpt lat="50.9953519" lon="4.5801405" />
+      <trkpt lat="50.9952439" lon="4.5813816" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 78250351</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=78250351, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9898180" lon="4.5481699" />
+      <trkpt lat="50.9894753" lon="4.5486217" />
+      <trkpt lat="50.9890050" lon="4.5491798" />
+      <trkpt lat="50.9888329" lon="4.5493795" />
+      <trkpt lat="50.9886581" lon="4.5495707" />
+      <trkpt lat="50.9882627" lon="4.5500024" />
+      <trkpt lat="50.9874132" lon="4.5510391" />
+      <trkpt lat="50.9871797" lon="4.5513504" />
+      <trkpt lat="50.9870689" lon="4.5514812" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 80329540</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=80329540, highway=track, surface=ground, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9917790" lon="4.5627225" />
+      <trkpt lat="50.9909743" lon="4.5615046" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 804639264</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=804639264, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9642010" lon="4.5698183" />
+      <trkpt lat="50.9645025" lon="4.5703319" />
+      <trkpt lat="50.9650988" lon="4.5715034" />
+      <trkpt lat="50.9653410" lon="4.5720936" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 804639265</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=804639265, highway=track, surface=grass, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9650306" lon="4.5676186" />
+      <trkpt lat="50.9644975" lon="4.5684705" />
+      <trkpt lat="50.9644976" lon="4.5685171" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 804639266</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=804639266, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9652646" lon="4.5671459" />
+      <trkpt lat="50.9652438" lon="4.5672663" />
+      <trkpt lat="50.9651635" lon="4.5674063" />
+      <trkpt lat="50.9650306" lon="4.5676186" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 804639267</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=804639267, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9644976" lon="4.5685171" />
+      <trkpt lat="50.9647255" lon="4.5689298" />
+      <trkpt lat="50.9647302" lon="4.5689815" />
+      <trkpt lat="50.9642010" lon="4.5698183" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 804639268</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=804639268, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9662408" lon="4.5707655" />
+      <trkpt lat="50.9658137" lon="4.5713891" />
+      <trkpt lat="50.9653410" lon="4.5720936" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 804639269</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=804639269, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9653410" lon="4.5720936" />
+      <trkpt lat="50.9651267" lon="4.5724077" />
+      <trkpt lat="50.9649061" lon="4.5727219" />
+      <trkpt lat="50.9647295" lon="4.5729835" />
+      <trkpt lat="50.9647610" lon="4.5730491" />
+      <trkpt lat="50.9647646" lon="4.5731360" />
+      <trkpt lat="50.9647723" lon="4.5732640" />
+      <trkpt lat="50.9648152" lon="4.5733460" />
+      <trkpt lat="50.9648886" lon="4.5734280" />
+      <trkpt lat="50.9649325" lon="4.5734592" />
+      <trkpt lat="50.9649755" lon="4.5735291" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langedonckstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=804639270, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9667441" lon="4.5700133" />
+      <trkpt lat="50.9662408" lon="4.5707655" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 84527365</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=84527365, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9855472" lon="4.5640635" />
+      <trkpt lat="50.9854494" lon="4.5640481" />
+      <trkpt lat="50.9853403" lon="4.5640310" />
+      <trkpt lat="50.9850485" lon="4.5639836" />
+      <trkpt lat="50.9846364" lon="4.5639583" />
+      <trkpt lat="50.9844314" lon="4.5640491" />
+      <trkpt lat="50.9839562" lon="4.5643615" />
+      <trkpt lat="50.9836947" lon="4.5645140" />
+      <trkpt lat="50.9830084" lon="4.5649843" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 84527367</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=84527367, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9892912" lon="4.5430436" />
+      <trkpt lat="50.9895813" lon="4.5433383" />
+      <trkpt lat="50.9899263" lon="4.5437229" />
+      <trkpt lat="50.9902112" lon="4.5439652" />
+      <trkpt lat="50.9907847" lon="4.5444149" />
+      <trkpt lat="50.9909047" lon="4.5445042" />
+      <trkpt lat="50.9911097" lon="4.5446597" />
+      <trkpt lat="50.9912687" lon="4.5448058" />
+      <trkpt lat="50.9914653" lon="4.5450045" />
+      <trkpt lat="50.9916056" lon="4.5451434" />
+      <trkpt lat="50.9918674" lon="4.5454076" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langedonckstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=878348216, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9592914" lon="4.5742705" />
+      <trkpt lat="50.9593438" lon="4.5743630" />
+      <trkpt lat="50.9593816" lon="4.5744743" />
+      <trkpt lat="50.9594650" lon="4.5747994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=879354993, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9847130" lon="4.5841445" />
+      <trkpt lat="50.9847183" lon="4.5843662" />
+      <trkpt lat="50.9846789" lon="4.5852540" />
+      <trkpt lat="50.9846723" lon="4.5853857" />
+      <trkpt lat="50.9845922" lon="4.5856901" />
+      <trkpt lat="50.9845339" lon="4.5860382" />
+      <trkpt lat="50.9844477" lon="4.5869677" />
+      <trkpt lat="50.9844403" lon="4.5871122" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 907017472</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=907017472, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9993725" lon="4.5578114" />
+      <trkpt lat="51.0002202" lon="4.5598298" />
+      <trkpt lat="51.0003573" lon="4.5601737" />
+      <trkpt lat="51.0004549" lon="4.5603006" />
+      <trkpt lat="51.0005188" lon="4.5603841" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 926719430</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=926719430, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9826074" lon="4.5212039" />
+      <trkpt lat="50.9825872" lon="4.5212281" />
+      <trkpt lat="50.9825521" lon="4.5215741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 926719431</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=926719431, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9830414" lon="4.5199701" />
+      <trkpt lat="50.9829561" lon="4.5208633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 926719432</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=926719432, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9833664" lon="4.5196105" />
+      <trkpt lat="50.9832761" lon="4.5196872" />
+      <trkpt lat="50.9831710" lon="4.5199713" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 926719433</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=926719433, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9835887" lon="4.5218585" />
+      <trkpt lat="50.9835265" lon="4.5217631" />
+      <trkpt lat="50.9835415" lon="4.5214793" />
+      <trkpt lat="50.9835611" lon="4.5212709" />
+      <trkpt lat="50.9835269" lon="4.5209585" />
+      <trkpt lat="50.9835497" lon="4.5207198" />
+      <trkpt lat="50.9835927" lon="4.5204543" />
+      <trkpt lat="50.9836121" lon="4.5202384" />
+      <trkpt lat="50.9837077" lon="4.5196278" />
+      <trkpt lat="50.9837227" lon="4.5194109" />
+      <trkpt lat="50.9838262" lon="4.5193225" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 926719435</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=926719435, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9833129" lon="4.5201630" />
+      <trkpt lat="50.9836121" lon="4.5202384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 926719437</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=926719437, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9826465" lon="4.5207955" />
+      <trkpt lat="50.9829561" lon="4.5208633" />
+      <trkpt lat="50.9832385" lon="4.5209271" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 926719438</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=926719438, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9833274" lon="4.5200119" />
+      <trkpt lat="50.9831710" lon="4.5199713" />
+      <trkpt lat="50.9830414" lon="4.5199701" />
+      <trkpt lat="50.9829190" lon="4.5198722" />
+      <trkpt lat="50.9828035" lon="4.5198470" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 926719439</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=926719439, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9828562" lon="4.5193291" />
+      <trkpt lat="50.9828703" lon="4.5192717" />
+      <trkpt lat="50.9829093" lon="4.5188524" />
+      <trkpt lat="50.9829152" lon="4.5187921" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 931057529</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=931057529, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9713364" lon="4.5386289" />
+      <trkpt lat="50.9713093" lon="4.5384948" />
+      <trkpt lat="50.9712967" lon="4.5384029" />
+      <trkpt lat="50.9712938" lon="4.5383663" />
+      <trkpt lat="50.9712946" lon="4.5382567" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 931057530</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=931057530, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9702246" lon="4.5396274" />
+      <trkpt lat="50.9702655" lon="4.5397199" />
+      <trkpt lat="50.9702921" lon="4.5397608" />
+      <trkpt lat="50.9703158" lon="4.5397668" />
+      <trkpt lat="50.9703517" lon="4.5397353" />
+      <trkpt lat="50.9705125" lon="4.5395382" />
+      <trkpt lat="50.9707456" lon="4.5392324" />
+      <trkpt lat="50.9708292" lon="4.5391466" />
+      <trkpt lat="50.9708841" lon="4.5391385" />
+      <trkpt lat="50.9709264" lon="4.5391533" />
+      <trkpt lat="50.9709584" lon="4.5391895" />
+      <trkpt lat="50.9710201" lon="4.5393276" />
+      <trkpt lat="50.9710505" lon="4.5393679" />
+      <trkpt lat="50.9710877" lon="4.5393839" />
+      <trkpt lat="50.9711244" lon="4.5393860" />
+      <trkpt lat="50.9711637" lon="4.5393497" />
+      <trkpt lat="50.9712718" lon="4.5391915" />
+      <trkpt lat="50.9713364" lon="4.5390943" />
+      <trkpt lat="50.9713794" lon="4.5389125" />
+      <trkpt lat="50.9713832" lon="4.5387825" />
+      <trkpt lat="50.9713364" lon="4.5386289" />
+      <trkpt lat="50.9712165" lon="4.5384501" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 931057550</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=931057550, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9753406" lon="4.5372527" />
+      <trkpt lat="50.9753719" lon="4.5373240" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 931057554</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=931057554, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9785956" lon="4.5407469" />
+      <trkpt lat="50.9786126" lon="4.5406987" />
+      <trkpt lat="50.9786395" lon="4.5406506" />
+      <trkpt lat="50.9787716" lon="4.5405795" />
+      <trkpt lat="50.9789194" lon="4.5404830" />
+      <trkpt lat="50.9790634" lon="4.5403630" />
+      <trkpt lat="50.9792179" lon="4.5402221" />
+      <trkpt lat="50.9795548" lon="4.5399076" />
+      <trkpt lat="50.9797363" lon="4.5397340" />
+      <trkpt lat="50.9797942" lon="4.5397112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 931057583</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=931057583, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9773895" lon="4.5284034" />
+      <trkpt lat="50.9773983" lon="4.5285133" />
+      <trkpt lat="50.9775558" lon="4.5297835" />
+      <trkpt lat="50.9775679" lon="4.5298881" />
+      <trkpt lat="50.9775711" lon="4.5299459" />
+      <trkpt lat="50.9775609" lon="4.5299965" />
+      <trkpt lat="50.9775282" lon="4.5300561" />
+      <trkpt lat="50.9774819" lon="4.5301075" />
+      <trkpt lat="50.9774535" lon="4.5301637" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946324183</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=946324183, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9869304" lon="4.5631933" />
+      <trkpt lat="50.9869053" lon="4.5631662" />
+      <trkpt lat="50.9868689" lon="4.5631266" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 949067935</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=949067935, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9975372" lon="4.5537595" />
+      <trkpt lat="50.9975088" lon="4.5538343" />
+      <trkpt lat="50.9976258" lon="4.5541564" />
+      <trkpt lat="50.9976837" lon="4.5541953" />
+      <trkpt lat="50.9978382" lon="4.5540238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 952762802</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=952762802, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9985312" lon="4.5774358" />
+      <trkpt lat="50.9984509" lon="4.5773596" />
+      <trkpt lat="50.9981478" lon="4.5771210" />
+      <trkpt lat="50.9980841" lon="4.5771264" />
+      <trkpt lat="50.9952155" lon="4.5784549" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=953133893, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9906361" lon="4.5815444" />
+      <trkpt lat="50.9906360" lon="4.5814036" />
+      <trkpt lat="50.9906368" lon="4.5812639" />
+      <trkpt lat="50.9906490" lon="4.5812058" />
+      <trkpt lat="50.9906902" lon="4.5811395" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=953133894, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9908147" lon="4.5813752" />
+      <trkpt lat="50.9907200" lon="4.5813938" />
+      <trkpt lat="50.9906569" lon="4.5814839" />
+      <trkpt lat="50.9906361" lon="4.5815444" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 953142289</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=953142289, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9928968" lon="4.5468320" />
+      <trkpt lat="50.9928559" lon="4.5468818" />
+      <trkpt lat="50.9924631" lon="4.5474643" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 953142290</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=953142290, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9918674" lon="4.5454076" />
+      <trkpt lat="50.9922008" lon="4.5458636" />
+      <trkpt lat="50.9925949" lon="4.5463982" />
+      <trkpt lat="50.9928608" lon="4.5468011" />
+      <trkpt lat="50.9928968" lon="4.5468320" />
+      <trkpt lat="50.9929581" lon="4.5468682" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 953142291</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=953142291, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9882883" lon="4.5419004" />
+      <trkpt lat="50.9883942" lon="4.5420659" />
+      <trkpt lat="50.9884675" lon="4.5421524" />
+      <trkpt lat="50.9889617" lon="4.5426711" />
+      <trkpt lat="50.9892036" lon="4.5429340" />
+      <trkpt lat="50.9892376" lon="4.5429774" />
+      <trkpt lat="50.9892912" lon="4.5430436" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heverveldweg</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=953142294, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9914790" lon="4.5402916" />
+      <trkpt lat="50.9915575" lon="4.5409607" />
+      <trkpt lat="50.9916062" lon="4.5411729" />
+      <trkpt lat="50.9916324" lon="4.5412658" />
+      <trkpt lat="50.9916593" lon="4.5413611" />
+      <trkpt lat="50.9918010" lon="4.5417396" />
+      <trkpt lat="50.9919601" lon="4.5421272" />
+      <trkpt lat="50.9920136" lon="4.5422632" />
+      <trkpt lat="50.9920193" lon="4.5422778" />
+      <trkpt lat="50.9920347" lon="4.5423061" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 953142297</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=953142297, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9961182" lon="4.5519656" />
+      <trkpt lat="50.9965297" lon="4.5527820" />
+      <trkpt lat="50.9970147" lon="4.5538765" />
+      <trkpt lat="50.9973859" lon="4.5547978" />
+      <trkpt lat="50.9974217" lon="4.5548806" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961674159</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961674159, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9728628" lon="4.5607826" />
+      <trkpt lat="50.9725500" lon="4.5591722" />
+      <trkpt lat="50.9724937" lon="4.5588387" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langestraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961674160, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9723733" lon="4.5582050" />
+      <trkpt lat="50.9724937" lon="4.5588387" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schoolstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961675604, highway=track, surface=gravel, tracktype=grade3, bicycle=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9745231" lon="4.5667237" />
+      <trkpt lat="50.9747138" lon="4.5664448" />
+      <trkpt lat="50.9748117" lon="4.5662724" />
+      <trkpt lat="50.9749174" lon="4.5660935" />
+      <trkpt lat="50.9750752" lon="4.5658156" />
+      <trkpt lat="50.9751226" lon="4.5657152" />
+      <trkpt lat="50.9751329" lon="4.5655855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961676490</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961676490, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9760910" lon="4.5763754" />
+      <trkpt lat="50.9759653" lon="4.5763743" />
+      <trkpt lat="50.9758353" lon="4.5764950" />
+      <trkpt lat="50.9751381" lon="4.5777817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961676491</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961676491, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9755143" lon="4.5732283" />
+      <trkpt lat="50.9757137" lon="4.5736492" />
+      <trkpt lat="50.9757694" lon="4.5736787" />
+      <trkpt lat="50.9758437" lon="4.5736720" />
+      <trkpt lat="50.9759526" lon="4.5736559" />
+      <trkpt lat="50.9760210" lon="4.5737350" />
+      <trkpt lat="50.9761899" lon="4.5740354" />
+      <trkpt lat="50.9762744" lon="4.5741481" />
+      <trkpt lat="50.9763993" lon="4.5743036" />
+      <trkpt lat="50.9765648" lon="4.5745718" />
+      <trkpt lat="50.9766560" lon="4.5747596" />
+      <trkpt lat="50.9766874" lon="4.5750286" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961676492</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961676492, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9745197" lon="4.5704299" />
+      <trkpt lat="50.9746784" lon="4.5706746" />
+      <trkpt lat="50.9747223" lon="4.5707229" />
+      <trkpt lat="50.9748287" lon="4.5707551" />
+      <trkpt lat="50.9749030" lon="4.5707229" />
+      <trkpt lat="50.9750398" lon="4.5706746" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961676493</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961676493, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9738057" lon="4.5704417" />
+      <trkpt lat="50.9739977" lon="4.5708731" />
+      <trkpt lat="50.9740619" lon="4.5710930" />
+      <trkpt lat="50.9741700" lon="4.5711654" />
+      <trkpt lat="50.9743558" lon="4.5715731" />
+      <trkpt lat="50.9744166" lon="4.5716026" />
+      <trkpt lat="50.9745281" lon="4.5714578" />
+      <trkpt lat="50.9748017" lon="4.5710126" />
+      <trkpt lat="50.9749081" lon="4.5708784" />
+      <trkpt lat="50.9750398" lon="4.5706746" />
+      <trkpt lat="50.9751631" lon="4.5705083" />
+      <trkpt lat="50.9752507" lon="4.5703855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961678220</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961678220, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9646494" lon="4.5860459" />
+      <trkpt lat="50.9647932" lon="4.5860851" />
+      <trkpt lat="50.9656122" lon="4.5853354" />
+      <trkpt lat="50.9665667" lon="4.5846903" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961678221</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961678221, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9674839" lon="4.5883647" />
+      <trkpt lat="50.9674646" lon="4.5884737" />
+      <trkpt lat="50.9671166" lon="4.5889887" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961678222</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=961678222, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9671166" lon="4.5889887" />
+      <trkpt lat="50.9660490" lon="4.5905739" />
+      <trkpt lat="50.9660017" lon="4.5905954" />
+      <trkpt lat="50.9650524" lon="4.5872962" />
+      <trkpt lat="50.9647630" lon="4.5864443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 965409934</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=965409934, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9996470" lon="4.5468593" />
+      <trkpt lat="50.9988253" lon="4.5471948" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schoubroekstraat</name>
+    <desc>gemeente=Boortmeerbeek, osm_way_id=993752865, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9883417" lon="4.5679104" />
+      <trkpt lat="50.9884290" lon="4.5679119" />
+      <trkpt lat="50.9885717" lon="4.5678550" />
+      <trkpt lat="50.9888162" lon="4.5677216" />
+      <trkpt lat="50.9891277" lon="4.5675921" />
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,4432 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Way 35802451</name>
+    <desc>gemeente=Roosdaal, osm_way_id=35802451, highway=footway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8545965" lon="4.1252379" />
+      <trkpt lat="50.8558981" lon="4.1272761" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Aldriezen</name>
+    <desc>gemeente=Roosdaal, osm_way_id=39812777, highway=track, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8529394" lon="4.0883273" />
+      <trkpt lat="50.8530410" lon="4.0880643" />
+      <trkpt lat="50.8544147" lon="4.0857027" />
+      <trkpt lat="50.8551076" lon="4.0845539" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bouchoutstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=39970544, highway=track, surface=dirt, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8524299" lon="4.0790028" />
+      <trkpt lat="50.8525223" lon="4.0786438" />
+      <trkpt lat="50.8525884" lon="4.0781211" />
+      <trkpt lat="50.8526696" lon="4.0774794" />
+      <trkpt lat="50.8528880" lon="4.0760169" />
+      <trkpt lat="50.8531438" lon="4.0740551" />
+      <trkpt lat="50.8531624" lon="4.0739000" />
+      <trkpt lat="50.8533432" lon="4.0727639" />
+      <trkpt lat="50.8533501" lon="4.0726126" />
+      <trkpt lat="50.8533266" lon="4.0724899" />
+      <trkpt lat="50.8531861" lon="4.0722639" />
+      <trkpt lat="50.8529847" lon="4.0719740" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Perenboschweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94335404, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8373375" lon="4.0780391" />
+      <trkpt lat="50.8373058" lon="4.0779769" />
+      <trkpt lat="50.8372105" lon="4.0778241" />
+      <trkpt lat="50.8371173" lon="4.0776812" />
+      <trkpt lat="50.8370240" lon="4.0775384" />
+      <trkpt lat="50.8365775" lon="4.0769063" />
+      <trkpt lat="50.8360089" lon="4.0763100" />
+      <trkpt lat="50.8356874" lon="4.0759793" />
+      <trkpt lat="50.8354223" lon="4.0757420" />
+      <trkpt lat="50.8350573" lon="4.0753749" />
+      <trkpt lat="50.8347831" lon="4.0751214" />
+      <trkpt lat="50.8346494" lon="4.0749617" />
+      <trkpt lat="50.8343957" lon="4.0746266" />
+      <trkpt lat="50.8341966" lon="4.0743544" />
+      <trkpt lat="50.8340793" lon="4.0741401" />
+      <trkpt lat="50.8340225" lon="4.0739565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Canadaweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94335405, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8346799" lon="4.0720263" />
+      <trkpt lat="50.8346373" lon="4.0719548" />
+      <trkpt lat="50.8345436" lon="4.0718243" />
+      <trkpt lat="50.8344634" lon="4.0717259" />
+      <trkpt lat="50.8343577" lon="4.0716247" />
+      <trkpt lat="50.8342713" lon="4.0715284" />
+      <trkpt lat="50.8341334" lon="4.0713002" />
+      <trkpt lat="50.8341056" lon="4.0712515" />
+      <trkpt lat="50.8340253" lon="4.0711134" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Papenijslos</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94335408, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8354174" lon="4.0708319" />
+      <trkpt lat="50.8353808" lon="4.0706805" />
+      <trkpt lat="50.8352455" lon="4.0704633" />
+      <trkpt lat="50.8350339" lon="4.0701881" />
+      <trkpt lat="50.8348400" lon="4.0699170" />
+      <trkpt lat="50.8346360" lon="4.0696379" />
+      <trkpt lat="50.8345051" lon="4.0694345" />
+      <trkpt lat="50.8344850" lon="4.0693508" />
+      <trkpt lat="50.8345051" lon="4.0692630" />
+      <trkpt lat="50.8346083" lon="4.0690198" />
+      <trkpt lat="50.8347494" lon="4.0686849" />
+      <trkpt lat="50.8348526" lon="4.0684616" />
+      <trkpt lat="50.8350037" lon="4.0680828" />
+      <trkpt lat="50.8351473" lon="4.0677199" />
+      <trkpt lat="50.8351976" lon="4.0675564" />
+      <trkpt lat="50.8350490" lon="4.0674129" />
+      <trkpt lat="50.8349634" lon="4.0672973" />
+      <trkpt lat="50.8349357" lon="4.0672016" />
+      <trkpt lat="50.8349534" lon="4.0671258" />
+      <trkpt lat="50.8350012" lon="4.0669065" />
+      <trkpt lat="50.8349609" lon="4.0666234" />
+      <trkpt lat="50.8349307" lon="4.0663602" />
+      <trkpt lat="50.8349156" lon="4.0662725" />
+      <trkpt lat="50.8348627" lon="4.0662366" />
+      <trkpt lat="50.8348220" lon="4.0662168" />
+      <trkpt lat="50.8348094" lon="4.0661388" />
+      <trkpt lat="50.8347717" lon="4.0660250" />
+      <trkpt lat="50.8347744" lon="4.0658293" />
+      <trkpt lat="50.8346891" lon="4.0655741" />
+      <trkpt lat="50.8346637" lon="4.0654412" />
+      <trkpt lat="50.8346283" lon="4.0653067" />
+      <trkpt lat="50.8345824" lon="4.0651375" />
+      <trkpt lat="50.8345578" lon="4.0650001" />
+      <trkpt lat="50.8345502" lon="4.0648085" />
+      <trkpt lat="50.8345388" lon="4.0646709" />
+      <trkpt lat="50.8345386" lon="4.0644922" />
+      <trkpt lat="50.8345559" lon="4.0643820" />
+      <trkpt lat="50.8345705" lon="4.0642889" />
+      <trkpt lat="50.8345629" lon="4.0641959" />
+      <trkpt lat="50.8345486" lon="4.0641193" />
+      <trkpt lat="50.8344551" lon="4.0639378" />
+      <trkpt lat="50.8343824" lon="4.0637523" />
+      <trkpt lat="50.8343696" lon="4.0636678" />
+      <trkpt lat="50.8343506" lon="4.0635877" />
+      <trkpt lat="50.8343294" lon="4.0635341" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Begaardenstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94336199, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8346382" lon="4.0546929" />
+      <trkpt lat="50.8347052" lon="4.0546480" />
+      <trkpt lat="50.8350855" lon="4.0544581" />
+      <trkpt lat="50.8353069" lon="4.0543335" />
+      <trkpt lat="50.8355675" lon="4.0542557" />
+      <trkpt lat="50.8357594" lon="4.0542245" />
+      <trkpt lat="50.8359413" lon="4.0542557" />
+      <trkpt lat="50.8361676" lon="4.0543180" />
+      <trkpt lat="50.8363643" lon="4.0544893" />
+      <trkpt lat="50.8365463" lon="4.0546139" />
+      <trkpt lat="50.8369053" lon="4.0548943" />
+      <trkpt lat="50.8376954" lon="4.0556140" />
+      <trkpt lat="50.8381569" lon="4.0560485" />
+      <trkpt lat="50.8384364" lon="4.0562819" />
+      <trkpt lat="50.8386218" lon="4.0564207" />
+      <trkpt lat="50.8388874" lon="4.0565765" />
+      <trkpt lat="50.8396035" lon="4.0569484" />
+      <trkpt lat="50.8399447" lon="4.0570982" />
+      <trkpt lat="50.8402751" lon="4.0572032" />
+      <trkpt lat="50.8405622" lon="4.0573186" />
+      <trkpt lat="50.8408018" lon="4.0574460" />
+      <trkpt lat="50.8413032" lon="4.0577450" />
+      <trkpt lat="50.8417910" lon="4.0580562" />
+      <trkpt lat="50.8421314" lon="4.0582547" />
+      <trkpt lat="50.8424627" lon="4.0584611" />
+      <trkpt lat="50.8429198" lon="4.0587106" />
+      <trkpt lat="50.8434563" lon="4.0589869" />
+      <trkpt lat="50.8437095" lon="4.0591183" />
+      <trkpt lat="50.8438544" lon="4.0591854" />
+      <trkpt lat="50.8440757" lon="4.0592789" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaepenstraetje</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94336203, highway=track, surface=gravel, tracktype=grade3, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8399447" lon="4.0570982" />
+      <trkpt lat="50.8399890" lon="4.0569658" />
+      <trkpt lat="50.8401120" lon="4.0565219" />
+      <trkpt lat="50.8402103" lon="4.0561559" />
+      <trkpt lat="50.8403480" lon="4.0557354" />
+      <trkpt lat="50.8404906" lon="4.0554238" />
+      <trkpt lat="50.8407464" lon="4.0548553" />
+      <trkpt lat="50.8409136" lon="4.0545282" />
+      <trkpt lat="50.8410857" lon="4.0541311" />
+      <trkpt lat="50.8412824" lon="4.0537105" />
+      <trkpt lat="50.8415151" lon="4.0531245" />
+      <trkpt lat="50.8415499" lon="4.0530383" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94338988</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94338988, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8418752" lon="4.1153422" />
+      <trkpt lat="50.8418582" lon="4.1153617" />
+      <trkpt lat="50.8414666" lon="4.1157429" />
+      <trkpt lat="50.8414377" lon="4.1157705" />
+      <trkpt lat="50.8414273" lon="4.1157667" />
+      <trkpt lat="50.8413485" lon="4.1157378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94338990</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94338990, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8408883" lon="4.1126811" />
+      <trkpt lat="50.8410109" lon="4.1129770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94339771</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94339771, highway=track, surface=dirt, tracktype=grade4, smoothness=horrible, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8411500" lon="4.1027061" />
+      <trkpt lat="50.8413060" lon="4.1026417" />
+      <trkpt lat="50.8417898" lon="4.1025057" />
+      <trkpt lat="50.8418343" lon="4.1025168" />
+      <trkpt lat="50.8418689" lon="4.1025254" />
+      <trkpt lat="50.8419157" lon="4.1025673" />
+      <trkpt lat="50.8419827" lon="4.1026911" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Korterij</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94340321, highway=footway, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8456792" lon="4.1002081" />
+      <trkpt lat="50.8456583" lon="4.1001409" />
+      <trkpt lat="50.8455903" lon="4.0998219" />
+      <trkpt lat="50.8455385" lon="4.0994387" />
+      <trkpt lat="50.8454831" lon="4.0989825" />
+      <trkpt lat="50.8454312" lon="4.0986423" />
+      <trkpt lat="50.8452630" lon="4.0979758" />
+      <trkpt lat="50.8452014" lon="4.0977086" />
+      <trkpt lat="50.8451127" lon="4.0971752" />
+      <trkpt lat="50.8450858" lon="4.0969789" />
+      <trkpt lat="50.8450788" lon="4.0968271" />
+      <trkpt lat="50.8450956" lon="4.0964256" />
+      <trkpt lat="50.8451085" lon="4.0960946" />
+      <trkpt lat="50.8451228" lon="4.0957692" />
+      <trkpt lat="50.8452378" lon="4.0953002" />
+      <trkpt lat="50.8453139" lon="4.0949567" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkweg van Ledeberg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94342533, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8401787" lon="4.0840492" />
+      <trkpt lat="50.8401221" lon="4.0840791" />
+      <trkpt lat="50.8399553" lon="4.0841466" />
+      <trkpt lat="50.8398262" lon="4.0841987" />
+      <trkpt lat="50.8397255" lon="4.0842485" />
+      <trkpt lat="50.8396720" lon="4.0843034" />
+      <trkpt lat="50.8395964" lon="4.0844030" />
+      <trkpt lat="50.8394642" lon="4.0843881" />
+      <trkpt lat="50.8392518" lon="4.0843330" />
+      <trkpt lat="50.8391419" lon="4.0843169" />
+      <trkpt lat="50.8390245" lon="4.0843115" />
+      <trkpt lat="50.8389229" lon="4.0843052" />
+      <trkpt lat="50.8388142" lon="4.0843008" />
+      <trkpt lat="50.8386774" lon="4.0842906" />
+      <trkpt lat="50.8386559" lon="4.0842974" />
+      <trkpt lat="50.8386309" lon="4.0843267" />
+      <trkpt lat="50.8386054" lon="4.0843818" />
+      <trkpt lat="50.8385804" lon="4.0844427" />
+      <trkpt lat="50.8385646" lon="4.0844832" />
+      <trkpt lat="50.8384193" lon="4.0844329" />
+      <trkpt lat="50.8383359" lon="4.0843998" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94342534</name>
+    <desc>gemeente=Roosdaal, osm_way_id=94342534, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8432203" lon="4.0832217" />
+      <trkpt lat="50.8431600" lon="4.0831337" />
+      <trkpt lat="50.8430262" lon="4.0831337" />
+      <trkpt lat="50.8429514" lon="4.0830714" />
+      <trkpt lat="50.8428688" lon="4.0830341" />
+      <trkpt lat="50.8427980" lon="4.0830901" />
+      <trkpt lat="50.8427508" lon="4.0831337" />
+      <trkpt lat="50.8426682" lon="4.0831836" />
+      <trkpt lat="50.8425856" lon="4.0832583" />
+      <trkpt lat="50.8425580" lon="4.0834141" />
+      <trkpt lat="50.8424990" lon="4.0835076" />
+      <trkpt lat="50.8424046" lon="4.0836820" />
+      <trkpt lat="50.8423574" lon="4.0837755" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 97723837</name>
+    <desc>gemeente=Roosdaal, osm_way_id=97723837, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8217613" lon="4.0765632" />
+      <trkpt lat="50.8214560" lon="4.0770287" />
+      <trkpt lat="50.8212095" lon="4.0773745" />
+      <trkpt lat="50.8209286" lon="4.0776649" />
+      <trkpt lat="50.8208507" lon="4.0778114" />
+      <trkpt lat="50.8208052" lon="4.0779183" />
+      <trkpt lat="50.8207608" lon="4.0781734" />
+      <trkpt lat="50.8207369" lon="4.0784822" />
+      <trkpt lat="50.8207318" lon="4.0786871" />
+      <trkpt lat="50.8207514" lon="4.0787358" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 115655937</name>
+    <desc>gemeente=Roosdaal, osm_way_id=115655937, highway=track, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8332100" lon="4.0793076" />
+      <trkpt lat="50.8328851" lon="4.0801766" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Postkoetsweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=116397578, highway=footway, surface=grass, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8225379" lon="4.0720271" />
+      <trkpt lat="50.8225915" lon="4.0721948" />
+      <trkpt lat="50.8226240" lon="4.0723413" />
+      <trkpt lat="50.8226250" lon="4.0724550" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hertboomstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=117236774, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8237108" lon="4.0857836" />
+      <trkpt lat="50.8236237" lon="4.0869976" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122161149</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122161149, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8469888" lon="4.1079498" />
+      <trkpt lat="50.8464699" lon="4.1081156" />
+      <trkpt lat="50.8459573" lon="4.1083004" />
+      <trkpt lat="50.8458852" lon="4.1083264" />
+      <trkpt lat="50.8445712" lon="4.1084943" />
+      <trkpt lat="50.8445640" lon="4.1084507" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122161150</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122161150, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8445712" lon="4.1084943" />
+      <trkpt lat="50.8446184" lon="4.1089647" />
+      <trkpt lat="50.8446842" lon="4.1091400" />
+      <trkpt lat="50.8447953" lon="4.1093789" />
+      <trkpt lat="50.8453804" lon="4.1105666" />
+      <trkpt lat="50.8454460" lon="4.1106996" />
+      <trkpt lat="50.8457637" lon="4.1114156" />
+      <trkpt lat="50.8459744" lon="4.1118905" />
+      <trkpt lat="50.8460469" lon="4.1121952" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Reigersbaan</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122163789, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8383117" lon="4.1009148" />
+      <trkpt lat="50.8383114" lon="4.1005343" />
+      <trkpt lat="50.8383109" lon="4.0998343" />
+      <trkpt lat="50.8383001" lon="4.0995766" />
+      <trkpt lat="50.8382797" lon="4.0994341" />
+      <trkpt lat="50.8382518" lon="4.0992964" />
+      <trkpt lat="50.8381513" lon="4.0989332" />
+      <trkpt lat="50.8379498" lon="4.0982880" />
+      <trkpt lat="50.8377633" lon="4.0976158" />
+      <trkpt lat="50.8375592" lon="4.0966482" />
+      <trkpt lat="50.8374753" lon="4.0963552" />
+      <trkpt lat="50.8372294" lon="4.0956971" />
+      <trkpt lat="50.8369655" lon="4.0950682" />
+      <trkpt lat="50.8366377" lon="4.0941682" />
+      <trkpt lat="50.8363573" lon="4.0933886" />
+      <trkpt lat="50.8361303" lon="4.0925893" />
+      <trkpt lat="50.8358643" lon="4.0913571" />
+      <trkpt lat="50.8356037" lon="4.0901289" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Klein Boeckhoutweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122166303, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8444184" lon="4.0928117" />
+      <trkpt lat="50.8443929" lon="4.0929812" />
+      <trkpt lat="50.8443011" lon="4.0935496" />
+      <trkpt lat="50.8441826" lon="4.0939787" />
+      <trkpt lat="50.8441152" lon="4.0943461" />
+      <trkpt lat="50.8440358" lon="4.0945259" />
+      <trkpt lat="50.8433439" lon="4.0956353" />
+      <trkpt lat="50.8428527" lon="4.0963916" />
+      <trkpt lat="50.8427362" lon="4.0970043" />
+      <trkpt lat="50.8423363" lon="4.0980184" />
+      <trkpt lat="50.8411817" lon="4.1006067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenkauter</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122177611, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8227896" lon="4.0941012" />
+      <trkpt lat="50.8232855" lon="4.0943538" />
+      <trkpt lat="50.8239206" lon="4.0947187" />
+      <trkpt lat="50.8246629" lon="4.0951157" />
+      <trkpt lat="50.8250948" lon="4.0953628" />
+      <trkpt lat="50.8258999" lon="4.0957147" />
+      <trkpt lat="50.8261872" lon="4.0957875" />
+      <trkpt lat="50.8267857" lon="4.0959679" />
+      <trkpt lat="50.8273123" lon="4.0960161" />
+      <trkpt lat="50.8277733" lon="4.0961744" />
+      <trkpt lat="50.8279580" lon="4.0962267" />
+      <trkpt lat="50.8280783" lon="4.0962388" />
+      <trkpt lat="50.8282587" lon="4.0962481" />
+      <trkpt lat="50.8285544" lon="4.0962280" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Braambosweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122394052, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8397510" lon="4.1252647" />
+      <trkpt lat="50.8396110" lon="4.1257770" />
+      <trkpt lat="50.8394563" lon="4.1262258" />
+      <trkpt lat="50.8392844" lon="4.1265337" />
+      <trkpt lat="50.8391328" lon="4.1268396" />
+      <trkpt lat="50.8390911" lon="4.1269081" />
+      <trkpt lat="50.8389297" lon="4.1271282" />
+      <trkpt lat="50.8386806" lon="4.1274423" />
+      <trkpt lat="50.8385348" lon="4.1276427" />
+      <trkpt lat="50.8382496" lon="4.1280048" />
+      <trkpt lat="50.8380625" lon="4.1282475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Reigersbaan</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122464814, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8394730" lon="4.1105335" />
+      <trkpt lat="50.8392865" lon="4.1099086" />
+      <trkpt lat="50.8391885" lon="4.1093955" />
+      <trkpt lat="50.8390457" lon="4.1085477" />
+      <trkpt lat="50.8389710" lon="4.1079156" />
+      <trkpt lat="50.8389827" lon="4.1077630" />
+      <trkpt lat="50.8390139" lon="4.1076364" />
+      <trkpt lat="50.8390552" lon="4.1075533" />
+      <trkpt lat="50.8391225" lon="4.1074649" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Strijtemplein</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122541056, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8402212" lon="4.1140706" />
+      <trkpt lat="50.8401438" lon="4.1139582" />
+      <trkpt lat="50.8400518" lon="4.1138407" />
+      <trkpt lat="50.8399547" lon="4.1137444" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schilder Evenepoelstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122541063, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8392043" lon="4.1136286" />
+      <trkpt lat="50.8388758" lon="4.1137699" />
+      <trkpt lat="50.8381388" lon="4.1141174" />
+      <trkpt lat="50.8377207" lon="4.1142952" />
+      <trkpt lat="50.8375962" lon="4.1142960" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122545712</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122545712, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8523012" lon="4.1278605" />
+      <trkpt lat="50.8529513" lon="4.1296395" />
+      <trkpt lat="50.8531203" lon="4.1299791" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleistraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122545714, highway=service, surface=gravel, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8558983" lon="4.1295973" />
+      <trkpt lat="50.8558230" lon="4.1296683" />
+      <trkpt lat="50.8555275" lon="4.1299816" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Aldriezen</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122576497, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8513121" lon="4.0905137" />
+      <trkpt lat="50.8518296" lon="4.0897035" />
+      <trkpt lat="50.8518980" lon="4.0895964" />
+      <trkpt lat="50.8524940" lon="4.0888185" />
+      <trkpt lat="50.8528619" lon="4.0883965" />
+      <trkpt lat="50.8529394" lon="4.0883273" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Aldriezen</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122583596, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8529394" lon="4.0883273" />
+      <trkpt lat="50.8530562" lon="4.0883465" />
+      <trkpt lat="50.8533673" lon="4.0886540" />
+      <trkpt lat="50.8534303" lon="4.0886397" />
+      <trkpt lat="50.8536838" lon="4.0880974" />
+      <trkpt lat="50.8539263" lon="4.0875132" />
+      <trkpt lat="50.8540102" lon="4.0874230" />
+      <trkpt lat="50.8549435" lon="4.0867693" />
+      <trkpt lat="50.8550560" lon="4.0866710" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122625883</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122625883, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8548114" lon="4.0816117" />
+      <trkpt lat="50.8548156" lon="4.0815406" />
+      <trkpt lat="50.8548312" lon="4.0814075" />
+      <trkpt lat="50.8538813" lon="4.0804324" />
+      <trkpt lat="50.8533118" lon="4.0798725" />
+      <trkpt lat="50.8532456" lon="4.0798194" />
+      <trkpt lat="50.8528440" lon="4.0794037" />
+      <trkpt lat="50.8524299" lon="4.0790028" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122625884</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122625884, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8518296" lon="4.0897035" />
+      <trkpt lat="50.8513574" lon="4.0881999" />
+      <trkpt lat="50.8513359" lon="4.0881315" />
+      <trkpt lat="50.8514612" lon="4.0872303" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122625885</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122625885, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8524299" lon="4.0790028" />
+      <trkpt lat="50.8523959" lon="4.0791006" />
+      <trkpt lat="50.8523076" lon="4.0793358" />
+      <trkpt lat="50.8519760" lon="4.0801546" />
+      <trkpt lat="50.8516102" lon="4.0812758" />
+      <trkpt lat="50.8512072" lon="4.0822628" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122627539</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122627539, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8173793" lon="4.0905095" />
+      <trkpt lat="50.8173802" lon="4.0905985" />
+      <trkpt lat="50.8175586" lon="4.0912988" />
+      <trkpt lat="50.8176307" lon="4.0915293" />
+      <trkpt lat="50.8178239" lon="4.0920388" />
+      <trkpt lat="50.8180491" lon="4.0925420" />
+      <trkpt lat="50.8184098" lon="4.0934144" />
+      <trkpt lat="50.8184694" lon="4.0934107" />
+      <trkpt lat="50.8187370" lon="4.0942110" />
+      <trkpt lat="50.8188915" lon="4.0946569" />
+      <trkpt lat="50.8189338" lon="4.0948974" />
+      <trkpt lat="50.8189818" lon="4.0951999" />
+      <trkpt lat="50.8192670" lon="4.0966220" />
+      <trkpt lat="50.8193470" lon="4.0970780" />
+      <trkpt lat="50.8199460" lon="4.0978600" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122666320, highway=path, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8499071" lon="4.1284897" />
+      <trkpt lat="50.8498050" lon="4.1289065" />
+      <trkpt lat="50.8494833" lon="4.1299731" />
+      <trkpt lat="50.8495167" lon="4.1303595" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122817844</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122817844, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8460469" lon="4.1121952" />
+      <trkpt lat="50.8460751" lon="4.1124851" />
+      <trkpt lat="50.8460953" lon="4.1128563" />
+      <trkpt lat="50.8461197" lon="4.1135777" />
+      <trkpt lat="50.8461993" lon="4.1141810" />
+      <trkpt lat="50.8463893" lon="4.1153425" />
+      <trkpt lat="50.8466746" lon="4.1171063" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlamingweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122817845, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8466746" lon="4.1171063" />
+      <trkpt lat="50.8475324" lon="4.1165167" />
+      <trkpt lat="50.8478045" lon="4.1164126" />
+      <trkpt lat="50.8479610" lon="4.1163572" />
+      <trkpt lat="50.8480747" lon="4.1162925" />
+      <trkpt lat="50.8484581" lon="4.1159103" />
+      <trkpt lat="50.8488384" lon="4.1154799" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122817846</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122817846, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8466746" lon="4.1171063" />
+      <trkpt lat="50.8474617" lon="4.1192876" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122869089</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122869089, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8576065" lon="4.1246534" />
+      <trkpt lat="50.8574784" lon="4.1248941" />
+      <trkpt lat="50.8572773" lon="4.1253452" />
+      <trkpt lat="50.8571900" lon="4.1255492" />
+      <trkpt lat="50.8571200" lon="4.1257802" />
+      <trkpt lat="50.8570061" lon="4.1261906" />
+      <trkpt lat="50.8569707" lon="4.1262588" />
+      <trkpt lat="50.8569006" lon="4.1263980" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122869090</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122869090, highway=footway, surface=cobblestone, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8563596" lon="4.1279015" />
+      <trkpt lat="50.8559848" lon="4.1271254" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122869092</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122869092, highway=footway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8558981" lon="4.1272761" />
+      <trkpt lat="50.8557553" lon="4.1275332" />
+      <trkpt lat="50.8554726" lon="4.1282971" />
+      <trkpt lat="50.8555510" lon="4.1284001" />
+      <trkpt lat="50.8555894" lon="4.1283406" />
+      <trkpt lat="50.8557724" lon="4.1285624" />
+      <trkpt lat="50.8558047" lon="4.1285679" />
+      <trkpt lat="50.8560569" lon="4.1289258" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122869095</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122869095, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8566528" lon="4.1258779" />
+      <trkpt lat="50.8563127" lon="4.1264816" />
+      <trkpt lat="50.8559848" lon="4.1271254" />
+      <trkpt lat="50.8558981" lon="4.1272761" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluisberg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122917647, highway=footway, surface=cobblestone, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8432386" lon="4.0833892" />
+      <trkpt lat="50.8432203" lon="4.0832217" />
+      <trkpt lat="50.8431836" lon="4.0828845" />
+      <trkpt lat="50.8430616" lon="4.0820559" />
+      <trkpt lat="50.8429790" lon="4.0814266" />
+      <trkpt lat="50.8428610" lon="4.0804173" />
+      <trkpt lat="50.8428490" lon="4.0803187" />
+      <trkpt lat="50.8428318" lon="4.0802366" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Vaerinck</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122928431, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8448726" lon="4.0773600" />
+      <trkpt lat="50.8448870" lon="4.0773821" />
+      <trkpt lat="50.8446943" lon="4.0776557" />
+      <trkpt lat="50.8446909" lon="4.0776933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Loddersbaan Voetweg 21</name>
+    <desc>gemeente=Roosdaal, osm_way_id=122929543, highway=unclassified, surface=asphalt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8488883" lon="4.0608017" />
+      <trkpt lat="50.8494392" lon="4.0618153" />
+      <trkpt lat="50.8494614" lon="4.0618645" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenveldweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123011766, highway=track, surface=dirt, tracktype=grade4, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8385497" lon="4.0647396" />
+      <trkpt lat="50.8385510" lon="4.0652494" />
+      <trkpt lat="50.8385818" lon="4.0657623" />
+      <trkpt lat="50.8387253" lon="4.0670182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kalverensteertweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123011767, highway=track, surface=dirt, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8402836" lon="4.0650918" />
+      <trkpt lat="50.8413315" lon="4.0662401" />
+      <trkpt lat="50.8416133" lon="4.0665159" />
+      <trkpt lat="50.8418032" lon="4.0666822" />
+      <trkpt lat="50.8419692" lon="4.0668029" />
+      <trkpt lat="50.8420620" lon="4.0668485" />
+      <trkpt lat="50.8421759" lon="4.0668887" />
+      <trkpt lat="50.8424240" lon="4.0669631" />
+      <trkpt lat="50.8425794" lon="4.0670228" />
+      <trkpt lat="50.8427564" lon="4.0671321" />
+      <trkpt lat="50.8429046" lon="4.0672240" />
+      <trkpt lat="50.8431802" lon="4.0674077" />
+      <trkpt lat="50.8435185" lon="4.0676323" />
+      <trkpt lat="50.8437298" lon="4.0677819" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenveldweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123011768, highway=track, surface=dirt, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8385497" lon="4.0647396" />
+      <trkpt lat="50.8379870" lon="4.0635039" />
+      <trkpt lat="50.8378055" lon="4.0631148" />
+      <trkpt lat="50.8376428" lon="4.0627030" />
+      <trkpt lat="50.8374937" lon="4.0620163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Diepestraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123011773, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8352076" lon="4.0574185" />
+      <trkpt lat="50.8352506" lon="4.0575152" />
+      <trkpt lat="50.8353558" lon="4.0576630" />
+      <trkpt lat="50.8355026" lon="4.0578617" />
+      <trkpt lat="50.8356882" lon="4.0581307" />
+      <trkpt lat="50.8360550" lon="4.0585538" />
+      <trkpt lat="50.8368485" lon="4.0591641" />
+      <trkpt lat="50.8370907" lon="4.0594617" />
+      <trkpt lat="50.8372431" lon="4.0596038" />
+      <trkpt lat="50.8374183" lon="4.0597225" />
+      <trkpt lat="50.8376413" lon="4.0599044" />
+      <trkpt lat="50.8387152" lon="4.0606876" />
+      <trkpt lat="50.8391759" lon="4.0611918" />
+      <trkpt lat="50.8392666" lon="4.0613049" />
+      <trkpt lat="50.8395113" lon="4.0616102" />
+      <trkpt lat="50.8395661" lon="4.0617015" />
+      <trkpt lat="50.8398204" lon="4.0619456" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Steenemeersweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123017668, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8402836" lon="4.0650918" />
+      <trkpt lat="50.8418419" lon="4.0646538" />
+      <trkpt lat="50.8428485" lon="4.0643323" />
+      <trkpt lat="50.8430841" lon="4.0642306" />
+      <trkpt lat="50.8433280" lon="4.0641569" />
+      <trkpt lat="50.8437624" lon="4.0640476" />
+      <trkpt lat="50.8442600" lon="4.0639183" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nieuwkamlosweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123022672, highway=track, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8474913" lon="4.1259514" />
+      <trkpt lat="50.8473869" lon="4.1256646" />
+      <trkpt lat="50.8472893" lon="4.1252194" />
+      <trkpt lat="50.8472659" lon="4.1250678" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123026983</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123026983, highway=track, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8503592" lon="4.1240167" />
+      <trkpt lat="50.8503872" lon="4.1241160" />
+      <trkpt lat="50.8508384" lon="4.1252304" />
+      <trkpt lat="50.8508620" lon="4.1252687" />
+      <trkpt lat="50.8509198" lon="4.1253073" />
+      <trkpt lat="50.8512565" lon="4.1255792" />
+      <trkpt lat="50.8515437" lon="4.1258382" />
+      <trkpt lat="50.8515686" lon="4.1258885" />
+      <trkpt lat="50.8518395" lon="4.1268487" />
+      <trkpt lat="50.8519557" lon="4.1271416" />
+      <trkpt lat="50.8521047" lon="4.1273830" />
+      <trkpt lat="50.8522264" lon="4.1276786" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123036216</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123036216, highway=footway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8492898" lon="4.0747882" />
+      <trkpt lat="50.8496897" lon="4.0732028" />
+      <trkpt lat="50.8499540" lon="4.0721191" />
+      <trkpt lat="50.8501000" lon="4.0714013" />
+      <trkpt lat="50.8501428" lon="4.0711911" />
+      <trkpt lat="50.8501451" lon="4.0711798" />
+      <trkpt lat="50.8501457" lon="4.0709840" />
+      <trkpt lat="50.8503350" lon="4.0698661" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Slikboom</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123036219, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8492898" lon="4.0747882" />
+      <trkpt lat="50.8493207" lon="4.0748552" />
+      <trkpt lat="50.8494020" lon="4.0757886" />
+      <trkpt lat="50.8494243" lon="4.0760262" />
+      <trkpt lat="50.8494521" lon="4.0761929" />
+      <trkpt lat="50.8495223" lon="4.0763734" />
+      <trkpt lat="50.8497091" lon="4.0767508" />
+      <trkpt lat="50.8497439" lon="4.0768881" />
+      <trkpt lat="50.8497508" lon="4.0770820" />
+      <trkpt lat="50.8494886" lon="4.0782735" />
+      <trkpt lat="50.8492560" lon="4.0793551" />
+      <trkpt lat="50.8492116" lon="4.0796592" />
+      <trkpt lat="50.8492019" lon="4.0799237" />
+      <trkpt lat="50.8492151" lon="4.0804864" />
+      <trkpt lat="50.8491845" lon="4.0817536" />
+      <trkpt lat="50.8491763" lon="4.0819569" />
+      <trkpt lat="50.8491773" lon="4.0819896" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123037844</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123037844, highway=footway, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8514612" lon="4.0872303" />
+      <trkpt lat="50.8510717" lon="4.0859375" />
+      <trkpt lat="50.8512748" lon="4.0857473" />
+      <trkpt lat="50.8514585" lon="4.0855984" />
+      <trkpt lat="50.8514255" lon="4.0854949" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123037846</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123037846, highway=footway, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8514255" lon="4.0854949" />
+      <trkpt lat="50.8511894" lon="4.0846058" />
+      <trkpt lat="50.8511934" lon="4.0836520" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Diskouterweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123037849, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8471818" lon="4.0814397" />
+      <trkpt lat="50.8472981" lon="4.0815064" />
+      <trkpt lat="50.8477559" lon="4.0816818" />
+      <trkpt lat="50.8479655" lon="4.0818270" />
+      <trkpt lat="50.8481324" lon="4.0819704" />
+      <trkpt lat="50.8481805" lon="4.0820099" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenveldweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123203270, highway=track, surface=gravel, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8386651" lon="4.0671103" />
+      <trkpt lat="50.8386964" lon="4.0672427" />
+      <trkpt lat="50.8388181" lon="4.0682909" />
+      <trkpt lat="50.8389934" lon="4.0694669" />
+      <trkpt lat="50.8389772" lon="4.0702701" />
+      <trkpt lat="50.8389163" lon="4.0711790" />
+      <trkpt lat="50.8389422" lon="4.0714325" />
+      <trkpt lat="50.8392029" lon="4.0719474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Witteweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123271025, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8166447" lon="4.1024016" />
+      <trkpt lat="50.8166665" lon="4.1022343" />
+      <trkpt lat="50.8167614" lon="4.1018803" />
+      <trkpt lat="50.8168360" lon="4.1012151" />
+      <trkpt lat="50.8169444" lon="4.1004963" />
+      <trkpt lat="50.8170258" lon="4.1001315" />
+      <trkpt lat="50.8168766" lon="4.0994019" />
+      <trkpt lat="50.8169715" lon="4.0986402" />
+      <trkpt lat="50.8170413" lon="4.0980419" />
+      <trkpt lat="50.8170664" lon="4.0976639" />
+      <trkpt lat="50.8170325" lon="4.0972454" />
+      <trkpt lat="50.8166801" lon="4.0960760" />
+      <trkpt lat="50.8164157" lon="4.0954001" />
+      <trkpt lat="50.8162956" lon="4.0949804" />
+      <trkpt lat="50.8162191" lon="4.0947134" />
+      <trkpt lat="50.8159732" lon="4.0936617" />
+      <trkpt lat="50.8159683" lon="4.0936405" />
+      <trkpt lat="50.8157126" lon="4.0924385" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123272778</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123272778, highway=track, surface=gravel, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8143143" lon="4.1027181" />
+      <trkpt lat="50.8144400" lon="4.1031142" />
+      <trkpt lat="50.8152072" lon="4.1055312" />
+      <trkpt lat="50.8155412" lon="4.1063552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123273914</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123273914, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8132364" lon="4.0992956" />
+      <trkpt lat="50.8137313" lon="4.1006152" />
+      <trkpt lat="50.8138737" lon="4.1013341" />
+      <trkpt lat="50.8143143" lon="4.1027181" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123273915</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123273915, highway=footway, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8133630" lon="4.0927551" />
+      <trkpt lat="50.8133687" lon="4.0928210" />
+      <trkpt lat="50.8142159" lon="4.0951268" />
+      <trkpt lat="50.8140750" lon="4.0952504" />
+      <trkpt lat="50.8140664" lon="4.0953431" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123291025</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123291025, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8228374" lon="4.1177326" />
+      <trkpt lat="50.8233424" lon="4.1162453" />
+      <trkpt lat="50.8232921" lon="4.1145093" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123400991</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123400991, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8199460" lon="4.0978600" />
+      <trkpt lat="50.8199519" lon="4.0979231" />
+      <trkpt lat="50.8201086" lon="4.0995864" />
+      <trkpt lat="50.8201869" lon="4.1001318" />
+      <trkpt lat="50.8203095" lon="4.1007273" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123400993</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123400993, highway=service, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8210450" lon="4.1044474" />
+      <trkpt lat="50.8205866" lon="4.1048251" />
+      <trkpt lat="50.8201508" lon="4.1052081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123401735</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123401735, highway=service, surface=gravel, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8204920" lon="4.1140685" />
+      <trkpt lat="50.8196785" lon="4.1149207" />
+      <trkpt lat="50.8195714" lon="4.1150887" />
+      <trkpt lat="50.8195108" lon="4.1152858" />
+      <trkpt lat="50.8194142" lon="4.1162283" />
+      <trkpt lat="50.8190387" lon="4.1165201" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123413307</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123413307, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8270837" lon="4.1050199" />
+      <trkpt lat="50.8273276" lon="4.1047452" />
+      <trkpt lat="50.8277681" lon="4.1049545" />
+      <trkpt lat="50.8281951" lon="4.1046068" />
+      <trkpt lat="50.8289100" lon="4.1045253" />
+      <trkpt lat="50.8295504" lon="4.1035758" />
+      <trkpt lat="50.8295775" lon="4.1032765" />
+      <trkpt lat="50.8302889" lon="4.1022886" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123413308</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123413308, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8277918" lon="4.1075723" />
+      <trkpt lat="50.8270837" lon="4.1050199" />
+      <trkpt lat="50.8268532" lon="4.1047131" />
+      <trkpt lat="50.8263721" lon="4.1035758" />
+      <trkpt lat="50.8255486" lon="4.1032443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123457942</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123457942, highway=service, surface=gravel, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8163393" lon="4.0774083" />
+      <trkpt lat="50.8159497" lon="4.0776481" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hemelweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123458177, highway=residential, surface=gravel, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8233603" lon="4.0741463" />
+      <trkpt lat="50.8234067" lon="4.0742276" />
+      <trkpt lat="50.8236748" lon="4.0747352" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Postkoetsweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123479491, highway=footway, surface=gravel, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8218862" lon="4.0746317" />
+      <trkpt lat="50.8218825" lon="4.0747411" />
+      <trkpt lat="50.8219308" lon="4.0748157" />
+      <trkpt lat="50.8219591" lon="4.0748824" />
+      <trkpt lat="50.8219857" lon="4.0749090" />
+      <trkpt lat="50.8220341" lon="4.0749199" />
+      <trkpt lat="50.8220659" lon="4.0749683" />
+      <trkpt lat="50.8221766" lon="4.0751012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123480409</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123480409, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8261345" lon="4.0792970" />
+      <trkpt lat="50.8265720" lon="4.0787868" />
+      <trkpt lat="50.8271718" lon="4.0779607" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123480449</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123480449, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8296569" lon="4.0777175" />
+      <trkpt lat="50.8296209" lon="4.0776765" />
+      <trkpt lat="50.8294890" lon="4.0772833" />
+      <trkpt lat="50.8292606" lon="4.0766206" />
+      <trkpt lat="50.8291863" lon="4.0764018" />
+      <trkpt lat="50.8289913" lon="4.0759222" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123593565</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123593565, highway=footway, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8461200" lon="4.0837500" />
+      <trkpt lat="50.8461488" lon="4.0838134" />
+      <trkpt lat="50.8460150" lon="4.0842103" />
+      <trkpt lat="50.8469652" lon="4.0849690" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123593987</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123593987, highway=footway, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8424486" lon="4.0788315" />
+      <trkpt lat="50.8425032" lon="4.0788178" />
+      <trkpt lat="50.8425769" lon="4.0788700" />
+      <trkpt lat="50.8427911" lon="4.0787172" />
+      <trkpt lat="50.8428114" lon="4.0786850" />
+      <trkpt lat="50.8428961" lon="4.0786193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123593988</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123593988, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8428961" lon="4.0786193" />
+      <trkpt lat="50.8433084" lon="4.0782977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>De Kluisweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123594441, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8420200" lon="4.0797898" />
+      <trkpt lat="50.8421177" lon="4.0795860" />
+      <trkpt lat="50.8422095" lon="4.0793881" />
+      <trkpt lat="50.8422660" lon="4.0792617" />
+      <trkpt lat="50.8422415" lon="4.0792339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Vaerinck</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123624644, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8447600" lon="4.0770166" />
+      <trkpt lat="50.8444058" lon="4.0767248" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123625653</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123625653, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8458202" lon="4.0705883" />
+      <trkpt lat="50.8458865" lon="4.0706029" />
+      <trkpt lat="50.8460372" lon="4.0706497" />
+      <trkpt lat="50.8461536" lon="4.0706881" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kalverensteertweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=123628986, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8457214" lon="4.0685131" />
+      <trkpt lat="50.8457626" lon="4.0686589" />
+      <trkpt lat="50.8459354" lon="4.0689996" />
+      <trkpt lat="50.8460797" lon="4.0694047" />
+      <trkpt lat="50.8461072" lon="4.0694636" />
+      <trkpt lat="50.8462278" lon="4.0696622" />
+      <trkpt lat="50.8462037" lon="4.0697312" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meiboomweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=125096660, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8230813" lon="4.1091941" />
+      <trkpt lat="50.8235104" lon="4.1091548" />
+      <trkpt lat="50.8235696" lon="4.1091496" />
+      <trkpt lat="50.8240440" lon="4.1096898" />
+      <trkpt lat="50.8241525" lon="4.1097274" />
+      <trkpt lat="50.8248133" lon="4.1096163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125096666</name>
+    <desc>gemeente=Roosdaal, osm_way_id=125096666, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8230987" lon="4.1144305" />
+      <trkpt lat="50.8232002" lon="4.1139599" />
+      <trkpt lat="50.8232273" lon="4.1137397" />
+      <trkpt lat="50.8232213" lon="4.1130513" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125097231</name>
+    <desc>gemeente=Roosdaal, osm_way_id=125097231, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8427535" lon="4.1253204" />
+      <trkpt lat="50.8427100" lon="4.1252876" />
+      <trkpt lat="50.8425761" lon="4.1252124" />
+      <trkpt lat="50.8425300" lon="4.1251841" />
+      <trkpt lat="50.8422616" lon="4.1250388" />
+      <trkpt lat="50.8421126" lon="4.1249489" />
+      <trkpt lat="50.8419823" lon="4.1249263" />
+      <trkpt lat="50.8419060" lon="4.1248135" />
+      <trkpt lat="50.8419195" lon="4.1246043" />
+      <trkpt lat="50.8416079" lon="4.1238747" />
+      <trkpt lat="50.8415127" lon="4.1235380" />
+      <trkpt lat="50.8415013" lon="4.1232794" />
+      <trkpt lat="50.8414792" lon="4.1232253" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125097234</name>
+    <desc>gemeente=Roosdaal, osm_way_id=125097234, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8430475" lon="4.1427357" />
+      <trkpt lat="50.8440345" lon="4.1408514" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125097236</name>
+    <desc>gemeente=Roosdaal, osm_way_id=125097236, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8393497" lon="4.1207022" />
+      <trkpt lat="50.8399064" lon="4.1213807" />
+      <trkpt lat="50.8400254" lon="4.1215475" />
+      <trkpt lat="50.8404257" lon="4.1219652" />
+      <trkpt lat="50.8407089" lon="4.1222228" />
+      <trkpt lat="50.8410965" lon="4.1225774" />
+      <trkpt lat="50.8414792" lon="4.1232253" />
+      <trkpt lat="50.8408735" lon="4.1241681" />
+      <trkpt lat="50.8405817" lon="4.1246945" />
+      <trkpt lat="50.8405400" lon="4.1247334" />
+      <trkpt lat="50.8404949" lon="4.1247840" />
+      <trkpt lat="50.8404113" lon="4.1249824" />
+      <trkpt lat="50.8402982" lon="4.1252643" />
+      <trkpt lat="50.8402265" lon="4.1256081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Strijtemplein</name>
+    <desc>gemeente=Roosdaal, osm_way_id=129004074, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8411877" lon="4.1168422" />
+      <trkpt lat="50.8411043" lon="4.1163872" />
+      <trkpt lat="50.8410886" lon="4.1163090" />
+      <trkpt lat="50.8410192" lon="4.1159645" />
+      <trkpt lat="50.8409549" lon="4.1156895" />
+      <trkpt lat="50.8409377" lon="4.1156289" />
+      <trkpt lat="50.8409055" lon="4.1155154" />
+      <trkpt lat="50.8408093" lon="4.1152656" />
+      <trkpt lat="50.8405105" lon="4.1146804" />
+      <trkpt lat="50.8403235" lon="4.1142526" />
+      <trkpt lat="50.8402212" lon="4.1140706" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Strijtemplein</name>
+    <desc>gemeente=Roosdaal, osm_way_id=129004078, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8411877" lon="4.1168422" />
+      <trkpt lat="50.8411962" lon="4.1169211" />
+      <trkpt lat="50.8411973" lon="4.1169589" />
+      <trkpt lat="50.8411960" lon="4.1169987" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koeistraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588281, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8464766" lon="4.0558986" />
+      <trkpt lat="50.8466339" lon="4.0556308" />
+      <trkpt lat="50.8467694" lon="4.0554216" />
+      <trkpt lat="50.8467876" lon="4.0553941" />
+      <trkpt lat="50.8468068" lon="4.0553698" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Amerikaweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588282, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8339322" lon="4.0883869" />
+      <trkpt lat="50.8343437" lon="4.0867879" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Halleweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588283, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8188675" lon="4.1096204" />
+      <trkpt lat="50.8194561" lon="4.1093497" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588284</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588284, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8373905" lon="4.0781419" />
+      <trkpt lat="50.8373634" lon="4.0780869" />
+      <trkpt lat="50.8373375" lon="4.0780391" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleinen Hazenweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588289, highway=path, surface=unpaved, tracktype=grade5, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8430985" lon="4.0694036" />
+      <trkpt lat="50.8431408" lon="4.0692437" />
+      <trkpt lat="50.8434296" lon="4.0685517" />
+      <trkpt lat="50.8437298" lon="4.0677819" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Halfbunderweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588292, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8423907" lon="4.0722372" />
+      <trkpt lat="50.8424667" lon="4.0720661" />
+      <trkpt lat="50.8425228" lon="4.0719339" />
+      <trkpt lat="50.8427533" lon="4.0714043" />
+      <trkpt lat="50.8434511" lon="4.0697899" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Paradijswegje</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588294, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8467785" lon="4.0600051" />
+      <trkpt lat="50.8465906" lon="4.0592629" />
+      <trkpt lat="50.8462834" lon="4.0585654" />
+      <trkpt lat="50.8462178" lon="4.0585153" />
+      <trkpt lat="50.8462037" lon="4.0584820" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588295</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588295, highway=path, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8151440" lon="4.1109083" />
+      <trkpt lat="50.8158893" lon="4.1102273" />
+      <trkpt lat="50.8160769" lon="4.1100933" />
+      <trkpt lat="50.8164408" lon="4.1099647" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588297</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588297, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8195970" lon="4.1148325" />
+      <trkpt lat="50.8193684" lon="4.1150617" />
+      <trkpt lat="50.8192847" lon="4.1151044" />
+      <trkpt lat="50.8189056" lon="4.1149756" />
+      <trkpt lat="50.8187469" lon="4.1150079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Halleweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588298, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8164479" lon="4.1100209" />
+      <trkpt lat="50.8174970" lon="4.1094961" />
+      <trkpt lat="50.8176379" lon="4.1101267" />
+      <trkpt lat="50.8180100" lon="4.1099583" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588299</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588299, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8482267" lon="4.0928169" />
+      <trkpt lat="50.8484253" lon="4.0930016" />
+      <trkpt lat="50.8484721" lon="4.0930986" />
+      <trkpt lat="50.8485252" lon="4.0931556" />
+      <trkpt lat="50.8496759" lon="4.0928834" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588302</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588302, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8446748" lon="4.0895726" />
+      <trkpt lat="50.8446489" lon="4.0895575" />
+      <trkpt lat="50.8444822" lon="4.0896056" />
+      <trkpt lat="50.8444431" lon="4.0896656" />
+      <trkpt lat="50.8444208" lon="4.0896668" />
+      <trkpt lat="50.8440705" lon="4.0898485" />
+      <trkpt lat="50.8437993" lon="4.0896518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588303</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588303, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8459455" lon="4.0790124" />
+      <trkpt lat="50.8466077" lon="4.0792820" />
+      <trkpt lat="50.8467452" lon="4.0793288" />
+      <trkpt lat="50.8468594" lon="4.0793498" />
+      <trkpt lat="50.8468926" lon="4.0790948" />
+      <trkpt lat="50.8475006" lon="4.0796694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588304</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588304, highway=track, surface=dirt, tracktype=grade3, bicycle=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8201027" lon="4.0805717" />
+      <trkpt lat="50.8213696" lon="4.0821431" />
+      <trkpt lat="50.8215723" lon="4.0823027" />
+      <trkpt lat="50.8219262" lon="4.0825476" />
+      <trkpt lat="50.8221670" lon="4.0827175" />
+      <trkpt lat="50.8224100" lon="4.0829227" />
+      <trkpt lat="50.8233449" lon="4.0836726" />
+      <trkpt lat="50.8234109" lon="4.0837113" />
+      <trkpt lat="50.8234613" lon="4.0837083" />
+      <trkpt lat="50.8235386" lon="4.0836186" />
+      <trkpt lat="50.8236663" lon="4.0834352" />
+      <trkpt lat="50.8237570" lon="4.0834067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hoppeweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588306, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8338404" lon="4.0846121" />
+      <trkpt lat="50.8338590" lon="4.0846248" />
+      <trkpt lat="50.8338944" lon="4.0846367" />
+      <trkpt lat="50.8340229" lon="4.0846610" />
+      <trkpt lat="50.8341076" lon="4.0847059" />
+      <trkpt lat="50.8341600" lon="4.0847296" />
+      <trkpt lat="50.8344240" lon="4.0849017" />
+      <trkpt lat="50.8346817" lon="4.0850767" />
+      <trkpt lat="50.8347011" lon="4.0850768" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boesdael-bosweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588307, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8503397" lon="4.0921641" />
+      <trkpt lat="50.8497614" lon="4.0908253" />
+      <trkpt lat="50.8496598" lon="4.0903586" />
+      <trkpt lat="50.8491877" lon="4.0894115" />
+      <trkpt lat="50.8492212" lon="4.0891810" />
+      <trkpt lat="50.8492106" lon="4.0890726" />
+      <trkpt lat="50.8487045" lon="4.0877012" />
+      <trkpt lat="50.8488848" lon="4.0869326" />
+      <trkpt lat="50.8490465" lon="4.0862674" />
+      <trkpt lat="50.8493081" lon="4.0850133" />
+      <trkpt lat="50.8492178" lon="4.0841872" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588308</name>
+    <desc>gemeente=Roosdaal, osm_way_id=135588308, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8354895" lon="4.0844028" />
+      <trkpt lat="50.8359362" lon="4.0831385" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koutergat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136113318, highway=unclassified, surface=gravel, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8173373" lon="4.1155277" />
+      <trkpt lat="50.8177943" lon="4.1156429" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136113328</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136113328, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8231802" lon="4.1130526" />
+      <trkpt lat="50.8229426" lon="4.1130603" />
+      <trkpt lat="50.8227008" lon="4.1131306" />
+      <trkpt lat="50.8225788" lon="4.1131828" />
+      <trkpt lat="50.8225009" lon="4.1131811" />
+      <trkpt lat="50.8224557" lon="4.1131946" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136113329</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136113329, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8230754" lon="4.1124214" />
+      <trkpt lat="50.8227953" lon="4.1125116" />
+      <trkpt lat="50.8224645" lon="4.1126246" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hertboomstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136623594, highway=track, surface=gravel, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8236237" lon="4.0869976" />
+      <trkpt lat="50.8236314" lon="4.0875131" />
+      <trkpt lat="50.8236713" lon="4.0887485" />
+      <trkpt lat="50.8237009" lon="4.0893637" />
+      <trkpt lat="50.8237218" lon="4.0901748" />
+      <trkpt lat="50.8237094" lon="4.0906427" />
+      <trkpt lat="50.8236777" lon="4.0912139" />
+      <trkpt lat="50.8236540" lon="4.0914362" />
+      <trkpt lat="50.8236203" lon="4.0916341" />
+      <trkpt lat="50.8233753" lon="4.0926304" />
+      <trkpt lat="50.8232959" lon="4.0929493" />
+      <trkpt lat="50.8232336" lon="4.0931590" />
+      <trkpt lat="50.8231782" lon="4.0933093" />
+      <trkpt lat="50.8228440" lon="4.0939664" />
+      <trkpt lat="50.8227896" lon="4.0941012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136623609</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136623609, highway=footway, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8236237" lon="4.0869976" />
+      <trkpt lat="50.8238740" lon="4.0868151" />
+      <trkpt lat="50.8249075" lon="4.0861785" />
+      <trkpt lat="50.8256237" lon="4.0852820" />
+      <trkpt lat="50.8258725" lon="4.0848096" />
+      <trkpt lat="50.8261290" lon="4.0844206" />
+      <trkpt lat="50.8267316" lon="4.0837796" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136623615</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136623615, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8140664" lon="4.0953431" />
+      <trkpt lat="50.8142329" lon="4.0957872" />
+      <trkpt lat="50.8144252" lon="4.0962570" />
+      <trkpt lat="50.8145825" lon="4.0965945" />
+      <trkpt lat="50.8148343" lon="4.0973690" />
+      <trkpt lat="50.8151718" lon="4.0983398" />
+      <trkpt lat="50.8159038" lon="4.1005822" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136623617</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136623617, highway=footway, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8201265" lon="4.1052319" />
+      <trkpt lat="50.8199288" lon="4.1054589" />
+      <trkpt lat="50.8193892" lon="4.1059585" />
+      <trkpt lat="50.8192638" lon="4.1058573" />
+      <trkpt lat="50.8189245" lon="4.1061049" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136664414</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136664414, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8199498" lon="4.0808027" />
+      <trkpt lat="50.8198294" lon="4.0807036" />
+      <trkpt lat="50.8191987" lon="4.0803270" />
+      <trkpt lat="50.8188971" lon="4.0801855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136708416</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136708416, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8236237" lon="4.0869976" />
+      <trkpt lat="50.8231481" lon="4.0873229" />
+      <trkpt lat="50.8227520" lon="4.0875758" />
+      <trkpt lat="50.8221623" lon="4.0879299" />
+      <trkpt lat="50.8220065" lon="4.0880479" />
+      <trkpt lat="50.8216032" lon="4.0883483" />
+      <trkpt lat="50.8210609" lon="4.0887185" />
+      <trkpt lat="50.8208746" lon="4.0888096" />
+      <trkpt lat="50.8205865" lon="4.0883912" />
+      <trkpt lat="50.8199731" lon="4.0874793" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989770</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989770, highway=footway, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8188971" lon="4.0801855" />
+      <trkpt lat="50.8189462" lon="4.0798188" />
+      <trkpt lat="50.8188982" lon="4.0795714" />
+      <trkpt lat="50.8188679" lon="4.0794152" />
+      <trkpt lat="50.8187473" lon="4.0790552" />
+      <trkpt lat="50.8185541" lon="4.0786421" />
+      <trkpt lat="50.8185146" lon="4.0782429" />
+      <trkpt lat="50.8184965" lon="4.0779930" />
+      <trkpt lat="50.8186394" lon="4.0777597" />
+      <trkpt lat="50.8185087" lon="4.0774298" />
+      <trkpt lat="50.8184010" lon="4.0770391" />
+      <trkpt lat="50.8183979" lon="4.0769563" />
+      <trkpt lat="50.8186962" lon="4.0761979" />
+      <trkpt lat="50.8188155" lon="4.0754943" />
+      <trkpt lat="50.8189017" lon="4.0746469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989772</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989772, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8233666" lon="4.0797169" />
+      <trkpt lat="50.8233992" lon="4.0797364" />
+      <trkpt lat="50.8238000" lon="4.0803089" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989774</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989774, highway=footway, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8247656" lon="4.0744281" />
+      <trkpt lat="50.8249396" lon="4.0747469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989775</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989775, highway=footway, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8269248" lon="4.0756703" />
+      <trkpt lat="50.8268994" lon="4.0756168" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989776</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989776, highway=footway, surface=wood, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8269326" lon="4.0757230" />
+      <trkpt lat="50.8269248" lon="4.0756703" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989777</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989777, highway=footway, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8249396" lon="4.0747469" />
+      <trkpt lat="50.8248388" lon="4.0748075" />
+      <trkpt lat="50.8250045" lon="4.0759470" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989778</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989778, highway=footway, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8238000" lon="4.0803089" />
+      <trkpt lat="50.8238080" lon="4.0804489" />
+      <trkpt lat="50.8247008" lon="4.0816931" />
+      <trkpt lat="50.8251041" lon="4.0822202" />
+      <trkpt lat="50.8256300" lon="4.0829074" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989779</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989779, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8238000" lon="4.0803089" />
+      <trkpt lat="50.8238294" lon="4.0803078" />
+      <trkpt lat="50.8239755" lon="4.0800957" />
+      <trkpt lat="50.8240304" lon="4.0799716" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989780</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989780, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8188971" lon="4.0801855" />
+      <trkpt lat="50.8187947" lon="4.0801084" />
+      <trkpt lat="50.8162760" lon="4.0791593" />
+      <trkpt lat="50.8161505" lon="4.0791112" />
+      <trkpt lat="50.8159215" lon="4.0790716" />
+      <trkpt lat="50.8159004" lon="4.0787950" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleinen Tombergweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989781, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8151368" lon="4.0744130" />
+      <trkpt lat="50.8157922" lon="4.0746286" />
+      <trkpt lat="50.8164728" lon="4.0747392" />
+      <trkpt lat="50.8170908" lon="4.0747025" />
+      <trkpt lat="50.8171003" lon="4.0746414" />
+      <trkpt lat="50.8171967" lon="4.0746205" />
+      <trkpt lat="50.8172746" lon="4.0745461" />
+      <trkpt lat="50.8173250" lon="4.0743026" />
+      <trkpt lat="50.8173273" lon="4.0741376" />
+      <trkpt lat="50.8174011" lon="4.0740722" />
+      <trkpt lat="50.8176196" lon="4.0739305" />
+      <trkpt lat="50.8177837" lon="4.0738961" />
+      <trkpt lat="50.8179040" lon="4.0738747" />
+      <trkpt lat="50.8179305" lon="4.0735674" />
+      <trkpt lat="50.8180006" lon="4.0735260" />
+      <trkpt lat="50.8188581" lon="4.0734750" />
+      <trkpt lat="50.8189452" lon="4.0735057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989782</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989782, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8271718" lon="4.0779607" />
+      <trkpt lat="50.8279545" lon="4.0769629" />
+      <trkpt lat="50.8280799" lon="4.0768932" />
+      <trkpt lat="50.8283374" lon="4.0768878" />
+      <trkpt lat="50.8284458" lon="4.0767816" />
+      <trkpt lat="50.8289913" lon="4.0759222" />
+      <trkpt lat="50.8289438" lon="4.0757158" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989783</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989783, highway=footway, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8267316" lon="4.0837796" />
+      <trkpt lat="50.8267695" lon="4.0837789" />
+      <trkpt lat="50.8267972" lon="4.0837472" />
+      <trkpt lat="50.8272529" lon="4.0832218" />
+      <trkpt lat="50.8275952" lon="4.0829160" />
+      <trkpt lat="50.8291670" lon="4.0818722" />
+      <trkpt lat="50.8295949" lon="4.0814278" />
+      <trkpt lat="50.8296779" lon="4.0811491" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136989784</name>
+    <desc>gemeente=Roosdaal, osm_way_id=136989784, highway=footway, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8271718" lon="4.0779607" />
+      <trkpt lat="50.8270618" lon="4.0776296" />
+      <trkpt lat="50.8269948" lon="4.0772588" />
+      <trkpt lat="50.8269918" lon="4.0765615" />
+      <trkpt lat="50.8269444" lon="4.0762323" />
+      <trkpt lat="50.8269826" lon="4.0758898" />
+      <trkpt lat="50.8269482" lon="4.0757827" />
+      <trkpt lat="50.8269326" lon="4.0757230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 137211223</name>
+    <desc>gemeente=Roosdaal, osm_way_id=137211223, highway=service, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8232319" lon="4.0784982" />
+      <trkpt lat="50.8231894" lon="4.0785273" />
+      <trkpt lat="50.8227781" lon="4.0790763" />
+      <trkpt lat="50.8227593" lon="4.0793287" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 138996224</name>
+    <desc>gemeente=Roosdaal, osm_way_id=138996224, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8475540" lon="4.0997588" />
+      <trkpt lat="50.8473338" lon="4.0998849" />
+      <trkpt lat="50.8471168" lon="4.0999985" />
+      <trkpt lat="50.8467256" lon="4.1002101" />
+      <trkpt lat="50.8465048" lon="4.1003649" />
+      <trkpt lat="50.8462792" lon="4.1005390" />
+      <trkpt lat="50.8458732" lon="4.1008568" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 139659285</name>
+    <desc>gemeente=Roosdaal, osm_way_id=139659285, highway=bridleway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8559879" lon="4.1347516" />
+      <trkpt lat="50.8561799" lon="4.1347482" />
+      <trkpt lat="50.8562446" lon="4.1345689" />
+      <trkpt lat="50.8563174" lon="4.1346762" />
+      <trkpt lat="50.8565358" lon="4.1347432" />
+      <trkpt lat="50.8567694" lon="4.1347728" />
+      <trkpt lat="50.8569303" lon="4.1348023" />
+      <trkpt lat="50.8571453" lon="4.1348288" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleiweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=139659287, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8560833" lon="4.1348543" />
+      <trkpt lat="50.8559879" lon="4.1347516" />
+      <trkpt lat="50.8558179" lon="4.1345957" />
+      <trkpt lat="50.8555994" lon="4.1344589" />
+      <trkpt lat="50.8555029" lon="4.1343972" />
+      <trkpt lat="50.8550277" lon="4.1341597" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 140714040</name>
+    <desc>gemeente=Roosdaal, osm_way_id=140714040, highway=track, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8550669" lon="4.0826754" />
+      <trkpt lat="50.8550446" lon="4.0826139" />
+      <trkpt lat="50.8548114" lon="4.0816117" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 141176842</name>
+    <desc>gemeente=Roosdaal, osm_way_id=141176842, highway=footway, surface=cobblestone, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8465088" lon="4.1019917" />
+      <trkpt lat="50.8466258" lon="4.1022570" />
+      <trkpt lat="50.8466957" lon="4.1021850" />
+      <trkpt lat="50.8469232" lon="4.1026807" />
+      <trkpt lat="50.8469929" lon="4.1026472" />
+      <trkpt lat="50.8472150" lon="4.1031254" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nederheilbeekweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=143722457, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8324321" lon="4.0872790" />
+      <trkpt lat="50.8326057" lon="4.0866166" />
+      <trkpt lat="50.8327697" lon="4.0862308" />
+      <trkpt lat="50.8330591" lon="4.0851343" />
+      <trkpt lat="50.8335480" lon="4.0853079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Herststraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=146168106, highway=path, surface=dirt, tracktype=grade4, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8460219" lon="4.1035429" />
+      <trkpt lat="50.8462119" lon="4.1034230" />
+      <trkpt lat="50.8463908" lon="4.1033044" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147950911</name>
+    <desc>gemeente=Roosdaal, osm_way_id=147950911, highway=path, surface=unpaved, bicycle=no, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8503592" lon="4.1240167" />
+      <trkpt lat="50.8503303" lon="4.1239884" />
+      <trkpt lat="50.8500996" lon="4.1234834" />
+      <trkpt lat="50.8499828" lon="4.1232473" />
+      <trkpt lat="50.8497815" lon="4.1228326" />
+      <trkpt lat="50.8496467" lon="4.1224604" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Gasthuisstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=150095384, highway=residential, surface=cobblestone, bicycle=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8456937" lon="4.0854245" />
+      <trkpt lat="50.8457028" lon="4.0852789" />
+      <trkpt lat="50.8457319" lon="4.0848112" />
+      <trkpt lat="50.8457682" lon="4.0841718" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 161630363</name>
+    <desc>gemeente=Roosdaal, osm_way_id=161630363, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8389795" lon="4.1297485" />
+      <trkpt lat="50.8385967" lon="4.1290995" />
+      <trkpt lat="50.8384781" lon="4.1289203" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 161631877</name>
+    <desc>gemeente=Roosdaal, osm_way_id=161631877, highway=footway, surface=woodchips</desc>
+    <trkseg>
+      <trkpt lat="50.8401012" lon="4.1160738" />
+      <trkpt lat="50.8401447" lon="4.1160891" />
+      <trkpt lat="50.8401931" lon="4.1161116" />
+      <trkpt lat="50.8402296" lon="4.1161068" />
+      <trkpt lat="50.8403238" lon="4.1161009" />
+      <trkpt lat="50.8403717" lon="4.1161257" />
+      <trkpt lat="50.8403934" lon="4.1161337" />
+      <trkpt lat="50.8404215" lon="4.1161672" />
+      <trkpt lat="50.8404247" lon="4.1162323" />
+      <trkpt lat="50.8404109" lon="4.1162650" />
+      <trkpt lat="50.8400991" lon="4.1164543" />
+      <trkpt lat="50.8400772" lon="4.1164737" />
+      <trkpt lat="50.8400672" lon="4.1165134" />
+      <trkpt lat="50.8400668" lon="4.1165859" />
+      <trkpt lat="50.8400613" lon="4.1174687" />
+      <trkpt lat="50.8400625" lon="4.1175202" />
+      <trkpt lat="50.8400756" lon="4.1175785" />
+      <trkpt lat="50.8400794" lon="4.1175915" />
+      <trkpt lat="50.8401104" lon="4.1176963" />
+      <trkpt lat="50.8401092" lon="4.1177367" />
+      <trkpt lat="50.8401067" lon="4.1177865" />
+      <trkpt lat="50.8400764" lon="4.1178496" />
+      <trkpt lat="50.8399732" lon="4.1179632" />
+      <trkpt lat="50.8399320" lon="4.1179707" />
+      <trkpt lat="50.8399028" lon="4.1179481" />
+      <trkpt lat="50.8398742" lon="4.1178933" />
+      <trkpt lat="50.8398473" lon="4.1178502" />
+      <trkpt lat="50.8397283" lon="4.1177172" />
+      <trkpt lat="50.8396547" lon="4.1176252" />
+      <trkpt lat="50.8396009" lon="4.1175278" />
+      <trkpt lat="50.8395654" lon="4.1174804" />
+      <trkpt lat="50.8394996" lon="4.1174266" />
+      <trkpt lat="50.8394224" lon="4.1173546" />
+      <trkpt lat="50.8393067" lon="4.1172119" />
+      <trkpt lat="50.8391894" lon="4.1170348" />
+      <trkpt lat="50.8393129" lon="4.1166720" />
+      <trkpt lat="50.8393656" lon="4.1165166" />
+      <trkpt lat="50.8394445" lon="4.1162571" />
+      <trkpt lat="50.8394789" lon="4.1161855" />
+      <trkpt lat="50.8395210" lon="4.1161129" />
+      <trkpt lat="50.8395663" lon="4.1160675" />
+      <trkpt lat="50.8396055" lon="4.1160459" />
+      <trkpt lat="50.8396450" lon="4.1160310" />
+      <trkpt lat="50.8396841" lon="4.1160248" />
+      <trkpt lat="50.8397209" lon="4.1160371" />
+      <trkpt lat="50.8397903" lon="4.1161088" />
+      <trkpt lat="50.8398586" lon="4.1161728" />
+      <trkpt lat="50.8399020" lon="4.1161918" />
+      <trkpt lat="50.8399398" lon="4.1161974" />
+      <trkpt lat="50.8399773" lon="4.1161754" />
+      <trkpt lat="50.8400117" lon="4.1161308" />
+      <trkpt lat="50.8400742" lon="4.1160789" />
+      <trkpt lat="50.8401012" lon="4.1160738" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langenweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=163130602, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8462407" lon="4.0735235" />
+      <trkpt lat="50.8462650" lon="4.0735097" />
+      <trkpt lat="50.8463754" lon="4.0734475" />
+      <trkpt lat="50.8465339" lon="4.0734368" />
+      <trkpt lat="50.8466590" lon="4.0734090" />
+      <trkpt lat="50.8468109" lon="4.0733905" />
+      <trkpt lat="50.8468894" lon="4.0733868" />
+      <trkpt lat="50.8469825" lon="4.0734094" />
+      <trkpt lat="50.8471653" lon="4.0734764" />
+      <trkpt lat="50.8472355" lon="4.0734883" />
+      <trkpt lat="50.8472924" lon="4.0734750" />
+      <trkpt lat="50.8473749" lon="4.0734456" />
+      <trkpt lat="50.8474361" lon="4.0734089" />
+      <trkpt lat="50.8476197" lon="4.0733069" />
+      <trkpt lat="50.8477104" lon="4.0732725" />
+      <trkpt lat="50.8478067" lon="4.0732457" />
+      <trkpt lat="50.8478763" lon="4.0732233" />
+      <trkpt lat="50.8479448" lon="4.0732361" />
+      <trkpt lat="50.8483475" lon="4.0736308" />
+      <trkpt lat="50.8485463" lon="4.0738289" />
+      <trkpt lat="50.8485844" lon="4.0738651" />
+      <trkpt lat="50.8486280" lon="4.0738986" />
+      <trkpt lat="50.8486663" lon="4.0739181" />
+      <trkpt lat="50.8488439" lon="4.0739959" />
+      <trkpt lat="50.8489265" lon="4.0740321" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=167737381, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8575849" lon="4.1499595" />
+      <trkpt lat="50.8575403" lon="4.1499153" />
+      <trkpt lat="50.8574510" lon="4.1498270" />
+      <trkpt lat="50.8572749" lon="4.1496875" />
+      <trkpt lat="50.8569650" lon="4.1494195" />
+      <trkpt lat="50.8564072" lon="4.1489474" />
+      <trkpt lat="50.8563434" lon="4.1488943" />
+      <trkpt lat="50.8557301" lon="4.1483835" />
+      <trkpt lat="50.8528306" lon="4.1458992" />
+      <trkpt lat="50.8527783" lon="4.1458565" />
+      <trkpt lat="50.8527324" lon="4.1458322" />
+      <trkpt lat="50.8526835" lon="4.1458621" />
+      <trkpt lat="50.8526531" lon="4.1459453" />
+      <trkpt lat="50.8525447" lon="4.1462217" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 168686804</name>
+    <desc>gemeente=Roosdaal, osm_way_id=168686804, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8415127" lon="4.1235380" />
+      <trkpt lat="50.8419400" lon="4.1229237" />
+      <trkpt lat="50.8422370" lon="4.1224946" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Swijseveldpad</name>
+    <desc>gemeente=Roosdaal, osm_way_id=170954498, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8177943" lon="4.1156429" />
+      <trkpt lat="50.8176329" lon="4.1157175" />
+      <trkpt lat="50.8171463" lon="4.1163405" />
+      <trkpt lat="50.8163190" lon="4.1173893" />
+      <trkpt lat="50.8162308" lon="4.1173813" />
+      <trkpt lat="50.8157285" lon="4.1178152" />
+      <trkpt lat="50.8156258" lon="4.1178694" />
+      <trkpt lat="50.8154712" lon="4.1178937" />
+      <trkpt lat="50.8149504" lon="4.1179160" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 173200064</name>
+    <desc>gemeente=Roosdaal, osm_way_id=173200064, highway=footway, surface=unpaved, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8522264" lon="4.1276786" />
+      <trkpt lat="50.8515695" lon="4.1288584" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Halleweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=173200069, highway=footway, surface=grass, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8515695" lon="4.1288584" />
+      <trkpt lat="50.8513138" lon="4.1293707" />
+      <trkpt lat="50.8509568" lon="4.1298200" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nieuwkambaan</name>
+    <desc>gemeente=Roosdaal, osm_way_id=173200070, highway=unclassified, surface=unpaved, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8452495" lon="4.1243009" />
+      <trkpt lat="50.8452699" lon="4.1243016" />
+      <trkpt lat="50.8456682" lon="4.1243166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199808335</name>
+    <desc>gemeente=Roosdaal, osm_way_id=199808335, highway=path, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8487798" lon="4.0864262" />
+      <trkpt lat="50.8488848" lon="4.0869326" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=199808336, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8461156" lon="4.0852756" />
+      <trkpt lat="50.8461454" lon="4.0855413" />
+      <trkpt lat="50.8461854" lon="4.0858147" />
+      <trkpt lat="50.8463358" lon="4.0859517" />
+      <trkpt lat="50.8464796" lon="4.0860581" />
+      <trkpt lat="50.8466064" lon="4.0861320" />
+      <trkpt lat="50.8467386" lon="4.0862428" />
+      <trkpt lat="50.8467994" lon="4.0863067" />
+      <trkpt lat="50.8469126" lon="4.0864487" />
+      <trkpt lat="50.8470627" lon="4.0866352" />
+      <trkpt lat="50.8471507" lon="4.0867030" />
+      <trkpt lat="50.8472934" lon="4.0867550" />
+      <trkpt lat="50.8474332" lon="4.0868030" />
+      <trkpt lat="50.8476250" lon="4.0867616" />
+      <trkpt lat="50.8477965" lon="4.0867049" />
+      <trkpt lat="50.8479255" lon="4.0866701" />
+      <trkpt lat="50.8480430" lon="4.0866356" />
+      <trkpt lat="50.8481689" lon="4.0865973" />
+      <trkpt lat="50.8484300" lon="4.0865301" />
+      <trkpt lat="50.8486404" lon="4.0864664" />
+      <trkpt lat="50.8487798" lon="4.0864262" />
+      <trkpt lat="50.8490465" lon="4.0862674" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199808953</name>
+    <desc>gemeente=Roosdaal, osm_way_id=199808953, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8389503" lon="4.0491945" />
+      <trkpt lat="50.8388640" lon="4.0491855" />
+      <trkpt lat="50.8387070" lon="4.0491358" />
+      <trkpt lat="50.8385029" lon="4.0491316" />
+      <trkpt lat="50.8383118" lon="4.0491358" />
+      <trkpt lat="50.8380972" lon="4.0491607" />
+      <trkpt lat="50.8371996" lon="4.0492394" />
+      <trkpt lat="50.8366997" lon="4.0492352" />
+      <trkpt lat="50.8360611" lon="4.0491897" />
+      <trkpt lat="50.8357313" lon="4.0491689" />
+      <trkpt lat="50.8348520" lon="4.0491234" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199808955</name>
+    <desc>gemeente=Roosdaal, osm_way_id=199808955, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8348520" lon="4.0491234" />
+      <trkpt lat="50.8345588" lon="4.0491441" />
+      <trkpt lat="50.8343207" lon="4.0491565" />
+      <trkpt lat="50.8342081" lon="4.0491814" />
+      <trkpt lat="50.8340171" lon="4.0492601" />
+      <trkpt lat="50.8328890" lon="4.0497325" />
+      <trkpt lat="50.8326948" lon="4.0498376" />
+      <trkpt lat="50.8326504" lon="4.0498495" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199815519</name>
+    <desc>gemeente=Roosdaal, osm_way_id=199815519, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8361904" lon="4.0731201" />
+      <trkpt lat="50.8367217" lon="4.0738163" />
+      <trkpt lat="50.8373222" lon="4.0746685" />
+      <trkpt lat="50.8373524" lon="4.0747114" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kalverensteertweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=221031497, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8479448" lon="4.0732361" />
+      <trkpt lat="50.8478485" lon="4.0729450" />
+      <trkpt lat="50.8478117" lon="4.0728484" />
+      <trkpt lat="50.8477897" lon="4.0727841" />
+      <trkpt lat="50.8477541" lon="4.0727224" />
+      <trkpt lat="50.8477236" lon="4.0726553" />
+      <trkpt lat="50.8476965" lon="4.0725802" />
+      <trkpt lat="50.8475859" lon="4.0721383" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bornbosweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=221031501, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8491763" lon="4.0819569" />
+      <trkpt lat="50.8497587" lon="4.0816616" />
+      <trkpt lat="50.8499563" lon="4.0820761" />
+      <trkpt lat="50.8504917" lon="4.0828366" />
+      <trkpt lat="50.8506986" lon="4.0830517" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>De Rielaert</name>
+    <desc>gemeente=Roosdaal, osm_way_id=221032901, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8515353" lon="4.0963992" />
+      <trkpt lat="50.8521247" lon="4.0956794" />
+      <trkpt lat="50.8517038" lon="4.0949001" />
+      <trkpt lat="50.8512726" lon="4.0940486" />
+      <trkpt lat="50.8509746" lon="4.0934585" />
+      <trkpt lat="50.8506583" lon="4.0928416" />
+      <trkpt lat="50.8505465" lon="4.0926485" />
+      <trkpt lat="50.8503397" lon="4.0921641" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 222300140</name>
+    <desc>gemeente=Roosdaal, osm_way_id=222300140, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8535947" lon="4.0848219" />
+      <trkpt lat="50.8532256" lon="4.0844276" />
+      <trkpt lat="50.8531612" lon="4.0843498" />
+      <trkpt lat="50.8530918" lon="4.0842827" />
+      <trkpt lat="50.8530001" lon="4.0841208" />
+      <trkpt lat="50.8528982" lon="4.0839371" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 234706395</name>
+    <desc>gemeente=Roosdaal, osm_way_id=234706395, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8392283" lon="4.0613714" />
+      <trkpt lat="50.8392029" lon="4.0614732" />
+      <trkpt lat="50.8392147" lon="4.0616636" />
+      <trkpt lat="50.8392300" lon="4.0618219" />
+      <trkpt lat="50.8392622" lon="4.0620525" />
+      <trkpt lat="50.8392927" lon="4.0621330" />
+      <trkpt lat="50.8393011" lon="4.0622135" />
+      <trkpt lat="50.8392910" lon="4.0623047" />
+      <trkpt lat="50.8392706" lon="4.0623449" />
+      <trkpt lat="50.8392469" lon="4.0623824" />
+      <trkpt lat="50.8392164" lon="4.0624039" />
+      <trkpt lat="50.8391741" lon="4.0624119" />
+      <trkpt lat="50.8391368" lon="4.0624012" />
+      <trkpt lat="50.8391013" lon="4.0623717" />
+      <trkpt lat="50.8390758" lon="4.0623289" />
+      <trkpt lat="50.8390521" lon="4.0622671" />
+      <trkpt lat="50.8390521" lon="4.0621920" />
+      <trkpt lat="50.8390640" lon="4.0621196" />
+      <trkpt lat="50.8390826" lon="4.0620794" />
+      <trkpt lat="50.8391148" lon="4.0620366" />
+      <trkpt lat="50.8391555" lon="4.0620178" />
+      <trkpt lat="50.8391978" lon="4.0620178" />
+      <trkpt lat="50.8392368" lon="4.0620364" />
+      <trkpt lat="50.8392622" lon="4.0620525" />
+      <trkpt lat="50.8394654" lon="4.0620098" />
+      <trkpt lat="50.8396128" lon="4.0619774" />
+      <trkpt lat="50.8396636" lon="4.0619694" />
+      <trkpt lat="50.8397043" lon="4.0619910" />
+      <trkpt lat="50.8397177" lon="4.0620015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 234706396</name>
+    <desc>gemeente=Roosdaal, osm_way_id=234706396, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8428485" lon="4.0643323" />
+      <trkpt lat="50.8424149" lon="4.0640123" />
+      <trkpt lat="50.8421898" lon="4.0638471" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 234706398</name>
+    <desc>gemeente=Roosdaal, osm_way_id=234706398, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8393639" lon="4.0627699" />
+      <trkpt lat="50.8392385" lon="4.0625702" />
+      <trkpt lat="50.8391368" lon="4.0624012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236881689</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236881689, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8249885" lon="4.0761751" />
+      <trkpt lat="50.8249885" lon="4.0760785" />
+      <trkpt lat="50.8249605" lon="4.0759565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236881691</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236881691, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8373125" lon="4.0882363" />
+      <trkpt lat="50.8372227" lon="4.0886038" />
+      <trkpt lat="50.8371549" lon="4.0889498" />
+      <trkpt lat="50.8370516" lon="4.0894674" />
+      <trkpt lat="50.8370246" lon="4.0896167" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236881692</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236881692, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8383204" lon="4.0900572" />
+      <trkpt lat="50.8384067" lon="4.0894701" />
+      <trkpt lat="50.8385083" lon="4.0888747" />
+      <trkpt lat="50.8385462" lon="4.0886393" />
+      <trkpt lat="50.8385930" lon="4.0885018" />
+      <trkpt lat="50.8386665" lon="4.0883523" />
+      <trkpt lat="50.8386862" lon="4.0882443" />
+      <trkpt lat="50.8387150" lon="4.0879037" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236881695</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236881695, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8381180" lon="4.0911382" />
+      <trkpt lat="50.8381750" lon="4.0908478" />
+      <trkpt lat="50.8382326" lon="4.0905438" />
+      <trkpt lat="50.8382905" lon="4.0902368" />
+      <trkpt lat="50.8383204" lon="4.0900572" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236881697</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236881697, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8387150" lon="4.0879037" />
+      <trkpt lat="50.8387653" lon="4.0876459" />
+      <trkpt lat="50.8389497" lon="4.0876214" />
+      <trkpt lat="50.8391012" lon="4.0876730" />
+      <trkpt lat="50.8392638" lon="4.0877401" />
+      <trkpt lat="50.8395196" lon="4.0878527" />
+      <trkpt lat="50.8397906" lon="4.0879520" />
+      <trkpt lat="50.8399633" lon="4.0880137" />
+      <trkpt lat="50.8403075" lon="4.0881058" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236882472</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236882472, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8386338" lon="4.0942954" />
+      <trkpt lat="50.8384932" lon="4.0942257" />
+      <trkpt lat="50.8382154" lon="4.0940567" />
+      <trkpt lat="50.8380223" lon="4.0939440" />
+      <trkpt lat="50.8378716" lon="4.0938823" />
+      <trkpt lat="50.8377276" lon="4.0938314" />
+      <trkpt lat="50.8375853" lon="4.0937858" />
+      <trkpt lat="50.8374803" lon="4.0937750" />
+      <trkpt lat="50.8373541" lon="4.0937817" />
+      <trkpt lat="50.8372482" lon="4.0938314" />
+      <trkpt lat="50.8371026" lon="4.0939172" />
+      <trkpt lat="50.8369501" lon="4.0939923" />
+      <trkpt lat="50.8367570" lon="4.0940915" />
+      <trkpt lat="50.8366377" lon="4.0941682" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236885057</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236885057, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8442693" lon="4.1256410" />
+      <trkpt lat="50.8442019" lon="4.1255354" />
+      <trkpt lat="50.8441249" lon="4.1254412" />
+      <trkpt lat="50.8440197" lon="4.1252618" />
+      <trkpt lat="50.8439525" lon="4.1251283" />
+      <trkpt lat="50.8438597" lon="4.1248895" />
+      <trkpt lat="50.8438099" lon="4.1247546" />
+      <trkpt lat="50.8437608" lon="4.1246178" />
+      <trkpt lat="50.8436930" lon="4.1244783" />
+      <trkpt lat="50.8436388" lon="4.1243656" />
+      <trkpt lat="50.8435406" lon="4.1241886" />
+      <trkpt lat="50.8434940" lon="4.1240743" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236885060</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236885060, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8288763" lon="4.0894835" />
+      <trkpt lat="50.8288357" lon="4.0894433" />
+      <trkpt lat="50.8286620" lon="4.0893400" />
+      <trkpt lat="50.8285502" lon="4.0892569" />
+      <trkpt lat="50.8283833" lon="4.0891429" />
+      <trkpt lat="50.8282224" lon="4.0890329" />
+      <trkpt lat="50.8280716" lon="4.0889846" />
+      <trkpt lat="50.8279606" lon="4.0889323" />
+      <trkpt lat="50.8278996" lon="4.0888787" />
+      <trkpt lat="50.8278979" lon="4.0888438" />
+      <trkpt lat="50.8279072" lon="4.0887808" />
+      <trkpt lat="50.8279360" lon="4.0886359" />
+      <trkpt lat="50.8279648" lon="4.0883060" />
+      <trkpt lat="50.8280021" lon="4.0880002" />
+      <trkpt lat="50.8280478" lon="4.0876086" />
+      <trkpt lat="50.8280733" lon="4.0873297" />
+      <trkpt lat="50.8280767" lon="4.0872197" />
+      <trkpt lat="50.8280800" lon="4.0871339" />
+      <trkpt lat="50.8281309" lon="4.0869274" />
+      <trkpt lat="50.8282495" lon="4.0864955" />
+      <trkpt lat="50.8284138" lon="4.0859457" />
+      <trkpt lat="50.8285315" lon="4.0855420" />
+      <trkpt lat="50.8285934" lon="4.0853073" />
+      <trkpt lat="50.8286840" lon="4.0849546" />
+      <trkpt lat="50.8287442" lon="4.0846502" />
+      <trkpt lat="50.8287882" lon="4.0844275" />
+      <trkpt lat="50.8288212" lon="4.0842444" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236885061</name>
+    <desc>gemeente=Roosdaal, osm_way_id=236885061, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8250100" lon="4.0924608" />
+      <trkpt lat="50.8247999" lon="4.0922408" />
+      <trkpt lat="50.8244780" lon="4.0919297" />
+      <trkpt lat="50.8240341" lon="4.0915220" />
+      <trkpt lat="50.8237230" lon="4.0912185" />
+      <trkpt lat="50.8236777" lon="4.0912139" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 240319987</name>
+    <desc>gemeente=Roosdaal, osm_way_id=240319987, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8417011" lon="4.1006421" />
+      <trkpt lat="50.8417738" lon="4.1006104" />
+      <trkpt lat="50.8425228" lon="4.1006786" />
+      <trkpt lat="50.8427338" lon="4.1006672" />
+      <trkpt lat="50.8429693" lon="4.1006103" />
+      <trkpt lat="50.8431689" lon="4.1005412" />
+      <trkpt lat="50.8432881" lon="4.1004784" />
+      <trkpt lat="50.8434044" lon="4.1003706" />
+      <trkpt lat="50.8438277" lon="4.0999968" />
+      <trkpt lat="50.8440080" lon="4.0999308" />
+      <trkpt lat="50.8440706" lon="4.1000274" />
+      <trkpt lat="50.8441621" lon="4.1004083" />
+      <trkpt lat="50.8443442" lon="4.1007318" />
+      <trkpt lat="50.8444509" lon="4.1007264" />
+      <trkpt lat="50.8456792" lon="4.1002081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 240978542</name>
+    <desc>gemeente=Roosdaal, osm_way_id=240978542, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8183660" lon="4.0821513" />
+      <trkpt lat="50.8185086" lon="4.0819479" />
+      <trkpt lat="50.8185907" lon="4.0817978" />
+      <trkpt lat="50.8186873" lon="4.0817132" />
+      <trkpt lat="50.8186199" lon="4.0816687" />
+      <trkpt lat="50.8186174" lon="4.0815763" />
+      <trkpt lat="50.8187423" lon="4.0809804" />
+      <trkpt lat="50.8188081" lon="4.0808409" />
+      <trkpt lat="50.8188529" lon="4.0807470" />
+      <trkpt lat="50.8188845" lon="4.0805815" />
+      <trkpt lat="50.8189544" lon="4.0804620" />
+      <trkpt lat="50.8189598" lon="4.0802697" />
+      <trkpt lat="50.8188971" lon="4.0801855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 241213215</name>
+    <desc>gemeente=Roosdaal, osm_way_id=241213215, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8148344" lon="4.0830597" />
+      <trkpt lat="50.8147301" lon="4.0826770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 246038441</name>
+    <desc>gemeente=Roosdaal, osm_way_id=246038441, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8237835" lon="4.1047490" />
+      <trkpt lat="50.8245331" lon="4.1058461" />
+      <trkpt lat="50.8252504" lon="4.1067839" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 246053186</name>
+    <desc>gemeente=Roosdaal, osm_way_id=246053186, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8182592" lon="4.0997352" />
+      <trkpt lat="50.8179948" lon="4.0995314" />
+      <trkpt lat="50.8178423" lon="4.0995099" />
+      <trkpt lat="50.8170258" lon="4.1001315" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 255415452</name>
+    <desc>gemeente=Roosdaal, osm_way_id=255415452, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8406962" lon="4.0924486" />
+      <trkpt lat="50.8405601" lon="4.0924209" />
+      <trkpt lat="50.8398919" lon="4.0922675" />
+      <trkpt lat="50.8395386" lon="4.0922012" />
+      <trkpt lat="50.8395098" lon="4.0924209" />
+      <trkpt lat="50.8391382" lon="4.0923173" />
+      <trkpt lat="50.8389733" lon="4.0929637" />
+      <trkpt lat="50.8386338" lon="4.0942954" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 256336902</name>
+    <desc>gemeente=Roosdaal, osm_way_id=256336902, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8472150" lon="4.1031254" />
+      <trkpt lat="50.8472227" lon="4.1030717" />
+      <trkpt lat="50.8472273" lon="4.1030038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Strijtemplein</name>
+    <desc>gemeente=Roosdaal, osm_way_id=265006362, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8411960" lon="4.1169987" />
+      <trkpt lat="50.8411841" lon="4.1172280" />
+      <trkpt lat="50.8411495" lon="4.1174435" />
+      <trkpt lat="50.8410975" lon="4.1176196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 283921253</name>
+    <desc>gemeente=Roosdaal, osm_way_id=283921253, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8317903" lon="4.0711446" />
+      <trkpt lat="50.8317458" lon="4.0711626" />
+      <trkpt lat="50.8308244" lon="4.0721487" />
+      <trkpt lat="50.8308009" lon="4.0721729" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 285186912</name>
+    <desc>gemeente=Roosdaal, osm_way_id=285186912, highway=track, surface=ground, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8446748" lon="4.0895726" />
+      <trkpt lat="50.8446553" lon="4.0894501" />
+      <trkpt lat="50.8446270" lon="4.0891794" />
+      <trkpt lat="50.8446123" lon="4.0889537" />
+      <trkpt lat="50.8445929" lon="4.0887456" />
+      <trkpt lat="50.8445725" lon="4.0887063" />
+      <trkpt lat="50.8444840" lon="4.0885641" />
+      <trkpt lat="50.8444286" lon="4.0884677" />
+      <trkpt lat="50.8443948" lon="4.0883242" />
+      <trkpt lat="50.8443732" lon="4.0878375" />
+      <trkpt lat="50.8444035" lon="4.0877889" />
+      <trkpt lat="50.8444887" lon="4.0876778" />
+      <trkpt lat="50.8444689" lon="4.0872752" />
+      <trkpt lat="50.8444613" lon="4.0869523" />
+      <trkpt lat="50.8444537" lon="4.0866288" />
+      <trkpt lat="50.8444115" lon="4.0863246" />
+      <trkpt lat="50.8443929" lon="4.0861964" />
+      <trkpt lat="50.8443692" lon="4.0860749" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 285188760</name>
+    <desc>gemeente=Roosdaal, osm_way_id=285188760, highway=track, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8522264" lon="4.1276786" />
+      <trkpt lat="50.8523012" lon="4.1278605" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 311096382</name>
+    <desc>gemeente=Roosdaal, osm_way_id=311096382, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8215048" lon="4.1103516" />
+      <trkpt lat="50.8215478" lon="4.1104653" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 311096383</name>
+    <desc>gemeente=Roosdaal, osm_way_id=311096383, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8214712" lon="4.1102688" />
+      <trkpt lat="50.8215048" lon="4.1103516" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 311096384</name>
+    <desc>gemeente=Roosdaal, osm_way_id=311096384, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8214554" lon="4.1102112" />
+      <trkpt lat="50.8214712" lon="4.1102688" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 355540447</name>
+    <desc>gemeente=Roosdaal, osm_way_id=355540447, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8511328" lon="4.1380889" />
+      <trkpt lat="50.8504642" lon="4.1370162" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 410337304</name>
+    <desc>gemeente=Roosdaal, osm_way_id=410337304, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8561587" lon="4.1392234" />
+      <trkpt lat="50.8557411" lon="4.1389294" />
+      <trkpt lat="50.8553220" lon="4.1385017" />
+      <trkpt lat="50.8547668" lon="4.1379735" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Gasthuisstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=450647960, highway=residential, surface=cobblestone, bicycle=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8428633" lon="4.0759851" />
+      <trkpt lat="50.8427995" lon="4.0759048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 454635079</name>
+    <desc>gemeente=Roosdaal, osm_way_id=454635079, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8396228" lon="4.0901652" />
+      <trkpt lat="50.8396733" lon="4.0904650" />
+      <trkpt lat="50.8396491" lon="4.0908150" />
+      <trkpt lat="50.8395386" lon="4.0922012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 457495596</name>
+    <desc>gemeente=Roosdaal, osm_way_id=457495596, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8357531" lon="4.0918964" />
+      <trkpt lat="50.8358643" lon="4.0913571" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 460232494</name>
+    <desc>gemeente=Roosdaal, osm_way_id=460232494, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8353487" lon="4.0974529" />
+      <trkpt lat="50.8353271" lon="4.0974747" />
+      <trkpt lat="50.8352891" lon="4.0976336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 460232496</name>
+    <desc>gemeente=Roosdaal, osm_way_id=460232496, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8351045" lon="4.0973242" />
+      <trkpt lat="50.8350890" lon="4.0973914" />
+      <trkpt lat="50.8350959" lon="4.0973976" />
+      <trkpt lat="50.8353271" lon="4.0974747" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 460232497</name>
+    <desc>gemeente=Roosdaal, osm_way_id=460232497, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8352891" lon="4.0976336" />
+      <trkpt lat="50.8352730" lon="4.0978029" />
+      <trkpt lat="50.8352515" lon="4.0979997" />
+      <trkpt lat="50.8352712" lon="4.0981841" />
+      <trkpt lat="50.8352939" lon="4.0984221" />
+      <trkpt lat="50.8353429" lon="4.0986042" />
+      <trkpt lat="50.8353991" lon="4.0987517" />
+      <trkpt lat="50.8354709" lon="4.0989569" />
+      <trkpt lat="50.8355090" lon="4.0990658" />
+      <trkpt lat="50.8355879" lon="4.0992001" />
+      <trkpt lat="50.8357504" lon="4.0993723" />
+      <trkpt lat="50.8356954" lon="4.0995123" />
+      <trkpt lat="50.8361370" lon="4.0999119" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 461704126</name>
+    <desc>gemeente=Roosdaal, osm_way_id=461704126, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8562322" lon="4.1464801" />
+      <trkpt lat="50.8567956" lon="4.1447216" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groote Kruidweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=470185397, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8473648" lon="4.0669330" />
+      <trkpt lat="50.8477272" lon="4.0670115" />
+      <trkpt lat="50.8481159" lon="4.0671208" />
+      <trkpt lat="50.8482624" lon="4.0672208" />
+      <trkpt lat="50.8484334" lon="4.0673254" />
+      <trkpt lat="50.8487789" lon="4.0674836" />
+      <trkpt lat="50.8490211" lon="4.0675963" />
+      <trkpt lat="50.8492124" lon="4.0676553" />
+      <trkpt lat="50.8495543" lon="4.0677861" />
+      <trkpt lat="50.8496116" lon="4.0681864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ruiterspad</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471922951, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8185002" lon="4.1128918" />
+      <trkpt lat="50.8184765" lon="4.1129441" />
+      <trkpt lat="50.8184671" lon="4.1129910" />
+      <trkpt lat="50.8184587" lon="4.1131184" />
+      <trkpt lat="50.8184621" lon="4.1135529" />
+      <trkpt lat="50.8184544" lon="4.1137568" />
+      <trkpt lat="50.8184146" lon="4.1142463" />
+      <trkpt lat="50.8183875" lon="4.1146593" />
+      <trkpt lat="50.8183528" lon="4.1147908" />
+      <trkpt lat="50.8181482" lon="4.1151351" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471942638</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942638, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8472225" lon="4.0597905" />
+      <trkpt lat="50.8472412" lon="4.0597776" />
+      <trkpt lat="50.8475160" lon="4.0595644" />
+      <trkpt lat="50.8476006" lon="4.0596824" />
+      <trkpt lat="50.8477924" lon="4.0600331" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groote Kruidweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942640, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8495543" lon="4.0677861" />
+      <trkpt lat="50.8496434" lon="4.0677197" />
+      <trkpt lat="50.8498932" lon="4.0671041" />
+      <trkpt lat="50.8500210" lon="4.0667889" />
+      <trkpt lat="50.8500564" lon="4.0667396" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hoogenweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942641, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8481614" lon="4.0639255" />
+      <trkpt lat="50.8480829" lon="4.0641215" />
+      <trkpt lat="50.8476874" lon="4.0652668" />
+      <trkpt lat="50.8476081" lon="4.0655228" />
+      <trkpt lat="50.8475443" lon="4.0657737" />
+      <trkpt lat="50.8474698" lon="4.0662538" />
+      <trkpt lat="50.8473648" lon="4.0669330" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471942642</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942642, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8500909" lon="4.0713983" />
+      <trkpt lat="50.8501000" lon="4.0714013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wynekensweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942643, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8494592" lon="4.0710590" />
+      <trkpt lat="50.8500909" lon="4.0713983" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wynekensweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942644, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8488087" lon="4.0708855" />
+      <trkpt lat="50.8490638" lon="4.0710496" />
+      <trkpt lat="50.8494093" lon="4.0712481" />
+      <trkpt lat="50.8494592" lon="4.0710590" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471942647</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942647, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8525884" lon="4.0781211" />
+      <trkpt lat="50.8516912" lon="4.0777521" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471942653</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942653, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8395964" lon="4.0844030" />
+      <trkpt lat="50.8397016" lon="4.0844684" />
+      <trkpt lat="50.8398836" lon="4.0845140" />
+      <trkpt lat="50.8400657" lon="4.0845341" />
+      <trkpt lat="50.8402952" lon="4.0846990" />
+      <trkpt lat="50.8404409" lon="4.0847862" />
+      <trkpt lat="50.8405420" lon="4.0848056" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471942654</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942654, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8433774" lon="4.0869336" />
+      <trkpt lat="50.8434248" lon="4.0873880" />
+      <trkpt lat="50.8434693" lon="4.0878942" />
+      <trkpt lat="50.8434884" lon="4.0880334" />
+      <trkpt lat="50.8434743" lon="4.0881517" />
+      <trkpt lat="50.8434599" lon="4.0884253" />
+      <trkpt lat="50.8434151" lon="4.0891046" />
+      <trkpt lat="50.8433964" lon="4.0895136" />
+      <trkpt lat="50.8435167" lon="4.0899137" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471942663</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942663, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8447681" lon="4.0786627" />
+      <trkpt lat="50.8449345" lon="4.0784683" />
+      <trkpt lat="50.8453056" lon="4.0780067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471942665</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942665, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8409459" lon="4.0779063" />
+      <trkpt lat="50.8409696" lon="4.0779519" />
+      <trkpt lat="50.8409696" lon="4.0780297" />
+      <trkpt lat="50.8407545" lon="4.0789041" />
+      <trkpt lat="50.8404955" lon="4.0799876" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471942667</name>
+    <desc>gemeente=Roosdaal, osm_way_id=471942667, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8433308" lon="4.0750187" />
+      <trkpt lat="50.8433945" lon="4.0752925" />
+      <trkpt lat="50.8434360" lon="4.0753958" />
+      <trkpt lat="50.8436079" lon="4.0756359" />
+      <trkpt lat="50.8437189" lon="4.0757767" />
+      <trkpt lat="50.8437756" lon="4.0758276" />
+      <trkpt lat="50.8438340" lon="4.0758196" />
+      <trkpt lat="50.8438925" lon="4.0757498" />
+      <trkpt lat="50.8439577" lon="4.0756211" />
+      <trkpt lat="50.8439246" lon="4.0753985" />
+      <trkpt lat="50.8438933" lon="4.0753167" />
+      <trkpt lat="50.8438306" lon="4.0752402" />
+      <trkpt lat="50.8436960" lon="4.0751061" />
+      <trkpt lat="50.8436257" lon="4.0750324" />
+      <trkpt lat="50.8436203" lon="4.0750156" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472361538</name>
+    <desc>gemeente=Roosdaal, osm_way_id=472361538, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8412693" lon="4.1304737" />
+      <trkpt lat="50.8413806" lon="4.1302593" />
+      <trkpt lat="50.8414594" lon="4.1300850" />
+      <trkpt lat="50.8414865" lon="4.1300193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472816141</name>
+    <desc>gemeente=Roosdaal, osm_way_id=472816141, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8305966" lon="4.0702829" />
+      <trkpt lat="50.8306774" lon="4.0702670" />
+      <trkpt lat="50.8311044" lon="4.0703555" />
+      <trkpt lat="50.8311509" lon="4.0703863" />
+      <trkpt lat="50.8312348" lon="4.0704749" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 474125249</name>
+    <desc>gemeente=Roosdaal, osm_way_id=474125249, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8324203" lon="4.0803584" />
+      <trkpt lat="50.8323972" lon="4.0802200" />
+      <trkpt lat="50.8321685" lon="4.0799142" />
+      <trkpt lat="50.8321150" lon="4.0799244" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 474125250</name>
+    <desc>gemeente=Roosdaal, osm_way_id=474125250, highway=track, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8315290" lon="4.0806076" />
+      <trkpt lat="50.8317811" lon="4.0800713" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 474125251</name>
+    <desc>gemeente=Roosdaal, osm_way_id=474125251, highway=service, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8312326" lon="4.0808277" />
+      <trkpt lat="50.8312743" lon="4.0808210" />
+      <trkpt lat="50.8314688" lon="4.0807900" />
+      <trkpt lat="50.8315290" lon="4.0806076" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 474125252</name>
+    <desc>gemeente=Roosdaal, osm_way_id=474125252, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8312054" lon="4.0792155" />
+      <trkpt lat="50.8317811" lon="4.0800713" />
+      <trkpt lat="50.8318360" lon="4.0801530" />
+      <trkpt lat="50.8319817" lon="4.0798391" />
+      <trkpt lat="50.8320412" lon="4.0798280" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 474125254</name>
+    <desc>gemeente=Roosdaal, osm_way_id=474125254, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8311268" lon="4.0781242" />
+      <trkpt lat="50.8313172" lon="4.0783867" />
+      <trkpt lat="50.8313528" lon="4.0784645" />
+      <trkpt lat="50.8314426" lon="4.0786979" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477968310</name>
+    <desc>gemeente=Roosdaal, osm_way_id=477968310, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8470999" lon="4.1017231" />
+      <trkpt lat="50.8473487" lon="4.1014389" />
+      <trkpt lat="50.8475604" lon="4.1011828" />
+      <trkpt lat="50.8477006" lon="4.1010202" />
+      <trkpt lat="50.8477102" lon="4.1009859" />
+      <trkpt lat="50.8477681" lon="4.1009360" />
+      <trkpt lat="50.8477901" lon="4.1008891" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478695841</name>
+    <desc>gemeente=Roosdaal, osm_way_id=478695841, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8373375" lon="4.0780391" />
+      <trkpt lat="50.8372275" lon="4.0781770" />
+      <trkpt lat="50.8369700" lon="4.0786290" />
+      <trkpt lat="50.8368261" lon="4.0789522" />
+      <trkpt lat="50.8368184" lon="4.0791372" />
+      <trkpt lat="50.8367956" lon="4.0794014" />
+      <trkpt lat="50.8367456" lon="4.0795905" />
+      <trkpt lat="50.8366296" lon="4.0799070" />
+      <trkpt lat="50.8365728" lon="4.0800894" />
+      <trkpt lat="50.8365466" lon="4.0801940" />
+      <trkpt lat="50.8364958" lon="4.0803630" />
+      <trkpt lat="50.8364806" lon="4.0803895" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Canadaweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=478696367, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8349195" lon="4.0723732" />
+      <trkpt lat="50.8346799" lon="4.0720263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Postkoetsweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=496594772, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8223744" lon="4.0732741" />
+      <trkpt lat="50.8223217" lon="4.0734515" />
+      <trkpt lat="50.8222577" lon="4.0735644" />
+      <trkpt lat="50.8221778" lon="4.0736401" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 508311964</name>
+    <desc>gemeente=Roosdaal, osm_way_id=508311964, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8471537" lon="4.1308808" />
+      <trkpt lat="50.8472783" lon="4.1312378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 508311965</name>
+    <desc>gemeente=Roosdaal, osm_way_id=508311965, highway=track, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8488188" lon="4.1316226" />
+      <trkpt lat="50.8486275" lon="4.1317937" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 508311966</name>
+    <desc>gemeente=Roosdaal, osm_way_id=508311966, highway=track, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8472783" lon="4.1312378" />
+      <trkpt lat="50.8474681" lon="4.1313505" />
+      <trkpt lat="50.8480834" lon="4.1316253" />
+      <trkpt lat="50.8483829" lon="4.1317920" />
+      <trkpt lat="50.8485445" lon="4.1318625" />
+      <trkpt lat="50.8486275" lon="4.1317937" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 508311967</name>
+    <desc>gemeente=Roosdaal, osm_way_id=508311967, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8474913" lon="4.1259514" />
+      <trkpt lat="50.8476193" lon="4.1263437" />
+      <trkpt lat="50.8478239" lon="4.1270153" />
+      <trkpt lat="50.8478669" lon="4.1273139" />
+      <trkpt lat="50.8478901" lon="4.1275341" />
+      <trkpt lat="50.8478995" lon="4.1276870" />
+      <trkpt lat="50.8478951" lon="4.1281637" />
+      <trkpt lat="50.8478061" lon="4.1286146" />
+      <trkpt lat="50.8476489" lon="4.1291172" />
+      <trkpt lat="50.8474873" lon="4.1296315" />
+      <trkpt lat="50.8474517" lon="4.1302468" />
+      <trkpt lat="50.8473791" lon="4.1307893" />
+      <trkpt lat="50.8472916" lon="4.1308973" />
+      <trkpt lat="50.8471537" lon="4.1308808" />
+      <trkpt lat="50.8470292" lon="4.1308315" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 520512568</name>
+    <desc>gemeente=Roosdaal, osm_way_id=520512568, highway=track, surface=fine_gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8543753" lon="4.1161415" />
+      <trkpt lat="50.8542182" lon="4.1157887" />
+      <trkpt lat="50.8539333" lon="4.1151812" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nieuwkamlosweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=521221158, highway=track, surface=fine_gravel, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8472659" lon="4.1250678" />
+      <trkpt lat="50.8471516" lon="4.1242431" />
+      <trkpt lat="50.8471570" lon="4.1242067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 530805662</name>
+    <desc>gemeente=Roosdaal, osm_way_id=530805662, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8505010" lon="4.1369475" />
+      <trkpt lat="50.8500151" lon="4.1362675" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 532425346</name>
+    <desc>gemeente=Roosdaal, osm_way_id=532425346, highway=path, bicycle=no, foot=destination, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8271718" lon="4.0779607" />
+      <trkpt lat="50.8272380" lon="4.0782183" />
+      <trkpt lat="50.8273972" lon="4.0785241" />
+      <trkpt lat="50.8275514" lon="4.0787896" />
+      <trkpt lat="50.8277090" lon="4.0792403" />
+      <trkpt lat="50.8278018" lon="4.0795106" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 532425472</name>
+    <desc>gemeente=Roosdaal, osm_way_id=532425472, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8245797" lon="4.0783360" />
+      <trkpt lat="50.8245923" lon="4.0784316" />
+      <trkpt lat="50.8247880" lon="4.0789962" />
+      <trkpt lat="50.8250184" lon="4.0794817" />
+      <trkpt lat="50.8253361" lon="4.0800865" />
+      <trkpt lat="50.8258249" lon="4.0805908" />
+      <trkpt lat="50.8261977" lon="4.0809783" />
+      <trkpt lat="50.8263010" lon="4.0810722" />
+      <trkpt lat="50.8266009" lon="4.0812466" />
+      <trkpt lat="50.8267398" lon="4.0812868" />
+      <trkpt lat="50.8270635" lon="4.0808040" />
+      <trkpt lat="50.8271126" lon="4.0805653" />
+      <trkpt lat="50.8276564" lon="4.0797338" />
+      <trkpt lat="50.8277191" lon="4.0796131" />
+      <trkpt lat="50.8277457" lon="4.0794901" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 532425523</name>
+    <desc>gemeente=Roosdaal, osm_way_id=532425523, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8251041" lon="4.0822202" />
+      <trkpt lat="50.8248050" lon="4.0829162" />
+      <trkpt lat="50.8245407" lon="4.0834879" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 532426060</name>
+    <desc>gemeente=Roosdaal, osm_way_id=532426060, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8247999" lon="4.0706760" />
+      <trkpt lat="50.8250201" lon="4.0717274" />
+      <trkpt lat="50.8250201" lon="4.0719420" />
+      <trkpt lat="50.8247829" lon="4.0722102" />
+      <trkpt lat="50.8247084" lon="4.0723711" />
+      <trkpt lat="50.8245627" lon="4.0729397" />
+      <trkpt lat="50.8243526" lon="4.0735084" />
+      <trkpt lat="50.8243526" lon="4.0736210" />
+      <trkpt lat="50.8247818" lon="4.0744283" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nieuwkamweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=532529965, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8456036" lon="4.1331608" />
+      <trkpt lat="50.8459811" lon="4.1324719" />
+      <trkpt lat="50.8460109" lon="4.1321681" />
+      <trkpt lat="50.8460087" lon="4.1321004" />
+      <trkpt lat="50.8463529" lon="4.1314831" />
+      <trkpt lat="50.8459923" lon="4.1309227" />
+      <trkpt lat="50.8460970" lon="4.1305566" />
+      <trkpt lat="50.8462275" lon="4.1303356" />
+      <trkpt lat="50.8463540" lon="4.1301762" />
+      <trkpt lat="50.8464120" lon="4.1300969" />
+      <trkpt lat="50.8468282" lon="4.1305726" />
+      <trkpt lat="50.8470292" lon="4.1308315" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 532583983</name>
+    <desc>gemeente=Roosdaal, osm_way_id=532583983, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8162956" lon="4.0949804" />
+      <trkpt lat="50.8167341" lon="4.0947005" />
+      <trkpt lat="50.8177340" lon="4.0939736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 532583984</name>
+    <desc>gemeente=Roosdaal, osm_way_id=532583984, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8166155" lon="4.0932494" />
+      <trkpt lat="50.8159732" lon="4.0936617" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 532584061</name>
+    <desc>gemeente=Roosdaal, osm_way_id=532584061, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8144400" lon="4.1031142" />
+      <trkpt lat="50.8135109" lon="4.1039246" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 538455746</name>
+    <desc>gemeente=Roosdaal, osm_way_id=538455746, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8491644" lon="4.1020893" />
+      <trkpt lat="50.8491555" lon="4.1020380" />
+      <trkpt lat="50.8490192" lon="4.1018791" />
+      <trkpt lat="50.8492304" lon="4.1014348" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 538455747</name>
+    <desc>gemeente=Roosdaal, osm_way_id=538455747, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8499086" lon="4.0952805" />
+      <trkpt lat="50.8497329" lon="4.0950491" />
+      <trkpt lat="50.8495703" lon="4.0948333" />
+      <trkpt lat="50.8494937" lon="4.0947461" />
+      <trkpt lat="50.8493917" lon="4.0946616" />
+      <trkpt lat="50.8492702" lon="4.0945858" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 541329046</name>
+    <desc>gemeente=Roosdaal, osm_way_id=541329046, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8397516" lon="4.1287755" />
+      <trkpt lat="50.8396537" lon="4.1288856" />
+      <trkpt lat="50.8395951" lon="4.1289186" />
+      <trkpt lat="50.8390020" lon="4.1296942" />
+      <trkpt lat="50.8389795" lon="4.1297485" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 550955012</name>
+    <desc>gemeente=Roosdaal, osm_way_id=550955012, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8186873" lon="4.0817132" />
+      <trkpt lat="50.8189661" lon="4.0814876" />
+      <trkpt lat="50.8194235" lon="4.0811824" />
+      <trkpt lat="50.8194733" lon="4.0812094" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552219870</name>
+    <desc>gemeente=Roosdaal, osm_way_id=552219870, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8476859" lon="4.0591605" />
+      <trkpt lat="50.8476805" lon="4.0592028" />
+      <trkpt lat="50.8478778" lon="4.0599874" />
+      <trkpt lat="50.8478175" lon="4.0600637" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brouwersweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=552573141, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8471045" lon="4.1046455" />
+      <trkpt lat="50.8476542" lon="4.1053408" />
+      <trkpt lat="50.8480082" lon="4.1057967" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Cathemweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=552573143, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8459573" lon="4.1083004" />
+      <trkpt lat="50.8458015" lon="4.1099381" />
+      <trkpt lat="50.8453804" lon="4.1105666" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Cathemweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=552573144, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8461632" lon="4.1054150" />
+      <trkpt lat="50.8461809" lon="4.1055018" />
+      <trkpt lat="50.8461335" lon="4.1063493" />
+      <trkpt lat="50.8460742" lon="4.1071165" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dievenwegje</name>
+    <desc>gemeente=Roosdaal, osm_way_id=552579005, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8383114" lon="4.1005343" />
+      <trkpt lat="50.8391690" lon="4.1007328" />
+      <trkpt lat="50.8398160" lon="4.1010815" />
+      <trkpt lat="50.8400498" lon="4.1012478" />
+      <trkpt lat="50.8402768" lon="4.1013658" />
+      <trkpt lat="50.8409771" lon="4.1015965" />
+      <trkpt lat="50.8411015" lon="4.1016234" />
+      <trkpt lat="50.8411422" lon="4.1016329" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552650173</name>
+    <desc>gemeente=Roosdaal, osm_way_id=552650173, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8148343" lon="4.0973690" />
+      <trkpt lat="50.8136193" lon="4.0983885" />
+      <trkpt lat="50.8130668" lon="4.0988392" />
+      <trkpt lat="50.8132364" lon="4.0992956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Halfbunderweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=568970669, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8434511" lon="4.0697899" />
+      <trkpt lat="50.8435037" lon="4.0697807" />
+      <trkpt lat="50.8450633" lon="4.0706866" />
+      <trkpt lat="50.8450990" lon="4.0707070" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kalverensteertweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=568970671, highway=track, surface=dirt, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8437298" lon="4.0677819" />
+      <trkpt lat="50.8442099" lon="4.0681265" />
+      <trkpt lat="50.8443124" lon="4.0681896" />
+      <trkpt lat="50.8444559" lon="4.0682653" />
+      <trkpt lat="50.8445669" lon="4.0683069" />
+      <trkpt lat="50.8446825" lon="4.0683351" />
+      <trkpt lat="50.8455230" lon="4.0685084" />
+      <trkpt lat="50.8456350" lon="4.0685397" />
+      <trkpt lat="50.8456625" lon="4.0685474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleinen Hazenweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=568970675, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8437298" lon="4.0677819" />
+      <trkpt lat="50.8447040" lon="4.0651904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 699194057</name>
+    <desc>gemeente=Roosdaal, osm_way_id=699194057, highway=track, surface=dirt, tracktype=grade5, smoothness=very_horrible, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8419827" lon="4.1026911" />
+      <trkpt lat="50.8421518" lon="4.1030805" />
+      <trkpt lat="50.8423558" lon="4.1034882" />
+      <trkpt lat="50.8425389" lon="4.1038555" />
+      <trkpt lat="50.8427700" lon="4.1042630" />
+      <trkpt lat="50.8429272" lon="4.1045744" />
+      <trkpt lat="50.8430505" lon="4.1048344" />
+      <trkpt lat="50.8431425" lon="4.1050307" />
+      <trkpt lat="50.8432052" lon="4.1052036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 699194058</name>
+    <desc>gemeente=Roosdaal, osm_way_id=699194058, highway=path, surface=dirt, tracktype=grade5, smoothness=horrible, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8432052" lon="4.1052036" />
+      <trkpt lat="50.8433352" lon="4.1051357" />
+      <trkpt lat="50.8434811" lon="4.1052951" />
+      <trkpt lat="50.8436655" lon="4.1055385" />
+      <trkpt lat="50.8438115" lon="4.1056967" />
+      <trkpt lat="50.8439124" lon="4.1058280" />
+      <trkpt lat="50.8440068" lon="4.1059227" />
+      <trkpt lat="50.8441322" lon="4.1061113" />
+      <trkpt lat="50.8448693" lon="4.1036868" />
+      <trkpt lat="50.8449087" lon="4.1035387" />
+      <trkpt lat="50.8449796" lon="4.1035962" />
+      <trkpt lat="50.8450638" lon="4.1036545" />
+      <trkpt lat="50.8451757" lon="4.1036785" />
+      <trkpt lat="50.8453201" lon="4.1036846" />
+      <trkpt lat="50.8453614" lon="4.1037676" />
+      <trkpt lat="50.8453836" lon="4.1039770" />
+      <trkpt lat="50.8454158" lon="4.1039483" />
+      <trkpt lat="50.8454414" lon="4.1039626" />
+      <trkpt lat="50.8456781" lon="4.1038006" />
+      <trkpt lat="50.8458751" lon="4.1036461" />
+      <trkpt lat="50.8460219" lon="4.1035429" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 731779415</name>
+    <desc>gemeente=Roosdaal, osm_way_id=731779415, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8359115" lon="4.0813953" />
+      <trkpt lat="50.8363951" lon="4.0804839" />
+      <trkpt lat="50.8364806" lon="4.0803895" />
+      <trkpt lat="50.8366515" lon="4.0805204" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brufselweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=787553200, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8457315" lon="4.1332861" />
+      <trkpt lat="50.8453803" lon="4.1341844" />
+      <trkpt lat="50.8453937" lon="4.1343668" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Brusselweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=787553201, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8453937" lon="4.1343668" />
+      <trkpt lat="50.8451660" lon="4.1348890" />
+      <trkpt lat="50.8451228" lon="4.1348365" />
+      <trkpt lat="50.8450828" lon="4.1349247" />
+      <trkpt lat="50.8450273" lon="4.1350710" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bosweide</name>
+    <desc>gemeente=Roosdaal, osm_way_id=788391840, highway=path, surface=compacted, smoothness=bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8530410" lon="4.1183778" />
+      <trkpt lat="50.8532860" lon="4.1188847" />
+      <trkpt lat="50.8536388" lon="4.1196199" />
+      <trkpt lat="50.8538008" lon="4.1199677" />
+      <trkpt lat="50.8539110" lon="4.1204001" />
+      <trkpt lat="50.8540168" lon="4.1208144" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 808157960</name>
+    <desc>gemeente=Roosdaal, osm_way_id=808157960, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8490192" lon="4.1018791" />
+      <trkpt lat="50.8488295" lon="4.1022697" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825417999</name>
+    <desc>gemeente=Roosdaal, osm_way_id=825417999, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8457637" lon="4.1114156" />
+      <trkpt lat="50.8449022" lon="4.1118157" />
+      <trkpt lat="50.8448717" lon="4.1119230" />
+      <trkpt lat="50.8450767" lon="4.1131139" />
+      <trkpt lat="50.8451749" lon="4.1138193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825418000</name>
+    <desc>gemeente=Roosdaal, osm_way_id=825418000, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8451749" lon="4.1138193" />
+      <trkpt lat="50.8449920" lon="4.1138837" />
+      <trkpt lat="50.8447379" lon="4.1140822" />
+      <trkpt lat="50.8446211" lon="4.1141841" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825418001</name>
+    <desc>gemeente=Roosdaal, osm_way_id=825418001, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8446211" lon="4.1141841" />
+      <trkpt lat="50.8440961" lon="4.1143745" />
+      <trkpt lat="50.8436303" lon="4.1145725" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825419032</name>
+    <desc>gemeente=Roosdaal, osm_way_id=825419032, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8446748" lon="4.0895726" />
+      <trkpt lat="50.8449050" lon="4.0901495" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 825424748</name>
+    <desc>gemeente=Roosdaal, osm_way_id=825424748, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8355540" lon="4.1163203" />
+      <trkpt lat="50.8355414" lon="4.1163060" />
+      <trkpt lat="50.8355353" lon="4.1162991" />
+      <trkpt lat="50.8353849" lon="4.1161287" />
+      <trkpt lat="50.8352121" lon="4.1160965" />
+      <trkpt lat="50.8350969" lon="4.1160160" />
+      <trkpt lat="50.8350291" lon="4.1160160" />
+      <trkpt lat="50.8348970" lon="4.1161501" />
+      <trkpt lat="50.8348225" lon="4.1161877" />
+      <trkpt lat="50.8347344" lon="4.1162789" />
+      <trkpt lat="50.8346802" lon="4.1163754" />
+      <trkpt lat="50.8346226" lon="4.1165310" />
+      <trkpt lat="50.8345481" lon="4.1167778" />
+      <trkpt lat="50.8344905" lon="4.1170031" />
+      <trkpt lat="50.8344464" lon="4.1171157" />
+      <trkpt lat="50.8343482" lon="4.1172123" />
+      <trkpt lat="50.8342499" lon="4.1175502" />
+      <trkpt lat="50.8341923" lon="4.1182154" />
+      <trkpt lat="50.8341483" lon="4.1184676" />
+      <trkpt lat="50.8341584" lon="4.1187572" />
+      <trkpt lat="50.8342974" lon="4.1188914" />
+      <trkpt lat="50.8344769" lon="4.1189021" />
+      <trkpt lat="50.8346209" lon="4.1188846" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 868295469</name>
+    <desc>gemeente=Roosdaal, osm_way_id=868295469, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8232213" lon="4.1130513" />
+      <trkpt lat="50.8231335" lon="4.1124027" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 868295470</name>
+    <desc>gemeente=Roosdaal, osm_way_id=868295470, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8231335" lon="4.1124027" />
+      <trkpt lat="50.8230754" lon="4.1124214" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 868295472</name>
+    <desc>gemeente=Roosdaal, osm_way_id=868295472, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8232071" lon="4.1130527" />
+      <trkpt lat="50.8231802" lon="4.1130526" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 868295473</name>
+    <desc>gemeente=Roosdaal, osm_way_id=868295473, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8232213" lon="4.1130513" />
+      <trkpt lat="50.8232071" lon="4.1130527" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 872969514</name>
+    <desc>gemeente=Roosdaal, osm_way_id=872969514, highway=path, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8531494" lon="4.1366640" />
+      <trkpt lat="50.8530564" lon="4.1368486" />
+      <trkpt lat="50.8527372" lon="4.1375405" />
+      <trkpt lat="50.8526625" lon="4.1376711" />
+      <trkpt lat="50.8525383" lon="4.1379604" />
+      <trkpt lat="50.8524268" lon="4.1381754" />
+      <trkpt lat="50.8523654" lon="4.1383016" />
+      <trkpt lat="50.8522787" lon="4.1385096" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 872969515</name>
+    <desc>gemeente=Roosdaal, osm_way_id=872969515, highway=path, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8544632" lon="4.1353953" />
+      <trkpt lat="50.8543451" lon="4.1356140" />
+      <trkpt lat="50.8541927" lon="4.1358773" />
+      <trkpt lat="50.8541111" lon="4.1360017" />
+      <trkpt lat="50.8538691" lon="4.1359106" />
+      <trkpt lat="50.8535585" lon="4.1357843" />
+      <trkpt lat="50.8535196" lon="4.1357854" />
+      <trkpt lat="50.8534104" lon="4.1361149" />
+      <trkpt lat="50.8532761" lon="4.1364418" />
+      <trkpt lat="50.8532403" lon="4.1365010" />
+      <trkpt lat="50.8532079" lon="4.1365545" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 903415661</name>
+    <desc>gemeente=Roosdaal, osm_way_id=903415661, highway=service, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8390044" lon="4.1298471" />
+      <trkpt lat="50.8389795" lon="4.1297485" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 903415662</name>
+    <desc>gemeente=Roosdaal, osm_way_id=903415662, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8384781" lon="4.1289203" />
+      <trkpt lat="50.8380625" lon="4.1282475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 903415663</name>
+    <desc>gemeente=Roosdaal, osm_way_id=903415663, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8391153" lon="4.1281365" />
+      <trkpt lat="50.8390331" lon="4.1282416" />
+      <trkpt lat="50.8388814" lon="4.1284568" />
+      <trkpt lat="50.8387581" lon="4.1285569" />
+      <trkpt lat="50.8386201" lon="4.1286904" />
+      <trkpt lat="50.8385168" lon="4.1288289" />
+      <trkpt lat="50.8384781" lon="4.1289203" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 903418665</name>
+    <desc>gemeente=Roosdaal, osm_way_id=903418665, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8340384" lon="4.1108788" />
+      <trkpt lat="50.8343785" lon="4.1111254" />
+      <trkpt lat="50.8344205" lon="4.1111552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleinen Kleiweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=904030858, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8405675" lon="4.0850932" />
+      <trkpt lat="50.8406299" lon="4.0853952" />
+      <trkpt lat="50.8407431" lon="4.0857109" />
+      <trkpt lat="50.8408534" lon="4.0859342" />
+      <trkpt lat="50.8410173" lon="4.0862955" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Gasthuisstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=905558253, highway=residential, surface=cobblestone, bicycle=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8457682" lon="4.0841718" />
+      <trkpt lat="50.8457750" lon="4.0840518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006559768</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1006559768, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8370618" lon="4.1088409" />
+      <trkpt lat="50.8371364" lon="4.1087821" />
+      <trkpt lat="50.8375361" lon="4.1082859" />
+      <trkpt lat="50.8375345" lon="4.1081223" />
+      <trkpt lat="50.8385254" lon="4.1077682" />
+      <trkpt lat="50.8389065" lon="4.1076127" />
+      <trkpt lat="50.8390139" lon="4.1076364" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006559769</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1006559769, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8451749" lon="4.1138193" />
+      <trkpt lat="50.8451715" lon="4.1140097" />
+      <trkpt lat="50.8453138" lon="4.1144657" />
+      <trkpt lat="50.8463875" lon="4.1173035" />
+      <trkpt lat="50.8466746" lon="4.1171063" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006561905</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1006561905, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8455519" lon="4.0791269" />
+      <trkpt lat="50.8459455" lon="4.0790124" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010713523</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1010713523, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8579709" lon="4.1455816" />
+      <trkpt lat="50.8577210" lon="4.1461050" />
+      <trkpt lat="50.8574383" lon="4.1466522" />
+      <trkpt lat="50.8573511" lon="4.1468292" />
+      <trkpt lat="50.8573655" lon="4.1469419" />
+      <trkpt lat="50.8573206" lon="4.1471109" />
+      <trkpt lat="50.8571242" lon="4.1474529" />
+      <trkpt lat="50.8570150" lon="4.1477010" />
+      <trkpt lat="50.8567966" lon="4.1480818" />
+      <trkpt lat="50.8567509" lon="4.1481315" />
+      <trkpt lat="50.8566848" lon="4.1481804" />
+      <trkpt lat="50.8563860" lon="4.1488389" />
+      <trkpt lat="50.8563627" lon="4.1488717" />
+      <trkpt lat="50.8563434" lon="4.1488943" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1025927194</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1025927194, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8306728" lon="4.0735430" />
+      <trkpt lat="50.8305843" lon="4.0736740" />
+      <trkpt lat="50.8305671" lon="4.0736762" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1061697026</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1061697026, highway=path, surface=compacted, smoothness=good</desc>
+    <trkseg>
+      <trkpt lat="50.8499089" lon="4.0600406" />
+      <trkpt lat="50.8498614" lon="4.0600000" />
+      <trkpt lat="50.8498233" lon="4.0599356" />
+      <trkpt lat="50.8497852" lon="4.0598940" />
+      <trkpt lat="50.8497539" lon="4.0598806" />
+      <trkpt lat="50.8497302" lon="4.0598914" />
+      <trkpt lat="50.8496997" lon="4.0599651" />
+      <trkpt lat="50.8496830" lon="4.0600013" />
+      <trkpt lat="50.8496596" lon="4.0600181" />
+      <trkpt lat="50.8496406" lon="4.0600163" />
+      <trkpt lat="50.8496199" lon="4.0599845" />
+      <trkpt lat="50.8495559" lon="4.0598516" />
+      <trkpt lat="50.8495344" lon="4.0598285" />
+      <trkpt lat="50.8494998" lon="4.0598110" />
+      <trkpt lat="50.8494612" lon="4.0597907" />
+      <trkpt lat="50.8494205" lon="4.0597668" />
+      <trkpt lat="50.8493528" lon="4.0596794" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1061697027</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1061697027, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8496596" lon="4.0600181" />
+      <trkpt lat="50.8496659" lon="4.0600591" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1062358396</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1062358396, highway=path, surface=wood, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8484845" lon="4.0589506" />
+      <trkpt lat="50.8484516" lon="4.0590863" />
+      <trkpt lat="50.8484774" lon="4.0591033" />
+      <trkpt lat="50.8485651" lon="4.0591142" />
+      <trkpt lat="50.8487409" lon="4.0592988" />
+      <trkpt lat="50.8488267" lon="4.0593218" />
+      <trkpt lat="50.8488920" lon="4.0594026" />
+      <trkpt lat="50.8489504" lon="4.0594154" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1062358397</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1062358397, highway=path, surface=wood, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8484516" lon="4.0590863" />
+      <trkpt lat="50.8483648" lon="4.0590814" />
+      <trkpt lat="50.8483200" lon="4.0589884" />
+      <trkpt lat="50.8482565" lon="4.0588929" />
+      <trkpt lat="50.8481246" lon="4.0588560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1093172828</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1093172828, highway=track, surface=dirt, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8374937" lon="4.0620163" />
+      <trkpt lat="50.8369856" lon="4.0616837" />
+      <trkpt lat="50.8372315" lon="4.0604998" />
+      <trkpt lat="50.8374183" lon="4.0597225" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenveldweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1093172829, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8372315" lon="4.0604998" />
+      <trkpt lat="50.8372736" lon="4.0606847" />
+      <trkpt lat="50.8373363" lon="4.0611461" />
+      <trkpt lat="50.8374227" lon="4.0616986" />
+      <trkpt lat="50.8374937" lon="4.0620163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleinen Hazenweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1093173776, highway=track, surface=unpaved, tracktype=grade5, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8434511" lon="4.0697899" />
+      <trkpt lat="50.8434377" lon="4.0697244" />
+      <trkpt lat="50.8430985" lon="4.0694036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132959802</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132959802, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8472405" lon="4.1218136" />
+      <trkpt lat="50.8472249" lon="4.1217607" />
+      <trkpt lat="50.8472237" lon="4.1217218" />
+      <trkpt lat="50.8472296" lon="4.1216835" />
+      <trkpt lat="50.8472055" lon="4.1216232" />
+      <trkpt lat="50.8471665" lon="4.1215072" />
+      <trkpt lat="50.8471595" lon="4.1214185" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132959803</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132959803, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8472752" lon="4.1222542" />
+      <trkpt lat="50.8473596" lon="4.1221771" />
+      <trkpt lat="50.8474341" lon="4.1221476" />
+      <trkpt lat="50.8475044" lon="4.1221154" />
+      <trkpt lat="50.8475594" lon="4.1220322" />
+      <trkpt lat="50.8476198" lon="4.1219175" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132959804</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132959804, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8471242" lon="4.1218378" />
+      <trkpt lat="50.8471644" lon="4.1218840" />
+      <trkpt lat="50.8471978" lon="4.1219772" />
+      <trkpt lat="50.8472681" lon="4.1222200" />
+      <trkpt lat="50.8472752" lon="4.1222542" />
+      <trkpt lat="50.8472901" lon="4.1223259" />
+      <trkpt lat="50.8473088" lon="4.1224882" />
+      <trkpt lat="50.8473128" lon="4.1225994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132959805</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132959805, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8476636" lon="4.1221274" />
+      <trkpt lat="50.8476610" lon="4.1220510" />
+      <trkpt lat="50.8476198" lon="4.1219175" />
+      <trkpt lat="50.8476043" lon="4.1218673" />
+      <trkpt lat="50.8475154" lon="4.1217519" />
+      <trkpt lat="50.8474620" lon="4.1217238" />
+      <trkpt lat="50.8473740" lon="4.1217197" />
+      <trkpt lat="50.8473257" lon="4.1217546" />
+      <trkpt lat="50.8472800" lon="4.1218002" />
+      <trkpt lat="50.8472405" lon="4.1218136" />
+      <trkpt lat="50.8471809" lon="4.1218337" />
+      <trkpt lat="50.8471555" lon="4.1218404" />
+      <trkpt lat="50.8471242" lon="4.1218378" />
+      <trkpt lat="50.8470878" lon="4.1218364" />
+      <trkpt lat="50.8470547" lon="4.1218445" />
+      <trkpt lat="50.8470302" lon="4.1218579" />
+      <trkpt lat="50.8469946" lon="4.1219102" />
+      <trkpt lat="50.8469836" lon="4.1219813" />
+      <trkpt lat="50.8469836" lon="4.1220483" />
+      <trkpt lat="50.8470149" lon="4.1221730" />
+      <trkpt lat="50.8470674" lon="4.1223380" />
+      <trkpt lat="50.8471064" lon="4.1224909" />
+      <trkpt lat="50.8471058" lon="4.1226160" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132959806</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132959806, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8481450" lon="4.1218163" />
+      <trkpt lat="50.8477050" lon="4.1220899" />
+      <trkpt lat="50.8476636" lon="4.1221274" />
+      <trkpt lat="50.8476509" lon="4.1222750" />
+      <trkpt lat="50.8476297" lon="4.1223957" />
+      <trkpt lat="50.8475941" lon="4.1224587" />
+      <trkpt lat="50.8475425" lon="4.1224922" />
+      <trkpt lat="50.8475145" lon="4.1225097" />
+      <trkpt lat="50.8474324" lon="4.1225164" />
+      <trkpt lat="50.8473621" lon="4.1225794" />
+      <trkpt lat="50.8473128" lon="4.1225994" />
+      <trkpt lat="50.8472995" lon="4.1226049" />
+      <trkpt lat="50.8472851" lon="4.1226102" />
+      <trkpt lat="50.8471267" lon="4.1226089" />
+      <trkpt lat="50.8471058" lon="4.1226160" />
+      <trkpt lat="50.8470911" lon="4.1226210" />
+      <trkpt lat="50.8470302" lon="4.1226263" />
+      <trkpt lat="50.8469304" lon="4.1226196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132959924</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132959924, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8463244" lon="4.1227488" />
+      <trkpt lat="50.8466517" lon="4.1224627" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132960551</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132960551, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8354709" lon="4.0989569" />
+      <trkpt lat="50.8352087" lon="4.0990269" />
+      <trkpt lat="50.8349682" lon="4.0991342" />
+      <trkpt lat="50.8348225" lon="4.0992817" />
+      <trkpt lat="50.8347632" lon="4.0995204" />
+      <trkpt lat="50.8347513" lon="4.0997457" />
+      <trkpt lat="50.8347090" lon="4.0999603" />
+      <trkpt lat="50.8345684" lon="4.1003010" />
+      <trkpt lat="50.8345382" lon="4.1003356" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132960552</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132960552, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8464699" lon="4.1081156" />
+      <trkpt lat="50.8462283" lon="4.1075778" />
+      <trkpt lat="50.8462012" lon="4.1073525" />
+      <trkpt lat="50.8460742" lon="4.1071165" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132961172</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132961172, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8347011" lon="4.0850768" />
+      <trkpt lat="50.8348140" lon="4.0846543" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Konijnenweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132991410, highway=path, surface=ground, smoothness=horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8387152" lon="4.0606876" />
+      <trkpt lat="50.8390640" lon="4.0597486" />
+      <trkpt lat="50.8396636" lon="4.0580052" />
+      <trkpt lat="50.8399447" lon="4.0570982" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Vaerinck</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132993774, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8448806" lon="4.0773312" />
+      <trkpt lat="50.8448857" lon="4.0773406" />
+      <trkpt lat="50.8448810" lon="4.0773473" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Vaerinck</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1132993776, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8449615" lon="4.0771913" />
+      <trkpt lat="50.8448760" lon="4.0773238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Steenemeersweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1133007024, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8399185" lon="4.0654462" />
+      <trkpt lat="50.8402836" lon="4.0650918" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkweg van Ledeberg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1133008662, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8359362" lon="4.0831385" />
+      <trkpt lat="50.8354695" lon="4.0825730" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1133008663</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1133008663, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8354695" lon="4.0825730" />
+      <trkpt lat="50.8357056" lon="4.0820734" />
+      <trkpt lat="50.8359115" lon="4.0813953" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hoogenweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1133009172, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8470759" lon="4.0687032" />
+      <trkpt lat="50.8473648" lon="4.0669330" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1150271619</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1150271619, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8404317" lon="4.1169494" />
+      <trkpt lat="50.8403767" lon="4.1169360" />
+      <trkpt lat="50.8403538" lon="4.1169280" />
+      <trkpt lat="50.8403326" lon="4.1168810" />
+      <trkpt lat="50.8403157" lon="4.1168435" />
+      <trkpt lat="50.8402920" lon="4.1168153" />
+      <trkpt lat="50.8402581" lon="4.1167925" />
+      <trkpt lat="50.8402276" lon="4.1167670" />
+      <trkpt lat="50.8401997" lon="4.1167510" />
+      <trkpt lat="50.8401768" lon="4.1167389" />
+      <trkpt lat="50.8401540" lon="4.1167147" />
+      <trkpt lat="50.8401302" lon="4.1166772" />
+      <trkpt lat="50.8401091" lon="4.1166289" />
+      <trkpt lat="50.8400668" lon="4.1165859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1150271620</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1150271620, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8404109" lon="4.1162650" />
+      <trkpt lat="50.8404394" lon="4.1163902" />
+      <trkpt lat="50.8404233" lon="4.1164760" />
+      <trkpt lat="50.8404046" lon="4.1165324" />
+      <trkpt lat="50.8404080" lon="4.1166168" />
+      <trkpt lat="50.8404377" lon="4.1167268" />
+      <trkpt lat="50.8404554" lon="4.1168207" />
+      <trkpt lat="50.8404504" lon="4.1168851" />
+      <trkpt lat="50.8404317" lon="4.1169494" />
+      <trkpt lat="50.8404123" lon="4.1170178" />
+      <trkpt lat="50.8404038" lon="4.1170809" />
+      <trkpt lat="50.8403894" lon="4.1171908" />
+      <trkpt lat="50.8403741" lon="4.1172606" />
+      <trkpt lat="50.8403538" lon="4.1173276" />
+      <trkpt lat="50.8403437" lon="4.1173907" />
+      <trkpt lat="50.8403132" lon="4.1174108" />
+      <trkpt lat="50.8402657" lon="4.1174349" />
+      <trkpt lat="50.8402149" lon="4.1174671" />
+      <trkpt lat="50.8401743" lon="4.1175033" />
+      <trkpt lat="50.8400976" lon="4.1175724" />
+      <trkpt lat="50.8400794" lon="4.1175915" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1154672472</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1154672472, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8311016" lon="4.0776635" />
+      <trkpt lat="50.8311421" lon="4.0776605" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1155046470</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1155046470, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8490793" lon="4.0594245" />
+      <trkpt lat="50.8492565" lon="4.0595433" />
+      <trkpt lat="50.8493022" lon="4.0596490" />
+      <trkpt lat="50.8493246" lon="4.0596607" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168089389</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168089389, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8191987" lon="4.0803270" />
+      <trkpt lat="50.8190587" lon="4.0797684" />
+      <trkpt lat="50.8190252" lon="4.0797257" />
+      <trkpt lat="50.8188982" lon="4.0795714" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168089390</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168089390, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8185087" lon="4.0774298" />
+      <trkpt lat="50.8182322" lon="4.0775585" />
+      <trkpt lat="50.8180220" lon="4.0776926" />
+      <trkpt lat="50.8178797" lon="4.0778536" />
+      <trkpt lat="50.8178966" lon="4.0780145" />
+      <trkpt lat="50.8180322" lon="4.0780950" />
+      <trkpt lat="50.8182390" lon="4.0780789" />
+      <trkpt lat="50.8183610" lon="4.0780199" />
+      <trkpt lat="50.8184965" lon="4.0779930" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168091136</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168091136, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8444822" lon="4.0896056" />
+      <trkpt lat="50.8444077" lon="4.0894112" />
+      <trkpt lat="50.8442959" lon="4.0891001" />
+      <trkpt lat="50.8441892" lon="4.0888882" />
+      <trkpt lat="50.8440774" lon="4.0886843" />
+      <trkpt lat="50.8440131" lon="4.0886146" />
+      <trkpt lat="50.8439165" lon="4.0885422" />
+      <trkpt lat="50.8438945" lon="4.0885575" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168200428</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168200428, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8390445" lon="4.0861767" />
+      <trkpt lat="50.8390344" lon="4.0866445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168200429</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168200429, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8390344" lon="4.0866445" />
+      <trkpt lat="50.8390420" lon="4.0867411" />
+      <trkpt lat="50.8390919" lon="4.0868403" />
+      <trkpt lat="50.8391030" lon="4.0870093" />
+      <trkpt lat="50.8391012" lon="4.0876730" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303176</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303176, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8421862" lon="4.1008390" />
+      <trkpt lat="50.8424204" lon="4.1008131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303177</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303177, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8422076" lon="4.1013215" />
+      <trkpt lat="50.8419705" lon="4.1013564" />
+      <trkpt lat="50.8419629" lon="4.1012532" />
+      <trkpt lat="50.8422000" lon="4.1012277" />
+      <trkpt lat="50.8422085" lon="4.1012558" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303178</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303178, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8421396" lon="4.1007649" />
+      <trkpt lat="50.8419271" lon="4.1007900" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303179</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303179, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8421436" lon="4.1008629" />
+      <trkpt lat="50.8419307" lon="4.1008830" />
+      <trkpt lat="50.8419271" lon="4.1007900" />
+      <trkpt lat="50.8419235" lon="4.1006966" />
+      <trkpt lat="50.8421310" lon="4.1006765" />
+      <trkpt lat="50.8421365" lon="4.1006832" />
+      <trkpt lat="50.8421382" lon="4.1007435" />
+      <trkpt lat="50.8421390" lon="4.1007502" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303180</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303180, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8421823" lon="4.1007467" />
+      <trkpt lat="50.8421862" lon="4.1008390" />
+      <trkpt lat="50.8421991" lon="4.1011459" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303181</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303181, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8424218" lon="4.1008442" />
+      <trkpt lat="50.8426198" lon="4.1008187" />
+      <trkpt lat="50.8428192" lon="4.1007902" />
+      <trkpt lat="50.8430286" lon="4.1007429" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303182</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303182, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8430377" lon="4.1008235" />
+      <trkpt lat="50.8428248" lon="4.1008883" />
+      <trkpt lat="50.8426239" lon="4.1009096" />
+      <trkpt lat="50.8424257" lon="4.1009369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303183</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303183, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8433041" lon="4.1005657" />
+      <trkpt lat="50.8433212" lon="4.1006507" />
+      <trkpt lat="50.8433322" lon="4.1007020" />
+      <trkpt lat="50.8433712" lon="4.1007891" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303184</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303184, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8430350" lon="4.1007998" />
+      <trkpt lat="50.8433212" lon="4.1006507" />
+      <trkpt lat="50.8435735" lon="4.1005192" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303185</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303185, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8430247" lon="4.1007083" />
+      <trkpt lat="50.8433041" lon="4.1005657" />
+      <trkpt lat="50.8435575" lon="4.1004364" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303186</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303186, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8430460" lon="4.1008964" />
+      <trkpt lat="50.8430377" lon="4.1008235" />
+      <trkpt lat="50.8430350" lon="4.1007998" />
+      <trkpt lat="50.8430286" lon="4.1007429" />
+      <trkpt lat="50.8430247" lon="4.1007083" />
+      <trkpt lat="50.8430180" lon="4.1006497" />
+      <trkpt lat="50.8428148" lon="4.1007127" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303187</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303187, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8433012" lon="4.1008817" />
+      <trkpt lat="50.8433182" lon="4.1009677" />
+      <trkpt lat="50.8433359" lon="4.1010598" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303188</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303188, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8430177" lon="4.1010237" />
+      <trkpt lat="50.8430296" lon="4.1011117" />
+      <trkpt lat="50.8430457" lon="4.1012033" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303189</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303189, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8428402" lon="4.1012934" />
+      <trkpt lat="50.8428715" lon="4.1012894" />
+      <trkpt lat="50.8430457" lon="4.1012033" />
+      <trkpt lat="50.8433359" lon="4.1010598" />
+      <trkpt lat="50.8436760" lon="4.1008917" />
+      <trkpt lat="50.8436574" lon="4.1007972" />
+      <trkpt lat="50.8436331" lon="4.1008104" />
+      <trkpt lat="50.8436252" lon="4.1008146" />
+      <trkpt lat="50.8433182" lon="4.1009677" />
+      <trkpt lat="50.8430296" lon="4.1011117" />
+      <trkpt lat="50.8428381" lon="4.1012072" />
+      <trkpt lat="50.8426420" lon="4.1012356" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303190</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303190, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8433712" lon="4.1007891" />
+      <trkpt lat="50.8434457" lon="4.1008066" />
+      <trkpt lat="50.8436147" lon="4.1007263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303191</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303191, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8426356" lon="4.1011392" />
+      <trkpt lat="50.8428358" lon="4.1011148" />
+      <trkpt lat="50.8430177" lon="4.1010237" />
+      <trkpt lat="50.8433012" lon="4.1008817" />
+      <trkpt lat="50.8433280" lon="4.1008683" />
+      <trkpt lat="50.8433712" lon="4.1007891" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303192</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303192, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8418831" lon="4.1014460" />
+      <trkpt lat="50.8422279" lon="4.1014141" />
+      <trkpt lat="50.8424438" lon="4.1013857" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303193</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303193, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8418859" lon="4.1015417" />
+      <trkpt lat="50.8422313" lon="4.1015026" />
+      <trkpt lat="50.8422279" lon="4.1014141" />
+      <trkpt lat="50.8422152" lon="4.1014034" />
+      <trkpt lat="50.8422076" lon="4.1013215" />
+      <trkpt lat="50.8422085" lon="4.1012558" />
+      <trkpt lat="50.8422398" lon="4.1012371" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303194</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303194, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8418883" lon="4.1016239" />
+      <trkpt lat="50.8418859" lon="4.1015417" />
+      <trkpt lat="50.8418831" lon="4.1014460" />
+      <trkpt lat="50.8418816" lon="4.1013926" />
+      <trkpt lat="50.8418517" lon="4.1013954" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303195</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303195, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8418696" lon="4.1022282" />
+      <trkpt lat="50.8418553" lon="4.1018892" />
+      <trkpt lat="50.8418435" lon="4.1016260" />
+      <trkpt lat="50.8418883" lon="4.1016239" />
+      <trkpt lat="50.8419603" lon="4.1016206" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303196</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303196, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8419198" lon="4.1018815" />
+      <trkpt lat="50.8419325" lon="4.1022166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303197</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303197, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8418189" lon="4.1022375" />
+      <trkpt lat="50.8418092" lon="4.1022389" />
+      <trkpt lat="50.8417969" lon="4.1018962" />
+      <trkpt lat="50.8418553" lon="4.1018892" />
+      <trkpt lat="50.8419198" lon="4.1018815" />
+      <trkpt lat="50.8419705" lon="4.1018754" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303198</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303198, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8424109" lon="4.1012022" />
+      <trkpt lat="50.8424346" lon="4.1012478" />
+      <trkpt lat="50.8424398" lon="4.1013256" />
+      <trkpt lat="50.8424438" lon="4.1013857" />
+      <trkpt lat="50.8424459" lon="4.1014169" />
+      <trkpt lat="50.8424498" lon="4.1014758" />
+      <trkpt lat="50.8422313" lon="4.1015026" />
+      <trkpt lat="50.8422313" lon="4.1015723" />
+      <trkpt lat="50.8419603" lon="4.1016206" />
+      <trkpt lat="50.8419705" lon="4.1018754" />
+      <trkpt lat="50.8419823" lon="4.1018727" />
+      <trkpt lat="50.8420010" lon="4.1022040" />
+      <trkpt lat="50.8419325" lon="4.1022166" />
+      <trkpt lat="50.8418696" lon="4.1022282" />
+      <trkpt lat="50.8418189" lon="4.1022375" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303199</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303199, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8418343" lon="4.1025168" />
+      <trkpt lat="50.8418189" lon="4.1022375" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303200</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303200, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8421553" lon="4.1011492" />
+      <trkpt lat="50.8421436" lon="4.1008629" />
+      <trkpt lat="50.8421396" lon="4.1007649" />
+      <trkpt lat="50.8421390" lon="4.1007502" />
+      <trkpt lat="50.8421823" lon="4.1007467" />
+      <trkpt lat="50.8424168" lon="4.1007274" />
+      <trkpt lat="50.8424178" lon="4.1007515" />
+      <trkpt lat="50.8424204" lon="4.1008131" />
+      <trkpt lat="50.8424218" lon="4.1008442" />
+      <trkpt lat="50.8424257" lon="4.1009369" />
+      <trkpt lat="50.8424297" lon="4.1010311" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303201</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303201, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8433712" lon="4.1007891" />
+      <trkpt lat="50.8432899" lon="4.1007636" />
+      <trkpt lat="50.8430460" lon="4.1008964" />
+      <trkpt lat="50.8428305" lon="4.1009885" />
+      <trkpt lat="50.8426283" lon="4.1010053" />
+      <trkpt lat="50.8424297" lon="4.1010311" />
+      <trkpt lat="50.8423968" lon="4.1010354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303202</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303202, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8424178" lon="4.1007515" />
+      <trkpt lat="50.8426158" lon="4.1007315" />
+      <trkpt lat="50.8426198" lon="4.1008187" />
+      <trkpt lat="50.8426239" lon="4.1009096" />
+      <trkpt lat="50.8426283" lon="4.1010053" />
+      <trkpt lat="50.8426319" lon="4.1010827" />
+      <trkpt lat="50.8426356" lon="4.1011392" />
+      <trkpt lat="50.8426400" lon="4.1012048" />
+      <trkpt lat="50.8426420" lon="4.1012356" />
+      <trkpt lat="50.8426456" lon="4.1012903" />
+      <trkpt lat="50.8426478" lon="4.1013236" />
+      <trkpt lat="50.8426522" lon="4.1013899" />
+      <trkpt lat="50.8424459" lon="4.1014169" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168303203</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168303203, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8428148" lon="4.1007127" />
+      <trkpt lat="50.8428192" lon="4.1007902" />
+      <trkpt lat="50.8428248" lon="4.1008883" />
+      <trkpt lat="50.8428305" lon="4.1009885" />
+      <trkpt lat="50.8428343" lon="4.1010547" />
+      <trkpt lat="50.8428358" lon="4.1011148" />
+      <trkpt lat="50.8428381" lon="4.1012072" />
+      <trkpt lat="50.8428402" lon="4.1012934" />
+      <trkpt lat="50.8426478" lon="4.1013236" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168324264</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168324264, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8426456" lon="4.1012903" />
+      <trkpt lat="50.8424398" lon="4.1013256" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168324265</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168324265, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8426400" lon="4.1012048" />
+      <trkpt lat="50.8424346" lon="4.1012478" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168339052</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168339052, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8414370" lon="4.1160254" />
+      <trkpt lat="50.8414273" lon="4.1157667" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1168339053</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1168339053, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8410886" lon="4.1163090" />
+      <trkpt lat="50.8412600" lon="4.1161823" />
+      <trkpt lat="50.8414370" lon="4.1160254" />
+      <trkpt lat="50.8414903" lon="4.1161180" />
+      <trkpt lat="50.8415310" lon="4.1161126" />
+      <trkpt lat="50.8416341" lon="4.1163988" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schilder Evenepoelstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1187324684, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8399547" lon="4.1137444" />
+      <trkpt lat="50.8398377" lon="4.1136361" />
+      <trkpt lat="50.8397116" lon="4.1135728" />
+      <trkpt lat="50.8396316" lon="4.1135452" />
+      <trkpt lat="50.8395585" lon="4.1135417" />
+      <trkpt lat="50.8393538" lon="4.1135643" />
+      <trkpt lat="50.8392043" lon="4.1136286" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1216071323</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1216071323, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8462275" lon="4.1303356" />
+      <trkpt lat="50.8462588" lon="4.1294110" />
+      <trkpt lat="50.8462385" lon="4.1291535" />
+      <trkpt lat="50.8461504" lon="4.1288745" />
+      <trkpt lat="50.8459218" lon="4.1283958" />
+      <trkpt lat="50.8457626" lon="4.1280672" />
+      <trkpt lat="50.8455940" lon="4.1277923" />
+      <trkpt lat="50.8454476" lon="4.1275817" />
+      <trkpt lat="50.8452503" lon="4.1273202" />
+      <trkpt lat="50.8449158" lon="4.1266523" />
+      <trkpt lat="50.8443603" lon="4.1256854" />
+      <trkpt lat="50.8442693" lon="4.1256410" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1216104359</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1216104359, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8170939" lon="4.1116659" />
+      <trkpt lat="50.8170921" lon="4.1114008" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1216104360</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1216104360, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8176575" lon="4.1113125" />
+      <trkpt lat="50.8176026" lon="4.1110888" />
+      <trkpt lat="50.8175598" lon="4.1110733" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1240775898</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1240775898, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8513574" lon="4.0881999" />
+      <trkpt lat="50.8512091" lon="4.0882798" />
+      <trkpt lat="50.8511599" lon="4.0882235" />
+      <trkpt lat="50.8510482" lon="4.0882154" />
+      <trkpt lat="50.8508531" lon="4.0881801" />
+      <trkpt lat="50.8507384" lon="4.0880175" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1240775899</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1240775899, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8508531" lon="4.0881801" />
+      <trkpt lat="50.8506846" lon="4.0883080" />
+      <trkpt lat="50.8506034" lon="4.0883276" />
+      <trkpt lat="50.8505322" lon="4.0882593" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1308122377</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1308122377, highway=path, surface=ground, bicycle=no, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8364176" lon="4.1150530" />
+      <trkpt lat="50.8358286" lon="4.1157154" />
+      <trkpt lat="50.8355414" lon="4.1163060" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1308122378</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1308122378, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8362463" lon="4.1148476" />
+      <trkpt lat="50.8362820" lon="4.1148794" />
+      <trkpt lat="50.8363475" lon="4.1149133" />
+      <trkpt lat="50.8363504" lon="4.1149158" />
+      <trkpt lat="50.8363644" lon="4.1149277" />
+      <trkpt lat="50.8363988" lon="4.1150129" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1308122383</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1308122383, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8366634" lon="4.1148563" />
+      <trkpt lat="50.8366450" lon="4.1148073" />
+      <trkpt lat="50.8366124" lon="4.1147770" />
+      <trkpt lat="50.8365437" lon="4.1147476" />
+      <trkpt lat="50.8364353" lon="4.1147294" />
+      <trkpt lat="50.8364070" lon="4.1147560" />
+      <trkpt lat="50.8363974" lon="4.1148590" />
+      <trkpt lat="50.8363575" lon="4.1148811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1308122384</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1308122384, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8363575" lon="4.1148811" />
+      <trkpt lat="50.8363504" lon="4.1149158" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1319568317</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1319568317, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8307286" lon="4.0746937" />
+      <trkpt lat="50.8306690" lon="4.0746534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383725963</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1383725963, highway=track, surface=grass, foot=yes, access=private</desc>
+    <trkseg>
+      <trkpt lat="50.8363216" lon="4.1106436" />
+      <trkpt lat="50.8360201" lon="4.1099462" />
+      <trkpt lat="50.8359881" lon="4.1098696" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1461262581</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1461262581, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8368087" lon="4.1090407" />
+      <trkpt lat="50.8369873" lon="4.1088998" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1461262582</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1461262582, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8369873" lon="4.1088998" />
+      <trkpt lat="50.8370618" lon="4.1088409" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bornbosweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1567019406, highway=service, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8506986" lon="4.0830517" />
+      <trkpt lat="50.8509108" lon="4.0832541" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groote Kruidweg</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1567067787, highway=service, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8496116" lon="4.0681864" />
+      <trkpt lat="50.8498047" lon="4.0687510" />
+      <trkpt lat="50.8498065" lon="4.0688260" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schilder Evenepoelstraat</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1580120487, highway=residential, surface=cobblestone, bicycle=use_sidepath, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8375962" lon="4.1142960" />
+      <trkpt lat="50.8375387" lon="4.1143115" />
+      <trkpt lat="50.8375050" lon="4.1143210" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1590367290</name>
+    <desc>gemeente=Roosdaal, osm_way_id=1590367290, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8363988" lon="4.1150129" />
+      <trkpt lat="50.8364176" lon="4.1150530" />
+      <trkpt lat="50.8364361" lon="4.1150869" />
+    </trkseg>
+  </trk>
+</gpx>

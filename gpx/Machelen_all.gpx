@@ -1,0 +1,1509 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="overpass_to_gpx.py">
+  <trk>
+    <name>Morenveldweg</name>
+    <desc>gemeente=Machelen, osm_way_id=1025124163, highway=track, surface=grass, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8910810" lon="4.4306352" />
+      <trkpt lat="50.8909245" lon="4.4306817" />
+      <trkpt lat="50.8907090" lon="4.4307381" />
+      <trkpt lat="50.8904879" lon="4.4307932" />
+      <trkpt lat="50.8902701" lon="4.4308385" />
+      <trkpt lat="50.8901528" lon="4.4308517" />
+      <trkpt lat="50.8900412" lon="4.4308628" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1030885154</name>
+    <desc>gemeente=Machelen, osm_way_id=1030885154, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8792754" lon="4.4461316" />
+      <trkpt lat="50.8794827" lon="4.4461926" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ter Wilgen</name>
+    <desc>gemeente=Machelen, osm_way_id=1035855007, highway=path, surface=ground, bicycle=dismount, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8797859" lon="4.4456554" />
+      <trkpt lat="50.8798475" lon="4.4456056" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1051538031</name>
+    <desc>gemeente=Machelen, osm_way_id=1051538031, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8800347" lon="4.4472124" />
+      <trkpt lat="50.8800510" lon="4.4472640" />
+      <trkpt lat="50.8800636" lon="4.4473329" />
+      <trkpt lat="50.8800690" lon="4.4473852" />
+      <trkpt lat="50.8800694" lon="4.4474333" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1054231906</name>
+    <desc>gemeente=Machelen, osm_way_id=1054231906, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8963934" lon="4.4506383" />
+      <trkpt lat="50.8963691" lon="4.4505557" />
+      <trkpt lat="50.8963588" lon="4.4505209" />
+      <trkpt lat="50.8963485" lon="4.4504860" />
+      <trkpt lat="50.8963348" lon="4.4504394" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1054231909</name>
+    <desc>gemeente=Machelen, osm_way_id=1054231909, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8963960" lon="4.4504933" />
+      <trkpt lat="50.8963588" lon="4.4505209" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1054231910</name>
+    <desc>gemeente=Machelen, osm_way_id=1054231910, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8963764" lon="4.4503578" />
+      <trkpt lat="50.8965046" lon="4.4507935" />
+      <trkpt lat="50.8964880" lon="4.4508058" />
+      <trkpt lat="50.8963960" lon="4.4504933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1057984993</name>
+    <desc>gemeente=Machelen, osm_way_id=1057984993, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8818174" lon="4.4478136" />
+      <trkpt lat="50.8818154" lon="4.4477796" />
+      <trkpt lat="50.8818302" lon="4.4477304" />
+      <trkpt lat="50.8818583" lon="4.4476974" />
+      <trkpt lat="50.8819003" lon="4.4476710" />
+      <trkpt lat="50.8819518" lon="4.4476786" />
+      <trkpt lat="50.8819896" lon="4.4477096" />
+      <trkpt lat="50.8820075" lon="4.4477517" />
+      <trkpt lat="50.8820389" lon="4.4477275" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1057984994</name>
+    <desc>gemeente=Machelen, osm_way_id=1057984994, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8820345" lon="4.4483349" />
+      <trkpt lat="50.8820072" lon="4.4483047" />
+      <trkpt lat="50.8819678" lon="4.4482276" />
+      <trkpt lat="50.8818174" lon="4.4478136" />
+      <trkpt lat="50.8817674" lon="4.4477395" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1057985007</name>
+    <desc>gemeente=Machelen, osm_way_id=1057985007, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8831546" lon="4.4453057" />
+      <trkpt lat="50.8831534" lon="4.4451968" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1060022871</name>
+    <desc>gemeente=Machelen, osm_way_id=1060022871, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8856872" lon="4.4466722" />
+      <trkpt lat="50.8857032" lon="4.4465502" />
+      <trkpt lat="50.8856895" lon="4.4463559" />
+      <trkpt lat="50.8856505" lon="4.4462752" />
+      <trkpt lat="50.8856159" lon="4.4462567" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1060022872</name>
+    <desc>gemeente=Machelen, osm_way_id=1060022872, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8860869" lon="4.4462113" />
+      <trkpt lat="50.8859252" lon="4.4464038" />
+      <trkpt lat="50.8857618" lon="4.4465783" />
+      <trkpt lat="50.8856872" lon="4.4466722" />
+      <trkpt lat="50.8856511" lon="4.4468894" />
+      <trkpt lat="50.8856437" lon="4.4469726" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1060022873</name>
+    <desc>gemeente=Machelen, osm_way_id=1060022873, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8863050" lon="4.4471232" />
+      <trkpt lat="50.8862850" lon="4.4478471" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1072029248</name>
+    <desc>gemeente=Machelen, osm_way_id=1072029248, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8879988" lon="4.4547633" />
+      <trkpt lat="50.8879791" lon="4.4547561" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1217120477</name>
+    <desc>gemeente=Machelen, osm_way_id=1217120477, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8861352" lon="4.4385168" />
+      <trkpt lat="50.8861267" lon="4.4386724" />
+      <trkpt lat="50.8863010" lon="4.4389755" />
+      <trkpt lat="50.8865649" lon="4.4394153" />
+      <trkpt lat="50.8866106" lon="4.4395655" />
+      <trkpt lat="50.8866529" lon="4.4397962" />
+      <trkpt lat="50.8867206" lon="4.4400457" />
+      <trkpt lat="50.8867781" lon="4.4403380" />
+      <trkpt lat="50.8868221" lon="4.4404721" />
+      <trkpt lat="50.8868847" lon="4.4406036" />
+      <trkpt lat="50.8870150" lon="4.4407108" />
+      <trkpt lat="50.8871301" lon="4.4408691" />
+      <trkpt lat="50.8871673" lon="4.4409066" />
+      <trkpt lat="50.8872299" lon="4.4410247" />
+      <trkpt lat="50.8872299" lon="4.4412714" />
+      <trkpt lat="50.8872541" lon="4.4414247" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1217120478</name>
+    <desc>gemeente=Machelen, osm_way_id=1217120478, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8877097" lon="4.4409231" />
+      <trkpt lat="50.8876521" lon="4.4409241" />
+      <trkpt lat="50.8875776" lon="4.4409576" />
+      <trkpt lat="50.8874778" lon="4.4410810" />
+      <trkpt lat="50.8872541" lon="4.4414247" />
+      <trkpt lat="50.8872037" lon="4.4415021" />
+      <trkpt lat="50.8870734" lon="4.4416027" />
+      <trkpt lat="50.8869795" lon="4.4417019" />
+      <trkpt lat="50.8864668" lon="4.4426353" />
+      <trkpt lat="50.8863005" lon="4.4429302" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1217120720</name>
+    <desc>gemeente=Machelen, osm_way_id=1217120720, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8870384" lon="4.4455528" />
+      <trkpt lat="50.8870064" lon="4.4454123" />
+      <trkpt lat="50.8870064" lon="4.4452628" />
+      <trkpt lat="50.8870421" lon="4.4449353" />
+      <trkpt lat="50.8870709" lon="4.4447288" />
+      <trkpt lat="50.8870793" lon="4.4446295" />
+      <trkpt lat="50.8870710" lon="4.4445090" />
+      <trkpt lat="50.8870601" lon="4.4444538" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1219679821</name>
+    <desc>gemeente=Machelen, osm_way_id=1219679821, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9226457" lon="4.4568868" />
+      <trkpt lat="50.9225819" lon="4.4568805" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1220956028</name>
+    <desc>gemeente=Machelen, osm_way_id=1220956028, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9044799" lon="4.4278611" />
+      <trkpt lat="50.9045019" lon="4.4277763" />
+      <trkpt lat="50.9045085" lon="4.4277616" />
+      <trkpt lat="50.9045194" lon="4.4277574" />
+      <trkpt lat="50.9045380" lon="4.4277585" />
+      <trkpt lat="50.9046125" lon="4.4277944" />
+      <trkpt lat="50.9047030" lon="4.4278420" />
+      <trkpt lat="50.9048467" lon="4.4278860" />
+      <trkpt lat="50.9049914" lon="4.4279303" />
+      <trkpt lat="50.9050690" lon="4.4279521" />
+      <trkpt lat="50.9051436" lon="4.4279907" />
+      <trkpt lat="50.9051998" lon="4.4280371" />
+      <trkpt lat="50.9052471" lon="4.4280902" />
+      <trkpt lat="50.9053148" lon="4.4281779" />
+      <trkpt lat="50.9053636" lon="4.4282335" />
+      <trkpt lat="50.9054184" lon="4.4282809" />
+      <trkpt lat="50.9054920" lon="4.4283282" />
+      <trkpt lat="50.9055874" lon="4.4283931" />
+      <trkpt lat="50.9058162" lon="4.4285330" />
+      <trkpt lat="50.9058380" lon="4.4285474" />
+      <trkpt lat="50.9058486" lon="4.4285746" />
+      <trkpt lat="50.9058509" lon="4.4286131" />
+      <trkpt lat="50.9058387" lon="4.4286716" />
+      <trkpt lat="50.9058371" lon="4.4287260" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1228249862</name>
+    <desc>gemeente=Machelen, osm_way_id=1228249862, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9049311" lon="4.4510111" />
+      <trkpt lat="50.9049108" lon="4.4509378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1232637952</name>
+    <desc>gemeente=Machelen, osm_way_id=1232637952, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8885810" lon="4.4516236" />
+      <trkpt lat="50.8885800" lon="4.4516656" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123305479</name>
+    <desc>gemeente=Machelen, osm_way_id=123305479, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9138918" lon="4.4376143" />
+      <trkpt lat="50.9142495" lon="4.4370470" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Melsbroeksestraat</name>
+    <desc>gemeente=Machelen, osm_way_id=123306860, highway=track, surface=grass, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9125481" lon="4.4500049" />
+      <trkpt lat="50.9125430" lon="4.4503269" />
+      <trkpt lat="50.9125194" lon="4.4513341" />
+      <trkpt lat="50.9124533" lon="4.4521752" />
+      <trkpt lat="50.9124104" lon="4.4526350" />
+      <trkpt lat="50.9123967" lon="4.4529204" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234750839</name>
+    <desc>gemeente=Machelen, osm_way_id=1234750839, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8852317" lon="4.4414626" />
+      <trkpt lat="50.8860306" lon="4.4401221" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234750840</name>
+    <desc>gemeente=Machelen, osm_way_id=1234750840, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8857464" lon="4.4396285" />
+      <trkpt lat="50.8859562" lon="4.4400041" />
+      <trkpt lat="50.8860306" lon="4.4401221" />
+      <trkpt lat="50.8862878" lon="4.4404761" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123946699</name>
+    <desc>gemeente=Machelen, osm_way_id=123946699, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9133142" lon="4.4325363" />
+      <trkpt lat="50.9132484" lon="4.4324288" />
+      <trkpt lat="50.9132467" lon="4.4322293" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1240453782</name>
+    <desc>gemeente=Machelen, osm_way_id=1240453782, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9027299" lon="4.4488491" />
+      <trkpt lat="50.9027000" lon="4.4488693" />
+      <trkpt lat="50.9026702" lon="4.4488883" />
+      <trkpt lat="50.9024966" lon="4.4490076" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1240453783</name>
+    <desc>gemeente=Machelen, osm_way_id=1240453783, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9018682" lon="4.4458781" />
+      <trkpt lat="50.9018204" lon="4.4459140" />
+      <trkpt lat="50.9016338" lon="4.4460490" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1246144740</name>
+    <desc>gemeente=Machelen, osm_way_id=1246144740, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9108607" lon="4.4338374" />
+      <trkpt lat="50.9108321" lon="4.4339156" />
+      <trkpt lat="50.9107910" lon="4.4340282" />
+      <trkpt lat="50.9107093" lon="4.4342460" />
+      <trkpt lat="50.9106747" lon="4.4343984" />
+      <trkpt lat="50.9106546" lon="4.4344989" />
+      <trkpt lat="50.9106305" lon="4.4345690" />
+      <trkpt lat="50.9105767" lon="4.4346955" />
+      <trkpt lat="50.9105028" lon="4.4348752" />
+      <trkpt lat="50.9104807" lon="4.4349423" />
+      <trkpt lat="50.9104278" lon="4.4351601" />
+      <trkpt lat="50.9104030" lon="4.4352646" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1275776166</name>
+    <desc>gemeente=Machelen, osm_way_id=1275776166, highway=footway, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9195500" lon="4.4459968" />
+      <trkpt lat="50.9191921" lon="4.4463706" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1275776167</name>
+    <desc>gemeente=Machelen, osm_way_id=1275776167, highway=footway, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9196667" lon="4.4458276" />
+      <trkpt lat="50.9196111" lon="4.4459183" />
+      <trkpt lat="50.9195500" lon="4.4459968" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1275776168</name>
+    <desc>gemeente=Machelen, osm_way_id=1275776168, highway=footway, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9195500" lon="4.4459968" />
+      <trkpt lat="50.9190675" lon="4.4447515" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1278873791</name>
+    <desc>gemeente=Machelen, osm_way_id=1278873791, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9063955" lon="4.4440363" />
+      <trkpt lat="50.9062347" lon="4.4438464" />
+      <trkpt lat="50.9061190" lon="4.4436331" />
+      <trkpt lat="50.9059701" lon="4.4435180" />
+      <trkpt lat="50.9059331" lon="4.4434748" />
+      <trkpt lat="50.9059323" lon="4.4433441" />
+      <trkpt lat="50.9059467" lon="4.4431667" />
+      <trkpt lat="50.9059773" lon="4.4429528" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130402649</name>
+    <desc>gemeente=Machelen, osm_way_id=130402649, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9232355" lon="4.4566034" />
+      <trkpt lat="50.9231658" lon="4.4564069" />
+      <trkpt lat="50.9230877" lon="4.4561952" />
+      <trkpt lat="50.9230612" lon="4.4559931" />
+      <trkpt lat="50.9230492" lon="4.4557947" />
+      <trkpt lat="50.9229722" lon="4.4555658" />
+      <trkpt lat="50.9229157" lon="4.4553388" />
+      <trkpt lat="50.9228544" lon="4.4552149" />
+      <trkpt lat="50.9227943" lon="4.4551920" />
+      <trkpt lat="50.9224870" lon="4.4552317" />
+      <trkpt lat="50.9224802" lon="4.4552326" />
+      <trkpt lat="50.9224643" lon="4.4552346" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130402667</name>
+    <desc>gemeente=Machelen, osm_way_id=130402667, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9231423" lon="4.4570166" />
+      <trkpt lat="50.9231778" lon="4.4569391" />
+      <trkpt lat="50.9232139" lon="4.4568494" />
+      <trkpt lat="50.9232464" lon="4.4566969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130512176</name>
+    <desc>gemeente=Machelen, osm_way_id=130512176, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9194795" lon="4.4531818" />
+      <trkpt lat="50.9197937" lon="4.4529153" />
+      <trkpt lat="50.9198273" lon="4.4529848" />
+      <trkpt lat="50.9200467" lon="4.4527668" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130536204</name>
+    <desc>gemeente=Machelen, osm_way_id=130536204, highway=track, surface=mud, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9191401" lon="4.4559291" />
+      <trkpt lat="50.9186915" lon="4.4565348" />
+      <trkpt lat="50.9182734" lon="4.4571513" />
+      <trkpt lat="50.9180001" lon="4.4576963" />
+      <trkpt lat="50.9177980" lon="4.4580342" />
+      <trkpt lat="50.9176932" lon="4.4582360" />
+      <trkpt lat="50.9176588" lon="4.4583001" />
+      <trkpt lat="50.9174939" lon="4.4586074" />
+      <trkpt lat="50.9174043" lon="4.4587013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130850507</name>
+    <desc>gemeente=Machelen, osm_way_id=130850507, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9104498" lon="4.4444729" />
+      <trkpt lat="50.9104657" lon="4.4443827" />
+      <trkpt lat="50.9104573" lon="4.4441320" />
+      <trkpt lat="50.9104217" lon="4.4438612" />
+      <trkpt lat="50.9104308" lon="4.4432187" />
+      <trkpt lat="50.9104586" lon="4.4431114" />
+      <trkpt lat="50.9104542" lon="4.4430615" />
+      <trkpt lat="50.9104304" lon="4.4429875" />
+      <trkpt lat="50.9104184" lon="4.4429083" />
+      <trkpt lat="50.9104173" lon="4.4428033" />
+      <trkpt lat="50.9104097" lon="4.4427311" />
+      <trkpt lat="50.9103880" lon="4.4426897" />
+      <trkpt lat="50.9103848" lon="4.4426312" />
+      <trkpt lat="50.9103902" lon="4.4425796" />
+      <trkpt lat="50.9103848" lon="4.4425486" />
+      <trkpt lat="50.9104097" lon="4.4425004" />
+      <trkpt lat="50.9104380" lon="4.4424677" />
+      <trkpt lat="50.9104456" lon="4.4424178" />
+      <trkpt lat="50.9104423" lon="4.4423627" />
+      <trkpt lat="50.9104466" lon="4.4423249" />
+      <trkpt lat="50.9104618" lon="4.4422749" />
+      <trkpt lat="50.9104716" lon="4.4422319" />
+      <trkpt lat="50.9104586" lon="4.4421717" />
+      <trkpt lat="50.9104532" lon="4.4421149" />
+      <trkpt lat="50.9104586" lon="4.4420804" />
+      <trkpt lat="50.9104521" lon="4.4420322" />
+      <trkpt lat="50.9104575" lon="4.4419806" />
+      <trkpt lat="50.9104749" lon="4.4418911" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 131234706</name>
+    <desc>gemeente=Machelen, osm_way_id=131234706, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8851085" lon="4.4371356" />
+      <trkpt lat="50.8850556" lon="4.4370622" />
+      <trkpt lat="50.8850417" lon="4.4369075" />
+      <trkpt lat="50.8850653" lon="4.4367164" />
+      <trkpt lat="50.8851054" lon="4.4366101" />
+      <trkpt lat="50.8851538" lon="4.4365281" />
+      <trkpt lat="50.8852106" lon="4.4364717" />
+      <trkpt lat="50.8852870" lon="4.4364178" />
+      <trkpt lat="50.8853594" lon="4.4363815" />
+      <trkpt lat="50.8853757" lon="4.4363460" />
+      <trkpt lat="50.8853851" lon="4.4363024" />
+      <trkpt lat="50.8852548" lon="4.4356923" />
+      <trkpt lat="50.8852497" lon="4.4356683" />
+      <trkpt lat="50.8852676" lon="4.4356461" />
+      <trkpt lat="50.8852839" lon="4.4355658" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 131234707</name>
+    <desc>gemeente=Machelen, osm_way_id=131234707, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8864739" lon="4.4381710" />
+      <trkpt lat="50.8864220" lon="4.4380956" />
+      <trkpt lat="50.8863114" lon="4.4380291" />
+      <trkpt lat="50.8861601" lon="4.4378994" />
+      <trkpt lat="50.8855627" lon="4.4373613" />
+      <trkpt lat="50.8855364" lon="4.4373418" />
+      <trkpt lat="50.8855088" lon="4.4373214" />
+      <trkpt lat="50.8852503" lon="4.4371735" />
+      <trkpt lat="50.8851085" lon="4.4371356" />
+      <trkpt lat="50.8849389" lon="4.4370903" />
+      <trkpt lat="50.8844028" lon="4.4370315" />
+      <trkpt lat="50.8840004" lon="4.4370021" />
+      <trkpt lat="50.8835467" lon="4.4370424" />
+      <trkpt lat="50.8833007" lon="4.4370650" />
+      <trkpt lat="50.8831060" lon="4.4371395" />
+      <trkpt lat="50.8828819" lon="4.4373856" />
+      <trkpt lat="50.8827558" lon="4.4375725" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 131236279</name>
+    <desc>gemeente=Machelen, osm_way_id=131236279, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9068583" lon="4.4315431" />
+      <trkpt lat="50.9067852" lon="4.4315465" />
+      <trkpt lat="50.9066983" lon="4.4315619" />
+      <trkpt lat="50.9066609" lon="4.4315751" />
+      <trkpt lat="50.9065876" lon="4.4316207" />
+      <trkpt lat="50.9065143" lon="4.4316726" />
+      <trkpt lat="50.9064511" lon="4.4317184" />
+      <trkpt lat="50.9064076" lon="4.4317752" />
+      <trkpt lat="50.9063951" lon="4.4318111" />
+      <trkpt lat="50.9063810" lon="4.4318748" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 131711085</name>
+    <desc>gemeente=Machelen, osm_way_id=131711085, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9082816" lon="4.4406177" />
+      <trkpt lat="50.9084393" lon="4.4409702" />
+      <trkpt lat="50.9089376" lon="4.4414559" />
+      <trkpt lat="50.9091540" lon="4.4416290" />
+      <trkpt lat="50.9092021" lon="4.4416875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 133025354</name>
+    <desc>gemeente=Machelen, osm_way_id=133025354, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8885623" lon="4.4472894" />
+      <trkpt lat="50.8883243" lon="4.4471915" />
+      <trkpt lat="50.8882998" lon="4.4471915" />
+      <trkpt lat="50.8882702" lon="4.4471982" />
+      <trkpt lat="50.8882405" lon="4.4472264" />
+      <trkpt lat="50.8880533" lon="4.4475607" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 134586339</name>
+    <desc>gemeente=Machelen, osm_way_id=134586339, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8990023" lon="4.4351161" />
+      <trkpt lat="50.8990382" lon="4.4349595" />
+      <trkpt lat="50.8992979" lon="4.4341341" />
+      <trkpt lat="50.8996093" lon="4.4331715" />
+      <trkpt lat="50.8996296" lon="4.4331252" />
+      <trkpt lat="50.8996405" lon="4.4331071" />
+      <trkpt lat="50.8996621" lon="4.4331044" />
+      <trkpt lat="50.8998248" lon="4.4332264" />
+      <trkpt lat="50.8998798" lon="4.4332703" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 134898654</name>
+    <desc>gemeente=Machelen, osm_way_id=134898654, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8943510" lon="4.4574686" />
+      <trkpt lat="50.8944598" lon="4.4573317" />
+      <trkpt lat="50.8945035" lon="4.4573513" />
+      <trkpt lat="50.8953527" lon="4.4590209" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 139716912</name>
+    <desc>gemeente=Machelen, osm_way_id=139716912, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9089755" lon="4.4417461" />
+      <trkpt lat="50.9091341" lon="4.4436230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 139716913</name>
+    <desc>gemeente=Machelen, osm_way_id=139716913, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9104573" lon="4.4441320" />
+      <trkpt lat="50.9105226" lon="4.4441320" />
+      <trkpt lat="50.9105667" lon="4.4441251" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433704924</name>
+    <desc>gemeente=Machelen, osm_way_id=1433704924, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8935815" lon="4.4326159" />
+      <trkpt lat="50.8937084" lon="4.4325220" />
+      <trkpt lat="50.8937507" lon="4.4324683" />
+      <trkpt lat="50.8939500" lon="4.4321232" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1445426154</name>
+    <desc>gemeente=Machelen, osm_way_id=1445426154, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8921714" lon="4.4435617" />
+      <trkpt lat="50.8922800" lon="4.4433865" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147653619</name>
+    <desc>gemeente=Machelen, osm_way_id=147653619, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9051244" lon="4.4407338" />
+      <trkpt lat="50.9050458" lon="4.4406852" />
+      <trkpt lat="50.9050080" lon="4.4405727" />
+      <trkpt lat="50.9049618" lon="4.4404070" />
+      <trkpt lat="50.9048822" lon="4.4401143" />
+      <trkpt lat="50.9048168" lon="4.4398640" />
+      <trkpt lat="50.9047597" lon="4.4396140" />
+      <trkpt lat="50.9046880" lon="4.4392758" />
+      <trkpt lat="50.9046260" lon="4.4389072" />
+      <trkpt lat="50.9045676" lon="4.4384579" />
+      <trkpt lat="50.9045079" lon="4.4378322" />
+      <trkpt lat="50.9044878" lon="4.4374080" />
+      <trkpt lat="50.9044866" lon="4.4370519" />
+      <trkpt lat="50.9044923" lon="4.4367014" />
+      <trkpt lat="50.9045061" lon="4.4364076" />
+      <trkpt lat="50.9045175" lon="4.4361806" />
+      <trkpt lat="50.9046136" lon="4.4360830" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1488417934</name>
+    <desc>gemeente=Machelen, osm_way_id=1488417934, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8961737" lon="4.4325750" />
+      <trkpt lat="50.8961558" lon="4.4326190" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158058614</name>
+    <desc>gemeente=Machelen, osm_way_id=158058614, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9182757" lon="4.4503533" />
+      <trkpt lat="50.9183475" lon="4.4502644" />
+      <trkpt lat="50.9183879" lon="4.4502656" />
+      <trkpt lat="50.9185694" lon="4.4500192" />
+      <trkpt lat="50.9183742" lon="4.4495949" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 22688084</name>
+    <desc>gemeente=Machelen, osm_way_id=22688084, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8852158" lon="4.4315198" />
+      <trkpt lat="50.8854559" lon="4.4324280" />
+      <trkpt lat="50.8855596" lon="4.4325866" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 248050815</name>
+    <desc>gemeente=Machelen, osm_way_id=248050815, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9170758" lon="4.4408707" />
+      <trkpt lat="50.9170941" lon="4.4408960" />
+      <trkpt lat="50.9171193" lon="4.4409307" />
+      <trkpt lat="50.9171319" lon="4.4413546" />
+      <trkpt lat="50.9171880" lon="4.4414826" />
+      <trkpt lat="50.9172247" lon="4.4415766" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 253570281</name>
+    <desc>gemeente=Machelen, osm_way_id=253570281, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9165218" lon="4.4385395" />
+      <trkpt lat="50.9163251" lon="4.4388989" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 253570422</name>
+    <desc>gemeente=Machelen, osm_way_id=253570422, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9170009" lon="4.4392143" />
+      <trkpt lat="50.9168077" lon="4.4395625" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 255012438</name>
+    <desc>gemeente=Machelen, osm_way_id=255012438, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9189718" lon="4.4601979" />
+      <trkpt lat="50.9191104" lon="4.4592109" />
+      <trkpt lat="50.9191662" lon="4.4588622" />
+      <trkpt lat="50.9191629" lon="4.4588166" />
+      <trkpt lat="50.9185440" lon="4.4586047" />
+      <trkpt lat="50.9176588" lon="4.4583001" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28121146</name>
+    <desc>gemeente=Machelen, osm_way_id=28121146, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9226457" lon="4.4568868" />
+      <trkpt lat="50.9226774" lon="4.4568888" />
+      <trkpt lat="50.9227277" lon="4.4568920" />
+      <trkpt lat="50.9227654" lon="4.4568917" />
+      <trkpt lat="50.9229111" lon="4.4569050" />
+      <trkpt lat="50.9231423" lon="4.4570166" />
+      <trkpt lat="50.9235136" lon="4.4571759" />
+      <trkpt lat="50.9240784" lon="4.4573895" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bosweg</name>
+    <desc>gemeente=Machelen, osm_way_id=28271313, highway=track, tracktype=grade2, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9229960" lon="4.4586990" />
+      <trkpt lat="50.9229429" lon="4.4587308" />
+      <trkpt lat="50.9229138" lon="4.4587515" />
+      <trkpt lat="50.9228899" lon="4.4587711" />
+      <trkpt lat="50.9228525" lon="4.4588150" />
+      <trkpt lat="50.9228201" lon="4.4588658" />
+      <trkpt lat="50.9227956" lon="4.4589416" />
+      <trkpt lat="50.9227118" lon="4.4596644" />
+      <trkpt lat="50.9226656" lon="4.4600703" />
+      <trkpt lat="50.9226543" lon="4.4601693" />
+      <trkpt lat="50.9225488" lon="4.4605166" />
+      <trkpt lat="50.9222528" lon="4.4613321" />
+      <trkpt lat="50.9217485" lon="4.4624376" />
+      <trkpt lat="50.9216927" lon="4.4625462" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mussenstraat</name>
+    <desc>gemeente=Machelen, osm_way_id=28793506, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9147934" lon="4.4446033" />
+      <trkpt lat="50.9149456" lon="4.4442881" />
+      <trkpt lat="50.9149490" lon="4.4441802" />
+      <trkpt lat="50.9151016" lon="4.4438716" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29452333</name>
+    <desc>gemeente=Machelen, osm_way_id=29452333, highway=path, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8901098" lon="4.4356629" />
+      <trkpt lat="50.8899032" lon="4.4347444" />
+      <trkpt lat="50.8898462" lon="4.4345048" />
+      <trkpt lat="50.8898605" lon="4.4343387" />
+      <trkpt lat="50.8897703" lon="4.4338023" />
+      <trkpt lat="50.8896801" lon="4.4331355" />
+      <trkpt lat="50.8901310" lon="4.4328460" />
+      <trkpt lat="50.8905036" lon="4.4327202" />
+      <trkpt lat="50.8911063" lon="4.4325541" />
+      <trkpt lat="50.8912226" lon="4.4326229" />
+      <trkpt lat="50.8913104" lon="4.4325328" />
+      <trkpt lat="50.8913911" lon="4.4325256" />
+      <trkpt lat="50.8914409" lon="4.4324260" />
+      <trkpt lat="50.8915079" lon="4.4323888" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29452334</name>
+    <desc>gemeente=Machelen, osm_way_id=29452334, highway=path, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8914409" lon="4.4324260" />
+      <trkpt lat="50.8913199" lon="4.4324473" />
+      <trkpt lat="50.8912297" lon="4.4323382" />
+      <trkpt lat="50.8911016" lon="4.4323856" />
+      <trkpt lat="50.8911063" lon="4.4325541" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29452336</name>
+    <desc>gemeente=Machelen, osm_way_id=29452336, highway=path, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8896801" lon="4.4331355" />
+      <trkpt lat="50.8896327" lon="4.4329789" />
+      <trkpt lat="50.8895792" lon="4.4328815" />
+      <trkpt lat="50.8895033" lon="4.4328031" />
+      <trkpt lat="50.8893805" lon="4.4328078" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29452340</name>
+    <desc>gemeente=Machelen, osm_way_id=29452340, highway=track, surface=gravel, tracktype=grade2, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.8916598" lon="4.4305322" />
+      <trkpt lat="50.8915486" lon="4.4305974" />
+      <trkpt lat="50.8915168" lon="4.4306080" />
+      <trkpt lat="50.8912670" lon="4.4306174" />
+      <trkpt lat="50.8910810" lon="4.4306352" />
+      <trkpt lat="50.8910553" lon="4.4308104" />
+      <trkpt lat="50.8910229" lon="4.4312945" />
+      <trkpt lat="50.8910022" lon="4.4315150" />
+      <trkpt lat="50.8909761" lon="4.4316494" />
+      <trkpt lat="50.8909263" lon="4.4317620" />
+      <trkpt lat="50.8908442" lon="4.4318528" />
+      <trkpt lat="50.8905047" lon="4.4320363" />
+      <trkpt lat="50.8901596" lon="4.4322020" />
+      <trkpt lat="50.8898142" lon="4.4323575" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Morenveldweg</name>
+    <desc>gemeente=Machelen, osm_way_id=29543493, highway=path, surface=ground, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8900412" lon="4.4308628" />
+      <trkpt lat="50.8898291" lon="4.4308446" />
+      <trkpt lat="50.8896857" lon="4.4308248" />
+      <trkpt lat="50.8895368" lon="4.4307870" />
+      <trkpt lat="50.8893531" lon="4.4307276" />
+      <trkpt lat="50.8891887" lon="4.4306637" />
+      <trkpt lat="50.8887063" lon="4.4304671" />
+      <trkpt lat="50.8884865" lon="4.4303816" />
+      <trkpt lat="50.8881114" lon="4.4302293" />
+      <trkpt lat="50.8877839" lon="4.4300754" />
+      <trkpt lat="50.8874394" lon="4.4299522" />
+      <trkpt lat="50.8873228" lon="4.4299337" />
+      <trkpt lat="50.8872089" lon="4.4299306" />
+      <trkpt lat="50.8870876" lon="4.4299454" />
+      <trkpt lat="50.8869647" lon="4.4299372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 311795499</name>
+    <desc>gemeente=Machelen, osm_way_id=311795499, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9099453" lon="4.4513482" />
+      <trkpt lat="50.9099055" lon="4.4516424" />
+      <trkpt lat="50.9098872" lon="4.4517798" />
+      <trkpt lat="50.9099055" lon="4.4518755" />
+      <trkpt lat="50.9099565" lon="4.4519338" />
+      <trkpt lat="50.9101929" lon="4.4522845" />
+      <trkpt lat="50.9103598" lon="4.4524634" />
+      <trkpt lat="50.9106533" lon="4.4525870" />
+      <trkpt lat="50.9107670" lon="4.4526391" />
+      <trkpt lat="50.9109051" lon="4.4527468" />
+      <trkpt lat="50.9114073" lon="4.4529127" />
+      <trkpt lat="50.9117432" lon="4.4530750" />
+      <trkpt lat="50.9119021" lon="4.4531279" />
+      <trkpt lat="50.9120130" lon="4.4531357" />
+      <trkpt lat="50.9120858" lon="4.4531018" />
+      <trkpt lat="50.9123705" lon="4.4529705" />
+      <trkpt lat="50.9123967" lon="4.4529204" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 320401264</name>
+    <desc>gemeente=Machelen, osm_way_id=320401264, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9191037" lon="4.4464327" />
+      <trkpt lat="50.9191589" lon="4.4464053" />
+      <trkpt lat="50.9191921" lon="4.4463706" />
+      <trkpt lat="50.9191529" lon="4.4462093" />
+      <trkpt lat="50.9191628" lon="4.4461924" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 320401348</name>
+    <desc>gemeente=Machelen, osm_way_id=320401348, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9187634" lon="4.4459911" />
+      <trkpt lat="50.9186039" lon="4.4454367" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Ham</name>
+    <desc>gemeente=Machelen, osm_way_id=35001072, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9187030" lon="4.4492083" />
+      <trkpt lat="50.9189700" lon="4.4488656" />
+      <trkpt lat="50.9189872" lon="4.4488435" />
+      <trkpt lat="50.9190156" lon="4.4488049" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35161170</name>
+    <desc>gemeente=Machelen, osm_way_id=35161170, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8957376" lon="4.4324922" />
+      <trkpt lat="50.8957787" lon="4.4323903" />
+      <trkpt lat="50.8957992" lon="4.4323526" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35878414</name>
+    <desc>gemeente=Machelen, osm_way_id=35878414, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8937448" lon="4.4370643" />
+      <trkpt lat="50.8937855" lon="4.4370700" />
+      <trkpt lat="50.8938196" lon="4.4371016" />
+      <trkpt lat="50.8938456" lon="4.4371646" />
+      <trkpt lat="50.8938959" lon="4.4372774" />
+      <trkpt lat="50.8939725" lon="4.4374615" />
+      <trkpt lat="50.8940263" lon="4.4376174" />
+      <trkpt lat="50.8940587" lon="4.4377073" />
+      <trkpt lat="50.8941018" lon="4.4378154" />
+      <trkpt lat="50.8941293" lon="4.4378470" />
+      <trkpt lat="50.8942098" lon="4.4377621" />
+      <trkpt lat="50.8942373" lon="4.4377130" />
+      <trkpt lat="50.8942722" lon="4.4376377" />
+      <trkpt lat="50.8943245" lon="4.4375559" />
+      <trkpt lat="50.8943521" lon="4.4375321" />
+      <trkpt lat="50.8943750" lon="4.4375229" />
+      <trkpt lat="50.8944231" lon="4.4375169" />
+      <trkpt lat="50.8944717" lon="4.4375053" />
+      <trkpt lat="50.8945138" lon="4.4375154" />
+      <trkpt lat="50.8948209" lon="4.4376780" />
+      <trkpt lat="50.8952416" lon="4.4367545" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Donjonweg</name>
+    <desc>gemeente=Machelen, osm_way_id=37046851, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8969233" lon="4.4294914" />
+      <trkpt lat="50.8975382" lon="4.4302427" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 37046852</name>
+    <desc>gemeente=Machelen, osm_way_id=37046852, highway=service, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8975382" lon="4.4302427" />
+      <trkpt lat="50.8976712" lon="4.4304067" />
+      <trkpt lat="50.8977126" lon="4.4304492" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 375711431</name>
+    <desc>gemeente=Machelen, osm_way_id=375711431, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8898142" lon="4.4323575" />
+      <trkpt lat="50.8896608" lon="4.4324238" />
+      <trkpt lat="50.8895782" lon="4.4325108" />
+      <trkpt lat="50.8893805" lon="4.4328078" />
+      <trkpt lat="50.8890926" lon="4.4329210" />
+      <trkpt lat="50.8888621" lon="4.4330566" />
+      <trkpt lat="50.8887765" lon="4.4331299" />
+      <trkpt lat="50.8886986" lon="4.4332612" />
+      <trkpt lat="50.8886552" lon="4.4333597" />
+      <trkpt lat="50.8885302" lon="4.4334880" />
+      <trkpt lat="50.8884471" lon="4.4336442" />
+      <trkpt lat="50.8884109" lon="4.4339291" />
+      <trkpt lat="50.8883668" lon="4.4340589" />
+      <trkpt lat="50.8882997" lon="4.4342343" />
+      <trkpt lat="50.8883011" lon="4.4343117" />
+      <trkpt lat="50.8885743" lon="4.4346900" />
+      <trkpt lat="50.8885970" lon="4.4348104" />
+      <trkpt lat="50.8886029" lon="4.4349176" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 397483224</name>
+    <desc>gemeente=Machelen, osm_way_id=397483224, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8958101" lon="4.4325674" />
+      <trkpt lat="50.8957376" lon="4.4324922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404231188</name>
+    <desc>gemeente=Machelen, osm_way_id=404231188, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9224643" lon="4.4552346" />
+      <trkpt lat="50.9224082" lon="4.4552853" />
+      <trkpt lat="50.9224024" lon="4.4553523" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 406136465</name>
+    <desc>gemeente=Machelen, osm_way_id=406136465, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9224802" lon="4.4552326" />
+      <trkpt lat="50.9224537" lon="4.4551760" />
+      <trkpt lat="50.9222609" lon="4.4552146" />
+      <trkpt lat="50.9222047" lon="4.4552259" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 447857689</name>
+    <desc>gemeente=Machelen, osm_way_id=447857689, highway=footway, surface=ground, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8845051" lon="4.4467863" />
+      <trkpt lat="50.8845469" lon="4.4467566" />
+      <trkpt lat="50.8845910" lon="4.4467388" />
+      <trkpt lat="50.8856437" lon="4.4469726" />
+      <trkpt lat="50.8861963" lon="4.4470954" />
+      <trkpt lat="50.8863050" lon="4.4471232" />
+      <trkpt lat="50.8866112" lon="4.4471941" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ter Wilgen</name>
+    <desc>gemeente=Machelen, osm_way_id=448767933, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8785321" lon="4.4464653" />
+      <trkpt lat="50.8788959" lon="4.4462877" />
+      <trkpt lat="50.8790868" lon="4.4462720" />
+      <trkpt lat="50.8791671" lon="4.4462148" />
+      <trkpt lat="50.8792754" lon="4.4461316" />
+      <trkpt lat="50.8797373" lon="4.4456947" />
+      <trkpt lat="50.8797859" lon="4.4456554" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 46956143</name>
+    <desc>gemeente=Machelen, osm_way_id=46956143, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8995606" lon="4.4353149" />
+      <trkpt lat="50.8997058" lon="4.4348465" />
+      <trkpt lat="50.9002398" lon="4.4331715" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 46992259</name>
+    <desc>gemeente=Machelen, osm_way_id=46992259, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8941293" lon="4.4378470" />
+      <trkpt lat="50.8941015" lon="4.4378812" />
+      <trkpt lat="50.8940549" lon="4.4379190" />
+      <trkpt lat="50.8940094" lon="4.4379662" />
+      <trkpt lat="50.8939619" lon="4.4380315" />
+      <trkpt lat="50.8939446" lon="4.4380783" />
+      <trkpt lat="50.8939347" lon="4.4381182" />
+      <trkpt lat="50.8939316" lon="4.4381777" />
+      <trkpt lat="50.8939336" lon="4.4382614" />
+      <trkpt lat="50.8937808" lon="4.4381295" />
+      <trkpt lat="50.8936403" lon="4.4380448" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 46992261</name>
+    <desc>gemeente=Machelen, osm_way_id=46992261, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8951313" lon="4.4380282" />
+      <trkpt lat="50.8949838" lon="4.4378520" />
+      <trkpt lat="50.8948209" lon="4.4376780" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 46992275</name>
+    <desc>gemeente=Machelen, osm_way_id=46992275, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8945081" lon="4.4368237" />
+      <trkpt lat="50.8944645" lon="4.4369165" />
+      <trkpt lat="50.8943266" lon="4.4373370" />
+      <trkpt lat="50.8944231" lon="4.4375169" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 49042171</name>
+    <desc>gemeente=Machelen, osm_way_id=49042171, highway=footway, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.8925257" lon="4.4423101" />
+      <trkpt lat="50.8927292" lon="4.4419690" />
+      <trkpt lat="50.8928022" lon="4.4416231" />
+      <trkpt lat="50.8929203" lon="4.4412396" />
+      <trkpt lat="50.8929662" lon="4.4411249" />
+      <trkpt lat="50.8930466" lon="4.4408988" />
+      <trkpt lat="50.8930890" lon="4.4407741" />
+      <trkpt lat="50.8931145" lon="4.4406813" />
+      <trkpt lat="50.8931260" lon="4.4405891" />
+      <trkpt lat="50.8931833" lon="4.4402337" />
+      <trkpt lat="50.8935810" lon="4.4403714" />
+      <trkpt lat="50.8936417" lon="4.4405808" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 49042172</name>
+    <desc>gemeente=Machelen, osm_way_id=49042172, highway=footway, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.8929203" lon="4.4412396" />
+      <trkpt lat="50.8928981" lon="4.4412579" />
+      <trkpt lat="50.8928540" lon="4.4412662" />
+      <trkpt lat="50.8928157" lon="4.4412588" />
+      <trkpt lat="50.8927706" lon="4.4412462" />
+      <trkpt lat="50.8927384" lon="4.4412244" />
+      <trkpt lat="50.8926970" lon="4.4411619" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 496063110</name>
+    <desc>gemeente=Machelen, osm_way_id=496063110, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8916762" lon="4.4323579" />
+      <trkpt lat="50.8915079" lon="4.4323888" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 527858957</name>
+    <desc>gemeente=Machelen, osm_way_id=527858957, highway=footway, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9013985" lon="4.4251887" />
+      <trkpt lat="50.9014783" lon="4.4261666" />
+      <trkpt lat="50.9015237" lon="4.4264267" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 561300697</name>
+    <desc>gemeente=Machelen, osm_way_id=561300697, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9099448" lon="4.4436544" />
+      <trkpt lat="50.9099235" lon="4.4435518" />
+      <trkpt lat="50.9098426" lon="4.4433810" />
+      <trkpt lat="50.9096828" lon="4.4432131" />
+      <trkpt lat="50.9096641" lon="4.4428114" />
+      <trkpt lat="50.9096095" lon="4.4427272" />
+      <trkpt lat="50.9096272" lon="4.4421069" />
+      <trkpt lat="50.9097278" lon="4.4416693" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 561300699</name>
+    <desc>gemeente=Machelen, osm_way_id=561300699, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9091341" lon="4.4436230" />
+      <trkpt lat="50.9093009" lon="4.4438127" />
+      <trkpt lat="50.9096141" lon="4.4439342" />
+      <trkpt lat="50.9098820" lon="4.4438369" />
+      <trkpt lat="50.9099448" lon="4.4436544" />
+      <trkpt lat="50.9101852" lon="4.4438696" />
+      <trkpt lat="50.9104573" lon="4.4441320" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 561300700</name>
+    <desc>gemeente=Machelen, osm_way_id=561300700, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9090092" lon="4.4436521" />
+      <trkpt lat="50.9089485" lon="4.4438146" />
+      <trkpt lat="50.9089323" lon="4.4439169" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 561300707</name>
+    <desc>gemeente=Machelen, osm_way_id=561300707, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9082816" lon="4.4406177" />
+      <trkpt lat="50.9083480" lon="4.4403250" />
+      <trkpt lat="50.9083380" lon="4.4402223" />
+      <trkpt lat="50.9081421" lon="4.4398799" />
+      <trkpt lat="50.9081071" lon="4.4396881" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 569757378</name>
+    <desc>gemeente=Machelen, osm_way_id=569757378, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9090092" lon="4.4436521" />
+      <trkpt lat="50.9091341" lon="4.4436230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 590273643</name>
+    <desc>gemeente=Machelen, osm_way_id=590273643, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9121838" lon="4.4447078" />
+      <trkpt lat="50.9122225" lon="4.4449124" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 590273644</name>
+    <desc>gemeente=Machelen, osm_way_id=590273644, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9123883" lon="4.4444150" />
+      <trkpt lat="50.9122215" lon="4.4445393" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 590273647</name>
+    <desc>gemeente=Machelen, osm_way_id=590273647, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9120746" lon="4.4447991" />
+      <trkpt lat="50.9121838" lon="4.4447078" />
+      <trkpt lat="50.9122215" lon="4.4445393" />
+      <trkpt lat="50.9121789" lon="4.4443565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 590274518</name>
+    <desc>gemeente=Machelen, osm_way_id=590274518, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9097828" lon="4.4416683" />
+      <trkpt lat="50.9096745" lon="4.4422189" />
+      <trkpt lat="50.9096626" lon="4.4426692" />
+      <trkpt lat="50.9096686" lon="4.4427069" />
+      <trkpt lat="50.9096865" lon="4.4427227" />
+      <trkpt lat="50.9099981" lon="4.4427668" />
+      <trkpt lat="50.9100875" lon="4.4428297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 594315410</name>
+    <desc>gemeente=Machelen, osm_way_id=594315410, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8886094" lon="4.4518592" />
+      <trkpt lat="50.8885929" lon="4.4518529" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 602721189</name>
+    <desc>gemeente=Machelen, osm_way_id=602721189, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9180441" lon="4.4395548" />
+      <trkpt lat="50.9177412" lon="4.4400313" />
+      <trkpt lat="50.9177056" lon="4.4400874" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 602721195</name>
+    <desc>gemeente=Machelen, osm_way_id=602721195, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9152075" lon="4.4350102" />
+      <trkpt lat="50.9156606" lon="4.4357709" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 602721196</name>
+    <desc>gemeente=Machelen, osm_way_id=602721196, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9136954" lon="4.4332194" />
+      <trkpt lat="50.9138774" lon="4.4334823" />
+      <trkpt lat="50.9141108" lon="4.4337398" />
+      <trkpt lat="50.9143712" lon="4.4339597" />
+      <trkpt lat="50.9144693" lon="4.4340831" />
+      <trkpt lat="50.9145742" lon="4.4342440" />
+      <trkpt lat="50.9146555" lon="4.4344132" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 618314568</name>
+    <desc>gemeente=Machelen, osm_way_id=618314568, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8907231" lon="4.4588127" />
+      <trkpt lat="50.8904704" lon="4.4591933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 662442179</name>
+    <desc>gemeente=Machelen, osm_way_id=662442179, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9078114" lon="4.4404155" />
+      <trkpt lat="50.9078524" lon="4.4404523" />
+      <trkpt lat="50.9080540" lon="4.4406173" />
+      <trkpt lat="50.9082816" lon="4.4406177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 734588701</name>
+    <desc>gemeente=Machelen, osm_way_id=734588701, highway=footway, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.9236875" lon="4.4557979" />
+      <trkpt lat="50.9236811" lon="4.4557038" />
+      <trkpt lat="50.9235731" lon="4.4551227" />
+      <trkpt lat="50.9235752" lon="4.4550018" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 734588703</name>
+    <desc>gemeente=Machelen, osm_way_id=734588703, highway=footway, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.9237870" lon="4.4567182" />
+      <trkpt lat="50.9238696" lon="4.4566510" />
+      <trkpt lat="50.9237785" lon="4.4559759" />
+      <trkpt lat="50.9237192" lon="4.4558785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 734588705</name>
+    <desc>gemeente=Machelen, osm_way_id=734588705, highway=footway, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.9232355" lon="4.4566034" />
+      <trkpt lat="50.9234292" lon="4.4567149" />
+      <trkpt lat="50.9235604" lon="4.4567518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 741201965</name>
+    <desc>gemeente=Machelen, osm_way_id=741201965, highway=footway, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.9235136" lon="4.4571759" />
+      <trkpt lat="50.9234065" lon="4.4575212" />
+      <trkpt lat="50.9233177" lon="4.4578244" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 741640171</name>
+    <desc>gemeente=Machelen, osm_way_id=741640171, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9191939" lon="4.4540307" />
+      <trkpt lat="50.9193360" lon="4.4543351" />
+      <trkpt lat="50.9193597" lon="4.4544020" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 752851809</name>
+    <desc>gemeente=Machelen, osm_way_id=752851809, highway=footway, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8897231" lon="4.4589495" />
+      <trkpt lat="50.8897512" lon="4.4588245" />
+      <trkpt lat="50.8897746" lon="4.4586875" />
+      <trkpt lat="50.8898920" lon="4.4585269" />
+      <trkpt lat="50.8901805" lon="4.4577507" />
+      <trkpt lat="50.8901789" lon="4.4575268" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 793023291</name>
+    <desc>gemeente=Machelen, osm_way_id=793023291, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9158314" lon="4.4622861" />
+      <trkpt lat="50.9158619" lon="4.4623244" />
+      <trkpt lat="50.9159212" lon="4.4623752" />
+      <trkpt lat="50.9160416" lon="4.4624446" />
+      <trkpt lat="50.9162320" lon="4.4625740" />
+      <trkpt lat="50.9164719" lon="4.4627203" />
+      <trkpt lat="50.9167050" lon="4.4628667" />
+      <trkpt lat="50.9170235" lon="4.4630361" />
+      <trkpt lat="50.9172741" lon="4.4631255" />
+      <trkpt lat="50.9175793" lon="4.4632096" />
+      <trkpt lat="50.9176622" lon="4.4632123" />
+      <trkpt lat="50.9177129" lon="4.4631882" />
+      <trkpt lat="50.9177467" lon="4.4631399" />
+      <trkpt lat="50.9177755" lon="4.4630782" />
+      <trkpt lat="50.9178144" lon="4.4630621" />
+      <trkpt lat="50.9178719" lon="4.4630863" />
+      <trkpt lat="50.9179767" lon="4.4631828" />
+      <trkpt lat="50.9181424" lon="4.4632472" />
+      <trkpt lat="50.9186937" lon="4.4633196" />
+      <trkpt lat="50.9189717" lon="4.4633493" />
+      <trkpt lat="50.9194225" lon="4.4633974" />
+      <trkpt lat="50.9197978" lon="4.4634698" />
+      <trkpt lat="50.9199348" lon="4.4634805" />
+      <trkpt lat="50.9199889" lon="4.4634564" />
+      <trkpt lat="50.9200430" lon="4.4634081" />
+      <trkpt lat="50.9200718" lon="4.4633411" />
+      <trkpt lat="50.9200937" lon="4.4632391" />
+      <trkpt lat="50.9200988" lon="4.4631964" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 850546656</name>
+    <desc>gemeente=Machelen, osm_way_id=850546656, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9173739" lon="4.4591235" />
+      <trkpt lat="50.9173432" lon="4.4590692" />
+      <trkpt lat="50.9173424" lon="4.4589700" />
+      <trkpt lat="50.9173813" lon="4.4588828" />
+      <trkpt lat="50.9174100" lon="4.4588037" />
+      <trkpt lat="50.9174176" lon="4.4587594" />
+      <trkpt lat="50.9174043" lon="4.4587013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 850546657</name>
+    <desc>gemeente=Machelen, osm_way_id=850546657, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9164649" lon="4.4567591" />
+      <trkpt lat="50.9164225" lon="4.4567880" />
+      <trkpt lat="50.9163971" lon="4.4568363" />
+      <trkpt lat="50.9163650" lon="4.4570079" />
+      <trkpt lat="50.9163430" lon="4.4570830" />
+      <trkpt lat="50.9162263" lon="4.4573164" />
+      <trkpt lat="50.9161604" lon="4.4575042" />
+      <trkpt lat="50.9161485" lon="4.4577697" />
+      <trkpt lat="50.9162145" lon="4.4579923" />
+      <trkpt lat="50.9164969" lon="4.4584241" />
+      <trkpt lat="50.9167133" lon="4.4586655" />
+      <trkpt lat="50.9169044" lon="4.4587487" />
+      <trkpt lat="50.9173739" lon="4.4591235" />
+      <trkpt lat="50.9174185" lon="4.4591591" />
+      <trkpt lat="50.9189166" lon="4.4604063" />
+      <trkpt lat="50.9198923" lon="4.4611841" />
+      <trkpt lat="50.9206312" lon="4.4617474" />
+      <trkpt lat="50.9216927" lon="4.4625462" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 850546658</name>
+    <desc>gemeente=Machelen, osm_way_id=850546658, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9169044" lon="4.4587487" />
+      <trkpt lat="50.9171141" lon="4.4586146" />
+      <trkpt lat="50.9172494" lon="4.4586468" />
+      <trkpt lat="50.9174043" lon="4.4587013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 969918107</name>
+    <desc>gemeente=Machelen, osm_way_id=969918107, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8803546" lon="4.4471086" />
+      <trkpt lat="50.8803662" lon="4.4471188" />
+      <trkpt lat="50.8803927" lon="4.4471420" />
+      <trkpt lat="50.8804317" lon="4.4471452" />
+      <trkpt lat="50.8804666" lon="4.4471583" />
+      <trkpt lat="50.8805856" lon="4.4472721" />
+      <trkpt lat="50.8806964" lon="4.4473599" />
+      <trkpt lat="50.8807559" lon="4.4473957" />
+      <trkpt lat="50.8808380" lon="4.4474217" />
+      <trkpt lat="50.8809324" lon="4.4474315" />
+      <trkpt lat="50.8810432" lon="4.4474412" />
+      <trkpt lat="50.8811397" lon="4.4474575" />
+      <trkpt lat="50.8812236" lon="4.4474822" />
+      <trkpt lat="50.8813397" lon="4.4475190" />
+      <trkpt lat="50.8814183" lon="4.4475700" />
+      <trkpt lat="50.8814692" lon="4.4476295" />
+      <trkpt lat="50.8814844" lon="4.4476804" />
+      <trkpt lat="50.8814862" lon="4.4477470" />
+      <trkpt lat="50.8814719" lon="4.4478135" />
+      <trkpt lat="50.8814442" lon="4.4478970" />
+      <trkpt lat="50.8813977" lon="4.4479990" />
+      <trkpt lat="50.8813629" lon="4.4480372" />
+      <trkpt lat="50.8813245" lon="4.4480556" />
+      <trkpt lat="50.8812834" lon="4.4480627" />
+      <trkpt lat="50.8812352" lon="4.4480556" />
+      <trkpt lat="50.8811852" lon="4.4480428" />
+      <trkpt lat="50.8811396" lon="4.4480259" />
+      <trkpt lat="50.8811074" lon="4.4480344" />
+      <trkpt lat="50.8810673" lon="4.4480499" />
+      <trkpt lat="50.8810440" lon="4.4480782" />
+      <trkpt lat="50.8810271" lon="4.4481165" />
+      <trkpt lat="50.8810208" lon="4.4481703" />
+      <trkpt lat="50.8810244" lon="4.4482425" />
+      <trkpt lat="50.8810396" lon="4.4483033" />
+      <trkpt lat="50.8811316" lon="4.4485907" />
+      <trkpt lat="50.8811691" lon="4.4486728" />
+      <trkpt lat="50.8812039" lon="4.4487210" />
+      <trkpt lat="50.8812486" lon="4.4487479" />
+      <trkpt lat="50.8813084" lon="4.4487521" />
+      <trkpt lat="50.8814004" lon="4.4487479" />
+      <trkpt lat="50.8814415" lon="4.4487549" />
+      <trkpt lat="50.8814746" lon="4.4487917" />
+      <trkpt lat="50.8814942" lon="4.4488540" />
+      <trkpt lat="50.8815031" lon="4.4489206" />
+      <trkpt lat="50.8814987" lon="4.4489914" />
+      <trkpt lat="50.8814790" lon="4.4490650" />
+      <trkpt lat="50.8814451" lon="4.4491315" />
+      <trkpt lat="50.8814111" lon="4.4491796" />
+      <trkpt lat="50.8813656" lon="4.4492221" />
+      <trkpt lat="50.8813173" lon="4.4492391" />
+      <trkpt lat="50.8812682" lon="4.4492278" />
+      <trkpt lat="50.8812075" lon="4.4491980" />
+      <trkpt lat="50.8811575" lon="4.4491641" />
+      <trkpt lat="50.8811182" lon="4.4491145" />
+      <trkpt lat="50.8810824" lon="4.4490579" />
+      <trkpt lat="50.8810360" lon="4.4489645" />
+      <trkpt lat="50.8809842" lon="4.4488399" />
+      <trkpt lat="50.8809234" lon="4.4486771" />
+      <trkpt lat="50.8808788" lon="4.4485355" />
+      <trkpt lat="50.8808422" lon="4.4483996" />
+      <trkpt lat="50.8808029" lon="4.4482184" />
+      <trkpt lat="50.8807725" lon="4.4480641" />
+      <trkpt lat="50.8807564" lon="4.4479537" />
+      <trkpt lat="50.8807403" lon="4.4478475" />
+      <trkpt lat="50.8807216" lon="4.4477710" />
+      <trkpt lat="50.8806912" lon="4.4477003" />
+      <trkpt lat="50.8806483" lon="4.4476281" />
+      <trkpt lat="50.8805849" lon="4.4475658" />
+      <trkpt lat="50.8805161" lon="4.4475148" />
+      <trkpt lat="50.8804447" lon="4.4474653" />
+      <trkpt lat="50.8803947" lon="4.4474483" />
+      <trkpt lat="50.8803339" lon="4.4474412" />
+      <trkpt lat="50.8802634" lon="4.4474299" />
+      <trkpt lat="50.8802089" lon="4.4474015" />
+      <trkpt lat="50.8801142" lon="4.4472968" />
+      <trkpt lat="50.8800544" lon="4.4472317" />
+      <trkpt lat="50.8800347" lon="4.4472124" />
+      <trkpt lat="50.8799909" lon="4.4471694" />
+      <trkpt lat="50.8799168" lon="4.4471255" />
+      <trkpt lat="50.8798471" lon="4.4470802" />
+      <trkpt lat="50.8797953" lon="4.4470349" />
+      <trkpt lat="50.8797203" lon="4.4469443" />
+      <trkpt lat="50.8796515" lon="4.4468523" />
+      <trkpt lat="50.8795997" lon="4.4467716" />
+      <trkpt lat="50.8795488" lon="4.4466696" />
+      <trkpt lat="50.8795184" lon="4.4465805" />
+      <trkpt lat="50.8794925" lon="4.4464785" />
+      <trkpt lat="50.8794756" lon="4.4463851" />
+      <trkpt lat="50.8794702" lon="4.4462846" />
+      <trkpt lat="50.8794827" lon="4.4461926" />
+      <trkpt lat="50.8794994" lon="4.4461484" />
+      <trkpt lat="50.8795383" lon="4.4460896" />
+      <trkpt lat="50.8795819" lon="4.4460363" />
+      <trkpt lat="50.8796291" lon="4.4460111" />
+      <trkpt lat="50.8796986" lon="4.4460186" />
+      <trkpt lat="50.8797693" lon="4.4460653" />
+      <trkpt lat="50.8798418" lon="4.4461307" />
+      <trkpt lat="50.8798990" lon="4.4462213" />
+      <trkpt lat="50.8799367" lon="4.4463072" />
+      <trkpt lat="50.8799685" lon="4.4464025" />
+      <trkpt lat="50.8799939" lon="4.4464846" />
+      <trkpt lat="50.8800263" lon="4.4465612" />
+      <trkpt lat="50.8800852" lon="4.4466817" />
+      <trkpt lat="50.8801736" lon="4.4468368" />
+      <trkpt lat="50.8802378" lon="4.4469470" />
+      <trkpt lat="50.8802938" lon="4.4470329" />
+      <trkpt lat="50.8803546" lon="4.4471086" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 989381330</name>
+    <desc>gemeente=Machelen, osm_way_id=989381330, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9015112" lon="4.4446247" />
+      <trkpt lat="50.9014584" lon="4.4446594" />
+      <trkpt lat="50.9012941" lon="4.4447828" />
+    </trkseg>
+  </trk>
+</gpx>

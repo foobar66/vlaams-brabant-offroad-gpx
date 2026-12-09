@@ -1,0 +1,1868 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Hebronlaan - Avenue Hebron</name>
+    <desc>gemeente=Kraainem, osm_way_id=24829629, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8541191" lon="4.4751381" />
+      <trkpt lat="50.8545857" lon="4.4731480" />
+      <trkpt lat="50.8548681" lon="4.4720353" />
+      <trkpt lat="50.8549405" lon="4.4717500" />
+      <trkpt lat="50.8550515" lon="4.4713072" />
+      <trkpt lat="50.8551151" lon="4.4709580" />
+      <trkpt lat="50.8551550" lon="4.4707323" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 24870307</name>
+    <desc>gemeente=Kraainem, osm_way_id=24870307, highway=footway, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8580356" lon="4.4700011" />
+      <trkpt lat="50.8581152" lon="4.4700629" />
+      <trkpt lat="50.8581471" lon="4.4700861" />
+      <trkpt lat="50.8582002" lon="4.4701164" />
+      <trkpt lat="50.8582298" lon="4.4701278" />
+      <trkpt lat="50.8582581" lon="4.4701317" />
+      <trkpt lat="50.8584101" lon="4.4700906" />
+      <trkpt lat="50.8584350" lon="4.4700880" />
+      <trkpt lat="50.8584643" lon="4.4700952" />
+      <trkpt lat="50.8584805" lon="4.4701046" />
+      <trkpt lat="50.8586010" lon="4.4702422" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vredeplaats - Place de la Paix</name>
+    <desc>gemeente=Kraainem, osm_way_id=24892005, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8607465" lon="4.4660414" />
+      <trkpt lat="50.8606907" lon="4.4660302" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26669860</name>
+    <desc>gemeente=Kraainem, osm_way_id=26669860, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8575478" lon="4.4744281" />
+      <trkpt lat="50.8578163" lon="4.4743040" />
+      <trkpt lat="50.8580254" lon="4.4742414" />
+      <trkpt lat="50.8581937" lon="4.4741741" />
+      <trkpt lat="50.8582772" lon="4.4741352" />
+      <trkpt lat="50.8583424" lon="4.4740894" />
+      <trkpt lat="50.8584093" lon="4.4740520" />
+      <trkpt lat="50.8584738" lon="4.4740421" />
+      <trkpt lat="50.8585033" lon="4.4740450" />
+      <trkpt lat="50.8585359" lon="4.4740567" />
+      <trkpt lat="50.8585549" lon="4.4740691" />
+      <trkpt lat="50.8585650" lon="4.4740783" />
+      <trkpt lat="50.8585721" lon="4.4740870" />
+      <trkpt lat="50.8586002" lon="4.4741272" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26670231</name>
+    <desc>gemeente=Kraainem, osm_way_id=26670231, highway=path, surface=gravel, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8628252" lon="4.4704317" />
+      <trkpt lat="50.8627855" lon="4.4705514" />
+      <trkpt lat="50.8627619" lon="4.4706564" />
+      <trkpt lat="50.8627471" lon="4.4707875" />
+      <trkpt lat="50.8627504" lon="4.4709247" />
+      <trkpt lat="50.8627542" lon="4.4710773" />
+      <trkpt lat="50.8627676" lon="4.4711942" />
+      <trkpt lat="50.8628006" lon="4.4712760" />
+      <trkpt lat="50.8628671" lon="4.4713407" />
+      <trkpt lat="50.8629285" lon="4.4713566" />
+      <trkpt lat="50.8630022" lon="4.4713691" />
+      <trkpt lat="50.8630829" lon="4.4713859" />
+      <trkpt lat="50.8631715" lon="4.4714095" />
+      <trkpt lat="50.8632514" lon="4.4714154" />
+      <trkpt lat="50.8633106" lon="4.4714034" />
+      <trkpt lat="50.8633538" lon="4.4713658" />
+      <trkpt lat="50.8633800" lon="4.4713484" />
+      <trkpt lat="50.8634211" lon="4.4713454" />
+      <trkpt lat="50.8634841" lon="4.4713806" />
+      <trkpt lat="50.8635424" lon="4.4714173" />
+      <trkpt lat="50.8636069" lon="4.4714610" />
+      <trkpt lat="50.8636788" lon="4.4714972" />
+      <trkpt lat="50.8637101" lon="4.4714986" />
+      <trkpt lat="50.8637497" lon="4.4714753" />
+      <trkpt lat="50.8637855" lon="4.4714302" />
+      <trkpt lat="50.8638134" lon="4.4713779" />
+      <trkpt lat="50.8638376" lon="4.4712969" />
+      <trkpt lat="50.8638464" lon="4.4712384" />
+      <trkpt lat="50.8638447" lon="4.4711901" />
+      <trkpt lat="50.8638312" lon="4.4711365" />
+      <trkpt lat="50.8637970" lon="4.4710925" />
+      <trkpt lat="50.8637550" lon="4.4710560" />
+      <trkpt lat="50.8637144" lon="4.4709976" />
+      <trkpt lat="50.8636797" lon="4.4709072" />
+      <trkpt lat="50.8636610" lon="4.4707167" />
+      <trkpt lat="50.8636421" lon="4.4706454" />
+      <trkpt lat="50.8636145" lon="4.4705866" />
+      <trkpt lat="50.8635434" lon="4.4705263" />
+      <trkpt lat="50.8634277" lon="4.4704308" />
+      <trkpt lat="50.8632808" lon="4.4703162" />
+      <trkpt lat="50.8632158" lon="4.4703040" />
+      <trkpt lat="50.8631625" lon="4.4702938" />
+      <trkpt lat="50.8631278" lon="4.4702785" />
+      <trkpt lat="50.8630719" lon="4.4702868" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26670245</name>
+    <desc>gemeente=Kraainem, osm_way_id=26670245, highway=path, surface=gravel, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8630719" lon="4.4702868" />
+      <trkpt lat="50.8629502" lon="4.4703199" />
+      <trkpt lat="50.8628252" lon="4.4704317" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26841564</name>
+    <desc>gemeente=Kraainem, osm_way_id=26841564, highway=path, surface=ground, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8641683" lon="4.4673595" />
+      <trkpt lat="50.8641605" lon="4.4674163" />
+      <trkpt lat="50.8641368" lon="4.4674833" />
+      <trkpt lat="50.8641223" lon="4.4676293" />
+      <trkpt lat="50.8641274" lon="4.4677126" />
+      <trkpt lat="50.8641338" lon="4.4677940" />
+      <trkpt lat="50.8641427" lon="4.4679674" />
+      <trkpt lat="50.8641425" lon="4.4681571" />
+      <trkpt lat="50.8641435" lon="4.4683014" />
+      <trkpt lat="50.8641488" lon="4.4684442" />
+      <trkpt lat="50.8641689" lon="4.4685817" />
+      <trkpt lat="50.8642023" lon="4.4687170" />
+      <trkpt lat="50.8642438" lon="4.4688801" />
+      <trkpt lat="50.8642668" lon="4.4690278" />
+      <trkpt lat="50.8642934" lon="4.4693354" />
+      <trkpt lat="50.8642883" lon="4.4694031" />
+      <trkpt lat="50.8642768" lon="4.4694530" />
+      <trkpt lat="50.8642663" lon="4.4694742" />
+      <trkpt lat="50.8642493" lon="4.4694977" />
+      <trkpt lat="50.8642123" lon="4.4695235" />
+      <trkpt lat="50.8633543" lon="4.4698398" />
+      <trkpt lat="50.8632496" lon="4.4698355" />
+      <trkpt lat="50.8631779" lon="4.4698346" />
+      <trkpt lat="50.8631396" lon="4.4698195" />
+      <trkpt lat="50.8631066" lon="4.4697860" />
+      <trkpt lat="50.8630356" lon="4.4696787" />
+      <trkpt lat="50.8629963" lon="4.4696058" />
+      <trkpt lat="50.8628618" lon="4.4694231" />
+      <trkpt lat="50.8628544" lon="4.4693311" />
+      <trkpt lat="50.8628404" lon="4.4691869" />
+      <trkpt lat="50.8627913" lon="4.4690550" />
+      <trkpt lat="50.8627225" lon="4.4689474" />
+      <trkpt lat="50.8627347" lon="4.4688238" />
+      <trkpt lat="50.8625529" lon="4.4685473" />
+      <trkpt lat="50.8624627" lon="4.4686827" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26841577</name>
+    <desc>gemeente=Kraainem, osm_way_id=26841577, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8628406" lon="4.4655200" />
+      <trkpt lat="50.8628447" lon="4.4654609" />
+      <trkpt lat="50.8628798" lon="4.4652960" />
+      <trkpt lat="50.8628869" lon="4.4651742" />
+      <trkpt lat="50.8628954" lon="4.4647064" />
+      <trkpt lat="50.8623006" lon="4.4646969" />
+      <trkpt lat="50.8621667" lon="4.4646912" />
+      <trkpt lat="50.8621371" lon="4.4646781" />
+      <trkpt lat="50.8621295" lon="4.4646747" />
+      <trkpt lat="50.8621097" lon="4.4646659" />
+      <trkpt lat="50.8620788" lon="4.4646521" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26843386</name>
+    <desc>gemeente=Kraainem, osm_way_id=26843386, highway=path, surface=gravel, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8630719" lon="4.4702868" />
+      <trkpt lat="50.8630360" lon="4.4701154" />
+      <trkpt lat="50.8630482" lon="4.4700435" />
+      <trkpt lat="50.8630677" lon="4.4699247" />
+      <trkpt lat="50.8630617" lon="4.4698142" />
+      <trkpt lat="50.8630356" lon="4.4696787" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26843410</name>
+    <desc>gemeente=Kraainem, osm_way_id=26843410, highway=footway, surface=compacted, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8639395" lon="4.4663575" />
+      <trkpt lat="50.8639211" lon="4.4670896" />
+      <trkpt lat="50.8639151" lon="4.4672238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26843635</name>
+    <desc>gemeente=Kraainem, osm_way_id=26843635, highway=footway, surface=compacted, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8625316" lon="4.4682631" />
+      <trkpt lat="50.8625446" lon="4.4681713" />
+      <trkpt lat="50.8625661" lon="4.4680734" />
+      <trkpt lat="50.8626135" lon="4.4678781" />
+      <trkpt lat="50.8626542" lon="4.4677079" />
+      <trkpt lat="50.8626981" lon="4.4675446" />
+      <trkpt lat="50.8627160" lon="4.4674887" />
+      <trkpt lat="50.8627414" lon="4.4674377" />
+      <trkpt lat="50.8627844" lon="4.4673675" />
+      <trkpt lat="50.8628548" lon="4.4672976" />
+      <trkpt lat="50.8628924" lon="4.4672649" />
+      <trkpt lat="50.8629034" lon="4.4672554" />
+      <trkpt lat="50.8629289" lon="4.4672426" />
+      <trkpt lat="50.8629565" lon="4.4672390" />
+      <trkpt lat="50.8630977" lon="4.4672513" />
+      <trkpt lat="50.8632395" lon="4.4672654" />
+      <trkpt lat="50.8635279" lon="4.4672984" />
+      <trkpt lat="50.8636754" lon="4.4673116" />
+      <trkpt lat="50.8638494" lon="4.4673291" />
+      <trkpt lat="50.8641683" lon="4.4673595" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Baan</name>
+    <desc>gemeente=Kraainem, osm_way_id=28491989, highway=track, surface=ground, tracktype=grade2, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.8653084" lon="4.4569408" />
+      <trkpt lat="50.8654004" lon="4.4570365" />
+      <trkpt lat="50.8654302" lon="4.4570666" />
+      <trkpt lat="50.8655217" lon="4.4571347" />
+      <trkpt lat="50.8655761" lon="4.4571434" />
+      <trkpt lat="50.8656366" lon="4.4571338" />
+      <trkpt lat="50.8658468" lon="4.4570785" />
+      <trkpt lat="50.8659330" lon="4.4570656" />
+      <trkpt lat="50.8659676" lon="4.4570723" />
+      <trkpt lat="50.8659914" lon="4.4570850" />
+      <trkpt lat="50.8660399" lon="4.4571292" />
+      <trkpt lat="50.8660920" lon="4.4572210" />
+      <trkpt lat="50.8661341" lon="4.4573129" />
+      <trkpt lat="50.8661974" lon="4.4575133" />
+      <trkpt lat="50.8663114" lon="4.4579393" />
+      <trkpt lat="50.8663612" lon="4.4582106" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28491990</name>
+    <desc>gemeente=Kraainem, osm_way_id=28491990, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8655217" lon="4.4571347" />
+      <trkpt lat="50.8655715" lon="4.4572015" />
+      <trkpt lat="50.8656164" lon="4.4572815" />
+      <trkpt lat="50.8656576" lon="4.4573700" />
+      <trkpt lat="50.8656973" lon="4.4574653" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Baan</name>
+    <desc>gemeente=Kraainem, osm_way_id=28491991, highway=track, surface=ground, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8675259" lon="4.4634709" />
+      <trkpt lat="50.8675514" lon="4.4638470" />
+      <trkpt lat="50.8675426" lon="4.4641961" />
+      <trkpt lat="50.8675310" lon="4.4644037" />
+      <trkpt lat="50.8674993" lon="4.4646362" />
+      <trkpt lat="50.8673671" lon="4.4651308" />
+      <trkpt lat="50.8672246" lon="4.4655316" />
+      <trkpt lat="50.8671407" lon="4.4658442" />
+      <trkpt lat="50.8670288" lon="4.4661144" />
+      <trkpt lat="50.8666782" lon="4.4670568" />
+      <trkpt lat="50.8665026" lon="4.4674894" />
+      <trkpt lat="50.8664722" lon="4.4675516" />
+      <trkpt lat="50.8664250" lon="4.4676200" />
+      <trkpt lat="50.8663624" lon="4.4676341" />
+      <trkpt lat="50.8662684" lon="4.4676362" />
+      <trkpt lat="50.8660628" lon="4.4676156" />
+      <trkpt lat="50.8657777" lon="4.4675643" />
+      <trkpt lat="50.8657251" lon="4.4675511" />
+      <trkpt lat="50.8656850" lon="4.4675383" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28509982</name>
+    <desc>gemeente=Kraainem, osm_way_id=28509982, highway=track, surface=ground, tracktype=grade4, smoothness=bad, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8601647" lon="4.4799451" />
+      <trkpt lat="50.8599541" lon="4.4797907" />
+      <trkpt lat="50.8598071" lon="4.4796884" />
+      <trkpt lat="50.8595777" lon="4.4795850" />
+      <trkpt lat="50.8595362" lon="4.4795638" />
+      <trkpt lat="50.8592109" lon="4.4794137" />
+      <trkpt lat="50.8587894" lon="4.4792246" />
+      <trkpt lat="50.8586386" lon="4.4791886" />
+      <trkpt lat="50.8584465" lon="4.4791797" />
+      <trkpt lat="50.8582524" lon="4.4791788" />
+      <trkpt lat="50.8579210" lon="4.4792062" />
+      <trkpt lat="50.8575692" lon="4.4792677" />
+      <trkpt lat="50.8573115" lon="4.4793771" />
+      <trkpt lat="50.8571503" lon="4.4794243" />
+      <trkpt lat="50.8570361" lon="4.4794935" />
+      <trkpt lat="50.8567806" lon="4.4796996" />
+      <trkpt lat="50.8565075" lon="4.4798246" />
+      <trkpt lat="50.8563141" lon="4.4799100" />
+      <trkpt lat="50.8561678" lon="4.4799907" />
+      <trkpt lat="50.8560967" lon="4.4800591" />
+      <trkpt lat="50.8558342" lon="4.4804472" />
+      <trkpt lat="50.8554988" lon="4.4808360" />
+      <trkpt lat="50.8554301" lon="4.4809796" />
+      <trkpt lat="50.8553377" lon="4.4811350" />
+      <trkpt lat="50.8552981" lon="4.4811860" />
+      <trkpt lat="50.8552578" lon="4.4812381" />
+      <trkpt lat="50.8552236" lon="4.4812676" />
+      <trkpt lat="50.8550451" lon="4.4813602" />
+      <trkpt lat="50.8539085" lon="4.4816784" />
+      <trkpt lat="50.8537513" lon="4.4817275" />
+      <trkpt lat="50.8536295" lon="4.4817926" />
+      <trkpt lat="50.8535795" lon="4.4818565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28703174</name>
+    <desc>gemeente=Kraainem, osm_way_id=28703174, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8482184" lon="4.4696422" />
+      <trkpt lat="50.8482158" lon="4.4693123" />
+      <trkpt lat="50.8482196" lon="4.4686788" />
+      <trkpt lat="50.8482327" lon="4.4681510" />
+      <trkpt lat="50.8482476" lon="4.4674315" />
+      <trkpt lat="50.8482498" lon="4.4673617" />
+      <trkpt lat="50.8482726" lon="4.4672879" />
+      <trkpt lat="50.8483099" lon="4.4670674" />
+      <trkpt lat="50.8483314" lon="4.4670163" />
+      <trkpt lat="50.8483518" lon="4.4669889" />
+      <trkpt lat="50.8483838" lon="4.4669589" />
+      <trkpt lat="50.8484151" lon="4.4669354" />
+      <trkpt lat="50.8484524" lon="4.4669026" />
+      <trkpt lat="50.8484914" lon="4.4668661" />
+      <trkpt lat="50.8484825" lon="4.4667277" />
+      <trkpt lat="50.8484773" lon="4.4666129" />
+      <trkpt lat="50.8484728" lon="4.4665421" />
+      <trkpt lat="50.8484600" lon="4.4664721" />
+      <trkpt lat="50.8484430" lon="4.4664278" />
+      <trkpt lat="50.8484240" lon="4.4663930" />
+      <trkpt lat="50.8484079" lon="4.4663601" />
+      <trkpt lat="50.8483928" lon="4.4663196" />
+      <trkpt lat="50.8483747" lon="4.4662287" />
+      <trkpt lat="50.8483694" lon="4.4662141" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28703175</name>
+    <desc>gemeente=Kraainem, osm_way_id=28703175, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8486043" lon="4.4669737" />
+      <trkpt lat="50.8486251" lon="4.4670079" />
+      <trkpt lat="50.8486441" lon="4.4670447" />
+      <trkpt lat="50.8486640" lon="4.4670948" />
+      <trkpt lat="50.8486735" lon="4.4671493" />
+      <trkpt lat="50.8486768" lon="4.4672038" />
+      <trkpt lat="50.8486762" lon="4.4673727" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28703176</name>
+    <desc>gemeente=Kraainem, osm_way_id=28703176, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8486043" lon="4.4669737" />
+      <trkpt lat="50.8485751" lon="4.4669415" />
+      <trkpt lat="50.8485493" lon="4.4669180" />
+      <trkpt lat="50.8485201" lon="4.4668932" />
+      <trkpt lat="50.8484914" lon="4.4668661" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28720001</name>
+    <desc>gemeente=Kraainem, osm_way_id=28720001, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8657777" lon="4.4675643" />
+      <trkpt lat="50.8657748" lon="4.4664874" />
+      <trkpt lat="50.8657573" lon="4.4662614" />
+      <trkpt lat="50.8657057" lon="4.4660508" />
+      <trkpt lat="50.8655457" lon="4.4656296" />
+      <trkpt lat="50.8654805" lon="4.4655138" />
+      <trkpt lat="50.8653557" lon="4.4653310" />
+      <trkpt lat="50.8652187" lon="4.4651887" />
+      <trkpt lat="50.8650757" lon="4.4651388" />
+      <trkpt lat="50.8648718" lon="4.4651155" />
+      <trkpt lat="50.8647851" lon="4.4650970" />
+      <trkpt lat="50.8646942" lon="4.4650940" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28720002</name>
+    <desc>gemeente=Kraainem, osm_way_id=28720002, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8644324" lon="4.4640353" />
+      <trkpt lat="50.8644203" lon="4.4640313" />
+      <trkpt lat="50.8644119" lon="4.4640300" />
+      <trkpt lat="50.8643671" lon="4.4640685" />
+      <trkpt lat="50.8643028" lon="4.4646720" />
+      <trkpt lat="50.8642677" lon="4.4650713" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28861115</name>
+    <desc>gemeente=Kraainem, osm_way_id=28861115, highway=footway, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8535635" lon="4.4644126" />
+      <trkpt lat="50.8535980" lon="4.4640104" />
+      <trkpt lat="50.8535730" lon="4.4639616" />
+      <trkpt lat="50.8535445" lon="4.4635258" />
+      <trkpt lat="50.8535409" lon="4.4634744" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28862791</name>
+    <desc>gemeente=Kraainem, osm_way_id=28862791, highway=service, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8621751" lon="4.4660705" />
+      <trkpt lat="50.8619857" lon="4.4659916" />
+      <trkpt lat="50.8619325" lon="4.4659697" />
+      <trkpt lat="50.8618988" lon="4.4659559" />
+      <trkpt lat="50.8618524" lon="4.4659368" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 36 - Sentier 36</name>
+    <desc>gemeente=Kraainem, osm_way_id=30648675, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8568977" lon="4.4574884" />
+      <trkpt lat="50.8568939" lon="4.4574700" />
+      <trkpt lat="50.8568933" lon="4.4574349" />
+      <trkpt lat="50.8568977" lon="4.4574022" />
+      <trkpt lat="50.8569147" lon="4.4573526" />
+      <trkpt lat="50.8569413" lon="4.4572916" />
+      <trkpt lat="50.8569695" lon="4.4572330" />
+      <trkpt lat="50.8570583" lon="4.4571005" />
+      <trkpt lat="50.8571329" lon="4.4569848" />
+      <trkpt lat="50.8573697" lon="4.4565292" />
+      <trkpt lat="50.8574214" lon="4.4564252" />
+      <trkpt lat="50.8574641" lon="4.4563387" />
+      <trkpt lat="50.8575098" lon="4.4562643" />
+      <trkpt lat="50.8575513" lon="4.4561624" />
+      <trkpt lat="50.8576072" lon="4.4560465" />
+      <trkpt lat="50.8579166" lon="4.4555971" />
+      <trkpt lat="50.8581684" lon="4.4551477" />
+      <trkpt lat="50.8584382" lon="4.4546146" />
+      <trkpt lat="50.8585287" lon="4.4544357" />
+      <trkpt lat="50.8588318" lon="4.4538888" />
+      <trkpt lat="50.8588834" lon="4.4538134" />
+      <trkpt lat="50.8589337" lon="4.4537531" />
+      <trkpt lat="50.8589785" lon="4.4537057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30881406</name>
+    <desc>gemeente=Kraainem, osm_way_id=30881406, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8551948" lon="4.4807229" />
+      <trkpt lat="50.8551678" lon="4.4807085" />
+      <trkpt lat="50.8551399" lon="4.4806791" />
+      <trkpt lat="50.8550922" lon="4.4806031" />
+      <trkpt lat="50.8550433" lon="4.4805401" />
+      <trkpt lat="50.8549546" lon="4.4804968" />
+      <trkpt lat="50.8549013" lon="4.4804889" />
+      <trkpt lat="50.8548456" lon="4.4804591" />
+      <trkpt lat="50.8548100" lon="4.4804224" />
+      <trkpt lat="50.8547869" lon="4.4803756" />
+      <trkpt lat="50.8547405" lon="4.4802656" />
+      <trkpt lat="50.8547008" lon="4.4802190" />
+      <trkpt lat="50.8546604" lon="4.4801970" />
+      <trkpt lat="50.8546148" lon="4.4802048" />
+      <trkpt lat="50.8545539" lon="4.4802332" />
+      <trkpt lat="50.8545065" lon="4.4802934" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapelanestraatje</name>
+    <desc>gemeente=Kraainem, osm_way_id=30881407, highway=path, surface=ground, tracktype=grade3, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.8541772" lon="4.4801537" />
+      <trkpt lat="50.8541852" lon="4.4800926" />
+      <trkpt lat="50.8541815" lon="4.4800438" />
+      <trkpt lat="50.8541319" lon="4.4799602" />
+      <trkpt lat="50.8541046" lon="4.4798845" />
+      <trkpt lat="50.8540851" lon="4.4797999" />
+      <trkpt lat="50.8540783" lon="4.4797144" />
+      <trkpt lat="50.8540885" lon="4.4796637" />
+      <trkpt lat="50.8540958" lon="4.4796256" />
+      <trkpt lat="50.8541139" lon="4.4795657" />
+      <trkpt lat="50.8541524" lon="4.4794361" />
+      <trkpt lat="50.8541920" lon="4.4793206" />
+      <trkpt lat="50.8542731" lon="4.4790940" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 33577836</name>
+    <desc>gemeente=Kraainem, osm_way_id=33577836, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8373500" lon="4.4739238" />
+      <trkpt lat="50.8371336" lon="4.4739474" />
+      <trkpt lat="50.8370974" lon="4.4740642" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heidekruiddreef - Drève des Bruyères</name>
+    <desc>gemeente=Kraainem, osm_way_id=34287447, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8237503" lon="4.4815820" />
+      <trkpt lat="50.8240265" lon="4.4810840" />
+      <trkpt lat="50.8243384" lon="4.4805356" />
+      <trkpt lat="50.8244931" lon="4.4802420" />
+      <trkpt lat="50.8245328" lon="4.4801241" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35878417</name>
+    <desc>gemeente=Kraainem, osm_way_id=35878417, highway=path, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8656973" lon="4.4574653" />
+      <trkpt lat="50.8657669" lon="4.4576790" />
+      <trkpt lat="50.8658869" lon="4.4581081" />
+      <trkpt lat="50.8663043" lon="4.4594401" />
+      <trkpt lat="50.8664488" lon="4.4598868" />
+      <trkpt lat="50.8665772" lon="4.4602903" />
+      <trkpt lat="50.8666198" lon="4.4604614" />
+      <trkpt lat="50.8666492" lon="4.4606880" />
+      <trkpt lat="50.8666634" lon="4.4608995" />
+      <trkpt lat="50.8666872" lon="4.4615263" />
+      <trkpt lat="50.8667268" lon="4.4621014" />
+      <trkpt lat="50.8667555" lon="4.4624990" />
+      <trkpt lat="50.8668011" lon="4.4630184" />
+      <trkpt lat="50.8668446" lon="4.4635334" />
+      <trkpt lat="50.8668659" lon="4.4637805" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35878418</name>
+    <desc>gemeente=Kraainem, osm_way_id=35878418, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8651364" lon="4.4625527" />
+      <trkpt lat="50.8651859" lon="4.4626088" />
+      <trkpt lat="50.8652196" lon="4.4626912" />
+      <trkpt lat="50.8652691" lon="4.4628223" />
+      <trkpt lat="50.8653001" lon="4.4628891" />
+      <trkpt lat="50.8653448" lon="4.4629231" />
+      <trkpt lat="50.8659444" lon="4.4633740" />
+      <trkpt lat="50.8661056" lon="4.4635110" />
+      <trkpt lat="50.8662501" lon="4.4636394" />
+      <trkpt lat="50.8664329" lon="4.4638263" />
+      <trkpt lat="50.8666175" lon="4.4640773" />
+      <trkpt lat="50.8667412" lon="4.4642567" />
+      <trkpt lat="50.8668949" lon="4.4644987" />
+      <trkpt lat="50.8669434" lon="4.4648204" />
+      <trkpt lat="50.8670182" lon="4.4656591" />
+      <trkpt lat="50.8670263" lon="4.4659305" />
+      <trkpt lat="50.8670288" lon="4.4661144" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91428941</name>
+    <desc>gemeente=Kraainem, osm_way_id=91428941, highway=track, surface=gravel, tracktype=grade2, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8594112" lon="4.4774591" />
+      <trkpt lat="50.8598723" lon="4.4764107" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91428942</name>
+    <desc>gemeente=Kraainem, osm_way_id=91428942, highway=track, surface=gravel, tracktype=grade2, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8587787" lon="4.4765804" />
+      <trkpt lat="50.8587895" lon="4.4766529" />
+      <trkpt lat="50.8588112" lon="4.4767175" />
+      <trkpt lat="50.8588356" lon="4.4767660" />
+      <trkpt lat="50.8588777" lon="4.4768257" />
+      <trkpt lat="50.8589122" lon="4.4768667" />
+      <trkpt lat="50.8593389" lon="4.4773737" />
+      <trkpt lat="50.8593811" lon="4.4774238" />
+      <trkpt lat="50.8594112" lon="4.4774591" />
+      <trkpt lat="50.8594644" lon="4.4775228" />
+      <trkpt lat="50.8595102" lon="4.4775773" />
+      <trkpt lat="50.8595716" lon="4.4776502" />
+      <trkpt lat="50.8600930" lon="4.4766685" />
+      <trkpt lat="50.8600379" lon="4.4766048" />
+      <trkpt lat="50.8599332" lon="4.4764835" />
+      <trkpt lat="50.8598723" lon="4.4764107" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 24 - Chemin 24</name>
+    <desc>gemeente=Kraainem, osm_way_id=91672618, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8601409" lon="4.4524813" />
+      <trkpt lat="50.8602184" lon="4.4525313" />
+      <trkpt lat="50.8602654" lon="4.4525687" />
+      <trkpt lat="50.8603504" lon="4.4526614" />
+      <trkpt lat="50.8605633" lon="4.4529057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91672621</name>
+    <desc>gemeente=Kraainem, osm_way_id=91672621, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8602303" lon="4.4532228" />
+      <trkpt lat="50.8605633" lon="4.4529057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 29 - Sentier 29</name>
+    <desc>gemeente=Kraainem, osm_way_id=113282585, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8495046" lon="4.4706725" />
+      <trkpt lat="50.8495749" lon="4.4707073" />
+      <trkpt lat="50.8496706" lon="4.4707403" />
+      <trkpt lat="50.8497409" lon="4.4708055" />
+      <trkpt lat="50.8497907" lon="4.4708908" />
+      <trkpt lat="50.8497946" lon="4.4709667" />
+      <trkpt lat="50.8498721" lon="4.4710705" />
+      <trkpt lat="50.8499067" lon="4.4712163" />
+      <trkpt lat="50.8499833" lon="4.4713638" />
+      <trkpt lat="50.8501567" lon="4.4716313" />
+      <trkpt lat="50.8502307" lon="4.4717908" />
+      <trkpt lat="50.8503646" lon="4.4719329" />
+      <trkpt lat="50.8505222" lon="4.4721082" />
+      <trkpt lat="50.8506837" lon="4.4722933" />
+      <trkpt lat="50.8508102" lon="4.4724610" />
+      <trkpt lat="50.8509085" lon="4.4725917" />
+      <trkpt lat="50.8509520" lon="4.4727106" />
+      <trkpt lat="50.8510314" lon="4.4730731" />
+      <trkpt lat="50.8511345" lon="4.4737004" />
+      <trkpt lat="50.8512032" lon="4.4741486" />
+      <trkpt lat="50.8512540" lon="4.4745944" />
+      <trkpt lat="50.8512908" lon="4.4750552" />
+      <trkpt lat="50.8512948" lon="4.4753337" />
+      <trkpt lat="50.8512753" lon="4.4755050" />
+      <trkpt lat="50.8512626" lon="4.4756222" />
+      <trkpt lat="50.8512742" lon="4.4757317" />
+      <trkpt lat="50.8513095" lon="4.4758930" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 113282593</name>
+    <desc>gemeente=Kraainem, osm_way_id=113282593, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8526295" lon="4.4756949" />
+      <trkpt lat="50.8522337" lon="4.4758709" />
+      <trkpt lat="50.8521849" lon="4.4759183" />
+      <trkpt lat="50.8519380" lon="4.4764376" />
+      <trkpt lat="50.8518971" lon="4.4764709" />
+      <trkpt lat="50.8516480" lon="4.4765642" />
+      <trkpt lat="50.8515139" lon="4.4766454" />
+      <trkpt lat="50.8509983" lon="4.4770453" />
+      <trkpt lat="50.8508739" lon="4.4771266" />
+      <trkpt lat="50.8508428" lon="4.4771661" />
+      <trkpt lat="50.8508193" lon="4.4772172" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vosholvoetweg - Voetweg 29</name>
+    <desc>gemeente=Kraainem, osm_way_id=113282595, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8513095" lon="4.4758930" />
+      <trkpt lat="50.8513659" lon="4.4760778" />
+      <trkpt lat="50.8514420" lon="4.4762605" />
+      <trkpt lat="50.8514935" lon="4.4764385" />
+      <trkpt lat="50.8515139" lon="4.4766454" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 134767259</name>
+    <desc>gemeente=Kraainem, osm_way_id=134767259, highway=footway, surface=ground, tracktype=grade5, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8652691" lon="4.4628223" />
+      <trkpt lat="50.8651995" lon="4.4628605" />
+      <trkpt lat="50.8650967" lon="4.4630838" />
+      <trkpt lat="50.8649138" lon="4.4635041" />
+      <trkpt lat="50.8648331" lon="4.4645017" />
+      <trkpt lat="50.8647851" lon="4.4650970" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147665976</name>
+    <desc>gemeente=Kraainem, osm_way_id=147665976, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8652441" lon="4.4589428" />
+      <trkpt lat="50.8652871" lon="4.4589627" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 148356693</name>
+    <desc>gemeente=Kraainem, osm_way_id=148356693, highway=footway, surface=sand, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8528920" lon="4.4617508" />
+      <trkpt lat="50.8528937" lon="4.4617621" />
+      <trkpt lat="50.8529945" lon="4.4620231" />
+      <trkpt lat="50.8530468" lon="4.4624603" />
+      <trkpt lat="50.8530536" lon="4.4624796" />
+      <trkpt lat="50.8530599" lon="4.4624973" />
+      <trkpt lat="50.8530706" lon="4.4625128" />
+      <trkpt lat="50.8530872" lon="4.4625285" />
+      <trkpt lat="50.8531061" lon="4.4625444" />
+      <trkpt lat="50.8531374" lon="4.4625579" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 150955146</name>
+    <desc>gemeente=Kraainem, osm_way_id=150955146, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8605900" lon="4.4539777" />
+      <trkpt lat="50.8604952" lon="4.4541815" />
+      <trkpt lat="50.8605311" lon="4.4542260" />
+      <trkpt lat="50.8604251" lon="4.4544274" />
+      <trkpt lat="50.8603817" lon="4.4545100" />
+      <trkpt lat="50.8603489" lon="4.4544686" />
+      <trkpt lat="50.8601533" lon="4.4548467" />
+      <trkpt lat="50.8601490" lon="4.4548569" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 167568890</name>
+    <desc>gemeente=Kraainem, osm_way_id=167568890, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8335828" lon="4.4726308" />
+      <trkpt lat="50.8333492" lon="4.4725008" />
+      <trkpt lat="50.8333018" lon="4.4723508" />
+      <trkpt lat="50.8332269" lon="4.4718884" />
+      <trkpt lat="50.8332131" lon="4.4716221" />
+      <trkpt lat="50.8332314" lon="4.4714624" />
+      <trkpt lat="50.8332544" lon="4.4713825" />
+      <trkpt lat="50.8332788" lon="4.4713704" />
+      <trkpt lat="50.8334669" lon="4.4714212" />
+      <trkpt lat="50.8338338" lon="4.4714018" />
+      <trkpt lat="50.8341044" lon="4.4713873" />
+      <trkpt lat="50.8342695" lon="4.4712953" />
+      <trkpt lat="50.8343399" lon="4.4712663" />
+      <trkpt lat="50.8344362" lon="4.4712082" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 167568891</name>
+    <desc>gemeente=Kraainem, osm_way_id=167568891, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8351721" lon="4.4706590" />
+      <trkpt lat="50.8348627" lon="4.4709250" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 167568893</name>
+    <desc>gemeente=Kraainem, osm_way_id=167568893, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8332788" lon="4.4713704" />
+      <trkpt lat="50.8332620" lon="4.4709274" />
+      <trkpt lat="50.8333048" lon="4.4708378" />
+      <trkpt lat="50.8334715" lon="4.4706756" />
+      <trkpt lat="50.8337360" lon="4.4705498" />
+      <trkpt lat="50.8341121" lon="4.4705134" />
+      <trkpt lat="50.8343964" lon="4.4705304" />
+      <trkpt lat="50.8344115" lon="4.4705339" />
+      <trkpt lat="50.8347817" lon="4.4706200" />
+      <trkpt lat="50.8349866" lon="4.4706369" />
+      <trkpt lat="50.8351721" lon="4.4706590" />
+      <trkpt lat="50.8351899" lon="4.4706611" />
+      <trkpt lat="50.8352786" lon="4.4707168" />
+      <trkpt lat="50.8353840" lon="4.4708354" />
+      <trkpt lat="50.8354574" lon="4.4708911" />
+      <trkpt lat="50.8356730" lon="4.4709903" />
+      <trkpt lat="50.8360047" lon="4.4712397" />
+      <trkpt lat="50.8362068" lon="4.4714293" />
+      <trkpt lat="50.8360827" lon="4.4713583" />
+      <trkpt lat="50.8358885" lon="4.4712978" />
+      <trkpt lat="50.8355140" lon="4.4709710" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 184589497</name>
+    <desc>gemeente=Kraainem, osm_way_id=184589497, highway=footway, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8584913" lon="4.4704713" />
+      <trkpt lat="50.8586010" lon="4.4702422" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 189638276</name>
+    <desc>gemeente=Kraainem, osm_way_id=189638276, highway=service, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8383531" lon="4.4685770" />
+      <trkpt lat="50.8383453" lon="4.4682792" />
+      <trkpt lat="50.8383297" lon="4.4681498" />
+      <trkpt lat="50.8382970" lon="4.4679237" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hoogvorstweg - chemin de Hoogvorst</name>
+    <desc>gemeente=Kraainem, osm_way_id=214678125, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8245575" lon="4.4859369" />
+      <trkpt lat="50.8246549" lon="4.4861074" />
+      <trkpt lat="50.8248171" lon="4.4864359" />
+      <trkpt lat="50.8249940" lon="4.4867602" />
+      <trkpt lat="50.8252022" lon="4.4871394" />
+      <trkpt lat="50.8253824" lon="4.4875807" />
+      <trkpt lat="50.8256186" lon="4.4881496" />
+      <trkpt lat="50.8256634" lon="4.4882967" />
+      <trkpt lat="50.8256522" lon="4.4883853" />
+      <trkpt lat="50.8255739" lon="4.4884668" />
+      <trkpt lat="50.8255123" lon="4.4885554" />
+      <trkpt lat="50.8254888" lon="4.4886369" />
+      <trkpt lat="50.8254675" lon="4.4887486" />
+      <trkpt lat="50.8254704" lon="4.4888664" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 214678131</name>
+    <desc>gemeente=Kraainem, osm_way_id=214678131, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8245144" lon="4.4858773" />
+      <trkpt lat="50.8245575" lon="4.4859369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 215788930</name>
+    <desc>gemeente=Kraainem, osm_way_id=215788930, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8619121" lon="4.4521038" />
+      <trkpt lat="50.8618817" lon="4.4518544" />
+      <trkpt lat="50.8618756" lon="4.4518043" />
+      <trkpt lat="50.8618836" lon="4.4517156" />
+      <trkpt lat="50.8618893" lon="4.4516526" />
+      <trkpt lat="50.8618564" lon="4.4515964" />
+      <trkpt lat="50.8617824" lon="4.4515882" />
+      <trkpt lat="50.8617239" lon="4.4515677" />
+      <trkpt lat="50.8616637" lon="4.4515118" />
+      <trkpt lat="50.8616026" lon="4.4514355" />
+      <trkpt lat="50.8615800" lon="4.4514111" />
+      <trkpt lat="50.8615483" lon="4.4513768" />
+      <trkpt lat="50.8614528" lon="4.4513400" />
+      <trkpt lat="50.8613857" lon="4.4513428" />
+      <trkpt lat="50.8613004" lon="4.4513788" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sequoyaslaan - Avenue des Séquoias</name>
+    <desc>gemeente=Kraainem, osm_way_id=216213139, highway=residential, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8365792" lon="4.4741491" />
+      <trkpt lat="50.8366244" lon="4.4741496" />
+      <trkpt lat="50.8367565" lon="4.4741022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 228786336</name>
+    <desc>gemeente=Kraainem, osm_way_id=228786336, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8600973" lon="4.4522227" />
+      <trkpt lat="50.8600836" lon="4.4522874" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 24 - Chemin 24</name>
+    <desc>gemeente=Kraainem, osm_way_id=228786339, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8600836" lon="4.4522874" />
+      <trkpt lat="50.8600935" lon="4.4523360" />
+      <trkpt lat="50.8601019" lon="4.4524104" />
+      <trkpt lat="50.8601409" lon="4.4524813" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 24 - Chemin 24</name>
+    <desc>gemeente=Kraainem, osm_way_id=228786340, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8605633" lon="4.4529057" />
+      <trkpt lat="50.8608427" lon="4.4531965" />
+      <trkpt lat="50.8608774" lon="4.4532361" />
+      <trkpt lat="50.8609289" lon="4.4533044" />
+      <trkpt lat="50.8609484" lon="4.4533301" />
+      <trkpt lat="50.8609887" lon="4.4533876" />
+      <trkpt lat="50.8610336" lon="4.4534570" />
+      <trkpt lat="50.8610772" lon="4.4535323" />
+      <trkpt lat="50.8610990" lon="4.4535682" />
+      <trkpt lat="50.8611374" lon="4.4536448" />
+      <trkpt lat="50.8611760" lon="4.4537219" />
+      <trkpt lat="50.8611997" lon="4.4536937" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 333311103</name>
+    <desc>gemeente=Kraainem, osm_way_id=333311103, highway=service, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8289276" lon="4.4778093" />
+      <trkpt lat="50.8289556" lon="4.4778861" />
+      <trkpt lat="50.8287037" lon="4.4783675" />
+      <trkpt lat="50.8286832" lon="4.4784214" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 357001815</name>
+    <desc>gemeente=Kraainem, osm_way_id=357001815, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8434846" lon="4.4697255" />
+      <trkpt lat="50.8434143" lon="4.4697352" />
+      <trkpt lat="50.8433795" lon="4.4697440" />
+      <trkpt lat="50.8433266" lon="4.4698009" />
+      <trkpt lat="50.8432847" lon="4.4698070" />
+      <trkpt lat="50.8431746" lon="4.4697775" />
+      <trkpt lat="50.8430306" lon="4.4697292" />
+      <trkpt lat="50.8429841" lon="4.4696917" />
+      <trkpt lat="50.8429409" lon="4.4696259" />
+      <trkpt lat="50.8429121" lon="4.4695736" />
+      <trkpt lat="50.8428528" lon="4.4695012" />
+      <trkpt lat="50.8428382" lon="4.4694986" />
+      <trkpt lat="50.8427021" lon="4.4694744" />
+      <trkpt lat="50.8426411" lon="4.4694623" />
+      <trkpt lat="50.8425395" lon="4.4694167" />
+      <trkpt lat="50.8424572" lon="4.4693746" />
+      <trkpt lat="50.8424268" lon="4.4693591" />
+      <trkpt lat="50.8422984" lon="4.4692935" />
+      <trkpt lat="50.8422627" lon="4.4692791" />
+      <trkpt lat="50.8422232" lon="4.4692718" />
+      <trkpt lat="50.8422159" lon="4.4692959" />
+      <trkpt lat="50.8421940" lon="4.4693012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 357001816</name>
+    <desc>gemeente=Kraainem, osm_way_id=357001816, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8428382" lon="4.4694986" />
+      <trkpt lat="50.8428579" lon="4.4693953" />
+      <trkpt lat="50.8428714" lon="4.4693691" />
+      <trkpt lat="50.8429098" lon="4.4693846" />
+      <trkpt lat="50.8429220" lon="4.4692932" />
+      <trkpt lat="50.8429654" lon="4.4693124" />
+      <trkpt lat="50.8429781" lon="4.4692120" />
+      <trkpt lat="50.8429848" lon="4.4691670" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 357001817</name>
+    <desc>gemeente=Kraainem, osm_way_id=357001817, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8424572" lon="4.4693746" />
+      <trkpt lat="50.8424827" lon="4.4691981" />
+      <trkpt lat="50.8426193" lon="4.4692617" />
+      <trkpt lat="50.8426306" lon="4.4691966" />
+      <trkpt lat="50.8426411" lon="4.4691361" />
+      <trkpt lat="50.8427360" lon="4.4691711" />
+      <trkpt lat="50.8427419" lon="4.4691216" />
+      <trkpt lat="50.8427396" lon="4.4690809" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 357001818</name>
+    <desc>gemeente=Kraainem, osm_way_id=357001818, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8424827" lon="4.4691981" />
+      <trkpt lat="50.8424565" lon="4.4691874" />
+      <trkpt lat="50.8424649" lon="4.4690936" />
+      <trkpt lat="50.8424599" lon="4.4690548" />
+      <trkpt lat="50.8424670" lon="4.4689850" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 393872279</name>
+    <desc>gemeente=Kraainem, osm_way_id=393872279, highway=path, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8605761" lon="4.4762450" />
+      <trkpt lat="50.8605201" lon="4.4763313" />
+      <trkpt lat="50.8604864" lon="4.4763719" />
+      <trkpt lat="50.8604548" lon="4.4763982" />
+      <trkpt lat="50.8604245" lon="4.4764059" />
+      <trkpt lat="50.8604001" lon="4.4764067" />
+      <trkpt lat="50.8603744" lon="4.4764132" />
+      <trkpt lat="50.8603502" lon="4.4764302" />
+      <trkpt lat="50.8600976" lon="4.4769035" />
+      <trkpt lat="50.8599431" lon="4.4771952" />
+      <trkpt lat="50.8597381" lon="4.4775888" />
+      <trkpt lat="50.8595254" lon="4.4780278" />
+      <trkpt lat="50.8593554" lon="4.4783286" />
+      <trkpt lat="50.8592329" lon="4.4785673" />
+      <trkpt lat="50.8591225" lon="4.4787965" />
+      <trkpt lat="50.8590811" lon="4.4788724" />
+      <trkpt lat="50.8590305" lon="4.4789320" />
+      <trkpt lat="50.8589702" lon="4.4789720" />
+      <trkpt lat="50.8587884" lon="4.4789894" />
+      <trkpt lat="50.8583338" lon="4.4788949" />
+      <trkpt lat="50.8579329" lon="4.4788866" />
+      <trkpt lat="50.8578381" lon="4.4789014" />
+      <trkpt lat="50.8575941" lon="4.4789501" />
+      <trkpt lat="50.8573461" lon="4.4790571" />
+      <trkpt lat="50.8571056" lon="4.4791720" />
+      <trkpt lat="50.8567740" lon="4.4793519" />
+      <trkpt lat="50.8565311" lon="4.4794800" />
+      <trkpt lat="50.8562990" lon="4.4796335" />
+      <trkpt lat="50.8560455" lon="4.4798597" />
+      <trkpt lat="50.8558832" lon="4.4800204" />
+      <trkpt lat="50.8554789" lon="4.4805978" />
+      <trkpt lat="50.8554179" lon="4.4806643" />
+      <trkpt lat="50.8553644" lon="4.4807035" />
+      <trkpt lat="50.8552981" lon="4.4807258" />
+      <trkpt lat="50.8552456" lon="4.4807284" />
+      <trkpt lat="50.8551948" lon="4.4807229" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 393872282</name>
+    <desc>gemeente=Kraainem, osm_way_id=393872282, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8560455" lon="4.4798597" />
+      <trkpt lat="50.8560967" lon="4.4800591" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 397556909</name>
+    <desc>gemeente=Kraainem, osm_way_id=397556909, highway=footway, surface=grass_paver</desc>
+    <trkseg>
+      <trkpt lat="50.8622829" lon="4.4665856" />
+      <trkpt lat="50.8622656" lon="4.4667051" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 30 - Chemin 30</name>
+    <desc>gemeente=Kraainem, osm_way_id=406630200, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8628006" lon="4.4712760" />
+      <trkpt lat="50.8627325" lon="4.4713685" />
+      <trkpt lat="50.8626377" lon="4.4715133" />
+      <trkpt lat="50.8625632" lon="4.4716608" />
+      <trkpt lat="50.8623981" lon="4.4719933" />
+      <trkpt lat="50.8622878" lon="4.4723100" />
+      <trkpt lat="50.8621706" lon="4.4725541" />
+      <trkpt lat="50.8621145" lon="4.4727073" />
+      <trkpt lat="50.8620602" lon="4.4728417" />
+      <trkpt lat="50.8619595" lon="4.4728024" />
+      <trkpt lat="50.8618242" lon="4.4728231" />
+      <trkpt lat="50.8617299" lon="4.4728665" />
+      <trkpt lat="50.8616446" lon="4.4729451" />
+      <trkpt lat="50.8615677" lon="4.4730363" />
+      <trkpt lat="50.8615124" lon="4.4730102" />
+      <trkpt lat="50.8613903" lon="4.4729032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 423905725</name>
+    <desc>gemeente=Kraainem, osm_way_id=423905725, highway=footway, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8558150" lon="4.4650935" />
+      <trkpt lat="50.8558139" lon="4.4651108" />
+      <trkpt lat="50.8558104" lon="4.4651730" />
+      <trkpt lat="50.8558722" lon="4.4651817" />
+      <trkpt lat="50.8558804" lon="4.4651836" />
+      <trkpt lat="50.8559174" lon="4.4651923" />
+      <trkpt lat="50.8559496" lon="4.4652011" />
+      <trkpt lat="50.8559659" lon="4.4652055" />
+      <trkpt lat="50.8559868" lon="4.4651792" />
+      <trkpt lat="50.8560139" lon="4.4651821" />
+      <trkpt lat="50.8560163" lon="4.4651540" />
+      <trkpt lat="50.8560177" lon="4.4651364" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 442667106</name>
+    <desc>gemeente=Kraainem, osm_way_id=442667106, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8590305" lon="4.4789320" />
+      <trkpt lat="50.8594778" lon="4.4791288" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 444458385</name>
+    <desc>gemeente=Kraainem, osm_way_id=444458385, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8641683" lon="4.4673595" />
+      <trkpt lat="50.8641679" lon="4.4672927" />
+      <trkpt lat="50.8641680" lon="4.4672632" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Gouvernementsweg - Route Gouvernementale / Route Gouvernementale - Goevernementsweg</name>
+    <desc>gemeente=Kraainem, osm_way_id=475540526, highway=track, surface=compacted, tracktype=grade4, mtb:scale=0</desc>
+    <trkseg>
+      <trkpt lat="50.8218518" lon="4.4756593" />
+      <trkpt lat="50.8206890" lon="4.4764879" />
+      <trkpt lat="50.8205862" lon="4.4766097" />
+      <trkpt lat="50.8204908" lon="4.4767974" />
+      <trkpt lat="50.8203622" lon="4.4770884" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 490400463</name>
+    <desc>gemeente=Kraainem, osm_way_id=490400463, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8533780" lon="4.4614548" />
+      <trkpt lat="50.8534781" lon="4.4614178" />
+      <trkpt lat="50.8535763" lon="4.4613915" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 490400466</name>
+    <desc>gemeente=Kraainem, osm_way_id=490400466, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8537999" lon="4.4613462" />
+      <trkpt lat="50.8536484" lon="4.4613783" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 491000834</name>
+    <desc>gemeente=Kraainem, osm_way_id=491000834, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8499996" lon="4.4621313" />
+      <trkpt lat="50.8499085" lon="4.4619970" />
+      <trkpt lat="50.8497476" lon="4.4617328" />
+      <trkpt lat="50.8495920" lon="4.4614616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 491206258</name>
+    <desc>gemeente=Kraainem, osm_way_id=491206258, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8534931" lon="4.4609132" />
+      <trkpt lat="50.8533605" lon="4.4610661" />
+      <trkpt lat="50.8533459" lon="4.4610815" />
+      <trkpt lat="50.8533339" lon="4.4610879" />
+      <trkpt lat="50.8533154" lon="4.4610902" />
+      <trkpt lat="50.8533006" lon="4.4610876" />
+      <trkpt lat="50.8532886" lon="4.4610792" />
+      <trkpt lat="50.8532809" lon="4.4610651" />
+      <trkpt lat="50.8531974" lon="4.4606608" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 491206259</name>
+    <desc>gemeente=Kraainem, osm_way_id=491206259, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8530767" lon="4.4601002" />
+      <trkpt lat="50.8531743" lon="4.4605525" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 494703403</name>
+    <desc>gemeente=Kraainem, osm_way_id=494703403, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8544218" lon="4.4577740" />
+      <trkpt lat="50.8545886" lon="4.4580423" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 499952352</name>
+    <desc>gemeente=Kraainem, osm_way_id=499952352, highway=footway, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8588188" lon="4.4692453" />
+      <trkpt lat="50.8587640" lon="4.4692260" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 499952357</name>
+    <desc>gemeente=Kraainem, osm_way_id=499952357, highway=footway, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8588182" lon="4.4692539" />
+      <trkpt lat="50.8588188" lon="4.4692453" />
+      <trkpt lat="50.8588211" lon="4.4692397" />
+      <trkpt lat="50.8588252" lon="4.4692355" />
+      <trkpt lat="50.8588300" lon="4.4692345" />
+      <trkpt lat="50.8588345" lon="4.4692369" />
+      <trkpt lat="50.8588380" lon="4.4692422" />
+      <trkpt lat="50.8588397" lon="4.4692494" />
+      <trkpt lat="50.8588393" lon="4.4692570" />
+      <trkpt lat="50.8588368" lon="4.4692636" />
+      <trkpt lat="50.8588327" lon="4.4692678" />
+      <trkpt lat="50.8588279" lon="4.4692688" />
+      <trkpt lat="50.8588233" lon="4.4692664" />
+      <trkpt lat="50.8588199" lon="4.4692611" />
+      <trkpt lat="50.8588182" lon="4.4692539" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 499952373</name>
+    <desc>gemeente=Kraainem, osm_way_id=499952373, highway=footway, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8586010" lon="4.4702422" />
+      <trkpt lat="50.8586125" lon="4.4702547" />
+      <trkpt lat="50.8586573" lon="4.4702641" />
+      <trkpt lat="50.8587037" lon="4.4703187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 502796289</name>
+    <desc>gemeente=Kraainem, osm_way_id=502796289, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8616318" lon="4.4665008" />
+      <trkpt lat="50.8616542" lon="4.4663270" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504545681</name>
+    <desc>gemeente=Kraainem, osm_way_id=504545681, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8620807" lon="4.4679225" />
+      <trkpt lat="50.8620589" lon="4.4680332" />
+      <trkpt lat="50.8620244" lon="4.4681891" />
+      <trkpt lat="50.8619861" lon="4.4683466" />
+      <trkpt lat="50.8619543" lon="4.4684650" />
+      <trkpt lat="50.8619063" lon="4.4686330" />
+      <trkpt lat="50.8618909" lon="4.4686774" />
+      <trkpt lat="50.8618699" lon="4.4687248" />
+      <trkpt lat="50.8618208" lon="4.4688241" />
+      <trkpt lat="50.8618001" lon="4.4688673" />
+      <trkpt lat="50.8617905" lon="4.4688948" />
+      <trkpt lat="50.8617886" lon="4.4689113" />
+      <trkpt lat="50.8617882" lon="4.4689284" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504572787</name>
+    <desc>gemeente=Kraainem, osm_way_id=504572787, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8627388" lon="4.4662319" />
+      <trkpt lat="50.8624493" lon="4.4661625" />
+      <trkpt lat="50.8624369" lon="4.4661597" />
+      <trkpt lat="50.8624095" lon="4.4661533" />
+      <trkpt lat="50.8623923" lon="4.4661257" />
+      <trkpt lat="50.8623702" lon="4.4661068" />
+      <trkpt lat="50.8623455" lon="4.4660988" />
+      <trkpt lat="50.8623228" lon="4.4660985" />
+      <trkpt lat="50.8622899" lon="4.4661086" />
+      <trkpt lat="50.8622704" lon="4.4661150" />
+      <trkpt lat="50.8621965" lon="4.4660798" />
+      <trkpt lat="50.8621751" lon="4.4660705" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504801022</name>
+    <desc>gemeente=Kraainem, osm_way_id=504801022, highway=footway, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8560237" lon="4.4649429" />
+      <trkpt lat="50.8559977" lon="4.4649385" />
+      <trkpt lat="50.8559782" lon="4.4649023" />
+      <trkpt lat="50.8559711" lon="4.4649019" />
+      <trkpt lat="50.8559625" lon="4.4649013" />
+      <trkpt lat="50.8559316" lon="4.4648994" />
+      <trkpt lat="50.8559032" lon="4.4648956" />
+      <trkpt lat="50.8558701" lon="4.4648884" />
+      <trkpt lat="50.8558319" lon="4.4648814" />
+      <trkpt lat="50.8558257" lon="4.4649569" />
+      <trkpt lat="50.8558249" lon="4.4649677" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504801023</name>
+    <desc>gemeente=Kraainem, osm_way_id=504801023, highway=footway, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8560177" lon="4.4651364" />
+      <trkpt lat="50.8560184" lon="4.4651274" />
+      <trkpt lat="50.8560219" lon="4.4650752" />
+      <trkpt lat="50.8560257" lon="4.4650230" />
+      <trkpt lat="50.8560265" lon="4.4650106" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504801024</name>
+    <desc>gemeente=Kraainem, osm_way_id=504801024, highway=footway, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8560265" lon="4.4650106" />
+      <trkpt lat="50.8560270" lon="4.4649989" />
+      <trkpt lat="50.8560237" lon="4.4649429" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 504801030</name>
+    <desc>gemeente=Kraainem, osm_way_id=504801030, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8560328" lon="4.4640374" />
+      <trkpt lat="50.8559821" lon="4.4640362" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515227511</name>
+    <desc>gemeente=Kraainem, osm_way_id=515227511, highway=footway, surface=wood, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.8620607" lon="4.4638495" />
+      <trkpt lat="50.8620738" lon="4.4638469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515227512</name>
+    <desc>gemeente=Kraainem, osm_way_id=515227512, highway=footway, surface=wood, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.8620674" lon="4.4640125" />
+      <trkpt lat="50.8620798" lon="4.4640102" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515227513</name>
+    <desc>gemeente=Kraainem, osm_way_id=515227513, highway=footway, surface=wood, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.8620217" lon="4.4640199" />
+      <trkpt lat="50.8620674" lon="4.4640125" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515227515</name>
+    <desc>gemeente=Kraainem, osm_way_id=515227515, highway=footway, surface=wood, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.8620122" lon="4.4638576" />
+      <trkpt lat="50.8620607" lon="4.4638495" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515227517</name>
+    <desc>gemeente=Kraainem, osm_way_id=515227517, highway=footway, surface=wood, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.8620463" lon="4.4637820" />
+      <trkpt lat="50.8620578" lon="4.4637795" />
+      <trkpt lat="50.8620607" lon="4.4638495" />
+      <trkpt lat="50.8620674" lon="4.4640125" />
+      <trkpt lat="50.8620700" lon="4.4640765" />
+      <trkpt lat="50.8620242" lon="4.4640809" />
+      <trkpt lat="50.8620217" lon="4.4640199" />
+      <trkpt lat="50.8620206" lon="4.4639916" />
+      <trkpt lat="50.8620122" lon="4.4638576" />
+      <trkpt lat="50.8620080" lon="4.4637899" />
+      <trkpt lat="50.8620463" lon="4.4637820" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkhoflaan</name>
+    <desc>gemeente=Kraainem, osm_way_id=554315872, highway=track, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8581393" lon="4.4771649" />
+      <trkpt lat="50.8583959" lon="4.4763709" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 566422648</name>
+    <desc>gemeente=Kraainem, osm_way_id=566422648, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8464706" lon="4.4673293" />
+      <trkpt lat="50.8464646" lon="4.4673905" />
+      <trkpt lat="50.8464611" lon="4.4674306" />
+      <trkpt lat="50.8464563" lon="4.4674801" />
+      <trkpt lat="50.8463790" lon="4.4680218" />
+      <trkpt lat="50.8462630" lon="4.4687976" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 570541922</name>
+    <desc>gemeente=Kraainem, osm_way_id=570541922, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8644761" lon="4.4640529" />
+      <trkpt lat="50.8644324" lon="4.4640353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 570541923</name>
+    <desc>gemeente=Kraainem, osm_way_id=570541923, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8647749" lon="4.4640670" />
+      <trkpt lat="50.8647503" lon="4.4640646" />
+      <trkpt lat="50.8644926" lon="4.4640577" />
+      <trkpt lat="50.8644761" lon="4.4640529" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 570687534</name>
+    <desc>gemeente=Kraainem, osm_way_id=570687534, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8613157" lon="4.4584417" />
+      <trkpt lat="50.8613087" lon="4.4584471" />
+      <trkpt lat="50.8612888" lon="4.4584627" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 570687644</name>
+    <desc>gemeente=Kraainem, osm_way_id=570687644, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8619692" lon="4.4571635" />
+      <trkpt lat="50.8619529" lon="4.4571729" />
+      <trkpt lat="50.8619351" lon="4.4571883" />
+      <trkpt lat="50.8619186" lon="4.4572091" />
+      <trkpt lat="50.8619021" lon="4.4572393" />
+      <trkpt lat="50.8618851" lon="4.4572762" />
+      <trkpt lat="50.8618775" lon="4.4573037" />
+      <trkpt lat="50.8618707" lon="4.4573352" />
+      <trkpt lat="50.8618674" lon="4.4573613" />
+      <trkpt lat="50.8618669" lon="4.4573762" />
+      <trkpt lat="50.8618663" lon="4.4574226" />
+      <trkpt lat="50.8618657" lon="4.4574706" />
+      <trkpt lat="50.8618648" lon="4.4575273" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 570687645</name>
+    <desc>gemeente=Kraainem, osm_way_id=570687645, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8619135" lon="4.4570854" />
+      <trkpt lat="50.8619133" lon="4.4570693" />
+      <trkpt lat="50.8619173" lon="4.4570532" />
+      <trkpt lat="50.8619234" lon="4.4570428" />
+      <trkpt lat="50.8619292" lon="4.4570317" />
+      <trkpt lat="50.8619323" lon="4.4570214" />
+      <trkpt lat="50.8619340" lon="4.4569999" />
+      <trkpt lat="50.8619340" lon="4.4569898" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 570687646</name>
+    <desc>gemeente=Kraainem, osm_way_id=570687646, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8617814" lon="4.4571409" />
+      <trkpt lat="50.8617905" lon="4.4571518" />
+      <trkpt lat="50.8618005" lon="4.4571598" />
+      <trkpt lat="50.8618090" lon="4.4571625" />
+      <trkpt lat="50.8618161" lon="4.4571637" />
+      <trkpt lat="50.8618316" lon="4.4571410" />
+      <trkpt lat="50.8618386" lon="4.4571296" />
+      <trkpt lat="50.8618487" lon="4.4571176" />
+      <trkpt lat="50.8618623" lon="4.4571105" />
+      <trkpt lat="50.8618841" lon="4.4570958" />
+      <trkpt lat="50.8619135" lon="4.4570854" />
+      <trkpt lat="50.8619196" lon="4.4571018" />
+      <trkpt lat="50.8619285" lon="4.4571162" />
+      <trkpt lat="50.8619495" lon="4.4571330" />
+      <trkpt lat="50.8619581" lon="4.4571407" />
+      <trkpt lat="50.8619651" lon="4.4571511" />
+      <trkpt lat="50.8619692" lon="4.4571635" />
+      <trkpt lat="50.8619706" lon="4.4571799" />
+      <trkpt lat="50.8619708" lon="4.4571984" />
+      <trkpt lat="50.8619727" lon="4.4572162" />
+      <trkpt lat="50.8619767" lon="4.4572258" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 570756870</name>
+    <desc>gemeente=Kraainem, osm_way_id=570756870, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8618161" lon="4.4571637" />
+      <trkpt lat="50.8618087" lon="4.4571779" />
+      <trkpt lat="50.8617988" lon="4.4572061" />
+      <trkpt lat="50.8617931" lon="4.4572383" />
+      <trkpt lat="50.8617857" lon="4.4572567" />
+      <trkpt lat="50.8617740" lon="4.4572678" />
+      <trkpt lat="50.8617577" lon="4.4572728" />
+      <trkpt lat="50.8617446" lon="4.4572742" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 570756873</name>
+    <desc>gemeente=Kraainem, osm_way_id=570756873, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8618674" lon="4.4573613" />
+      <trkpt lat="50.8618843" lon="4.4573493" />
+      <trkpt lat="50.8619010" lon="4.4573342" />
+      <trkpt lat="50.8619135" lon="4.4573221" />
+      <trkpt lat="50.8619357" lon="4.4572956" />
+      <trkpt lat="50.8619545" lon="4.4572671" />
+      <trkpt lat="50.8619711" lon="4.4572383" />
+      <trkpt lat="50.8619767" lon="4.4572258" />
+      <trkpt lat="50.8619835" lon="4.4572017" />
+      <trkpt lat="50.8619916" lon="4.4571712" />
+      <trkpt lat="50.8619986" lon="4.4571431" />
+      <trkpt lat="50.8620028" lon="4.4571206" />
+      <trkpt lat="50.8620045" lon="4.4571052" />
+      <trkpt lat="50.8620053" lon="4.4570861" />
+      <trkpt lat="50.8620056" lon="4.4570676" />
+      <trkpt lat="50.8620041" lon="4.4570472" />
+      <trkpt lat="50.8620003" lon="4.4570311" />
+      <trkpt lat="50.8619943" lon="4.4570163" />
+      <trkpt lat="50.8619882" lon="4.4570056" />
+      <trkpt lat="50.8619808" lon="4.4569976" />
+      <trkpt lat="50.8619723" lon="4.4569915" />
+      <trkpt lat="50.8619620" lon="4.4569868" />
+      <trkpt lat="50.8619482" lon="4.4569875" />
+      <trkpt lat="50.8619340" lon="4.4569898" />
+      <trkpt lat="50.8619141" lon="4.4569952" />
+      <trkpt lat="50.8618944" lon="4.4570043" />
+      <trkpt lat="50.8618762" lon="4.4570157" />
+      <trkpt lat="50.8618585" lon="4.4570287" />
+      <trkpt lat="50.8618363" lon="4.4570515" />
+      <trkpt lat="50.8618176" lon="4.4570743" />
+      <trkpt lat="50.8617960" lon="4.4571062" />
+      <trkpt lat="50.8617814" lon="4.4571409" />
+      <trkpt lat="50.8617664" lon="4.4571776" />
+      <trkpt lat="50.8617603" lon="4.4571980" />
+      <trkpt lat="50.8617539" lon="4.4572212" />
+      <trkpt lat="50.8617486" lon="4.4572487" />
+      <trkpt lat="50.8617446" lon="4.4572742" />
+      <trkpt lat="50.8617440" lon="4.4572782" />
+      <trkpt lat="50.8617425" lon="4.4573013" />
+      <trkpt lat="50.8617427" lon="4.4573198" />
+      <trkpt lat="50.8617457" lon="4.4573369" />
+      <trkpt lat="50.8617501" lon="4.4573529" />
+      <trkpt lat="50.8617582" lon="4.4573687" />
+      <trkpt lat="50.8617683" lon="4.4573794" />
+      <trkpt lat="50.8617808" lon="4.4573855" />
+      <trkpt lat="50.8617960" lon="4.4573905" />
+      <trkpt lat="50.8618081" lon="4.4573905" />
+      <trkpt lat="50.8618221" lon="4.4573868" />
+      <trkpt lat="50.8618388" lon="4.4573801" />
+      <trkpt lat="50.8618674" lon="4.4573613" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 27 - Sentier 27</name>
+    <desc>gemeente=Kraainem, osm_way_id=572089636, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8590174" lon="4.4601796" />
+      <trkpt lat="50.8587564" lon="4.4595701" />
+      <trkpt lat="50.8587495" lon="4.4595746" />
+      <trkpt lat="50.8584529" lon="4.4597659" />
+      <trkpt lat="50.8584106" lon="4.4597699" />
+      <trkpt lat="50.8582391" lon="4.4597197" />
+      <trkpt lat="50.8582281" lon="4.4597230" />
+      <trkpt lat="50.8582197" lon="4.4597297" />
+      <trkpt lat="50.8582133" lon="4.4597398" />
+      <trkpt lat="50.8582078" lon="4.4597599" />
+      <trkpt lat="50.8582036" lon="4.4597867" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 572113621</name>
+    <desc>gemeente=Kraainem, osm_way_id=572113621, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8642677" lon="4.4650713" />
+      <trkpt lat="50.8641956" lon="4.4651580" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 572756996</name>
+    <desc>gemeente=Kraainem, osm_way_id=572756996, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8641585" lon="4.4577351" />
+      <trkpt lat="50.8641483" lon="4.4577248" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 572829269</name>
+    <desc>gemeente=Kraainem, osm_way_id=572829269, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8641649" lon="4.4568748" />
+      <trkpt lat="50.8641521" lon="4.4568613" />
+      <trkpt lat="50.8641516" lon="4.4568547" />
+      <trkpt lat="50.8641503" lon="4.4568321" />
+      <trkpt lat="50.8641503" lon="4.4568078" />
+      <trkpt lat="50.8641511" lon="4.4567835" />
+      <trkpt lat="50.8641527" lon="4.4567629" />
+      <trkpt lat="50.8641570" lon="4.4567392" />
+      <trkpt lat="50.8641617" lon="4.4567230" />
+      <trkpt lat="50.8641667" lon="4.4567070" />
+      <trkpt lat="50.8641728" lon="4.4566926" />
+      <trkpt lat="50.8641794" lon="4.4566799" />
+      <trkpt lat="50.8641936" lon="4.4566564" />
+      <trkpt lat="50.8647570" lon="4.4557776" />
+      <trkpt lat="50.8647658" lon="4.4557654" />
+      <trkpt lat="50.8647758" lon="4.4557552" />
+      <trkpt lat="50.8647864" lon="4.4557460" />
+      <trkpt lat="50.8647994" lon="4.4557381" />
+      <trkpt lat="50.8648117" lon="4.4557317" />
+      <trkpt lat="50.8648226" lon="4.4557275" />
+      <trkpt lat="50.8648379" lon="4.4557243" />
+      <trkpt lat="50.8648533" lon="4.4557222" />
+      <trkpt lat="50.8648676" lon="4.4557220" />
+      <trkpt lat="50.8648833" lon="4.4557220" />
+      <trkpt lat="50.8649017" lon="4.4557252" />
+      <trkpt lat="50.8649201" lon="4.4557322" />
+      <trkpt lat="50.8649404" lon="4.4557429" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 573657127</name>
+    <desc>gemeente=Kraainem, osm_way_id=573657127, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8651762" lon="4.4558120" />
+      <trkpt lat="50.8651750" lon="4.4556691" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 573657134</name>
+    <desc>gemeente=Kraainem, osm_way_id=573657134, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8645934" lon="4.4587490" />
+      <trkpt lat="50.8645366" lon="4.4587453" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 573756482</name>
+    <desc>gemeente=Kraainem, osm_way_id=573756482, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8654561" lon="4.4601788" />
+      <trkpt lat="50.8654711" lon="4.4601874" />
+      <trkpt lat="50.8654785" lon="4.4601915" />
+      <trkpt lat="50.8658025" lon="4.4603761" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 886934517</name>
+    <desc>gemeente=Kraainem, osm_way_id=886934517, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8567806" lon="4.4796996" />
+      <trkpt lat="50.8567740" lon="4.4793519" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Jozef Van Hovestraat - Rue Jozef Van Hove</name>
+    <desc>gemeente=Kraainem, osm_way_id=895344715, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8647229" lon="4.4527774" />
+      <trkpt lat="50.8647765" lon="4.4528726" />
+      <trkpt lat="50.8648313" lon="4.4529697" />
+      <trkpt lat="50.8648568" lon="4.4530150" />
+      <trkpt lat="50.8649972" lon="4.4532641" />
+      <trkpt lat="50.8650029" lon="4.4532744" />
+      <trkpt lat="50.8650253" lon="4.4533152" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Woluwepad - Chemin de la Woluwe</name>
+    <desc>gemeente=Kraainem, osm_way_id=905047749, highway=path, surface=grass_paver</desc>
+    <trkseg>
+      <trkpt lat="50.8608469" lon="4.4519962" />
+      <trkpt lat="50.8607880" lon="4.4520205" />
+      <trkpt lat="50.8606332" lon="4.4521202" />
+      <trkpt lat="50.8605654" lon="4.4521614" />
+      <trkpt lat="50.8604953" lon="4.4521839" />
+      <trkpt lat="50.8602322" lon="4.4522199" />
+      <trkpt lat="50.8601352" lon="4.4521965" />
+      <trkpt lat="50.8601079" lon="4.4521815" />
+      <trkpt lat="50.8598752" lon="4.4520529" />
+      <trkpt lat="50.8595380" lon="4.4508721" />
+      <trkpt lat="50.8594937" lon="4.4507875" />
+      <trkpt lat="50.8594368" lon="4.4507153" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Woluwepad - Chemin de la Woluwe</name>
+    <desc>gemeente=Kraainem, osm_way_id=906700504, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8638719" lon="4.4532895" />
+      <trkpt lat="50.8638749" lon="4.4532793" />
+      <trkpt lat="50.8638928" lon="4.4532179" />
+      <trkpt lat="50.8638757" lon="4.4531764" />
+      <trkpt lat="50.8638049" lon="4.4530115" />
+      <trkpt lat="50.8636796" lon="4.4527468" />
+      <trkpt lat="50.8635786" lon="4.4525819" />
+      <trkpt lat="50.8634174" lon="4.4523372" />
+      <trkpt lat="50.8631463" lon="4.4520918" />
+      <trkpt lat="50.8630647" lon="4.4520256" />
+      <trkpt lat="50.8629296" lon="4.4519679" />
+      <trkpt lat="50.8626664" lon="4.4519627" />
+      <trkpt lat="50.8624425" lon="4.4519155" />
+      <trkpt lat="50.8621642" lon="4.4519437" />
+      <trkpt lat="50.8620001" lon="4.4521147" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 906700506</name>
+    <desc>gemeente=Kraainem, osm_way_id=906700506, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8618836" lon="4.4517156" />
+      <trkpt lat="50.8618572" lon="4.4517297" />
+      <trkpt lat="50.8618229" lon="4.4517463" />
+      <trkpt lat="50.8617893" lon="4.4517561" />
+      <trkpt lat="50.8617471" lon="4.4517536" />
+      <trkpt lat="50.8617084" lon="4.4517532" />
+      <trkpt lat="50.8616666" lon="4.4517491" />
+      <trkpt lat="50.8616263" lon="4.4517293" />
+      <trkpt lat="50.8615876" lon="4.4517078" />
+      <trkpt lat="50.8615584" lon="4.4516802" />
+      <trkpt lat="50.8615302" lon="4.4516437" />
+      <trkpt lat="50.8615218" lon="4.4516172" />
+      <trkpt lat="50.8615124" lon="4.4515807" />
+      <trkpt lat="50.8615130" lon="4.4515375" />
+      <trkpt lat="50.8615245" lon="4.4514946" />
+      <trkpt lat="50.8615433" lon="4.4514659" />
+      <trkpt lat="50.8615602" lon="4.4514409" />
+      <trkpt lat="50.8615800" lon="4.4514111" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapelanestraatje</name>
+    <desc>gemeente=Kraainem, osm_way_id=914818677, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8545065" lon="4.4802934" />
+      <trkpt lat="50.8544723" lon="4.4803384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 914818678</name>
+    <desc>gemeente=Kraainem, osm_way_id=914818678, highway=path, surface=unpaved, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8553377" lon="4.4811350" />
+      <trkpt lat="50.8551948" lon="4.4807229" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 914818679</name>
+    <desc>gemeente=Kraainem, osm_way_id=914818679, highway=path, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8554789" lon="4.4805978" />
+      <trkpt lat="50.8554988" lon="4.4808360" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 935818075</name>
+    <desc>gemeente=Kraainem, osm_way_id=935818075, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8348627" lon="4.4709250" />
+      <trkpt lat="50.8344362" lon="4.4712082" />
+      <trkpt lat="50.8342252" lon="4.4714866" />
+      <trkpt lat="50.8338873" lon="4.4719441" />
+      <trkpt lat="50.8336672" lon="4.4724064" />
+      <trkpt lat="50.8335953" lon="4.4726074" />
+      <trkpt lat="50.8335828" lon="4.4726308" />
+      <trkpt lat="50.8335097" lon="4.4727671" />
+      <trkpt lat="50.8334623" lon="4.4727768" />
+      <trkpt lat="50.8332905" lon="4.4728332" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 935818076</name>
+    <desc>gemeente=Kraainem, osm_way_id=935818076, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8355140" lon="4.4709710" />
+      <trkpt lat="50.8351517" lon="4.4708451" />
+      <trkpt lat="50.8348627" lon="4.4709250" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 938087452</name>
+    <desc>gemeente=Kraainem, osm_way_id=938087452, highway=footway, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8370974" lon="4.4740642" />
+      <trkpt lat="50.8367565" lon="4.4741022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 947179540</name>
+    <desc>gemeente=Kraainem, osm_way_id=947179540, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8613469" lon="4.4517728" />
+      <trkpt lat="50.8612849" lon="4.4518400" />
+      <trkpt lat="50.8612437" lon="4.4518708" />
+      <trkpt lat="50.8611803" lon="4.4519095" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 947179542</name>
+    <desc>gemeente=Kraainem, osm_way_id=947179542, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8614513" lon="4.4516644" />
+      <trkpt lat="50.8615218" lon="4.4516172" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 968426985</name>
+    <desc>gemeente=Kraainem, osm_way_id=968426985, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8587530" lon="4.4595882" />
+      <trkpt lat="50.8587495" lon="4.4595746" />
+      <trkpt lat="50.8587414" lon="4.4595434" />
+      <trkpt lat="50.8588768" lon="4.4594093" />
+      <trkpt lat="50.8591088" lon="4.4591625" />
+      <trkpt lat="50.8594338" lon="4.4587843" />
+      <trkpt lat="50.8591714" lon="4.4582479" />
+      <trkpt lat="50.8587228" lon="4.4588326" />
+      <trkpt lat="50.8585890" lon="4.4589775" />
+      <trkpt lat="50.8583113" lon="4.4593369" />
+      <trkpt lat="50.8581793" lon="4.4594254" />
+      <trkpt lat="50.8581014" lon="4.4595810" />
+      <trkpt lat="50.8580387" lon="4.4596427" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 968426986</name>
+    <desc>gemeente=Kraainem, osm_way_id=968426986, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8580387" lon="4.4596427" />
+      <trkpt lat="50.8582214" lon="4.4597109" />
+      <trkpt lat="50.8582281" lon="4.4597230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 27 - Sentier 27</name>
+    <desc>gemeente=Kraainem, osm_way_id=1105450427, highway=path, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8555883" lon="4.4608164" />
+      <trkpt lat="50.8557500" lon="4.4606986" />
+      <trkpt lat="50.8563271" lon="4.4603109" />
+      <trkpt lat="50.8568183" lon="4.4599805" />
+      <trkpt lat="50.8568524" lon="4.4599751" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1145685607</name>
+    <desc>gemeente=Kraainem, osm_way_id=1145685607, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8541191" lon="4.4751381" />
+      <trkpt lat="50.8539993" lon="4.4755517" />
+      <trkpt lat="50.8539107" lon="4.4756727" />
+      <trkpt lat="50.8531069" lon="4.4760632" />
+      <trkpt lat="50.8527475" lon="4.4761979" />
+      <trkpt lat="50.8522540" lon="4.4763575" />
+      <trkpt lat="50.8519505" lon="4.4764622" />
+      <trkpt lat="50.8519380" lon="4.4764376" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1153614642</name>
+    <desc>gemeente=Kraainem, osm_way_id=1153614642, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8653641" lon="4.4551481" />
+      <trkpt lat="50.8654134" lon="4.4550357" />
+      <trkpt lat="50.8654429" lon="4.4549653" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 27 - Sentier 27</name>
+    <desc>gemeente=Kraainem, osm_way_id=1203981092, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8580387" lon="4.4596427" />
+      <trkpt lat="50.8577881" lon="4.4595675" />
+      <trkpt lat="50.8571583" lon="4.4599699" />
+      <trkpt lat="50.8571374" lon="4.4598978" />
+      <trkpt lat="50.8570641" lon="4.4598041" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Woluwepad - Chemin de la Woluwe</name>
+    <desc>gemeente=Kraainem, osm_way_id=1279900843, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8611803" lon="4.4519095" />
+      <trkpt lat="50.8611181" lon="4.4519349" />
+      <trkpt lat="50.8610712" lon="4.4519187" />
+      <trkpt lat="50.8608872" lon="4.4520040" />
+      <trkpt lat="50.8608469" lon="4.4519962" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Woluwepad - Chemin de la Woluwe</name>
+    <desc>gemeente=Kraainem, osm_way_id=1279900857, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8619588" lon="4.4521112" />
+      <trkpt lat="50.8619121" lon="4.4521038" />
+      <trkpt lat="50.8615093" lon="4.4520494" />
+      <trkpt lat="50.8611803" lon="4.4519095" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1359724338</name>
+    <desc>gemeente=Kraainem, osm_way_id=1359724338, highway=footway, surface=sand, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8530550" lon="4.4614139" />
+      <trkpt lat="50.8529352" lon="4.4615535" />
+      <trkpt lat="50.8528650" lon="4.4615746" />
+      <trkpt lat="50.8528755" lon="4.4616446" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1359724339</name>
+    <desc>gemeente=Kraainem, osm_way_id=1359724339, highway=footway, surface=sand, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8528755" lon="4.4616446" />
+      <trkpt lat="50.8528831" lon="4.4616941" />
+      <trkpt lat="50.8528920" lon="4.4617508" />
+    </trkseg>
+  </trk>
+</gpx>

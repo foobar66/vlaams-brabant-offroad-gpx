@@ -1,0 +1,4480 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Heukenweg - Chemin Heuken</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=23104964, highway=track, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7475259" lon="4.3797871" />
+      <trkpt lat="50.7476467" lon="4.3797549" />
+      <trkpt lat="50.7478344" lon="4.3797168" />
+      <trkpt lat="50.7479221" lon="4.3797103" />
+      <trkpt lat="50.7480572" lon="4.3797145" />
+      <trkpt lat="50.7481825" lon="4.3797532" />
+      <trkpt lat="50.7482719" lon="4.3798163" />
+      <trkpt lat="50.7483449" lon="4.3799047" />
+      <trkpt lat="50.7484393" lon="4.3801213" />
+      <trkpt lat="50.7486878" lon="4.3807027" />
+      <trkpt lat="50.7487907" lon="4.3810396" />
+      <trkpt lat="50.7489023" lon="4.3814402" />
+      <trkpt lat="50.7489717" lon="4.3816599" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lange Dreef - Drève Longue</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=23171038, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7328121" lon="4.3696245" />
+      <trkpt lat="50.7323177" lon="4.3699445" />
+      <trkpt lat="50.7309628" lon="4.3707783" />
+      <trkpt lat="50.7294661" lon="4.3717689" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heymansdries</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=23171042, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7299622" lon="4.3759114" />
+      <trkpt lat="50.7314171" lon="4.3727793" />
+      <trkpt lat="50.7316658" lon="4.3722168" />
+      <trkpt lat="50.7325203" lon="4.3702418" />
+      <trkpt lat="50.7328121" lon="4.3696245" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Krommeweg - Chemin Courbe</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=23171133, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7399867" lon="4.3534683" />
+      <trkpt lat="50.7399993" lon="4.3534049" />
+      <trkpt lat="50.7400055" lon="4.3533741" />
+      <trkpt lat="50.7401243" lon="4.3528518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hof-ten-Hout</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=23237725, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7298955" lon="4.3546945" />
+      <trkpt lat="50.7340630" lon="4.3540662" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Framboisiers - Frambozendreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=24396023, highway=path, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7688817" lon="4.4199362" />
+      <trkpt lat="50.7686024" lon="4.4200296" />
+      <trkpt lat="50.7683626" lon="4.4202053" />
+      <trkpt lat="50.7682403" lon="4.4202512" />
+      <trkpt lat="50.7681264" lon="4.4202374" />
+      <trkpt lat="50.7679782" lon="4.4201927" />
+      <trkpt lat="50.7678442" lon="4.4200635" />
+      <trkpt lat="50.7677064" lon="4.4200080" />
+      <trkpt lat="50.7673770" lon="4.4200789" />
+      <trkpt lat="50.7671872" lon="4.4201845" />
+      <trkpt lat="50.7665535" lon="4.4206486" />
+      <trkpt lat="50.7662543" lon="4.4209813" />
+      <trkpt lat="50.7658978" lon="4.4212656" />
+      <trkpt lat="50.7645215" lon="4.4214955" />
+      <trkpt lat="50.7644248" lon="4.4214982" />
+      <trkpt lat="50.7642636" lon="4.4214244" />
+      <trkpt lat="50.7641262" lon="4.4213077" />
+      <trkpt lat="50.7640264" lon="4.4211574" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève de l'Infante - Infantedreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=24396026, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7704114" lon="4.4178795" />
+      <trkpt lat="50.7705258" lon="4.4171328" />
+      <trkpt lat="50.7707522" lon="4.4156905" />
+      <trkpt lat="50.7708682" lon="4.4152046" />
+      <trkpt lat="50.7709757" lon="4.4149606" />
+      <trkpt lat="50.7711217" lon="4.4147009" />
+      <trkpt lat="50.7713258" lon="4.4144284" />
+      <trkpt lat="50.7716307" lon="4.4141596" />
+      <trkpt lat="50.7719418" lon="4.4138614" />
+      <trkpt lat="50.7720741" lon="4.4137024" />
+      <trkpt lat="50.7721784" lon="4.4134565" />
+      <trkpt lat="50.7722927" lon="4.4131473" />
+      <trkpt lat="50.7723851" lon="4.4129238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Puntgeveldreef - Drève de Mon-Pignon</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=24450941, highway=track, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7397781" lon="4.4111037" />
+      <trkpt lat="50.7398202" lon="4.4111086" />
+      <trkpt lat="50.7398634" lon="4.4111538" />
+      <trkpt lat="50.7398797" lon="4.4112202" />
+      <trkpt lat="50.7398860" lon="4.4112700" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=24451066, highway=track, surface=cobblestone, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7637099" lon="4.3830294" />
+      <trkpt lat="50.7637427" lon="4.3831446" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 24453107</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=24453107, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7401446" lon="4.4123725" />
+      <trkpt lat="50.7400706" lon="4.4123320" />
+      <trkpt lat="50.7400295" lon="4.4122921" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rue de la Main - Handstraat</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=25454368, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7425836" lon="4.3805935" />
+      <trkpt lat="50.7426742" lon="4.3805755" />
+      <trkpt lat="50.7429154" lon="4.3806865" />
+      <trkpt lat="50.7430938" lon="4.3807748" />
+      <trkpt lat="50.7433716" lon="4.3808388" />
+      <trkpt lat="50.7435634" lon="4.3808908" />
+      <trkpt lat="50.7438018" lon="4.3808834" />
+      <trkpt lat="50.7441659" lon="4.3808367" />
+      <trkpt lat="50.7442134" lon="4.3808302" />
+      <trkpt lat="50.7442521" lon="4.3807925" />
+      <trkpt lat="50.7442869" lon="4.3807053" />
+      <trkpt lat="50.7443575" lon="4.3803830" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 27848430</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=27848430, highway=track, surface=unhewn_cobblestone, tracktype=grade2, smoothness=bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7257852" lon="4.3315808" />
+      <trkpt lat="50.7257390" lon="4.3316293" />
+      <trkpt lat="50.7256945" lon="4.3316740" />
+      <trkpt lat="50.7256519" lon="4.3317186" />
+      <trkpt lat="50.7255405" lon="4.3318580" />
+      <trkpt lat="50.7254324" lon="4.3319902" />
+      <trkpt lat="50.7253744" lon="4.3320562" />
+      <trkpt lat="50.7253448" lon="4.3320758" />
+      <trkpt lat="50.7253117" lon="4.3320866" />
+      <trkpt lat="50.7252708" lon="4.3320890" />
+      <trkpt lat="50.7252219" lon="4.3320616" />
+      <trkpt lat="50.7251436" lon="4.3319990" />
+      <trkpt lat="50.7251089" lon="4.3319567" />
+      <trkpt lat="50.7250273" lon="4.3318668" />
+      <trkpt lat="50.7249890" lon="4.3318181" />
+      <trkpt lat="50.7249519" lon="4.3317778" />
+      <trkpt lat="50.7249117" lon="4.3317497" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Chemin du Roton</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=28411254, highway=path, surface=compacted, mtb:scale=0, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7113798" lon="4.3439008" />
+      <trkpt lat="50.7114226" lon="4.3438045" />
+      <trkpt lat="50.7116363" lon="4.3433728" />
+      <trkpt lat="50.7123252" lon="4.3419881" />
+      <trkpt lat="50.7126131" lon="4.3414007" />
+      <trkpt lat="50.7127498" lon="4.3411379" />
+      <trkpt lat="50.7134066" lon="4.3398197" />
+      <trkpt lat="50.7137485" lon="4.3391334" />
+      <trkpt lat="50.7139787" lon="4.3386759" />
+      <trkpt lat="50.7141732" lon="4.3383147" />
+      <trkpt lat="50.7143069" lon="4.3379642" />
+      <trkpt lat="50.7143896" lon="4.3376781" />
+      <trkpt lat="50.7144662" lon="4.3373562" />
+      <trkpt lat="50.7145427" lon="4.3370464" />
+      <trkpt lat="50.7146379" lon="4.3367625" />
+      <trkpt lat="50.7148094" lon="4.3362993" />
+      <trkpt lat="50.7148934" lon="4.3360623" />
+      <trkpt lat="50.7149774" lon="4.3358374" />
+      <trkpt lat="50.7150645" lon="4.3356587" />
+      <trkpt lat="50.7151957" lon="4.3354535" />
+      <trkpt lat="50.7153355" lon="4.3352392" />
+      <trkpt lat="50.7154397" lon="4.3350837" />
+      <trkpt lat="50.7155295" lon="4.3349645" />
+      <trkpt lat="50.7156416" lon="4.3348673" />
+      <trkpt lat="50.7157733" lon="4.3347921" />
+      <trkpt lat="50.7158951" lon="4.3347444" />
+      <trkpt lat="50.7160365" lon="4.3347262" />
+      <trkpt lat="50.7161223" lon="4.3347445" />
+      <trkpt lat="50.7162131" lon="4.3348102" />
+      <trkpt lat="50.7163437" lon="4.3350015" />
+      <trkpt lat="50.7164293" lon="4.3351454" />
+      <trkpt lat="50.7164972" lon="4.3352638" />
+      <trkpt lat="50.7165502" lon="4.3353385" />
+      <trkpt lat="50.7165959" lon="4.3353590" />
+      <trkpt lat="50.7166755" lon="4.3353121" />
+      <trkpt lat="50.7167472" lon="4.3352310" />
+      <trkpt lat="50.7169251" lon="4.3350010" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29223676</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=29223676, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7474899" lon="4.3974039" />
+      <trkpt lat="50.7473668" lon="4.3972328" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lange Dreef - Drève Longue</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=30702526, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7294661" lon="4.3717689" />
+      <trkpt lat="50.7281024" lon="4.3721809" />
+      <trkpt lat="50.7275015" lon="4.3723262" />
+      <trkpt lat="50.7272008" lon="4.3724256" />
+      <trkpt lat="50.7269255" lon="4.3725008" />
+      <trkpt lat="50.7267556" lon="4.3725287" />
+      <trkpt lat="50.7265785" lon="4.3725324" />
+      <trkpt lat="50.7253129" lon="4.3724551" />
+      <trkpt lat="50.7247488" lon="4.3724256" />
+      <trkpt lat="50.7243425" lon="4.3723808" />
+      <trkpt lat="50.7240193" lon="4.3723041" />
+      <trkpt lat="50.7236304" lon="4.3722581" />
+      <trkpt lat="50.7229978" lon="4.3722768" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 32890416</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=32890416, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7453567" lon="4.3640502" />
+      <trkpt lat="50.7452236" lon="4.3641395" />
+      <trkpt lat="50.7450908" lon="4.3642464" />
+      <trkpt lat="50.7449094" lon="4.3643796" />
+      <trkpt lat="50.7446799" lon="4.3645635" />
+      <trkpt lat="50.7442654" lon="4.3649947" />
+      <trkpt lat="50.7440323" lon="4.3652736" />
+      <trkpt lat="50.7434281" lon="4.3659603" />
+      <trkpt lat="50.7431636" lon="4.3662489" />
+      <trkpt lat="50.7430632" lon="4.3664395" />
+      <trkpt lat="50.7430493" lon="4.3665552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 33127702</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=33127702, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7542529" lon="4.3586190" />
+      <trkpt lat="50.7542396" lon="4.3585653" />
+      <trkpt lat="50.7542546" lon="4.3584452" />
+      <trkpt lat="50.7542737" lon="4.3583792" />
+      <trkpt lat="50.7543126" lon="4.3583380" />
+      <trkpt lat="50.7543914" lon="4.3582758" />
+      <trkpt lat="50.7544763" lon="4.3582022" />
+      <trkpt lat="50.7545186" lon="4.3581354" />
+      <trkpt lat="50.7545435" lon="4.3581006" />
+      <trkpt lat="50.7545485" lon="4.3580290" />
+      <trkpt lat="50.7545253" lon="4.3579547" />
+      <trkpt lat="50.7544858" lon="4.3578990" />
+      <trkpt lat="50.7544532" lon="4.3578767" />
+      <trkpt lat="50.7543984" lon="4.3578466" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 33127706</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=33127706, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7542529" lon="4.3586190" />
+      <trkpt lat="50.7542559" lon="4.3588314" />
+      <trkpt lat="50.7542939" lon="4.3590374" />
+      <trkpt lat="50.7543048" lon="4.3592777" />
+      <trkpt lat="50.7542793" lon="4.3593810" />
+      <trkpt lat="50.7542503" lon="4.3594601" />
+      <trkpt lat="50.7542038" lon="4.3595536" />
+      <trkpt lat="50.7541347" lon="4.3596675" />
+      <trkpt lat="50.7540604" lon="4.3597241" />
+      <trkpt lat="50.7539850" lon="4.3597386" />
+      <trkpt lat="50.7539192" lon="4.3597412" />
+      <trkpt lat="50.7538255" lon="4.3596925" />
+      <trkpt lat="50.7537477" lon="4.3596142" />
+      <trkpt lat="50.7536882" lon="4.3594998" />
+      <trkpt lat="50.7536684" lon="4.3594324" />
+      <trkpt lat="50.7536596" lon="4.3593292" />
+      <trkpt lat="50.7536664" lon="4.3592256" />
+      <trkpt lat="50.7536846" lon="4.3591504" />
+      <trkpt lat="50.7537292" lon="4.3589968" />
+      <trkpt lat="50.7537530" lon="4.3588965" />
+      <trkpt lat="50.7537619" lon="4.3588221" />
+      <trkpt lat="50.7537702" lon="4.3586990" />
+      <trkpt lat="50.7537767" lon="4.3585794" />
+      <trkpt lat="50.7537838" lon="4.3584739" />
+      <trkpt lat="50.7537981" lon="4.3584182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=33288263, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes, access=forestry</desc>
+    <trkseg>
+      <trkpt lat="50.7703694" lon="4.4060253" />
+      <trkpt lat="50.7704060" lon="4.4061274" />
+      <trkpt lat="50.7706790" lon="4.4070516" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Waterloopad - Sentier de Waterloo</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=35096633, highway=path, surface=compacted, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7633188" lon="4.3833488" />
+      <trkpt lat="50.7635114" lon="4.3832710" />
+      <trkpt lat="50.7636710" lon="4.3831954" />
+      <trkpt lat="50.7637427" lon="4.3831446" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Waterloopad - Sentier de Waterloo</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=35096634, highway=path, surface=compacted, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7633188" lon="4.3833488" />
+      <trkpt lat="50.7632533" lon="4.3833719" />
+      <trkpt lat="50.7631642" lon="4.3834457" />
+      <trkpt lat="50.7630626" lon="4.3834495" />
+      <trkpt lat="50.7625058" lon="4.3835846" />
+      <trkpt lat="50.7622111" lon="4.3836918" />
+      <trkpt lat="50.7621346" lon="4.3837250" />
+      <trkpt lat="50.7620310" lon="4.3838244" />
+      <trkpt lat="50.7619324" lon="4.3838673" />
+      <trkpt lat="50.7617957" lon="4.3839168" />
+      <trkpt lat="50.7617018" lon="4.3839536" />
+      <trkpt lat="50.7616100" lon="4.3840235" />
+      <trkpt lat="50.7614927" lon="4.3840551" />
+      <trkpt lat="50.7613875" lon="4.3840670" />
+      <trkpt lat="50.7611968" lon="4.3840826" />
+      <trkpt lat="50.7610883" lon="4.3841275" />
+      <trkpt lat="50.7609776" lon="4.3841491" />
+      <trkpt lat="50.7608362" lon="4.3842495" />
+      <trkpt lat="50.7606887" lon="4.3843111" />
+      <trkpt lat="50.7605377" lon="4.3843511" />
+      <trkpt lat="50.7603628" lon="4.3844223" />
+      <trkpt lat="50.7602098" lon="4.3844990" />
+      <trkpt lat="50.7599083" lon="4.3845818" />
+      <trkpt lat="50.7598221" lon="4.3846150" />
+      <trkpt lat="50.7597265" lon="4.3846817" />
+      <trkpt lat="50.7596893" lon="4.3847076" />
+      <trkpt lat="50.7596510" lon="4.3847208" />
+      <trkpt lat="50.7595828" lon="4.3847362" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Varkensdreef - Drève des Cochons</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=38180948, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7303645" lon="4.3780595" />
+      <trkpt lat="50.7300018" lon="4.3761397" />
+      <trkpt lat="50.7299622" lon="4.3759114" />
+      <trkpt lat="50.7299431" lon="4.3757532" />
+      <trkpt lat="50.7294661" lon="4.3717689" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Gravendreef - Drève des Comtes</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=38180949, highway=path, surface=unpaved, mtb:scale=0, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7294661" lon="4.3717689" />
+      <trkpt lat="50.7294604" lon="4.3716948" />
+      <trkpt lat="50.7293790" lon="4.3708641" />
+      <trkpt lat="50.7292817" lon="4.3702791" />
+      <trkpt lat="50.7291123" lon="4.3696373" />
+      <trkpt lat="50.7289149" lon="4.3688647" />
+      <trkpt lat="50.7286385" lon="4.3678568" />
+      <trkpt lat="50.7285556" lon="4.3675201" />
+      <trkpt lat="50.7281361" lon="4.3653138" />
+      <trkpt lat="50.7280361" lon="4.3647315" />
+      <trkpt lat="50.7280161" lon="4.3646409" />
+      <trkpt lat="50.7279996" lon="4.3646107" />
+      <trkpt lat="50.7279631" lon="4.3645366" />
+      <trkpt lat="50.7279509" lon="4.3644459" />
+      <trkpt lat="50.7279405" lon="4.3642221" />
+      <trkpt lat="50.7277923" lon="4.3633013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>de Castonierlaan - Avenue de Castonier</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39443240, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7614867" lon="4.3653097" />
+      <trkpt lat="50.7615263" lon="4.3654013" />
+      <trkpt lat="50.7625692" lon="4.3678139" />
+      <trkpt lat="50.7625930" lon="4.3678690" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39443241</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39443241, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7639115" lon="4.3709664" />
+      <trkpt lat="50.7639155" lon="4.3710923" />
+      <trkpt lat="50.7639046" lon="4.3711507" />
+      <trkpt lat="50.7638735" lon="4.3711910" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>de Castonierlaan - Avenue de Castonier</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39443243, highway=path, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7625930" lon="4.3678690" />
+      <trkpt lat="50.7626209" lon="4.3679238" />
+      <trkpt lat="50.7639115" lon="4.3709664" />
+      <trkpt lat="50.7650790" lon="4.3736421" />
+      <trkpt lat="50.7655385" lon="4.3747226" />
+      <trkpt lat="50.7655857" lon="4.3748361" />
+      <trkpt lat="50.7656470" lon="4.3747625" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39443244</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39443244, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7625930" lon="4.3678690" />
+      <trkpt lat="50.7625290" lon="4.3679042" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hangeikweg</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39444538, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7398939" lon="4.3463712" />
+      <trkpt lat="50.7398122" lon="4.3462272" />
+      <trkpt lat="50.7395586" lon="4.3455702" />
+      <trkpt lat="50.7394577" lon="4.3453088" />
+      <trkpt lat="50.7392569" lon="4.3447888" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39472256</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39472256, highway=bridleway, surface=compacted, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7657556" lon="4.3901906" />
+      <trkpt lat="50.7642677" lon="4.3916212" />
+      <trkpt lat="50.7638725" lon="4.3920073" />
+      <trkpt lat="50.7634869" lon="4.3923693" />
+      <trkpt lat="50.7619135" lon="4.3938703" />
+      <trkpt lat="50.7612653" lon="4.3945445" />
+      <trkpt lat="50.7609773" lon="4.3948518" />
+      <trkpt lat="50.7607733" lon="4.3951319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39472257</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39472257, highway=bridleway, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7634869" lon="4.3923693" />
+      <trkpt lat="50.7632250" lon="4.3913977" />
+      <trkpt lat="50.7629292" lon="4.3902295" />
+      <trkpt lat="50.7627327" lon="4.3894742" />
+      <trkpt lat="50.7626817" lon="4.3892584" />
+      <trkpt lat="50.7626173" lon="4.3890550" />
+      <trkpt lat="50.7625798" lon="4.3889485" />
+      <trkpt lat="50.7625147" lon="4.3888747" />
+      <trkpt lat="50.7624112" lon="4.3888573" />
+      <trkpt lat="50.7620936" lon="4.3886410" />
+      <trkpt lat="50.7618369" lon="4.3884055" />
+      <trkpt lat="50.7616039" lon="4.3882373" />
+      <trkpt lat="50.7614149" lon="4.3880632" />
+      <trkpt lat="50.7613580" lon="4.3880274" />
+      <trkpt lat="50.7612450" lon="4.3879753" />
+      <trkpt lat="50.7611221" lon="4.3879310" />
+      <trkpt lat="50.7610126" lon="4.3878651" />
+      <trkpt lat="50.7608938" lon="4.3877971" />
+      <trkpt lat="50.7608263" lon="4.3877124" />
+      <trkpt lat="50.7607317" lon="4.3875572" />
+      <trkpt lat="50.7605976" lon="4.3872187" />
+      <trkpt lat="50.7605255" lon="4.3868704" />
+      <trkpt lat="50.7604251" lon="4.3865200" />
+      <trkpt lat="50.7603419" lon="4.3862230" />
+      <trkpt lat="50.7602414" lon="4.3859133" />
+      <trkpt lat="50.7601338" lon="4.3856469" />
+      <trkpt lat="50.7600890" lon="4.3855527" />
+      <trkpt lat="50.7600277" lon="4.3855272" />
+      <trkpt lat="50.7599312" lon="4.3854831" />
+      <trkpt lat="50.7598621" lon="4.3853987" />
+      <trkpt lat="50.7597266" lon="4.3853353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Botermansdelleweg - Sentier du Botermans</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39472260, highway=path, surface=compacted, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7585738" lon="4.3856048" />
+      <trkpt lat="50.7585977" lon="4.3858127" />
+      <trkpt lat="50.7587168" lon="4.3862222" />
+      <trkpt lat="50.7588886" lon="4.3868928" />
+      <trkpt lat="50.7590094" lon="4.3873580" />
+      <trkpt lat="50.7591856" lon="4.3879312" />
+      <trkpt lat="50.7592245" lon="4.3882689" />
+      <trkpt lat="50.7592065" lon="4.3886537" />
+      <trkpt lat="50.7591723" lon="4.3892569" />
+      <trkpt lat="50.7590889" lon="4.3898890" />
+      <trkpt lat="50.7589859" lon="4.3905719" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39472262</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39472262, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7559754" lon="4.3876277" />
+      <trkpt lat="50.7559789" lon="4.3877420" />
+      <trkpt lat="50.7559827" lon="4.3878682" />
+      <trkpt lat="50.7559785" lon="4.3881388" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39472265</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39472265, highway=bridleway, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7590495" lon="4.4052417" />
+      <trkpt lat="50.7592843" lon="4.4055332" />
+      <trkpt lat="50.7593700" lon="4.4055907" />
+      <trkpt lat="50.7594169" lon="4.4055846" />
+      <trkpt lat="50.7594614" lon="4.4055317" />
+      <trkpt lat="50.7595639" lon="4.4054033" />
+      <trkpt lat="50.7596361" lon="4.4053606" />
+      <trkpt lat="50.7597582" lon="4.4053546" />
+      <trkpt lat="50.7599573" lon="4.4053591" />
+      <trkpt lat="50.7600629" lon="4.4053333" />
+      <trkpt lat="50.7602938" lon="4.4052179" />
+      <trkpt lat="50.7603877" lon="4.4051881" />
+      <trkpt lat="50.7604854" lon="4.4051772" />
+      <trkpt lat="50.7606323" lon="4.4051548" />
+      <trkpt lat="50.7607247" lon="4.4051306" />
+      <trkpt lat="50.7608027" lon="4.4050791" />
+      <trkpt lat="50.7609506" lon="4.4049724" />
+      <trkpt lat="50.7610263" lon="4.4049353" />
+      <trkpt lat="50.7610869" lon="4.4048691" />
+      <trkpt lat="50.7612827" lon="4.4046625" />
+      <trkpt lat="50.7615540" lon="4.4043235" />
+      <trkpt lat="50.7617216" lon="4.4040438" />
+      <trkpt lat="50.7619794" lon="4.4036746" />
+      <trkpt lat="50.7621119" lon="4.4033681" />
+      <trkpt lat="50.7621768" lon="4.4031481" />
+      <trkpt lat="50.7622793" lon="4.4029271" />
+      <trkpt lat="50.7624143" lon="4.4025909" />
+      <trkpt lat="50.7625033" lon="4.4024057" />
+      <trkpt lat="50.7626207" lon="4.4022330" />
+      <trkpt lat="50.7626974" lon="4.4020760" />
+      <trkpt lat="50.7627907" lon="4.4018394" />
+      <trkpt lat="50.7628529" lon="4.4017335" />
+      <trkpt lat="50.7629529" lon="4.4016117" />
+      <trkpt lat="50.7629998" lon="4.4015307" />
+      <trkpt lat="50.7630807" lon="4.4013594" />
+      <trkpt lat="50.7631396" lon="4.4012696" />
+      <trkpt lat="50.7632213" lon="4.4011823" />
+      <trkpt lat="50.7633146" lon="4.4011194" />
+      <trkpt lat="50.7634730" lon="4.4010472" />
+      <trkpt lat="50.7635785" lon="4.4009819" />
+      <trkpt lat="50.7636478" lon="4.4009184" />
+      <trkpt lat="50.7637101" lon="4.4008543" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève de Lorraine - Lorreinendreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39723656, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7657020" lon="4.3984842" />
+      <trkpt lat="50.7676149" lon="4.3966756" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lorrainelaan - Drève de Lorraine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=39723658, highway=path, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7559079" lon="4.4061980" />
+      <trkpt lat="50.7575350" lon="4.4055733" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 42024219</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=42024219, highway=path, surface=compacted, mtb:scale=0</desc>
+    <trkseg>
+      <trkpt lat="50.7340630" lon="4.3540662" />
+      <trkpt lat="50.7341283" lon="4.3539538" />
+      <trkpt lat="50.7348190" lon="4.3527062" />
+      <trkpt lat="50.7349258" lon="4.3524024" />
+      <trkpt lat="50.7359351" lon="4.3504376" />
+      <trkpt lat="50.7360025" lon="4.3501773" />
+      <trkpt lat="50.7361361" lon="4.3498872" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 42024222</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=42024222, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7298955" lon="4.3546945" />
+      <trkpt lat="50.7298275" lon="4.3546869" />
+      <trkpt lat="50.7289596" lon="4.3543891" />
+      <trkpt lat="50.7275058" lon="4.3539109" />
+      <trkpt lat="50.7255556" lon="4.3532549" />
+      <trkpt lat="50.7250617" lon="4.3530839" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lorrainelaan - Drève de Lorraine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=44443565, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7636162" lon="4.4004685" />
+      <trkpt lat="50.7657020" lon="4.3984842" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Chemin du Hazendelle - Hazendellepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=50905139, highway=path, surface=compacted, tracktype=grade2, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7556638" lon="4.4032731" />
+      <trkpt lat="50.7554868" lon="4.4031773" />
+      <trkpt lat="50.7552072" lon="4.4028391" />
+      <trkpt lat="50.7549133" lon="4.4024763" />
+      <trkpt lat="50.7545305" lon="4.4021569" />
+      <trkpt lat="50.7540625" lon="4.4018039" />
+      <trkpt lat="50.7537855" lon="4.4016499" />
+      <trkpt lat="50.7536482" lon="4.4015656" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brassinelaan - Avenue Brassine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=50905484, highway=residential, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7405284" lon="4.4097223" />
+      <trkpt lat="50.7398525" lon="4.4109617" />
+      <trkpt lat="50.7397781" lon="4.4111037" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 61908188</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=61908188, highway=bridleway, surface=dirt, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7438361" lon="4.4038255" />
+      <trkpt lat="50.7450125" lon="4.4017189" />
+      <trkpt lat="50.7450544" lon="4.4016439" />
+      <trkpt lat="50.7456637" lon="4.4004886" />
+      <trkpt lat="50.7456457" lon="4.4003735" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 61908954</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=61908954, highway=path, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7510878" lon="4.3931429" />
+      <trkpt lat="50.7503001" lon="4.3937294" />
+      <trkpt lat="50.7494358" lon="4.3943365" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 61909417</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=61909417, highway=path, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7463168" lon="4.4004083" />
+      <trkpt lat="50.7461158" lon="4.4007151" />
+      <trkpt lat="50.7459957" lon="4.4009933" />
+      <trkpt lat="50.7457424" lon="4.4014812" />
+      <trkpt lat="50.7455968" lon="4.4017923" />
+      <trkpt lat="50.7454443" lon="4.4020295" />
+      <trkpt lat="50.7453059" lon="4.4022658" />
+      <trkpt lat="50.7451993" lon="4.4024380" />
+      <trkpt lat="50.7450983" lon="4.4026102" />
+      <trkpt lat="50.7448473" lon="4.4031022" />
+      <trkpt lat="50.7447511" lon="4.4032344" />
+      <trkpt lat="50.7446250" lon="4.4033228" />
+      <trkpt lat="50.7444546" lon="4.4034199" />
+      <trkpt lat="50.7443139" lon="4.4034805" />
+      <trkpt lat="50.7442280" lon="4.4035490" />
+      <trkpt lat="50.7440779" lon="4.4037672" />
+      <trkpt lat="50.7439629" lon="4.4039499" />
+      <trkpt lat="50.7438940" lon="4.4041380" />
+      <trkpt lat="50.7437245" lon="4.4046199" />
+      <trkpt lat="50.7436242" lon="4.4048970" />
+      <trkpt lat="50.7435611" lon="4.4052135" />
+      <trkpt lat="50.7435384" lon="4.4055249" />
+      <trkpt lat="50.7434706" lon="4.4058104" />
+      <trkpt lat="50.7432904" lon="4.4064815" />
+      <trkpt lat="50.7430271" lon="4.4071865" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schone Eikweg - Chemin du Beau Chêne</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=61909615, highway=path, surface=unpaved, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7417277" lon="4.4079697" />
+      <trkpt lat="50.7416683" lon="4.4077812" />
+      <trkpt lat="50.7416349" lon="4.4077048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Waterloopad - Sentier de Waterloo</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=62318768, highway=cycleway, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7585738" lon="4.3856048" />
+      <trkpt lat="50.7585275" lon="4.3856352" />
+      <trkpt lat="50.7584774" lon="4.3857134" />
+      <trkpt lat="50.7584195" lon="4.3857510" />
+      <trkpt lat="50.7583605" lon="4.3857894" />
+      <trkpt lat="50.7582524" lon="4.3858597" />
+      <trkpt lat="50.7580420" lon="4.3860657" />
+      <trkpt lat="50.7579318" lon="4.3861158" />
+      <trkpt lat="50.7578497" lon="4.3861639" />
+      <trkpt lat="50.7577419" lon="4.3862825" />
+      <trkpt lat="50.7576060" lon="4.3863696" />
+      <trkpt lat="50.7567540" lon="4.3871468" />
+      <trkpt lat="50.7566027" lon="4.3872644" />
+      <trkpt lat="50.7565359" lon="4.3873886" />
+      <trkpt lat="50.7565066" lon="4.3875164" />
+      <trkpt lat="50.7564187" lon="4.3876387" />
+      <trkpt lat="50.7563554" lon="4.3876628" />
+      <trkpt lat="50.7562945" lon="4.3876554" />
+      <trkpt lat="50.7562117" lon="4.3877246" />
+      <trkpt lat="50.7560331" lon="4.3880778" />
+      <trkpt lat="50.7559785" lon="4.3881388" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Preumontpad - Sentier Preumont</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=62318891, highway=track, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7487193" lon="4.3957259" />
+      <trkpt lat="50.7488546" lon="4.3967292" />
+      <trkpt lat="50.7488905" lon="4.3969030" />
+      <trkpt lat="50.7489365" lon="4.3970328" />
+      <trkpt lat="50.7493925" lon="4.3980052" />
+      <trkpt lat="50.7498010" lon="4.3988925" />
+      <trkpt lat="50.7502891" lon="4.3997947" />
+      <trkpt lat="50.7507030" lon="4.4004940" />
+      <trkpt lat="50.7508743" lon="4.4007656" />
+      <trkpt lat="50.7510283" lon="4.4009532" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 62318892</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=62318892, highway=path, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7487193" lon="4.3957259" />
+      <trkpt lat="50.7489101" lon="4.3952595" />
+      <trkpt lat="50.7489976" lon="4.3950548" />
+      <trkpt lat="50.7490556" lon="4.3948935" />
+      <trkpt lat="50.7491132" lon="4.3947580" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hazenbergweg - Chemin du Hazenberg</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=64502810, highway=path, surface=compacted, tracktype=grade2, smoothness=good</desc>
+    <trkseg>
+      <trkpt lat="50.7491132" lon="4.3947580" />
+      <trkpt lat="50.7492041" lon="4.3949274" />
+      <trkpt lat="50.7493314" lon="4.3951113" />
+      <trkpt lat="50.7497077" lon="4.3955793" />
+      <trkpt lat="50.7498449" lon="4.3958007" />
+      <trkpt lat="50.7500230" lon="4.3959765" />
+      <trkpt lat="50.7502232" lon="4.3960856" />
+      <trkpt lat="50.7504193" lon="4.3962253" />
+      <trkpt lat="50.7506269" lon="4.3965430" />
+      <trkpt lat="50.7508098" lon="4.3968800" />
+      <trkpt lat="50.7509610" lon="4.3972766" />
+      <trkpt lat="50.7511109" lon="4.3976490" />
+      <trkpt lat="50.7512687" lon="4.3981113" />
+      <trkpt lat="50.7514064" lon="4.3984206" />
+      <trkpt lat="50.7515545" lon="4.3988106" />
+      <trkpt lat="50.7517363" lon="4.3992859" />
+      <trkpt lat="50.7518201" lon="4.3994987" />
+      <trkpt lat="50.7520717" lon="4.4000312" />
+      <trkpt lat="50.7523074" lon="4.4004879" />
+      <trkpt lat="50.7524784" lon="4.4007980" />
+      <trkpt lat="50.7526163" lon="4.4009310" />
+      <trkpt lat="50.7529341" lon="4.4011008" />
+      <trkpt lat="50.7536482" lon="4.4015656" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 64502812</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=64502812, highway=path, surface=unpaved, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7466898" lon="4.3984854" />
+      <trkpt lat="50.7467473" lon="4.3985650" />
+      <trkpt lat="50.7468183" lon="4.3986598" />
+      <trkpt lat="50.7470957" lon="4.3989993" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 64502813</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=64502813, highway=track, surface=compacted, tracktype=grade1, smoothness=good, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7490181" lon="4.3946294" />
+      <trkpt lat="50.7488829" lon="4.3947333" />
+      <trkpt lat="50.7488287" lon="4.3947573" />
+      <trkpt lat="50.7487780" lon="4.3947805" />
+      <trkpt lat="50.7486898" lon="4.3948147" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Chemin du Hazendelle - Hazendellepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=64502900, highway=bridleway, surface=dirt, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7556638" lon="4.4032731" />
+      <trkpt lat="50.7560078" lon="4.4032589" />
+      <trkpt lat="50.7564767" lon="4.4032665" />
+      <trkpt lat="50.7569978" lon="4.4033673" />
+      <trkpt lat="50.7573913" lon="4.4034418" />
+      <trkpt lat="50.7576773" lon="4.4034756" />
+      <trkpt lat="50.7578504" lon="4.4034401" />
+      <trkpt lat="50.7580116" lon="4.4034176" />
+      <trkpt lat="50.7581138" lon="4.4034291" />
+      <trkpt lat="50.7581761" lon="4.4034831" />
+      <trkpt lat="50.7582224" lon="4.4035444" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 64505788</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=64505788, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7459324" lon="4.3998412" />
+      <trkpt lat="50.7460729" lon="4.4000407" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 64505790</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=64505790, highway=bridleway</desc>
+    <trkseg>
+      <trkpt lat="50.7459777" lon="4.3997566" />
+      <trkpt lat="50.7453774" lon="4.3989120" />
+      <trkpt lat="50.7450698" lon="4.3984935" />
+      <trkpt lat="50.7447661" lon="4.3980853" />
+      <trkpt lat="50.7446438" lon="4.3981327" />
+      <trkpt lat="50.7441648" lon="4.3983116" />
+      <trkpt lat="50.7439201" lon="4.3984751" />
+      <trkpt lat="50.7439098" lon="4.3984831" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 77107997</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=77107997, highway=residential, surface=dirt, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7202945" lon="4.3306175" />
+      <trkpt lat="50.7204234" lon="4.3304962" />
+      <trkpt lat="50.7208482" lon="4.3300947" />
+      <trkpt lat="50.7210118" lon="4.3299249" />
+      <trkpt lat="50.7210712" lon="4.3297655" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 82215470</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=82215470, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7573867" lon="4.3616896" />
+      <trkpt lat="50.7574563" lon="4.3617401" />
+      <trkpt lat="50.7597593" lon="4.3641985" />
+      <trkpt lat="50.7599635" lon="4.3644771" />
+      <trkpt lat="50.7601548" lon="4.3648487" />
+      <trkpt lat="50.7602368" lon="4.3649042" />
+      <trkpt lat="50.7603654" lon="4.3649378" />
+      <trkpt lat="50.7607152" lon="4.3651101" />
+      <trkpt lat="50.7610411" lon="4.3653192" />
+      <trkpt lat="50.7614867" lon="4.3653097" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadeplasstraat - Rue Kwadeplas</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=83358261, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7363185" lon="4.3427358" />
+      <trkpt lat="50.7363066" lon="4.3427975" />
+      <trkpt lat="50.7362879" lon="4.3428344" />
+      <trkpt lat="50.7358679" lon="4.3432544" />
+      <trkpt lat="50.7358562" lon="4.3432833" />
+      <trkpt lat="50.7358297" lon="4.3433491" />
+      <trkpt lat="50.7358261" lon="4.3434624" />
+      <trkpt lat="50.7365504" lon="4.3453062" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Elzenbosweg - Chemin des Aulnes</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=83359778, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7300617" lon="4.3628018" />
+      <trkpt lat="50.7305811" lon="4.3667999" />
+      <trkpt lat="50.7307191" lon="4.3680363" />
+      <trkpt lat="50.7309973" lon="4.3705292" />
+      <trkpt lat="50.7309910" lon="4.3706699" />
+      <trkpt lat="50.7309628" lon="4.3707783" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hof-ten-Hout</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=83359779, highway=track, surface=dirt, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7367542" lon="4.3556968" />
+      <trkpt lat="50.7363389" lon="4.3561753" />
+      <trkpt lat="50.7359242" lon="4.3567378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91434622</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=91434622, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7430311" lon="4.3523232" />
+      <trkpt lat="50.7428860" lon="4.3521756" />
+      <trkpt lat="50.7427003" lon="4.3519868" />
+      <trkpt lat="50.7425111" lon="4.3517944" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91434635</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=91434635, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7433222" lon="4.3514763" />
+      <trkpt lat="50.7431659" lon="4.3515187" />
+      <trkpt lat="50.7428860" lon="4.3521756" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadeplasstraat - Rue Kwadeplas</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=91434636, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7401205" lon="4.3471377" />
+      <trkpt lat="50.7401692" lon="4.3471402" />
+      <trkpt lat="50.7402761" lon="4.3471087" />
+      <trkpt lat="50.7404067" lon="4.3469740" />
+      <trkpt lat="50.7405770" lon="4.3467163" />
+      <trkpt lat="50.7406347" lon="4.3466538" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040345, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7706790" lon="4.4070516" />
+      <trkpt lat="50.7719475" lon="4.4111630" />
+      <trkpt lat="50.7720743" lon="4.4116222" />
+      <trkpt lat="50.7723851" lon="4.4129238" />
+      <trkpt lat="50.7731331" lon="4.4158723" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 105040350</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040350, highway=path, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7487193" lon="4.3957259" />
+      <trkpt lat="50.7485321" lon="4.3962143" />
+      <trkpt lat="50.7483059" lon="4.3967199" />
+      <trkpt lat="50.7477774" lon="4.3977001" />
+      <trkpt lat="50.7470957" lon="4.3989993" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sentier du Kaasmans - Kaasmansdellepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040355, highway=track, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7588682" lon="4.4046722" />
+      <trkpt lat="50.7593304" lon="4.4039604" />
+      <trkpt lat="50.7599239" lon="4.4032666" />
+      <trkpt lat="50.7600569" lon="4.4030794" />
+      <trkpt lat="50.7601605" lon="4.4028745" />
+      <trkpt lat="50.7602783" lon="4.4024467" />
+      <trkpt lat="50.7604500" lon="4.4014096" />
+      <trkpt lat="50.7605014" lon="4.4009364" />
+      <trkpt lat="50.7605251" lon="4.4004785" />
+      <trkpt lat="50.7605201" lon="4.3997911" />
+      <trkpt lat="50.7605068" lon="4.3991868" />
+      <trkpt lat="50.7603723" lon="4.3977208" />
+      <trkpt lat="50.7603843" lon="4.3974227" />
+      <trkpt lat="50.7604142" lon="4.3971910" />
+      <trkpt lat="50.7606675" lon="4.3959369" />
+      <trkpt lat="50.7607415" lon="4.3955009" />
+      <trkpt lat="50.7607733" lon="4.3951319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lorrainelaan - Drève de Lorraine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040358, highway=path, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7589993" lon="4.4049904" />
+      <trkpt lat="50.7596658" lon="4.4047484" />
+      <trkpt lat="50.7601620" lon="4.4045420" />
+      <trkpt lat="50.7603692" lon="4.4044141" />
+      <trkpt lat="50.7605419" lon="4.4042576" />
+      <trkpt lat="50.7608273" lon="4.4039876" />
+      <trkpt lat="50.7612624" lon="4.4035577" />
+      <trkpt lat="50.7616030" lon="4.4030600" />
+      <trkpt lat="50.7622040" lon="4.4022546" />
+      <trkpt lat="50.7628795" lon="4.4013044" />
+      <trkpt lat="50.7630563" lon="4.4010655" />
+      <trkpt lat="50.7632399" lon="4.4008456" />
+      <trkpt lat="50.7636162" lon="4.4004685" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fromontsdreef - Drève Fromont</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040398, highway=track, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7559785" lon="4.3881388" />
+      <trkpt lat="50.7559905" lon="4.3890797" />
+      <trkpt lat="50.7560126" lon="4.3908187" />
+      <trkpt lat="50.7560106" lon="4.3910674" />
+      <trkpt lat="50.7560039" lon="4.3924227" />
+      <trkpt lat="50.7560269" lon="4.3926767" />
+      <trkpt lat="50.7560728" lon="4.3928867" />
+      <trkpt lat="50.7562633" lon="4.3937203" />
+      <trkpt lat="50.7564338" lon="4.3944644" />
+      <trkpt lat="50.7566133" lon="4.3953091" />
+      <trkpt lat="50.7568427" lon="4.3962803" />
+      <trkpt lat="50.7570897" lon="4.3972909" />
+      <trkpt lat="50.7571325" lon="4.3974530" />
+      <trkpt lat="50.7571987" lon="4.3977279" />
+      <trkpt lat="50.7572037" lon="4.3979227" />
+      <trkpt lat="50.7572177" lon="4.3981128" />
+      <trkpt lat="50.7572448" lon="4.3982747" />
+      <trkpt lat="50.7572941" lon="4.3984754" />
+      <trkpt lat="50.7573542" lon="4.3986134" />
+      <trkpt lat="50.7574371" lon="4.3987642" />
+      <trkpt lat="50.7574927" lon="4.3989396" />
+      <trkpt lat="50.7584850" lon="4.4031035" />
+      <trkpt lat="50.7587359" lon="4.4041785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040435, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=yes, foot=yes, access=forestry</desc>
+    <trkseg>
+      <trkpt lat="50.7676149" lon="4.3966756" />
+      <trkpt lat="50.7678550" lon="4.3974804" />
+      <trkpt lat="50.7701134" lon="4.4051462" />
+      <trkpt lat="50.7702005" lon="4.4054650" />
+      <trkpt lat="50.7702528" lon="4.4056517" />
+      <trkpt lat="50.7702846" lon="4.4057438" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 105040442</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040442, highway=path, surface=compacted, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7470957" lon="4.3989993" />
+      <trkpt lat="50.7463168" lon="4.4004083" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Waterloopad - Sentier de Waterloo</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040446, highway=cycleway, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7559785" lon="4.3881388" />
+      <trkpt lat="50.7558983" lon="4.3881130" />
+      <trkpt lat="50.7557857" lon="4.3881325" />
+      <trkpt lat="50.7557064" lon="4.3881865" />
+      <trkpt lat="50.7555978" lon="4.3883018" />
+      <trkpt lat="50.7554529" lon="4.3883927" />
+      <trkpt lat="50.7551189" lon="4.3887003" />
+      <trkpt lat="50.7545263" lon="4.3893312" />
+      <trkpt lat="50.7543726" lon="4.3894149" />
+      <trkpt lat="50.7542508" lon="4.3895030" />
+      <trkpt lat="50.7540701" lon="4.3896648" />
+      <trkpt lat="50.7537980" lon="4.3899249" />
+      <trkpt lat="50.7536574" lon="4.3900560" />
+      <trkpt lat="50.7534447" lon="4.3901926" />
+      <trkpt lat="50.7530066" lon="4.3906233" />
+      <trkpt lat="50.7527801" lon="4.3908902" />
+      <trkpt lat="50.7525965" lon="4.3911357" />
+      <trkpt lat="50.7524763" lon="4.3912802" />
+      <trkpt lat="50.7523878" lon="4.3913636" />
+      <trkpt lat="50.7522295" lon="4.3914656" />
+      <trkpt lat="50.7519783" lon="4.3916639" />
+      <trkpt lat="50.7518480" lon="4.3917591" />
+      <trkpt lat="50.7517303" lon="4.3918906" />
+      <trkpt lat="50.7517042" lon="4.3919185" />
+      <trkpt lat="50.7516801" lon="4.3919666" />
+      <trkpt lat="50.7516561" lon="4.3920862" />
+      <trkpt lat="50.7516102" lon="4.3922094" />
+      <trkpt lat="50.7515775" lon="4.3922783" />
+      <trkpt lat="50.7515471" lon="4.3923182" />
+      <trkpt lat="50.7515156" lon="4.3923290" />
+      <trkpt lat="50.7512776" lon="4.3924061" />
+      <trkpt lat="50.7511911" lon="4.3924133" />
+      <trkpt lat="50.7511297" lon="4.3924469" />
+      <trkpt lat="50.7509629" lon="4.3926587" />
+      <trkpt lat="50.7509472" lon="4.3927183" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève de Lorraine - Lorrainedreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040449, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7676149" lon="4.3966756" />
+      <trkpt lat="50.7697433" lon="4.3946534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Reebokweg - Chemin du Brocard</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=105040450, highway=path, surface=compacted, mtb:scale=0, bicycle=mtb, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7493048" lon="4.4043187" />
+      <trkpt lat="50.7496388" lon="4.4047334" />
+      <trkpt lat="50.7497295" lon="4.4047871" />
+      <trkpt lat="50.7498293" lon="4.4047249" />
+      <trkpt lat="50.7499342" lon="4.4045220" />
+      <trkpt lat="50.7500039" lon="4.4043374" />
+      <trkpt lat="50.7500513" lon="4.4041213" />
+      <trkpt lat="50.7500628" lon="4.4039285" />
+      <trkpt lat="50.7500756" lon="4.4036915" />
+      <trkpt lat="50.7500613" lon="4.4032479" />
+      <trkpt lat="50.7500306" lon="4.4027624" />
+      <trkpt lat="50.7499574" lon="4.4026380" />
+      <trkpt lat="50.7496831" lon="4.4023305" />
+      <trkpt lat="50.7493442" lon="4.4019479" />
+      <trkpt lat="50.7488722" lon="4.4015079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 108733600</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=108733600, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7553092" lon="4.3586741" />
+      <trkpt lat="50.7553845" lon="4.3588386" />
+      <trkpt lat="50.7554034" lon="4.3588944" />
+      <trkpt lat="50.7554125" lon="4.3589804" />
+      <trkpt lat="50.7554094" lon="4.3591206" />
+      <trkpt lat="50.7553836" lon="4.3592266" />
+      <trkpt lat="50.7553552" lon="4.3593050" />
+      <trkpt lat="50.7553262" lon="4.3593679" />
+      <trkpt lat="50.7552593" lon="4.3594586" />
+      <trkpt lat="50.7551917" lon="4.3595140" />
+      <trkpt lat="50.7551266" lon="4.3595440" />
+      <trkpt lat="50.7550539" lon="4.3595400" />
+      <trkpt lat="50.7549943" lon="4.3595098" />
+      <trkpt lat="50.7549463" lon="4.3594586" />
+      <trkpt lat="50.7549256" lon="4.3594115" />
+      <trkpt lat="50.7549177" lon="4.3593359" />
+      <trkpt lat="50.7549308" lon="4.3592476" />
+      <trkpt lat="50.7549531" lon="4.3591725" />
+      <trkpt lat="50.7550037" lon="4.3590411" />
+      <trkpt lat="50.7550053" lon="4.3589691" />
+      <trkpt lat="50.7549950" lon="4.3588691" />
+      <trkpt lat="50.7549616" lon="4.3587781" />
+      <trkpt lat="50.7548981" lon="4.3586802" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brassinelaan - Avenue Brassine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=110262553, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7487378" lon="4.3939487" />
+      <trkpt lat="50.7487733" lon="4.3940312" />
+      <trkpt lat="50.7488116" lon="4.3941204" />
+      <trkpt lat="50.7488213" lon="4.3941477" />
+      <trkpt lat="50.7488188" lon="4.3942596" />
+      <trkpt lat="50.7487812" lon="4.3944647" />
+      <trkpt lat="50.7487484" lon="4.3946303" />
+      <trkpt lat="50.7486898" lon="4.3948147" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rue du Meunier - Mulderstraat</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=110262576, highway=track, surface=unhewn_cobblestone, tracktype=grade3, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7284664" lon="4.3347972" />
+      <trkpt lat="50.7283977" lon="4.3346402" />
+      <trkpt lat="50.7283217" lon="4.3344791" />
+      <trkpt lat="50.7281024" lon="4.3340933" />
+      <trkpt lat="50.7278292" lon="4.3336114" />
+      <trkpt lat="50.7276786" lon="4.3334138" />
+      <trkpt lat="50.7275421" lon="4.3332694" />
+      <trkpt lat="50.7272550" lon="4.3329702" />
+      <trkpt lat="50.7271337" lon="4.3328447" />
+      <trkpt lat="50.7270344" lon="4.3327402" />
+      <trkpt lat="50.7269311" lon="4.3326516" />
+      <trkpt lat="50.7267537" lon="4.3325311" />
+      <trkpt lat="50.7264659" lon="4.3323380" />
+      <trkpt lat="50.7262359" lon="4.3321657" />
+      <trkpt lat="50.7261111" lon="4.3320408" />
+      <trkpt lat="50.7258634" lon="4.3316968" />
+      <trkpt lat="50.7257852" lon="4.3315808" />
+      <trkpt lat="50.7257361" lon="4.3314508" />
+      <trkpt lat="50.7255899" lon="4.3310879" />
+      <trkpt lat="50.7254389" lon="4.3307330" />
+      <trkpt lat="50.7252044" lon="4.3301545" />
+      <trkpt lat="50.7251499" lon="4.3300236" />
+      <trkpt lat="50.7249419" lon="4.3295168" />
+      <trkpt lat="50.7248099" lon="4.3292256" />
+      <trkpt lat="50.7247270" lon="4.3290812" />
+      <trkpt lat="50.7244197" lon="4.3286163" />
+      <trkpt lat="50.7242721" lon="4.3283840" />
+      <trkpt lat="50.7241582" lon="4.3281869" />
+      <trkpt lat="50.7241071" lon="4.3280528" />
+      <trkpt lat="50.7240904" lon="4.3280082" />
+      <trkpt lat="50.7240488" lon="4.3278105" />
+      <trkpt lat="50.7240309" lon="4.3276333" />
+      <trkpt lat="50.7240164" lon="4.3273946" />
+      <trkpt lat="50.7239990" lon="4.3271962" />
+      <trkpt lat="50.7239696" lon="4.3270066" />
+      <trkpt lat="50.7239437" lon="4.3269013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 110262583</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=110262583, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7433641" lon="4.3529740" />
+      <trkpt lat="50.7434193" lon="4.3530510" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111088381</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=111088381, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7396778" lon="4.3737075" />
+      <trkpt lat="50.7396635" lon="4.3733003" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111088382</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=111088382, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7400426" lon="4.3725286" />
+      <trkpt lat="50.7400610" lon="4.3732431" />
+      <trkpt lat="50.7400713" lon="4.3736557" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111088384</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=111088384, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7396635" lon="4.3733003" />
+      <trkpt lat="50.7398083" lon="4.3732795" />
+      <trkpt lat="50.7399310" lon="4.3732618" />
+      <trkpt lat="50.7400610" lon="4.3732431" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111088385</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=111088385, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7401905" lon="4.3736400" />
+      <trkpt lat="50.7400713" lon="4.3736557" />
+      <trkpt lat="50.7399435" lon="4.3736725" />
+      <trkpt lat="50.7398215" lon="4.3736886" />
+      <trkpt lat="50.7396778" lon="4.3737075" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111088387</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=111088387, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7399310" lon="4.3732618" />
+      <trkpt lat="50.7399435" lon="4.3736725" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111088388</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=111088388, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7398083" lon="4.3732795" />
+      <trkpt lat="50.7398215" lon="4.3736886" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111088389</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=111088389, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7401583" lon="4.3725089" />
+      <trkpt lat="50.7401905" lon="4.3736400" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlinderstraat - Rue du Papillon</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=116447576, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7415959" lon="4.3687549" />
+      <trkpt lat="50.7415412" lon="4.3689878" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Steentijdpad - Chemin de l'Âge de Pierre</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=116452044, highway=path, surface=dirt, smoothness=very_bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7476771" lon="4.3853989" />
+      <trkpt lat="50.7476681" lon="4.3853414" />
+      <trkpt lat="50.7475204" lon="4.3843978" />
+      <trkpt lat="50.7470773" lon="4.3818606" />
+      <trkpt lat="50.7470705" lon="4.3817206" />
+      <trkpt lat="50.7470827" lon="4.3815542" />
+      <trkpt lat="50.7471135" lon="4.3812527" />
+      <trkpt lat="50.7472082" lon="4.3809588" />
+      <trkpt lat="50.7473505" lon="4.3807183" />
+      <trkpt lat="50.7474346" lon="4.3804774" />
+      <trkpt lat="50.7475163" lon="4.3800445" />
+      <trkpt lat="50.7475259" lon="4.3797871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Avenue des Sources</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=129301074, highway=track, surface=unhewn_cobblestone, tracktype=grade2, smoothness=bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7207150" lon="4.3308531" />
+      <trkpt lat="50.7205329" lon="4.3307811" />
+      <trkpt lat="50.7203736" lon="4.3306864" />
+      <trkpt lat="50.7203119" lon="4.3306396" />
+      <trkpt lat="50.7202945" lon="4.3306175" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142797660</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=142797660, highway=path, surface=ground, tracktype=grade5, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7305331" lon="4.3787427" />
+      <trkpt lat="50.7307080" lon="4.3785459" />
+      <trkpt lat="50.7308992" lon="4.3783888" />
+      <trkpt lat="50.7311460" lon="4.3782208" />
+      <trkpt lat="50.7315848" lon="4.3778205" />
+      <trkpt lat="50.7324562" lon="4.3770051" />
+      <trkpt lat="50.7326556" lon="4.3769424" />
+      <trkpt lat="50.7328557" lon="4.3767995" />
+      <trkpt lat="50.7329683" lon="4.3766975" />
+      <trkpt lat="50.7331201" lon="4.3765599" />
+      <trkpt lat="50.7332781" lon="4.3764180" />
+      <trkpt lat="50.7334655" lon="4.3761874" />
+      <trkpt lat="50.7339874" lon="4.3758701" />
+      <trkpt lat="50.7341543" lon="4.3757235" />
+      <trkpt lat="50.7342721" lon="4.3756887" />
+      <trkpt lat="50.7343227" lon="4.3755658" />
+      <trkpt lat="50.7343766" lon="4.3754866" />
+      <trkpt lat="50.7349560" lon="4.3749679" />
+      <trkpt lat="50.7354174" lon="4.3745860" />
+      <trkpt lat="50.7358484" lon="4.3741759" />
+      <trkpt lat="50.7363023" lon="4.3737646" />
+      <trkpt lat="50.7375772" lon="4.3725196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142797668</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=142797668, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7378142" lon="4.3730698" />
+      <trkpt lat="50.7378089" lon="4.3731289" />
+      <trkpt lat="50.7378032" lon="4.3731887" />
+      <trkpt lat="50.7377136" lon="4.3735037" />
+      <trkpt lat="50.7377054" lon="4.3735644" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142797675</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=142797675, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7372297" lon="4.3508863" />
+      <trkpt lat="50.7369599" lon="4.3518883" />
+      <trkpt lat="50.7369681" lon="4.3519733" />
+      <trkpt lat="50.7374623" lon="4.3525728" />
+      <trkpt lat="50.7376745" lon="4.3528197" />
+      <trkpt lat="50.7378990" lon="4.3530208" />
+      <trkpt lat="50.7378922" lon="4.3531173" />
+      <trkpt lat="50.7378941" lon="4.3531500" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Avenue Brassine - Brassinelaan</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=142797998, highway=track, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7397781" lon="4.4111037" />
+      <trkpt lat="50.7397079" lon="4.4112249" />
+      <trkpt lat="50.7391177" lon="4.4123824" />
+      <trkpt lat="50.7390047" lon="4.4126153" />
+      <trkpt lat="50.7389080" lon="4.4128136" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 148852058</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=148852058, highway=path, surface=grass, smoothness=intermediate, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7301924" lon="4.3308789" />
+      <trkpt lat="50.7303267" lon="4.3306520" />
+      <trkpt lat="50.7305261" lon="4.3303151" />
+      <trkpt lat="50.7308733" lon="4.3297613" />
+      <trkpt lat="50.7316047" lon="4.3287052" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 149158758</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=149158758, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7398009" lon="4.3708831" />
+      <trkpt lat="50.7397802" lon="4.3708663" />
+      <trkpt lat="50.7397974" lon="4.3706032" />
+      <trkpt lat="50.7397641" lon="4.3703810" />
+      <trkpt lat="50.7397494" lon="4.3702554" />
+      <trkpt lat="50.7397248" lon="4.3702270" />
+      <trkpt lat="50.7396706" lon="4.3702077" />
+      <trkpt lat="50.7395916" lon="4.3701630" />
+      <trkpt lat="50.7395567" lon="4.3701558" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sentier de la Reine - Koninginnepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=150232862, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7701491" lon="4.4058581" />
+      <trkpt lat="50.7699297" lon="4.4056168" />
+      <trkpt lat="50.7692376" lon="4.4048510" />
+      <trkpt lat="50.7684898" lon="4.4039286" />
+      <trkpt lat="50.7682800" lon="4.4036597" />
+      <trkpt lat="50.7681409" lon="4.4034603" />
+      <trkpt lat="50.7678574" lon="4.4028334" />
+      <trkpt lat="50.7676845" lon="4.4025195" />
+      <trkpt lat="50.7673425" lon="4.4017457" />
+      <trkpt lat="50.7663994" lon="4.3996485" />
+      <trkpt lat="50.7660023" lon="4.3988326" />
+      <trkpt lat="50.7657020" lon="4.3984842" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Oseraies - Teenbossendreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=150232928, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7666160" lon="4.4128116" />
+      <trkpt lat="50.7666283" lon="4.4127616" />
+      <trkpt lat="50.7680253" lon="4.4070983" />
+      <trkpt lat="50.7681606" lon="4.4069195" />
+      <trkpt lat="50.7683478" lon="4.4068512" />
+      <trkpt lat="50.7698093" lon="4.4061881" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wolvensprongweg - Chemin du Saut de Loup</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=155469050, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7645217" lon="4.4042119" />
+      <trkpt lat="50.7643885" lon="4.4047335" />
+      <trkpt lat="50.7643350" lon="4.4051042" />
+      <trkpt lat="50.7642941" lon="4.4055202" />
+      <trkpt lat="50.7642588" lon="4.4062099" />
+      <trkpt lat="50.7642632" lon="4.4068632" />
+      <trkpt lat="50.7642358" lon="4.4075206" />
+      <trkpt lat="50.7642126" lon="4.4077219" />
+      <trkpt lat="50.7641773" lon="4.4079144" />
+      <trkpt lat="50.7640442" lon="4.4082902" />
+      <trkpt lat="50.7639319" lon="4.4087389" />
+      <trkpt lat="50.7638624" lon="4.4089964" />
+      <trkpt lat="50.7637775" lon="4.4091644" />
+      <trkpt lat="50.7637258" lon="4.4092271" />
+      <trkpt lat="50.7637003" lon="4.4093196" />
+      <trkpt lat="50.7636737" lon="4.4093674" />
+      <trkpt lat="50.7635510" lon="4.4094948" />
+      <trkpt lat="50.7634913" lon="4.4095779" />
+      <trkpt lat="50.7634397" lon="4.4096417" />
+      <trkpt lat="50.7631927" lon="4.4097311" />
+      <trkpt lat="50.7629692" lon="4.4097436" />
+      <trkpt lat="50.7624245" lon="4.4098574" />
+      <trkpt lat="50.7622082" lon="4.4099338" />
+      <trkpt lat="50.7620988" lon="4.4099915" />
+      <trkpt lat="50.7619374" lon="4.4102281" />
+      <trkpt lat="50.7614925" lon="4.4109084" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Puttendreef - Drève des Puits</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=155469051, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7640264" lon="4.4211574" />
+      <trkpt lat="50.7639845" lon="4.4208974" />
+      <trkpt lat="50.7639031" lon="4.4204199" />
+      <trkpt lat="50.7638166" lon="4.4198996" />
+      <trkpt lat="50.7637249" lon="4.4192559" />
+      <trkpt lat="50.7636113" lon="4.4186658" />
+      <trkpt lat="50.7634336" lon="4.4180712" />
+      <trkpt lat="50.7628558" lon="4.4161080" />
+      <trkpt lat="50.7623637" lon="4.4136957" />
+      <trkpt lat="50.7614925" lon="4.4109084" />
+      <trkpt lat="50.7608816" lon="4.4095381" />
+      <trkpt lat="50.7602408" lon="4.4081008" />
+      <trkpt lat="50.7599149" lon="4.4073700" />
+      <trkpt lat="50.7593349" lon="4.4060690" />
+      <trkpt lat="50.7591059" lon="4.4055243" />
+      <trkpt lat="50.7590495" lon="4.4052417" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koninginnepad - Sentier de la Reine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=155469053, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7657020" lon="4.3984842" />
+      <trkpt lat="50.7656271" lon="4.3981443" />
+      <trkpt lat="50.7655531" lon="4.3977928" />
+      <trkpt lat="50.7654619" lon="4.3973748" />
+      <trkpt lat="50.7654346" lon="4.3970998" />
+      <trkpt lat="50.7654265" lon="4.3968168" />
+      <trkpt lat="50.7654358" lon="4.3963396" />
+      <trkpt lat="50.7654237" lon="4.3960977" />
+      <trkpt lat="50.7653903" lon="4.3958918" />
+      <trkpt lat="50.7652902" lon="4.3955960" />
+      <trkpt lat="50.7648953" lon="4.3940121" />
+      <trkpt lat="50.7647614" lon="4.3935328" />
+      <trkpt lat="50.7646675" lon="4.3931483" />
+      <trkpt lat="50.7645829" lon="4.3928366" />
+      <trkpt lat="50.7644801" lon="4.3924077" />
+      <trkpt lat="50.7642677" lon="4.3916212" />
+      <trkpt lat="50.7641476" lon="4.3911410" />
+      <trkpt lat="50.7639918" lon="4.3905607" />
+      <trkpt lat="50.7639229" lon="4.3903112" />
+      <trkpt lat="50.7638866" lon="4.3901760" />
+      <trkpt lat="50.7638199" lon="4.3900127" />
+      <trkpt lat="50.7637576" lon="4.3898480" />
+      <trkpt lat="50.7636045" lon="4.3895147" />
+      <trkpt lat="50.7634880" lon="4.3892613" />
+      <trkpt lat="50.7633714" lon="4.3889716" />
+      <trkpt lat="50.7631458" lon="4.3884859" />
+      <trkpt lat="50.7626781" lon="4.3874791" />
+      <trkpt lat="50.7626180" lon="4.3873198" />
+      <trkpt lat="50.7625374" lon="4.3871059" />
+      <trkpt lat="50.7624826" lon="4.3869338" />
+      <trkpt lat="50.7624477" lon="4.3867489" />
+      <trkpt lat="50.7624507" lon="4.3865789" />
+      <trkpt lat="50.7624722" lon="4.3864102" />
+      <trkpt lat="50.7625900" lon="4.3860307" />
+      <trkpt lat="50.7627389" lon="4.3854615" />
+      <trkpt lat="50.7630389" lon="4.3843772" />
+      <trkpt lat="50.7632799" lon="4.3835878" />
+      <trkpt lat="50.7633188" lon="4.3833488" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164357729</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=164357729, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7246275" lon="4.3307594" />
+      <trkpt lat="50.7247372" lon="4.3306678" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164357762</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=164357762, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7247837" lon="4.3306029" />
+      <trkpt lat="50.7249843" lon="4.3303435" />
+      <trkpt lat="50.7250798" lon="4.3301646" />
+      <trkpt lat="50.7251499" lon="4.3300236" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164357763</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=164357763, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7247372" lon="4.3306678" />
+      <trkpt lat="50.7247837" lon="4.3306029" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165902314</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=165902314, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7195633" lon="4.3299962" />
+      <trkpt lat="50.7197618" lon="4.3298019" />
+      <trkpt lat="50.7199998" lon="4.3294915" />
+      <trkpt lat="50.7200167" lon="4.3294694" />
+      <trkpt lat="50.7200373" lon="4.3294384" />
+      <trkpt lat="50.7202651" lon="4.3290964" />
+      <trkpt lat="50.7202846" lon="4.3289608" />
+      <trkpt lat="50.7203228" lon="4.3286961" />
+      <trkpt lat="50.7202097" lon="4.3282292" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 168903329</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=168903329, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7395811" lon="4.3628168" />
+      <trkpt lat="50.7396504" lon="4.3629529" />
+      <trkpt lat="50.7396271" lon="4.3633579" />
+      <trkpt lat="50.7396250" lon="4.3634111" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sint-Gertrudisdreef - Drève Sainte-Gertrude</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=175317440, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7229978" lon="4.3722768" />
+      <trkpt lat="50.7233347" lon="4.3691452" />
+      <trkpt lat="50.7234091" lon="4.3684902" />
+      <trkpt lat="50.7234746" lon="4.3679130" />
+      <trkpt lat="50.7237394" lon="4.3654775" />
+      <trkpt lat="50.7242956" lon="4.3602645" />
+      <trkpt lat="50.7250617" lon="4.3530839" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Visserspad - Sentier des Pêcheurs</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=198832506, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7466906" lon="4.3640115" />
+      <trkpt lat="50.7466540" lon="4.3640830" />
+      <trkpt lat="50.7466419" lon="4.3642248" />
+      <trkpt lat="50.7466425" lon="4.3643505" />
+      <trkpt lat="50.7466804" lon="4.3647657" />
+      <trkpt lat="50.7467386" lon="4.3651672" />
+      <trkpt lat="50.7468910" lon="4.3660689" />
+      <trkpt lat="50.7469242" lon="4.3663268" />
+      <trkpt lat="50.7469358" lon="4.3665974" />
+      <trkpt lat="50.7469952" lon="4.3682676" />
+      <trkpt lat="50.7469987" lon="4.3684417" />
+      <trkpt lat="50.7469665" lon="4.3686834" />
+      <trkpt lat="50.7469112" lon="4.3689603" />
+      <trkpt lat="50.7467210" lon="4.3698824" />
+      <trkpt lat="50.7466682" lon="4.3700812" />
+      <trkpt lat="50.7465789" lon="4.3702975" />
+      <trkpt lat="50.7463216" lon="4.3705843" />
+      <trkpt lat="50.7462378" lon="4.3707514" />
+      <trkpt lat="50.7461385" lon="4.3709968" />
+      <trkpt lat="50.7460363" lon="4.3713311" />
+      <trkpt lat="50.7458605" lon="4.3724557" />
+      <trkpt lat="50.7456762" lon="4.3734811" />
+      <trkpt lat="50.7455755" lon="4.3741336" />
+      <trkpt lat="50.7455511" lon="4.3744298" />
+      <trkpt lat="50.7455690" lon="4.3747675" />
+      <trkpt lat="50.7455900" lon="4.3751407" />
+      <trkpt lat="50.7453961" lon="4.3753472" />
+      <trkpt lat="50.7451898" lon="4.3756929" />
+      <trkpt lat="50.7448366" lon="4.3762337" />
+      <trkpt lat="50.7447877" lon="4.3763187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 198832510</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=198832510, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7455900" lon="4.3751407" />
+      <trkpt lat="50.7456981" lon="4.3751895" />
+      <trkpt lat="50.7457956" lon="4.3752783" />
+      <trkpt lat="50.7459947" lon="4.3756161" />
+      <trkpt lat="50.7460966" lon="4.3756590" />
+      <trkpt lat="50.7461984" lon="4.3756161" />
+      <trkpt lat="50.7463002" lon="4.3755517" />
+      <trkpt lat="50.7463777" lon="4.3754977" />
+      <trkpt lat="50.7463931" lon="4.3754976" />
+      <trkpt lat="50.7464179" lon="4.3754986" />
+      <trkpt lat="50.7464706" lon="4.3755099" />
+      <trkpt lat="50.7466113" lon="4.3755430" />
+      <trkpt lat="50.7467653" lon="4.3755768" />
+      <trkpt lat="50.7470245" lon="4.3756339" />
+      <trkpt lat="50.7471643" lon="4.3756607" />
+      <trkpt lat="50.7473134" lon="4.3756750" />
+      <trkpt lat="50.7473849" lon="4.3756727" />
+      <trkpt lat="50.7474521" lon="4.3756688" />
+      <trkpt lat="50.7475781" lon="4.3757260" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 198832515</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=198832515, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7466933" lon="4.3797157" />
+      <trkpt lat="50.7466125" lon="4.3797547" />
+      <trkpt lat="50.7464697" lon="4.3798031" />
+      <trkpt lat="50.7461739" lon="4.3801738" />
+      <trkpt lat="50.7457456" lon="4.3802141" />
+      <trkpt lat="50.7443522" lon="4.3807868" />
+      <trkpt lat="50.7442521" lon="4.3807925" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ezelsweg - Chemin des Ânes</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=221123723, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7359242" lon="4.3567378" />
+      <trkpt lat="50.7358604" lon="4.3568106" />
+      <trkpt lat="50.7355458" lon="4.3572428" />
+      <trkpt lat="50.7351989" lon="4.3579120" />
+      <trkpt lat="50.7345646" lon="4.3593875" />
+      <trkpt lat="50.7344338" lon="4.3594812" />
+      <trkpt lat="50.7342916" lon="4.3597210" />
+      <trkpt lat="50.7336802" lon="4.3605619" />
+      <trkpt lat="50.7335238" lon="4.3607425" />
+      <trkpt lat="50.7325316" lon="4.3616015" />
+      <trkpt lat="50.7322536" lon="4.3618470" />
+      <trkpt lat="50.7313063" lon="4.3622500" />
+      <trkpt lat="50.7309309" lon="4.3625288" />
+      <trkpt lat="50.7300617" lon="4.3628018" />
+      <trkpt lat="50.7282281" lon="4.3633157" />
+      <trkpt lat="50.7278852" lon="4.3633372" />
+      <trkpt lat="50.7277923" lon="4.3633013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 228392310</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=228392310, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7485881" lon="4.3950425" />
+      <trkpt lat="50.7486341" lon="4.3951181" />
+      <trkpt lat="50.7486513" lon="4.3951514" />
+      <trkpt lat="50.7486616" lon="4.3952257" />
+      <trkpt lat="50.7486600" lon="4.3952986" />
+      <trkpt lat="50.7487193" lon="4.3957259" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mezenpad - Chemin des Mésanges</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=238180043, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7357350" lon="4.3829558" />
+      <trkpt lat="50.7357435" lon="4.3829044" />
+      <trkpt lat="50.7357724" lon="4.3820338" />
+      <trkpt lat="50.7357883" lon="4.3820019" />
+      <trkpt lat="50.7358113" lon="4.3819904" />
+      <trkpt lat="50.7374639" lon="4.3823665" />
+      <trkpt lat="50.7375327" lon="4.3823361" />
+      <trkpt lat="50.7376233" lon="4.3823048" />
+      <trkpt lat="50.7391890" lon="4.3817425" />
+      <trkpt lat="50.7392277" lon="4.3817228" />
+      <trkpt lat="50.7392640" lon="4.3817359" />
+      <trkpt lat="50.7393388" lon="4.3816965" />
+      <trkpt lat="50.7400005" lon="4.3814416" />
+      <trkpt lat="50.7401229" lon="4.3813857" />
+      <trkpt lat="50.7402822" lon="4.3813078" />
+      <trkpt lat="50.7404691" lon="4.3812127" />
+      <trkpt lat="50.7406024" lon="4.3811783" />
+      <trkpt lat="50.7407949" lon="4.3810515" />
+      <trkpt lat="50.7409122" lon="4.3809847" />
+      <trkpt lat="50.7410606" lon="4.3809683" />
+      <trkpt lat="50.7412069" lon="4.3809845" />
+      <trkpt lat="50.7413478" lon="4.3809910" />
+      <trkpt lat="50.7414500" lon="4.3809826" />
+      <trkpt lat="50.7420640" lon="4.3809085" />
+      <trkpt lat="50.7422069" lon="4.3808542" />
+      <trkpt lat="50.7423137" lon="4.3807776" />
+      <trkpt lat="50.7424522" lon="4.3806328" />
+      <trkpt lat="50.7425836" lon="4.3805935" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 241566193</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=241566193, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7428141" lon="4.3660549" />
+      <trkpt lat="50.7427831" lon="4.3660802" />
+      <trkpt lat="50.7427525" lon="4.3661073" />
+      <trkpt lat="50.7424506" lon="4.3664111" />
+      <trkpt lat="50.7423853" lon="4.3664827" />
+      <trkpt lat="50.7423300" lon="4.3665300" />
+      <trkpt lat="50.7419602" lon="4.3669573" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 241756165</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=241756165, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7393345" lon="4.3698906" />
+      <trkpt lat="50.7395965" lon="4.3695839" />
+      <trkpt lat="50.7400855" lon="4.3690662" />
+      <trkpt lat="50.7405311" lon="4.3685601" />
+      <trkpt lat="50.7409382" lon="4.3681424" />
+      <trkpt lat="50.7412261" lon="4.3678149" />
+      <trkpt lat="50.7415563" lon="4.3674403" />
+      <trkpt lat="50.7417847" lon="4.3671539" />
+      <trkpt lat="50.7418621" lon="4.3670672" />
+      <trkpt lat="50.7419602" lon="4.3669573" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 241756340</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=241756340, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7385352" lon="4.3706476" />
+      <trkpt lat="50.7388939" lon="4.3702946" />
+      <trkpt lat="50.7393345" lon="4.3698906" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 241922721</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=241922721, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7549463" lon="4.3594586" />
+      <trkpt lat="50.7548569" lon="4.3594331" />
+      <trkpt lat="50.7547376" lon="4.3594017" />
+      <trkpt lat="50.7545543" lon="4.3593668" />
+      <trkpt lat="50.7544373" lon="4.3593494" />
+      <trkpt lat="50.7543357" lon="4.3593808" />
+      <trkpt lat="50.7542793" lon="4.3593810" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 241923055</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=241923055, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7559490" lon="4.3575601" />
+      <trkpt lat="50.7559225" lon="4.3577283" />
+      <trkpt lat="50.7557623" lon="4.3579185" />
+      <trkpt lat="50.7554228" lon="4.3583491" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 250000842</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=250000842, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7393204" lon="4.3599693" />
+      <trkpt lat="50.7394529" lon="4.3603733" />
+      <trkpt lat="50.7394979" lon="4.3605047" />
+      <trkpt lat="50.7395496" lon="4.3606040" />
+      <trkpt lat="50.7396058" lon="4.3607137" />
+      <trkpt lat="50.7396961" lon="4.3607510" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 250001007</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=250001007, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7394182" lon="4.3634519" />
+      <trkpt lat="50.7394405" lon="4.3635458" />
+      <trkpt lat="50.7393080" lon="4.3642811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hof-Ten-Hout</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=294402877, highway=path, surface=unpaved, mtb:scale=0, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7269105" lon="4.3580078" />
+      <trkpt lat="50.7269199" lon="4.3578708" />
+      <trkpt lat="50.7269709" lon="4.3577498" />
+      <trkpt lat="50.7295337" lon="4.3554310" />
+      <trkpt lat="50.7296285" lon="4.3553048" />
+      <trkpt lat="50.7298955" lon="4.3546945" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 298115105</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=298115105, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7439629" lon="4.4039499" />
+      <trkpt lat="50.7438980" lon="4.4038945" />
+      <trkpt lat="50.7438530" lon="4.4038458" />
+      <trkpt lat="50.7438361" lon="4.4038255" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 299739185</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=299739185, highway=path, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7460729" lon="4.4000407" />
+      <trkpt lat="50.7463168" lon="4.4004083" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 302285732</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=302285732, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7698093" lon="4.4061881" />
+      <trkpt lat="50.7701305" lon="4.4058762" />
+      <trkpt lat="50.7701491" lon="4.4058581" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hazendellepad - Chemin du Hazendelle</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=303318794, highway=bridleway, surface=compacted, tracktype=grade2, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7520962" lon="4.4043380" />
+      <trkpt lat="50.7520527" lon="4.4043610" />
+      <trkpt lat="50.7518776" lon="4.4046187" />
+      <trkpt lat="50.7516407" lon="4.4048916" />
+      <trkpt lat="50.7513621" lon="4.4052624" />
+      <trkpt lat="50.7511941" lon="4.4054079" />
+      <trkpt lat="50.7509969" lon="4.4054691" />
+      <trkpt lat="50.7508476" lon="4.4055037" />
+      <trkpt lat="50.7507642" lon="4.4055435" />
+      <trkpt lat="50.7506373" lon="4.4056722" />
+      <trkpt lat="50.7505125" lon="4.4058546" />
+      <trkpt lat="50.7504357" lon="4.4059990" />
+      <trkpt lat="50.7504213" lon="4.4060261" />
+      <trkpt lat="50.7501795" lon="4.4065073" />
+      <trkpt lat="50.7500569" lon="4.4067489" />
+      <trkpt lat="50.7499262" lon="4.4069076" />
+      <trkpt lat="50.7497538" lon="4.4070857" />
+      <trkpt lat="50.7495624" lon="4.4071938" />
+      <trkpt lat="50.7492545" lon="4.4073078" />
+      <trkpt lat="50.7488271" lon="4.4074655" />
+      <trkpt lat="50.7485727" lon="4.4075630" />
+      <trkpt lat="50.7484535" lon="4.4075602" />
+      <trkpt lat="50.7483296" lon="4.4074957" />
+      <trkpt lat="50.7478088" lon="4.4071146" />
+      <trkpt lat="50.7475047" lon="4.4068282" />
+      <trkpt lat="50.7473620" lon="4.4066630" />
+      <trkpt lat="50.7471344" lon="4.4063388" />
+      <trkpt lat="50.7470636" lon="4.4062361" />
+      <trkpt lat="50.7469396" lon="4.4061708" />
+      <trkpt lat="50.7467791" lon="4.4062119" />
+      <trkpt lat="50.7466451" lon="4.4063559" />
+      <trkpt lat="50.7465989" lon="4.4064564" />
+      <trkpt lat="50.7465530" lon="4.4065546" />
+      <trkpt lat="50.7465252" lon="4.4067098" />
+      <trkpt lat="50.7465008" lon="4.4068784" />
+      <trkpt lat="50.7464098" lon="4.4076623" />
+      <trkpt lat="50.7463377" lon="4.4083161" />
+      <trkpt lat="50.7463043" lon="4.4086518" />
+      <trkpt lat="50.7463076" lon="4.4088685" />
+      <trkpt lat="50.7463451" lon="4.4091090" />
+      <trkpt lat="50.7464277" lon="4.4094300" />
+      <trkpt lat="50.7465832" lon="4.4099088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=303318796, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7657556" lon="4.3901906" />
+      <trkpt lat="50.7676149" lon="4.3966756" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 303318813</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=303318813, highway=bridleway, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7732188" lon="4.3926750" />
+      <trkpt lat="50.7730619" lon="4.3929011" />
+      <trkpt lat="50.7727763" lon="4.3931796" />
+      <trkpt lat="50.7725955" lon="4.3933301" />
+      <trkpt lat="50.7724622" lon="4.3935483" />
+      <trkpt lat="50.7722100" lon="4.3936161" />
+      <trkpt lat="50.7719529" lon="4.3936311" />
+      <trkpt lat="50.7716626" lon="4.3937515" />
+      <trkpt lat="50.7712200" lon="4.3940451" />
+      <trkpt lat="50.7708868" lon="4.3943837" />
+      <trkpt lat="50.7705156" lon="4.3947224" />
+      <trkpt lat="50.7702823" lon="4.3949105" />
+      <trkpt lat="50.7701157" lon="4.3950159" />
+      <trkpt lat="50.7699587" lon="4.3950385" />
+      <trkpt lat="50.7699207" lon="4.3950259" />
+      <trkpt lat="50.7698196" lon="4.3949799" />
+      <trkpt lat="50.7696411" lon="4.3950807" />
+      <trkpt lat="50.7695250" lon="4.3952158" />
+      <trkpt lat="50.7694304" lon="4.3954374" />
+      <trkpt lat="50.7693556" lon="4.3956585" />
+      <trkpt lat="50.7693076" lon="4.3958680" />
+      <trkpt lat="50.7692542" lon="4.3960319" />
+      <trkpt lat="50.7690781" lon="4.3962878" />
+      <trkpt lat="50.7688813" lon="4.3965091" />
+      <trkpt lat="50.7686936" lon="4.3966942" />
+      <trkpt lat="50.7684933" lon="4.3969138" />
+      <trkpt lat="50.7682955" lon="4.3970939" />
+      <trkpt lat="50.7680964" lon="4.3972750" />
+      <trkpt lat="50.7679341" lon="4.3973951" />
+      <trkpt lat="50.7678550" lon="4.3974804" />
+      <trkpt lat="50.7677660" lon="4.3976477" />
+      <trkpt lat="50.7676819" lon="4.3977525" />
+      <trkpt lat="50.7674835" lon="4.3979245" />
+      <trkpt lat="50.7673599" lon="4.3981348" />
+      <trkpt lat="50.7670900" lon="4.3983989" />
+      <trkpt lat="50.7669411" lon="4.3987541" />
+      <trkpt lat="50.7668857" lon="4.3991315" />
+      <trkpt lat="50.7667527" lon="4.3993843" />
+      <trkpt lat="50.7666223" lon="4.3994914" />
+      <trkpt lat="50.7663994" lon="4.3996485" />
+      <trkpt lat="50.7662135" lon="4.3999063" />
+      <trkpt lat="50.7659439" lon="4.3999504" />
+      <trkpt lat="50.7657584" lon="4.3999251" />
+      <trkpt lat="50.7655349" lon="4.3999545" />
+      <trkpt lat="50.7651065" lon="4.4000560" />
+      <trkpt lat="50.7645977" lon="4.4002645" />
+      <trkpt lat="50.7643151" lon="4.4004501" />
+      <trkpt lat="50.7641072" lon="4.4005723" />
+      <trkpt lat="50.7639084" lon="4.4006989" />
+      <trkpt lat="50.7637753" lon="4.4007860" />
+      <trkpt lat="50.7637101" lon="4.4008543" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Botermansdelleweg - Sentier du Botermans</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=307424630, highway=path, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7589859" lon="4.3905719" />
+      <trkpt lat="50.7588693" lon="4.3909287" />
+      <trkpt lat="50.7587189" lon="4.3914629" />
+      <trkpt lat="50.7586075" lon="4.3916915" />
+      <trkpt lat="50.7584897" lon="4.3918979" />
+      <trkpt lat="50.7582995" lon="4.3921856" />
+      <trkpt lat="50.7580576" lon="4.3925675" />
+      <trkpt lat="50.7578668" lon="4.3929904" />
+      <trkpt lat="50.7577717" lon="4.3932754" />
+      <trkpt lat="50.7577048" lon="4.3935878" />
+      <trkpt lat="50.7576671" lon="4.3938525" />
+      <trkpt lat="50.7576110" lon="4.3940480" />
+      <trkpt lat="50.7575087" lon="4.3945546" />
+      <trkpt lat="50.7574436" lon="4.3950860" />
+      <trkpt lat="50.7574354" lon="4.3954914" />
+      <trkpt lat="50.7574546" lon="4.3958696" />
+      <trkpt lat="50.7574615" lon="4.3960685" />
+      <trkpt lat="50.7574523" lon="4.3962878" />
+      <trkpt lat="50.7573671" lon="4.3971158" />
+      <trkpt lat="50.7573326" lon="4.3973480" />
+      <trkpt lat="50.7572652" lon="4.3975876" />
+      <trkpt lat="50.7571987" lon="4.3977279" />
+      <trkpt lat="50.7571089" lon="4.3979101" />
+      <trkpt lat="50.7570747" lon="4.3980793" />
+      <trkpt lat="50.7570754" lon="4.3982725" />
+      <trkpt lat="50.7571201" lon="4.3986662" />
+      <trkpt lat="50.7571644" lon="4.3988822" />
+      <trkpt lat="50.7572465" lon="4.3991295" />
+      <trkpt lat="50.7574394" lon="4.3997276" />
+      <trkpt lat="50.7576191" lon="4.4002712" />
+      <trkpt lat="50.7577588" lon="4.4007775" />
+      <trkpt lat="50.7578172" lon="4.4011241" />
+      <trkpt lat="50.7578715" lon="4.4014185" />
+      <trkpt lat="50.7579413" lon="4.4017243" />
+      <trkpt lat="50.7580022" lon="4.4019375" />
+      <trkpt lat="50.7580386" lon="4.4021755" />
+      <trkpt lat="50.7580359" lon="4.4024602" />
+      <trkpt lat="50.7579676" lon="4.4028629" />
+      <trkpt lat="50.7579673" lon="4.4029762" />
+      <trkpt lat="50.7580293" lon="4.4031049" />
+      <trkpt lat="50.7581582" lon="4.4033048" />
+      <trkpt lat="50.7582574" lon="4.4035016" />
+      <trkpt lat="50.7583279" lon="4.4036414" />
+      <trkpt lat="50.7584120" lon="4.4037831" />
+      <trkpt lat="50.7585451" lon="4.4039351" />
+      <trkpt lat="50.7586393" lon="4.4040571" />
+      <trkpt lat="50.7586919" lon="4.4041295" />
+      <trkpt lat="50.7587359" lon="4.4041785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 317090541</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=317090541, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7433821" lon="4.3766568" />
+      <trkpt lat="50.7434022" lon="4.3767088" />
+      <trkpt lat="50.7434127" lon="4.3767678" />
+      <trkpt lat="50.7434677" lon="4.3770732" />
+      <trkpt lat="50.7435560" lon="4.3774595" />
+      <trkpt lat="50.7436556" lon="4.3778318" />
+      <trkpt lat="50.7437529" lon="4.3783124" />
+      <trkpt lat="50.7438156" lon="4.3786330" />
+      <trkpt lat="50.7439090" lon="4.3790742" />
+      <trkpt lat="50.7440007" lon="4.3794711" />
+      <trkpt lat="50.7440719" lon="4.3797769" />
+      <trkpt lat="50.7441127" lon="4.3800451" />
+      <trkpt lat="50.7441568" lon="4.3801631" />
+      <trkpt lat="50.7442553" lon="4.3802436" />
+      <trkpt lat="50.7443315" lon="4.3803278" />
+      <trkpt lat="50.7443575" lon="4.3803830" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lindestraat - Rue du Tilleul</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=360562928, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7413702" lon="4.3464674" />
+      <trkpt lat="50.7414037" lon="4.3463408" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadeplasstraat - Rue Kwadeplas</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=360607327, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7406347" lon="4.3466538" />
+      <trkpt lat="50.7407728" lon="4.3465043" />
+      <trkpt lat="50.7409088" lon="4.3463639" />
+      <trkpt lat="50.7411172" lon="4.3462121" />
+      <trkpt lat="50.7412551" lon="4.3461918" />
+      <trkpt lat="50.7413561" lon="4.3462085" />
+      <trkpt lat="50.7414328" lon="4.3462306" />
+      <trkpt lat="50.7416439" lon="4.3463803" />
+      <trkpt lat="50.7418844" lon="4.3462121" />
+      <trkpt lat="50.7421088" lon="4.3461229" />
+      <trkpt lat="50.7422404" lon="4.3460737" />
+      <trkpt lat="50.7423199" lon="4.3460467" />
+      <trkpt lat="50.7424245" lon="4.3460389" />
+      <trkpt lat="50.7424895" lon="4.3460377" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=378124953, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7703067" lon="4.4057966" />
+      <trkpt lat="50.7703176" lon="4.4058200" />
+      <trkpt lat="50.7703133" lon="4.4058545" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 381762171</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=381762171, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7470417" lon="4.3618101" />
+      <trkpt lat="50.7472453" lon="4.3617617" />
+      <trkpt lat="50.7473666" lon="4.3617223" />
+      <trkpt lat="50.7474584" lon="4.3616981" />
+      <trkpt lat="50.7474822" lon="4.3616841" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391433987</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=391433987, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7374447" lon="4.3268831" />
+      <trkpt lat="50.7375126" lon="4.3271192" />
+      <trkpt lat="50.7375691" lon="4.3274426" />
+      <trkpt lat="50.7376467" lon="4.3277870" />
+      <trkpt lat="50.7377694" lon="4.3281132" />
+      <trkpt lat="50.7378029" lon="4.3283771" />
+      <trkpt lat="50.7378293" lon="4.3284875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lorrainelaan - Drève de Lorraine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=416466995, highway=path, surface=compacted, tracktype=grade2, smoothness=good, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7575350" lon="4.4055733" />
+      <trkpt lat="50.7589993" lon="4.4049904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 428698388</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=428698388, highway=footway, mtb:scale=1, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7510283" lon="4.4009532" />
+      <trkpt lat="50.7513108" lon="4.4004732" />
+      <trkpt lat="50.7513854" lon="4.4002036" />
+      <trkpt lat="50.7515525" lon="4.3999059" />
+      <trkpt lat="50.7516982" lon="4.3997261" />
+      <trkpt lat="50.7518201" lon="4.3994987" />
+      <trkpt lat="50.7528974" lon="4.3972615" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Chemin du Roton</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=428935534, highway=track, surface=unhewn_cobblestone, tracktype=grade2, smoothness=very_bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7249117" lon="4.3317497" />
+      <trkpt lat="50.7248301" lon="4.3317310" />
+      <trkpt lat="50.7247216" lon="4.3317450" />
+      <trkpt lat="50.7246381" lon="4.3317758" />
+      <trkpt lat="50.7245522" lon="4.3318238" />
+      <trkpt lat="50.7245021" lon="4.3318438" />
+      <trkpt lat="50.7244567" lon="4.3318478" />
+      <trkpt lat="50.7243912" lon="4.3318306" />
+      <trkpt lat="50.7240899" lon="4.3317332" />
+      <trkpt lat="50.7238908" lon="4.3316709" />
+      <trkpt lat="50.7236244" lon="4.3315664" />
+      <trkpt lat="50.7232712" lon="4.3314409" />
+      <trkpt lat="50.7228575" lon="4.3313059" />
+      <trkpt lat="50.7225896" lon="4.3312316" />
+      <trkpt lat="50.7223442" lon="4.3311758" />
+      <trkpt lat="50.7214468" lon="4.3310029" />
+      <trkpt lat="50.7210882" lon="4.3309393" />
+      <trkpt lat="50.7209126" lon="4.3308991" />
+      <trkpt lat="50.7207150" lon="4.3308531" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 428937764</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=428937764, highway=residential, surface=unhewn_cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7209214" lon="4.3288607" />
+      <trkpt lat="50.7210248" lon="4.3294853" />
+      <trkpt lat="50.7210712" lon="4.3297655" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 430033836</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=430033836, highway=path, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7494358" lon="4.3943365" />
+      <trkpt lat="50.7490772" lon="4.3945880" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hutteweg - Chemin de l'Espinette</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=430061239, highway=path, surface=ground, mtb:scale=2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7444804" lon="4.3860962" />
+      <trkpt lat="50.7450261" lon="4.3868587" />
+      <trkpt lat="50.7466862" lon="4.3891764" />
+      <trkpt lat="50.7469738" lon="4.3904177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadeplasstraat - Rue Kwadeplas</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=430211181, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7362182" lon="4.3456107" />
+      <trkpt lat="50.7362530" lon="4.3456505" />
+      <trkpt lat="50.7362907" lon="4.3457607" />
+      <trkpt lat="50.7367601" lon="4.3466703" />
+      <trkpt lat="50.7369119" lon="4.3470072" />
+      <trkpt lat="50.7369309" lon="4.3470494" />
+      <trkpt lat="50.7372461" lon="4.3476334" />
+      <trkpt lat="50.7373011" lon="4.3477093" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 430211190</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=430211190, highway=cycleway, surface=dirt, tracktype=grade2, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.7303645" lon="4.3780595" />
+      <trkpt lat="50.7304843" lon="4.3779884" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadeplasstraat - Rue Kwadeplas</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=430211192, highway=path, surface=gravel, smoothness=very_bad, mtb:scale=2</desc>
+    <trkseg>
+      <trkpt lat="50.7365504" lon="4.3453062" />
+      <trkpt lat="50.7365227" lon="4.3453569" />
+      <trkpt lat="50.7363352" lon="4.3455625" />
+      <trkpt lat="50.7362530" lon="4.3456505" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 430211193</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=430211193, highway=path, surface=dirt, tracktype=grade2, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.7304843" lon="4.3779884" />
+      <trkpt lat="50.7306303" lon="4.3778776" />
+      <trkpt lat="50.7309290" lon="4.3776291" />
+      <trkpt lat="50.7313564" lon="4.3773185" />
+      <trkpt lat="50.7325185" lon="4.3764817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 430222334</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=430222334, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7451729" lon="4.3495648" />
+      <trkpt lat="50.7452337" lon="4.3496150" />
+      <trkpt lat="50.7452827" lon="4.3496860" />
+      <trkpt lat="50.7453356" lon="4.3497278" />
+      <trkpt lat="50.7456803" lon="4.3498668" />
+      <trkpt lat="50.7457259" lon="4.3498723" />
+      <trkpt lat="50.7457671" lon="4.3498621" />
+      <trkpt lat="50.7458012" lon="4.3498337" />
+      <trkpt lat="50.7458315" lon="4.3498019" />
+      <trkpt lat="50.7458550" lon="4.3497545" />
+      <trkpt lat="50.7458753" lon="4.3496863" />
+      <trkpt lat="50.7459155" lon="4.3495012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Oseraies - Teenbossendreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=435986310, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7645215" lon="4.4214955" />
+      <trkpt lat="50.7657845" lon="4.4161981" />
+      <trkpt lat="50.7665539" lon="4.4130318" />
+      <trkpt lat="50.7666160" lon="4.4128116" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 440459778</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=440459778, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7357259" lon="4.3843275" />
+      <trkpt lat="50.7357389" lon="4.3829969" />
+      <trkpt lat="50.7357350" lon="4.3829558" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 450398751</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=450398751, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7378941" lon="4.3531500" />
+      <trkpt lat="50.7379216" lon="4.3531725" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 450398754</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=450398754, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7379216" lon="4.3531725" />
+      <trkpt lat="50.7379552" lon="4.3532157" />
+      <trkpt lat="50.7381906" lon="4.3531746" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 450398756</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=450398756, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7250617" lon="4.3530839" />
+      <trkpt lat="50.7249542" lon="4.3530454" />
+      <trkpt lat="50.7240197" lon="4.3528463" />
+      <trkpt lat="50.7231489" lon="4.3526489" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 450398758</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=450398758, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7231489" lon="4.3526489" />
+      <trkpt lat="50.7231022" lon="4.3526185" />
+      <trkpt lat="50.7226537" lon="4.3525119" />
+      <trkpt lat="50.7225882" lon="4.3524968" />
+      <trkpt lat="50.7209801" lon="4.3521256" />
+      <trkpt lat="50.7204672" lon="4.3520107" />
+      <trkpt lat="50.7202550" lon="4.3519870" />
+      <trkpt lat="50.7200454" lon="4.3520120" />
+      <trkpt lat="50.7197954" lon="4.3521255" />
+      <trkpt lat="50.7191527" lon="4.3525990" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 490159300</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=490159300, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7392311" lon="4.3605230" />
+      <trkpt lat="50.7391764" lon="4.3603769" />
+      <trkpt lat="50.7391330" lon="4.3602637" />
+      <trkpt lat="50.7390999" lon="4.3601291" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg - Chemin du Moulin</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=490176791, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7372239" lon="4.3677318" />
+      <trkpt lat="50.7373464" lon="4.3677215" />
+      <trkpt lat="50.7377105" lon="4.3676083" />
+      <trkpt lat="50.7378149" lon="4.3676088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 518091757</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=518091757, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7360505" lon="4.3622659" />
+      <trkpt lat="50.7358071" lon="4.3617030" />
+      <trkpt lat="50.7353615" lon="4.3608293" />
+      <trkpt lat="50.7345646" lon="4.3593875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hangeikweg</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=537153975, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7392569" lon="4.3447888" />
+      <trkpt lat="50.7388134" lon="4.3436403" />
+      <trkpt lat="50.7387043" lon="4.3434280" />
+      <trkpt lat="50.7386440" lon="4.3433344" />
+      <trkpt lat="50.7385901" lon="4.3432724" />
+      <trkpt lat="50.7384899" lon="4.3432086" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 537153978</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=537153978, highway=footway, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7389691" lon="4.3476852" />
+      <trkpt lat="50.7391461" lon="4.3478380" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 537153986</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=537153986, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7422999" lon="4.3443881" />
+      <trkpt lat="50.7422568" lon="4.3443995" />
+      <trkpt lat="50.7419616" lon="4.3444775" />
+      <trkpt lat="50.7419091" lon="4.3444287" />
+      <trkpt lat="50.7418799" lon="4.3444899" />
+      <trkpt lat="50.7416206" lon="4.3445576" />
+      <trkpt lat="50.7415186" lon="4.3445842" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 542326337</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=542326337, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7404813" lon="4.3412915" />
+      <trkpt lat="50.7406049" lon="4.3417986" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 542326341</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=542326341, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7419616" lon="4.3444775" />
+      <trkpt lat="50.7419270" lon="4.3445390" />
+      <trkpt lat="50.7418799" lon="4.3444899" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 542326343</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=542326343, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7400966" lon="4.3421008" />
+      <trkpt lat="50.7406049" lon="4.3417986" />
+      <trkpt lat="50.7406759" lon="4.3417562" />
+      <trkpt lat="50.7410889" lon="4.3414716" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 542328549</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=542328549, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7242956" lon="4.3602645" />
+      <trkpt lat="50.7247129" lon="4.3607738" />
+      <trkpt lat="50.7264183" lon="4.3627347" />
+      <trkpt lat="50.7277596" lon="4.3644186" />
+      <trkpt lat="50.7278974" lon="4.3645645" />
+      <trkpt lat="50.7279631" lon="4.3645366" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lindestraat - Rue du Tilleul</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=542328553, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7414255" lon="4.3462581" />
+      <trkpt lat="50.7414328" lon="4.3462306" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 542328554</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=542328554, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7374739" lon="4.3500835" />
+      <trkpt lat="50.7375669" lon="4.3498254" />
+      <trkpt lat="50.7380695" lon="4.3480026" />
+      <trkpt lat="50.7381131" lon="4.3478020" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552836390</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=552836390, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7476930" lon="4.3495351" />
+      <trkpt lat="50.7476593" lon="4.3496928" />
+      <trkpt lat="50.7477475" lon="4.3498805" />
+      <trkpt lat="50.7477475" lon="4.3501756" />
+      <trkpt lat="50.7476372" lon="4.3510124" />
+      <trkpt lat="50.7475723" lon="4.3512064" />
+      <trkpt lat="50.7475574" lon="4.3512511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552836391</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=552836391, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7465917" lon="4.3485233" />
+      <trkpt lat="50.7465629" lon="4.3486762" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552836392</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=552836392, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7466885" lon="4.3486816" />
+      <trkpt lat="50.7465629" lon="4.3486762" />
+      <trkpt lat="50.7464763" lon="4.3487325" />
+      <trkpt lat="50.7464339" lon="4.3488532" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552836393</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=552836393, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7461420" lon="4.3482015" />
+      <trkpt lat="50.7463151" lon="4.3481934" />
+      <trkpt lat="50.7464034" lon="4.3482175" />
+      <trkpt lat="50.7465917" lon="4.3485233" />
+      <trkpt lat="50.7466885" lon="4.3486816" />
+      <trkpt lat="50.7467733" lon="4.3488613" />
+      <trkpt lat="50.7468701" lon="4.3491778" />
+      <trkpt lat="50.7470118" lon="4.3494938" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553074169</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553074169, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7316658" lon="4.3722168" />
+      <trkpt lat="50.7334232" lon="4.3712819" />
+      <trkpt lat="50.7347338" lon="4.3705523" />
+      <trkpt lat="50.7348968" lon="4.3705094" />
+      <trkpt lat="50.7353483" lon="4.3703806" />
+      <trkpt lat="50.7354264" lon="4.3702680" />
+      <trkpt lat="50.7363652" lon="4.3669469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553074170</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553074170, highway=path, surface=dirt, tracktype=grade5, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.7360647" lon="4.3734813" />
+      <trkpt lat="50.7357537" lon="4.3735100" />
+      <trkpt lat="50.7356954" lon="4.3735509" />
+      <trkpt lat="50.7356113" lon="4.3736206" />
+      <trkpt lat="50.7355629" lon="4.3736745" />
+      <trkpt lat="50.7355034" lon="4.3737794" />
+      <trkpt lat="50.7354747" lon="4.3738696" />
+      <trkpt lat="50.7354349" lon="4.3739833" />
+      <trkpt lat="50.7353280" lon="4.3740660" />
+      <trkpt lat="50.7340412" lon="4.3751818" />
+      <trkpt lat="50.7335481" lon="4.3756326" />
+      <trkpt lat="50.7334198" lon="4.3757343" />
+      <trkpt lat="50.7333057" lon="4.3757615" />
+      <trkpt lat="50.7331612" lon="4.3757578" />
+      <trkpt lat="50.7329818" lon="4.3757772" />
+      <trkpt lat="50.7328723" lon="4.3758498" />
+      <trkpt lat="50.7327713" lon="4.3759704" />
+      <trkpt lat="50.7325185" lon="4.3764817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553074171</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553074171, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7280161" lon="4.3646409" />
+      <trkpt lat="50.7286832" lon="4.3654883" />
+      <trkpt lat="50.7293080" lon="4.3662742" />
+      <trkpt lat="50.7296900" lon="4.3668106" />
+      <trkpt lat="50.7300855" lon="4.3673685" />
+      <trkpt lat="50.7302638" lon="4.3675804" />
+      <trkpt lat="50.7304285" lon="4.3677118" />
+      <trkpt lat="50.7307191" lon="4.3680363" />
+      <trkpt lat="50.7323177" lon="4.3699445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553075020</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553075020, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7425701" lon="4.3680431" />
+      <trkpt lat="50.7427458" lon="4.3678728" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553075028</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553075028, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7422590" lon="4.3682962" />
+      <trkpt lat="50.7421568" lon="4.3684360" />
+      <trkpt lat="50.7421144" lon="4.3684709" />
+      <trkpt lat="50.7420253" lon="4.3684441" />
+      <trkpt lat="50.7419294" lon="4.3686345" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553075031</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553075031, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7424890" lon="4.3708493" />
+      <trkpt lat="50.7422604" lon="4.3718022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553077548</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553077548, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7435840" lon="4.3477181" />
+      <trkpt lat="50.7436640" lon="4.3476838" />
+      <trkpt lat="50.7445238" lon="4.3478590" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553077549</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553077549, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7436379" lon="4.3489876" />
+      <trkpt lat="50.7440970" lon="4.3491158" />
+      <trkpt lat="50.7442308" lon="4.3490635" />
+      <trkpt lat="50.7442771" lon="4.3490002" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553077550</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553077550, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7428701" lon="4.3496138" />
+      <trkpt lat="50.7428442" lon="4.3495640" />
+      <trkpt lat="50.7427560" lon="4.3494809" />
+      <trkpt lat="50.7427305" lon="4.3494111" />
+      <trkpt lat="50.7427271" lon="4.3492985" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553077551</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553077551, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7425319" lon="4.3489755" />
+      <trkpt lat="50.7427560" lon="4.3490329" />
+      <trkpt lat="50.7427271" lon="4.3492985" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553077552</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553077552, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7424359" lon="4.3492349" />
+      <trkpt lat="50.7425150" lon="4.3493682" />
+      <trkpt lat="50.7426524" lon="4.3494594" />
+      <trkpt lat="50.7427492" lon="4.3495801" />
+      <trkpt lat="50.7428701" lon="4.3496138" />
+      <trkpt lat="50.7433178" lon="4.3497384" />
+      <trkpt lat="50.7433365" lon="4.3496820" />
+      <trkpt lat="50.7434924" lon="4.3498451" />
+      <trkpt lat="50.7435325" lon="4.3498870" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553077553</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553077553, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7407570" lon="4.3558534" />
+      <trkpt lat="50.7408141" lon="4.3557592" />
+      <trkpt lat="50.7409585" lon="4.3554649" />
+      <trkpt lat="50.7411453" lon="4.3550785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553077554</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553077554, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7401983" lon="4.3586176" />
+      <trkpt lat="50.7398984" lon="4.3583376" />
+      <trkpt lat="50.7398863" lon="4.3582666" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 553077555</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=553077555, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7433323" lon="4.3615803" />
+      <trkpt lat="50.7430708" lon="4.3617909" />
+      <trkpt lat="50.7430414" lon="4.3618558" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hof-ten-Hout</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=564017139, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7298955" lon="4.3546945" />
+      <trkpt lat="50.7301348" lon="4.3539578" />
+      <trkpt lat="50.7302552" lon="4.3536117" />
+      <trkpt lat="50.7303899" lon="4.3532259" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heymansdries</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=564106331, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7331510" lon="4.3689170" />
+      <trkpt lat="50.7329270" lon="4.3694041" />
+      <trkpt lat="50.7328121" lon="4.3696245" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564106332</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=564106332, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7323177" lon="4.3699445" />
+      <trkpt lat="50.7325203" lon="4.3702418" />
+      <trkpt lat="50.7327645" lon="4.3705416" />
+      <trkpt lat="50.7330017" lon="4.3707929" />
+      <trkpt lat="50.7334232" lon="4.3712819" />
+      <trkpt lat="50.7341566" lon="4.3722153" />
+      <trkpt lat="50.7355034" lon="4.3737794" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565418613</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565418613, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7425705" lon="4.3448283" />
+      <trkpt lat="50.7426041" lon="4.3447924" />
+      <trkpt lat="50.7426440" lon="4.3447883" />
+      <trkpt lat="50.7426754" lon="4.3447816" />
+      <trkpt lat="50.7427049" lon="4.3447671" />
+      <trkpt lat="50.7427246" lon="4.3447575" />
+      <trkpt lat="50.7427551" lon="4.3447494" />
+      <trkpt lat="50.7428086" lon="4.3447427" />
+      <trkpt lat="50.7428374" lon="4.3447682" />
+      <trkpt lat="50.7428476" lon="4.3448621" />
+      <trkpt lat="50.7428595" lon="4.3449157" />
+      <trkpt lat="50.7428833" lon="4.3449627" />
+      <trkpt lat="50.7429257" lon="4.3449962" />
+      <trkpt lat="50.7429775" lon="4.3450016" />
+      <trkpt lat="50.7430196" lon="4.3449799" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565419240</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565419240, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7415270" lon="4.3440441" />
+      <trkpt lat="50.7416206" lon="4.3445576" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565419241</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565419241, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7418377" lon="4.3440333" />
+      <trkpt lat="50.7415270" lon="4.3440441" />
+      <trkpt lat="50.7414182" lon="4.3440478" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565419242</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565419242, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7419091" lon="4.3444287" />
+      <trkpt lat="50.7418377" lon="4.3440333" />
+      <trkpt lat="50.7420974" lon="4.3440199" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565419243</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565419243, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7419270" lon="4.3445390" />
+      <trkpt lat="50.7419803" lon="4.3448460" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565419244</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565419244, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7420974" lon="4.3440199" />
+      <trkpt lat="50.7422568" lon="4.3443995" />
+      <trkpt lat="50.7423911" lon="4.3447092" />
+      <trkpt lat="50.7419803" lon="4.3448460" />
+      <trkpt lat="50.7417053" lon="4.3449882" />
+      <trkpt lat="50.7416206" lon="4.3445576" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565424740</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565424740, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7406759" lon="4.3417562" />
+      <trkpt lat="50.7408190" lon="4.3423691" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565426340</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565426340, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7353789" lon="4.3437114" />
+      <trkpt lat="50.7357999" lon="4.3433091" />
+      <trkpt lat="50.7358562" lon="4.3432833" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadeplasstraat</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565426341, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7369220" lon="4.3449492" />
+      <trkpt lat="50.7365859" lon="4.3452846" />
+      <trkpt lat="50.7365504" lon="4.3453062" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565426342</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565426342, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7396311" lon="4.3429618" />
+      <trkpt lat="50.7395709" lon="4.3430074" />
+      <trkpt lat="50.7395259" lon="4.3430074" />
+      <trkpt lat="50.7393578" lon="4.3429711" />
+      <trkpt lat="50.7393290" lon="4.3428840" />
+      <trkpt lat="50.7393044" lon="4.3427512" />
+      <trkpt lat="50.7392950" lon="4.3426064" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565426343</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=565426343, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7392950" lon="4.3426064" />
+      <trkpt lat="50.7392857" lon="4.3425219" />
+      <trkpt lat="50.7400364" lon="4.3420807" />
+      <trkpt lat="50.7400809" lon="4.3420369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève de l'Infante - Infantedreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=571332744, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7784567" lon="4.4064694" />
+      <trkpt lat="50.7776823" lon="4.4072520" />
+      <trkpt lat="50.7769014" lon="4.4080530" />
+      <trkpt lat="50.7754967" lon="4.4094919" />
+      <trkpt lat="50.7727760" lon="4.4123407" />
+      <trkpt lat="50.7725712" lon="4.4125794" />
+      <trkpt lat="50.7724587" lon="4.4127470" />
+      <trkpt lat="50.7723851" lon="4.4129238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sentier de Grasdelle - Grasdellepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=571341523, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7705650" lon="4.4038868" />
+      <trkpt lat="50.7704445" lon="4.4044903" />
+      <trkpt lat="50.7704131" lon="4.4047754" />
+      <trkpt lat="50.7703105" lon="4.4056262" />
+      <trkpt lat="50.7703067" lon="4.4057966" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heukenweg - Chemin Heuken</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=579606507, highway=track, surface=gravel, tracktype=grade2, smoothness=bad, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7465749" lon="4.3792400" />
+      <trkpt lat="50.7465856" lon="4.3793796" />
+      <trkpt lat="50.7466414" lon="4.3795892" />
+      <trkpt lat="50.7466718" lon="4.3796736" />
+      <trkpt lat="50.7466933" lon="4.3797157" />
+      <trkpt lat="50.7466988" lon="4.3797267" />
+      <trkpt lat="50.7467196" lon="4.3797428" />
+      <trkpt lat="50.7467737" lon="4.3797512" />
+      <trkpt lat="50.7468232" lon="4.3797582" />
+      <trkpt lat="50.7469322" lon="4.3797693" />
+      <trkpt lat="50.7471026" lon="4.3797558" />
+      <trkpt lat="50.7471653" lon="4.3797690" />
+      <trkpt lat="50.7472316" lon="4.3798002" />
+      <trkpt lat="50.7472833" lon="4.3798179" />
+      <trkpt lat="50.7473426" lon="4.3798214" />
+      <trkpt lat="50.7474090" lon="4.3798151" />
+      <trkpt lat="50.7475259" lon="4.3797871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Nijvelse Baan - Oude Nijvelsebaan</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=579606516, highway=track, surface=compacted, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7378293" lon="4.3284875" />
+      <trkpt lat="50.7381333" lon="4.3290667" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lorrainelaan - Drève de Lorraine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=579779277, highway=path, surface=compacted, tracktype=grade2, smoothness=intermediate, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7531037" lon="4.4073013" />
+      <trkpt lat="50.7545330" lon="4.4067413" />
+      <trkpt lat="50.7559079" lon="4.4061980" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 586319519</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=586319519, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7394699" lon="4.3667355" />
+      <trkpt lat="50.7394885" lon="4.3667462" />
+      <trkpt lat="50.7396294" lon="4.3669099" />
+      <trkpt lat="50.7397924" lon="4.3670091" />
+      <trkpt lat="50.7403491" lon="4.3670896" />
+      <trkpt lat="50.7416714" lon="4.3670413" />
+      <trkpt lat="50.7418621" lon="4.3670672" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 586319521</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=586319521, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7480649" lon="4.3729941" />
+      <trkpt lat="50.7479308" lon="4.3731245" />
+      <trkpt lat="50.7478714" lon="4.3731567" />
+      <trkpt lat="50.7478205" lon="4.3731111" />
+      <trkpt lat="50.7477271" lon="4.3729395" />
+      <trkpt lat="50.7476593" lon="4.3728831" />
+      <trkpt lat="50.7474997" lon="4.3729046" />
+      <trkpt lat="50.7472672" lon="4.3729770" />
+      <trkpt lat="50.7470737" lon="4.3732372" />
+      <trkpt lat="50.7468514" lon="4.3733579" />
+      <trkpt lat="50.7465391" lon="4.3736047" />
+      <trkpt lat="50.7463015" lon="4.3738595" />
+      <trkpt lat="50.7461624" lon="4.3742028" />
+      <trkpt lat="50.7460469" lon="4.3744951" />
+      <trkpt lat="50.7459977" lon="4.3746373" />
+      <trkpt lat="50.7460486" lon="4.3748331" />
+      <trkpt lat="50.7461403" lon="4.3749458" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 586319522</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=586319522, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7461984" lon="4.3756161" />
+      <trkpt lat="50.7460894" lon="4.3752140" />
+      <trkpt lat="50.7460826" lon="4.3750557" />
+      <trkpt lat="50.7461403" lon="4.3749458" />
+      <trkpt lat="50.7462523" lon="4.3749484" />
+      <trkpt lat="50.7464118" lon="4.3749189" />
+      <trkpt lat="50.7465222" lon="4.3748492" />
+      <trkpt lat="50.7466766" lon="4.3746373" />
+      <trkpt lat="50.7467716" lon="4.3744147" />
+      <trkpt lat="50.7469023" lon="4.3742216" />
+      <trkpt lat="50.7469346" lon="4.3741330" />
+      <trkpt lat="50.7470381" lon="4.3738863" />
+      <trkpt lat="50.7471603" lon="4.3737173" />
+      <trkpt lat="50.7474828" lon="4.3735215" />
+      <trkpt lat="50.7478510" lon="4.3736154" />
+      <trkpt lat="50.7480428" lon="4.3734786" />
+      <trkpt lat="50.7481005" lon="4.3734813" />
+      <trkpt lat="50.7482193" lon="4.3736154" />
+      <trkpt lat="50.7482793" lon="4.3736327" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 591741296</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=591741296, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7427049" lon="4.3447671" />
+      <trkpt lat="50.7425934" lon="4.3445844" />
+      <trkpt lat="50.7425703" lon="4.3445209" />
+      <trkpt lat="50.7425995" lon="4.3444479" />
+      <trkpt lat="50.7426360" lon="4.3443498" />
+      <trkpt lat="50.7425837" lon="4.3442767" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 592057904</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=592057904, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7475574" lon="4.3512511" />
+      <trkpt lat="50.7475133" lon="4.3513799" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 592057905</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=592057905, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7475133" lon="4.3513799" />
+      <trkpt lat="50.7474666" lon="4.3514979" />
+      <trkpt lat="50.7474227" lon="4.3515842" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 718326782</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=718326782, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7202280" lon="4.3281005" />
+      <trkpt lat="50.7203555" lon="4.3279015" />
+      <trkpt lat="50.7204657" lon="4.3278604" />
+      <trkpt lat="50.7206076" lon="4.3277546" />
+      <trkpt lat="50.7206822" lon="4.3282671" />
+      <trkpt lat="50.7208987" lon="4.3285558" />
+      <trkpt lat="50.7208963" lon="4.3286654" />
+      <trkpt lat="50.7209363" lon="4.3286939" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 718326783</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=718326783, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7202097" lon="4.3282292" />
+      <trkpt lat="50.7202189" lon="4.3281649" />
+      <trkpt lat="50.7202280" lon="4.3281005" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 718326784</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=718326784, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7204657" lon="4.3278604" />
+      <trkpt lat="50.7204216" lon="4.3277483" />
+      <trkpt lat="50.7204054" lon="4.3277134" />
+      <trkpt lat="50.7203288" lon="4.3275489" />
+      <trkpt lat="50.7203598" lon="4.3274486" />
+      <trkpt lat="50.7204386" lon="4.3273443" />
+      <trkpt lat="50.7204110" lon="4.3271195" />
+      <trkpt lat="50.7203324" lon="4.3269742" />
+      <trkpt lat="50.7199947" lon="4.3273142" />
+      <trkpt lat="50.7199047" lon="4.3273035" />
+      <trkpt lat="50.7197689" lon="4.3274161" />
+      <trkpt lat="50.7197128" lon="4.3275529" />
+      <trkpt lat="50.7196678" lon="4.3276572" />
+      <trkpt lat="50.7196825" lon="4.3279247" />
+      <trkpt lat="50.7197128" lon="4.3281081" />
+      <trkpt lat="50.7198504" lon="4.3282986" />
+      <trkpt lat="50.7200827" lon="4.3282876" />
+      <trkpt lat="50.7202097" lon="4.3282292" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 720802517</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=720802517, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7469494" lon="4.3603523" />
+      <trkpt lat="50.7471279" lon="4.3605081" />
+      <trkpt lat="50.7471765" lon="4.3605550" />
+      <trkpt lat="50.7474526" lon="4.3608193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Goede Luchtlaan - Avenue Bon Air</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=784148114, highway=residential, surface=compacted, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7671713" lon="4.3673875" />
+      <trkpt lat="50.7671494" lon="4.3673941" />
+      <trkpt lat="50.7671315" lon="4.3674150" />
+      <trkpt lat="50.7671222" lon="4.3674292" />
+      <trkpt lat="50.7669927" lon="4.3676314" />
+      <trkpt lat="50.7664729" lon="4.3685868" />
+      <trkpt lat="50.7664642" lon="4.3686703" />
+      <trkpt lat="50.7664705" lon="4.3687321" />
+      <trkpt lat="50.7664894" lon="4.3687832" />
+      <trkpt lat="50.7668208" lon="4.3690850" />
+      <trkpt lat="50.7671020" lon="4.3694495" />
+      <trkpt lat="50.7673662" lon="4.3698193" />
+      <trkpt lat="50.7675431" lon="4.3700972" />
+      <trkpt lat="50.7677356" lon="4.3704611" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=789007639, highway=track, surface=cobblestone, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7637427" lon="4.3831446" />
+      <trkpt lat="50.7637706" lon="4.3832395" />
+      <trkpt lat="50.7648748" lon="4.3870768" />
+      <trkpt lat="50.7657556" lon="4.3901906" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Waterloopad - Sentier de Waterloo</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=789007640, highway=path, surface=compacted, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7637427" lon="4.3831446" />
+      <trkpt lat="50.7639422" lon="4.3831279" />
+      <trkpt lat="50.7641090" lon="4.3830965" />
+      <trkpt lat="50.7641794" lon="4.3830929" />
+      <trkpt lat="50.7642414" lon="4.3830998" />
+      <trkpt lat="50.7643029" lon="4.3831139" />
+      <trkpt lat="50.7643530" lon="4.3831161" />
+      <trkpt lat="50.7645222" lon="4.3831062" />
+      <trkpt lat="50.7646087" lon="4.3830943" />
+      <trkpt lat="50.7646418" lon="4.3830844" />
+      <trkpt lat="50.7646778" lon="4.3830520" />
+      <trkpt lat="50.7647096" lon="4.3830321" />
+      <trkpt lat="50.7647512" lon="4.3830156" />
+      <trkpt lat="50.7648082" lon="4.3830113" />
+      <trkpt lat="50.7649760" lon="4.3829986" />
+      <trkpt lat="50.7651410" lon="4.3830214" />
+      <trkpt lat="50.7651936" lon="4.3830225" />
+      <trkpt lat="50.7652720" lon="4.3830161" />
+      <trkpt lat="50.7653344" lon="4.3829912" />
+      <trkpt lat="50.7653865" lon="4.3829838" />
+      <trkpt lat="50.7654371" lon="4.3829862" />
+      <trkpt lat="50.7654794" lon="4.3829968" />
+      <trkpt lat="50.7655641" lon="4.3830306" />
+      <trkpt lat="50.7656868" lon="4.3830435" />
+      <trkpt lat="50.7657353" lon="4.3830507" />
+      <trkpt lat="50.7657831" lon="4.3830686" />
+      <trkpt lat="50.7658187" lon="4.3830988" />
+      <trkpt lat="50.7658743" lon="4.3831622" />
+      <trkpt lat="50.7659194" lon="4.3831857" />
+      <trkpt lat="50.7659652" lon="4.3832059" />
+      <trkpt lat="50.7660193" lon="4.3832131" />
+      <trkpt lat="50.7660651" lon="4.3832007" />
+      <trkpt lat="50.7661263" lon="4.3831672" />
+      <trkpt lat="50.7662006" lon="4.3831245" />
+      <trkpt lat="50.7663219" lon="4.3830679" />
+      <trkpt lat="50.7665503" lon="4.3829536" />
+      <trkpt lat="50.7666216" lon="4.3829328" />
+      <trkpt lat="50.7667110" lon="4.3829180" />
+      <trkpt lat="50.7668330" lon="4.3829277" />
+      <trkpt lat="50.7671034" lon="4.3829505" />
+      <trkpt lat="50.7672179" lon="4.3829813" />
+      <trkpt lat="50.7675003" lon="4.3829687" />
+      <trkpt lat="50.7675652" lon="4.3829738" />
+      <trkpt lat="50.7676254" lon="4.3829677" />
+      <trkpt lat="50.7676788" lon="4.3829483" />
+      <trkpt lat="50.7677318" lon="4.3829395" />
+      <trkpt lat="50.7679032" lon="4.3829355" />
+      <trkpt lat="50.7679804" lon="4.3829375" />
+      <trkpt lat="50.7680304" lon="4.3829140" />
+      <trkpt lat="50.7680733" lon="4.3828772" />
+      <trkpt lat="50.7681297" lon="4.3828447" />
+      <trkpt lat="50.7681921" lon="4.3828141" />
+      <trkpt lat="50.7682419" lon="4.3827619" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 830438160</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=830438160, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7228759" lon="4.3241437" />
+      <trkpt lat="50.7227242" lon="4.3240998" />
+      <trkpt lat="50.7226663" lon="4.3241291" />
+      <trkpt lat="50.7217656" lon="4.3252647" />
+      <trkpt lat="50.7205185" lon="4.3267865" />
+      <trkpt lat="50.7205033" lon="4.3268050" />
+      <trkpt lat="50.7204710" lon="4.3268349" />
+      <trkpt lat="50.7204401" lon="4.3268635" />
+      <trkpt lat="50.7203324" lon="4.3269742" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boomgaardweg - Chemin du Verger</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=835838478, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7413714" lon="4.3480244" />
+      <trkpt lat="50.7413998" lon="4.3480915" />
+      <trkpt lat="50.7414490" lon="4.3481491" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 835838480</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=835838480, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7415158" lon="4.3469606" />
+      <trkpt lat="50.7414507" lon="4.3474853" />
+      <trkpt lat="50.7414473" lon="4.3477415" />
+      <trkpt lat="50.7414613" lon="4.3479643" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bellemansheide</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=836314492, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7403398" lon="4.3637113" />
+      <trkpt lat="50.7398963" lon="4.3638694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 836314498</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=836314498, highway=path, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7413908" lon="4.3554140" />
+      <trkpt lat="50.7414252" lon="4.3553048" />
+      <trkpt lat="50.7414716" lon="4.3551461" />
+      <trkpt lat="50.7414226" lon="4.3550781" />
+      <trkpt lat="50.7414184" lon="4.3549927" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 836314503</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=836314503, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7427003" lon="4.3519868" />
+      <trkpt lat="50.7426513" lon="4.3520896" />
+      <trkpt lat="50.7423230" lon="4.3525577" />
+      <trkpt lat="50.7421728" lon="4.3528084" />
+      <trkpt lat="50.7422547" lon="4.3529484" />
+      <trkpt lat="50.7423754" lon="4.3527671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 836314504</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=836314504, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7423754" lon="4.3527671" />
+      <trkpt lat="50.7425652" lon="4.3529858" />
+      <trkpt lat="50.7427011" lon="4.3531991" />
+      <trkpt lat="50.7428311" lon="4.3534658" />
+      <trkpt lat="50.7429121" lon="4.3536312" />
+      <trkpt lat="50.7429905" lon="4.3537445" />
+      <trkpt lat="50.7430358" lon="4.3539051" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 836870323</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=836870323, highway=service, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7447494" lon="4.3575235" />
+      <trkpt lat="50.7447944" lon="4.3576871" />
+      <trkpt lat="50.7448012" lon="4.3577595" />
+      <trkpt lat="50.7447783" lon="4.3578266" />
+      <trkpt lat="50.7445229" lon="4.3582179" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 838088699</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=838088699, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7339399" lon="4.3871422" />
+      <trkpt lat="50.7347875" lon="4.3866944" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 840210858</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=840210858, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7397796" lon="4.3552407" />
+      <trkpt lat="50.7397310" lon="4.3554269" />
+      <trkpt lat="50.7397337" lon="4.3554410" />
+      <trkpt lat="50.7397462" lon="4.3554509" />
+      <trkpt lat="50.7397515" lon="4.3554661" />
+      <trkpt lat="50.7397522" lon="4.3554885" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 841650157</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=841650157, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7412742" lon="4.3664365" />
+      <trkpt lat="50.7415368" lon="4.3664650" />
+      <trkpt lat="50.7422646" lon="4.3665454" />
+      <trkpt lat="50.7423300" lon="4.3665300" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mezenpad - Chemin des Mésanges</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=843047327, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7365526" lon="4.3769198" />
+      <trkpt lat="50.7361088" lon="4.3771800" />
+      <trkpt lat="50.7360698" lon="4.3772230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dragonderstraat - Rue du Dragon</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=844171491, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7433821" lon="4.3766568" />
+      <trkpt lat="50.7433514" lon="4.3766696" />
+      <trkpt lat="50.7431998" lon="4.3766999" />
+      <trkpt lat="50.7429941" lon="4.3767401" />
+      <trkpt lat="50.7429315" lon="4.3767475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 848166191</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=848166191, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7464305" lon="4.3489712" />
+      <trkpt lat="50.7463813" lon="4.3492153" />
+      <trkpt lat="50.7462591" lon="4.3494835" />
+      <trkpt lat="50.7461276" lon="4.3496277" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 848166192</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=848166192, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7464339" lon="4.3488532" />
+      <trkpt lat="50.7464305" lon="4.3489712" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 848166193</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=848166193, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7460503" lon="4.3482283" />
+      <trkpt lat="50.7461420" lon="4.3482015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 848166194</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=848166194, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7459679" lon="4.3482329" />
+      <trkpt lat="50.7460503" lon="4.3482283" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 848184721</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=848184721, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7479272" lon="4.3612310" />
+      <trkpt lat="50.7479215" lon="4.3613389" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 848184722</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=848184722, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7479423" lon="4.3614834" />
+      <trkpt lat="50.7479257" lon="4.3613751" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Avenue Krechtenbroeklaan</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=856019180, highway=residential, surface=cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7532726" lon="4.3622947" />
+      <trkpt lat="50.7532840" lon="4.3622514" />
+      <trkpt lat="50.7533057" lon="4.3622245" />
+      <trkpt lat="50.7533430" lon="4.3622173" />
+      <trkpt lat="50.7534937" lon="4.3621851" />
+      <trkpt lat="50.7536740" lon="4.3621153" />
+      <trkpt lat="50.7538542" lon="4.3619893" />
+      <trkpt lat="50.7540100" lon="4.3618175" />
+      <trkpt lat="50.7541405" lon="4.3616193" />
+      <trkpt lat="50.7542476" lon="4.3613711" />
+      <trkpt lat="50.7544889" lon="4.3606670" />
+      <trkpt lat="50.7546130" lon="4.3603771" />
+      <trkpt lat="50.7546895" lon="4.3602532" />
+      <trkpt lat="50.7548885" lon="4.3601271" />
+      <trkpt lat="50.7551142" lon="4.3600435" />
+      <trkpt lat="50.7556889" lon="4.3598813" />
+      <trkpt lat="50.7558184" lon="4.3598729" />
+      <trkpt lat="50.7559108" lon="4.3599222" />
+      <trkpt lat="50.7562380" lon="4.3603140" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 863166303</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=863166303, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7404763" lon="4.3646745" />
+      <trkpt lat="50.7406417" lon="4.3646761" />
+      <trkpt lat="50.7406650" lon="4.3648796" />
+      <trkpt lat="50.7407509" lon="4.3650548" />
+      <trkpt lat="50.7408653" lon="4.3651001" />
+      <trkpt lat="50.7409727" lon="4.3650379" />
+      <trkpt lat="50.7410603" lon="4.3650492" />
+      <trkpt lat="50.7410800" lon="4.3650831" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 863166305</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=863166305, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7411855" lon="4.3653121" />
+      <trkpt lat="50.7412758" lon="4.3654518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schone Eikweg - Chemin du Beau Chêne</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=878586424, highway=path, surface=compacted, tracktype=grade2, smoothness=bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7417277" lon="4.4079697" />
+      <trkpt lat="50.7419287" lon="4.4086390" />
+      <trkpt lat="50.7420649" lon="4.4090966" />
+      <trkpt lat="50.7421405" lon="4.4093529" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 881222364</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=881222364, highway=path, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7422674" lon="4.3511872" />
+      <trkpt lat="50.7421518" lon="4.3512647" />
+      <trkpt lat="50.7418792" lon="4.3515974" />
+      <trkpt lat="50.7416011" lon="4.3520282" />
+      <trkpt lat="50.7414304" lon="4.3522784" />
+      <trkpt lat="50.7413964" lon="4.3524286" />
+      <trkpt lat="50.7414152" lon="4.3525730" />
+      <trkpt lat="50.7409359" lon="4.3532793" />
+      <trkpt lat="50.7408696" lon="4.3535366" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 881297577</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=881297577, highway=path, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7431659" lon="4.3515187" />
+      <trkpt lat="50.7430821" lon="4.3513664" />
+      <trkpt lat="50.7427418" lon="4.3509994" />
+      <trkpt lat="50.7426393" lon="4.3509925" />
+      <trkpt lat="50.7424975" lon="4.3510924" />
+      <trkpt lat="50.7423765" lon="4.3511889" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 912213802</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213802, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7701535" lon="4.4058544" />
+      <trkpt lat="50.7702302" lon="4.4057897" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sentier des Reines - Koninginnepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213803, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7702829" lon="4.4059443" />
+      <trkpt lat="50.7702689" lon="4.4059407" />
+      <trkpt lat="50.7702492" lon="4.4059476" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213804, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes, access=forestry</desc>
+    <trkseg>
+      <trkpt lat="50.7702846" lon="4.4057438" />
+      <trkpt lat="50.7702893" lon="4.4057596" />
+      <trkpt lat="50.7703067" lon="4.4057966" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213805, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes, access=forestry</desc>
+    <trkseg>
+      <trkpt lat="50.7703072" lon="4.4059645" />
+      <trkpt lat="50.7703497" lon="4.4059926" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 912213806</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213806, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7702829" lon="4.4059443" />
+      <trkpt lat="50.7703133" lon="4.4058545" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sentier des Reines - Koninginnepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213807, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7703072" lon="4.4059645" />
+      <trkpt lat="50.7702829" lon="4.4059443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 912213808</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213808, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7701305" lon="4.4058762" />
+      <trkpt lat="50.7700528" lon="4.4061029" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 912213809</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213809, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7702302" lon="4.4057897" />
+      <trkpt lat="50.7702846" lon="4.4057438" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 912213810</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=912213810, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7701491" lon="4.4058581" />
+      <trkpt lat="50.7701535" lon="4.4058544" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Chemin du Hazendelle - Hazendellepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=913672872, highway=bridleway, surface=dirt, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7582224" lon="4.4035444" />
+      <trkpt lat="50.7582838" lon="4.4036923" />
+      <trkpt lat="50.7583389" lon="4.4039262" />
+      <trkpt lat="50.7584102" lon="4.4041000" />
+      <trkpt lat="50.7585160" lon="4.4042385" />
+      <trkpt lat="50.7587433" lon="4.4045610" />
+      <trkpt lat="50.7588041" lon="4.4046554" />
+      <trkpt lat="50.7588682" lon="4.4046722" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fromonsdreef - Drève Fromon</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=913673418, highway=track, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7588682" lon="4.4046722" />
+      <trkpt lat="50.7589993" lon="4.4049904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 914520621</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=914520621, highway=footway, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7456581" lon="4.4003534" />
+      <trkpt lat="50.7457837" lon="4.4005372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=916763812, highway=track, surface=cobblestone, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7636784" lon="4.3829321" />
+      <trkpt lat="50.7637099" lon="4.3830294" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 940013962</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=940013962, highway=residential, surface=unhewn_cobblestone, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7191214" lon="4.3297023" />
+      <trkpt lat="50.7192142" lon="4.3297557" />
+      <trkpt lat="50.7194571" lon="4.3298739" />
+      <trkpt lat="50.7195368" lon="4.3299405" />
+      <trkpt lat="50.7195633" lon="4.3299962" />
+      <trkpt lat="50.7196083" lon="4.3301046" />
+      <trkpt lat="50.7196557" lon="4.3303183" />
+      <trkpt lat="50.7197148" lon="4.3306009" />
+      <trkpt lat="50.7197527" lon="4.3306931" />
+      <trkpt lat="50.7197907" lon="4.3307672" />
+      <trkpt lat="50.7198354" lon="4.3308171" />
+      <trkpt lat="50.7199308" lon="4.3308710" />
+      <trkpt lat="50.7200082" lon="4.3308569" />
+      <trkpt lat="50.7200685" lon="4.3308194" />
+      <trkpt lat="50.7202945" lon="4.3306175" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hof-ten-Hout</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=940822996, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7340630" lon="4.3540662" />
+      <trkpt lat="50.7350384" lon="4.3539151" />
+      <trkpt lat="50.7351363" lon="4.3539200" />
+      <trkpt lat="50.7352325" lon="4.3539801" />
+      <trkpt lat="50.7361645" lon="4.3548952" />
+      <trkpt lat="50.7363318" lon="4.3550705" />
+      <trkpt lat="50.7365725" lon="4.3554222" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Gravendreef - Drève des Comtes</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=940822998, highway=path, surface=unpaved, mtb:scale=0, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7277923" lon="4.3633013" />
+      <trkpt lat="50.7277510" lon="4.3631277" />
+      <trkpt lat="50.7276815" lon="4.3627954" />
+      <trkpt lat="50.7273546" lon="4.3606972" />
+      <trkpt lat="50.7271617" lon="4.3597635" />
+      <trkpt lat="50.7270713" lon="4.3591922" />
+      <trkpt lat="50.7269457" lon="4.3582422" />
+      <trkpt lat="50.7269105" lon="4.3580078" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sint-Gertrudisdreef - Drève Sainte-Gertrude</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=940822999, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7250617" lon="4.3530839" />
+      <trkpt lat="50.7252282" lon="4.3515643" />
+      <trkpt lat="50.7255038" lon="4.3489960" />
+      <trkpt lat="50.7259541" lon="4.3447995" />
+      <trkpt lat="50.7260132" lon="4.3442240" />
+      <trkpt lat="50.7260184" lon="4.3441089" />
+      <trkpt lat="50.7260728" lon="4.3440062" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hazenbergweg - Chemin du Hazenberg</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=940825040, highway=path, surface=compacted, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7489552" lon="4.3939913" />
+      <trkpt lat="50.7489676" lon="4.3940427" />
+      <trkpt lat="50.7490051" lon="4.3942083" />
+      <trkpt lat="50.7490772" lon="4.3945880" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 940825041</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=940825041, highway=path, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7491132" lon="4.3947580" />
+      <trkpt lat="50.7491515" lon="4.3946876" />
+      <trkpt lat="50.7492148" lon="4.3946039" />
+      <trkpt lat="50.7494358" lon="4.3943365" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946861580</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=946861580, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7454143" lon="4.3456504" />
+      <trkpt lat="50.7454685" lon="4.3456446" />
+      <trkpt lat="50.7454942" lon="4.3456433" />
+      <trkpt lat="50.7455270" lon="4.3456419" />
+      <trkpt lat="50.7455489" lon="4.3456983" />
+      <trkpt lat="50.7455581" lon="4.3458753" />
+      <trkpt lat="50.7455128" lon="4.3458817" />
+      <trkpt lat="50.7454334" lon="4.3458929" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946861581</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=946861581, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7455128" lon="4.3458817" />
+      <trkpt lat="50.7454942" lon="4.3456433" />
+      <trkpt lat="50.7454832" lon="4.3454722" />
+      <trkpt lat="50.7455313" lon="4.3454655" />
+      <trkpt lat="50.7455338" lon="4.3455635" />
+      <trkpt lat="50.7455270" lon="4.3456419" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 949222413</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=949222413, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7470417" lon="4.3618101" />
+      <trkpt lat="50.7469448" lon="4.3618566" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sentier du Kaasmans - Kaasmansdellepad</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=957955865, highway=track, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7607733" lon="4.3951319" />
+      <trkpt lat="50.7608148" lon="4.3947553" />
+      <trkpt lat="50.7609790" lon="4.3943544" />
+      <trkpt lat="50.7611908" lon="4.3939698" />
+      <trkpt lat="50.7614427" lon="4.3934947" />
+      <trkpt lat="50.7617093" lon="4.3930859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Oseraies - Teenbossendreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=965344442, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7698093" lon="4.4061881" />
+      <trkpt lat="50.7700528" lon="4.4061029" />
+      <trkpt lat="50.7701316" lon="4.4060754" />
+      <trkpt lat="50.7702038" lon="4.4059966" />
+      <trkpt lat="50.7702492" lon="4.4059476" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fromontsdreef - Drève Fromont</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=965344445, highway=track, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7587359" lon="4.4041785" />
+      <trkpt lat="50.7588089" lon="4.4044849" />
+      <trkpt lat="50.7588682" lon="4.4046722" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Waterloopad - Sentier de Waterloo</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=965344446, highway=cycleway, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7595828" lon="4.3847362" />
+      <trkpt lat="50.7595495" lon="4.3847483" />
+      <trkpt lat="50.7595119" lon="4.3847661" />
+      <trkpt lat="50.7594844" lon="4.3847810" />
+      <trkpt lat="50.7592634" lon="4.3849291" />
+      <trkpt lat="50.7588929" lon="4.3852035" />
+      <trkpt lat="50.7586678" lon="4.3853630" />
+      <trkpt lat="50.7586093" lon="4.3854330" />
+      <trkpt lat="50.7585726" lon="4.3855295" />
+      <trkpt lat="50.7585738" lon="4.3856048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hazendellepad - Chemin du Hazendelle</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=965967646, highway=bridleway, surface=compacted, tracktype=grade2, bicycle=no, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7536482" lon="4.4015656" />
+      <trkpt lat="50.7533947" lon="4.4015285" />
+      <trkpt lat="50.7532074" lon="4.4015574" />
+      <trkpt lat="50.7529634" lon="4.4016635" />
+      <trkpt lat="50.7527888" lon="4.4017780" />
+      <trkpt lat="50.7525885" lon="4.4020324" />
+      <trkpt lat="50.7524755" lon="4.4021594" />
+      <trkpt lat="50.7523866" lon="4.4023769" />
+      <trkpt lat="50.7523342" lon="4.4026670" />
+      <trkpt lat="50.7523214" lon="4.4031032" />
+      <trkpt lat="50.7523143" lon="4.4034362" />
+      <trkpt lat="50.7522665" lon="4.4037620" />
+      <trkpt lat="50.7521816" lon="4.4040051" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 966747602</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=966747602, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7358113" lon="4.3819904" />
+      <trkpt lat="50.7361836" lon="4.3802611" />
+      <trkpt lat="50.7361938" lon="4.3800868" />
+      <trkpt lat="50.7362294" lon="4.3799500" />
+      <trkpt lat="50.7363431" lon="4.3793545" />
+      <trkpt lat="50.7364959" lon="4.3788985" />
+      <trkpt lat="50.7365435" lon="4.3786384" />
+      <trkpt lat="50.7365350" lon="4.3783514" />
+      <trkpt lat="50.7364450" lon="4.3781288" />
+      <trkpt lat="50.7363101" lon="4.3777853" />
+      <trkpt lat="50.7360953" lon="4.3774046" />
+      <trkpt lat="50.7360698" lon="4.3772230" />
+      <trkpt lat="50.7359205" lon="4.3773321" />
+      <trkpt lat="50.7356013" lon="4.3774877" />
+      <trkpt lat="50.7352618" lon="4.3777184" />
+      <trkpt lat="50.7350258" lon="4.3779383" />
+      <trkpt lat="50.7349756" lon="4.3780366" />
+      <trkpt lat="50.7349161" lon="4.3781532" />
+      <trkpt lat="50.7348580" lon="4.3781744" />
+      <trkpt lat="50.7343476" lon="4.3783604" />
+      <trkpt lat="50.7340564" lon="4.3782967" />
+      <trkpt lat="50.7338503" lon="4.3778791" />
+      <trkpt lat="50.7336823" lon="4.3775181" />
+      <trkpt lat="50.7334247" lon="4.3771606" />
+      <trkpt lat="50.7331357" lon="4.3768492" />
+      <trkpt lat="50.7329683" lon="4.3766975" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève du Comte - Graafdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=967570888, highway=footway, surface=compacted, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7704114" lon="4.4178795" />
+      <trkpt lat="50.7731331" lon="4.4158723" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 970628819</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=970628819, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7395567" lon="4.3701558" />
+      <trkpt lat="50.7395177" lon="4.3701952" />
+      <trkpt lat="50.7394775" lon="4.3702459" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 992136606</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=992136606, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7567280" lon="4.3713410" />
+      <trkpt lat="50.7568326" lon="4.3715008" />
+      <trkpt lat="50.7569177" lon="4.3715033" />
+      <trkpt lat="50.7571101" lon="4.3712665" />
+      <trkpt lat="50.7573024" lon="4.3710173" />
+      <trkpt lat="50.7574254" lon="4.3709600" />
+      <trkpt lat="50.7575657" lon="4.3709052" />
+      <trkpt lat="50.7577028" lon="4.3707955" />
+      <trkpt lat="50.7578363" lon="4.3705869" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 997040381</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=997040381, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7586961" lon="4.3855364" />
+      <trkpt lat="50.7586564" lon="4.3855735" />
+      <trkpt lat="50.7585738" lon="4.3856048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006500949</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1006500949, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7577396" lon="4.3579907" />
+      <trkpt lat="50.7571571" lon="4.3586567" />
+      <trkpt lat="50.7570426" lon="4.3587077" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1022093472</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1022093472, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7438361" lon="4.4038255" />
+      <trkpt lat="50.7437947" lon="4.4037757" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1022106322</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1022106322, highway=path, surface=compacted, tracktype=grade2, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7490772" lon="4.3945880" />
+      <trkpt lat="50.7490181" lon="4.3946294" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hazenbergweg - Chemin du Hazenberg</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1022106323, highway=path, surface=compacted, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7490772" lon="4.3945880" />
+      <trkpt lat="50.7491132" lon="4.3947580" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1025841151</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1025841151, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7599424" lon="4.3687587" />
+      <trkpt lat="50.7601451" lon="4.3678030" />
+      <trkpt lat="50.7602689" lon="4.3670467" />
+      <trkpt lat="50.7602757" lon="4.3669018" />
+      <trkpt lat="50.7602147" lon="4.3668294" />
+      <trkpt lat="50.7598668" lon="4.3666738" />
+      <trkpt lat="50.7597387" lon="4.3666100" />
+      <trkpt lat="50.7594524" lon="4.3664674" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Preumontpad - Sentier Preumont</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1033874465, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7520962" lon="4.4043380" />
+      <trkpt lat="50.7520820" lon="4.4044976" />
+      <trkpt lat="50.7520779" lon="4.4047285" />
+      <trkpt lat="50.7521214" lon="4.4049573" />
+      <trkpt lat="50.7521736" lon="4.4052338" />
+      <trkpt lat="50.7522891" lon="4.4056078" />
+      <trkpt lat="50.7524357" lon="4.4058927" />
+      <trkpt lat="50.7528091" lon="4.4064660" />
+      <trkpt lat="50.7529743" lon="4.4067190" />
+      <trkpt lat="50.7530249" lon="4.4068700" />
+      <trkpt lat="50.7531037" lon="4.4073013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Preumontpad - Sentier Preumont</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1033874466, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7521816" lon="4.4040051" />
+      <trkpt lat="50.7520962" lon="4.4043380" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Puttendreef - Drève des Puits</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1033874467, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7590495" lon="4.4052417" />
+      <trkpt lat="50.7589993" lon="4.4049904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Avenue Krechtenbroeklaan</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1035016225, highway=residential, surface=cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7532482" lon="4.3623876" />
+      <trkpt lat="50.7532726" lon="4.3622947" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1046148741</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1046148741, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7317770" lon="4.3877856" />
+      <trkpt lat="50.7324708" lon="4.3876326" />
+      <trkpt lat="50.7337865" lon="4.3873644" />
+      <trkpt lat="50.7338595" lon="4.3872759" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1046148742</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1046148742, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7321024" lon="4.3907475" />
+      <trkpt lat="50.7322213" lon="4.3905428" />
+      <trkpt lat="50.7323079" lon="4.3904060" />
+      <trkpt lat="50.7324114" lon="4.3903309" />
+      <trkpt lat="50.7331958" lon="4.3901351" />
+      <trkpt lat="50.7334911" lon="4.3900788" />
+      <trkpt lat="50.7336439" lon="4.3900681" />
+      <trkpt lat="50.7337305" lon="4.3899688" />
+      <trkpt lat="50.7338120" lon="4.3897247" />
+      <trkpt lat="50.7338765" lon="4.3894780" />
+      <trkpt lat="50.7339512" lon="4.3893278" />
+      <trkpt lat="50.7340582" lon="4.3892205" />
+      <trkpt lat="50.7341261" lon="4.3891132" />
+      <trkpt lat="50.7341261" lon="4.3889737" />
+      <trkpt lat="50.7340632" lon="4.3885848" />
+      <trkpt lat="50.7339156" lon="4.3878713" />
+      <trkpt lat="50.7338527" lon="4.3874475" />
+      <trkpt lat="50.7338595" lon="4.3872759" />
+      <trkpt lat="50.7338833" lon="4.3871900" />
+      <trkpt lat="50.7339399" lon="4.3871422" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1049392961</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1049392961, highway=footway, surface=ground, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7583605" lon="4.3857894" />
+      <trkpt lat="50.7584091" lon="4.3859382" />
+      <trkpt lat="50.7584315" lon="4.3860328" />
+      <trkpt lat="50.7584415" lon="4.3860801" />
+      <trkpt lat="50.7584390" lon="4.3861353" />
+      <trkpt lat="50.7584215" lon="4.3861905" />
+      <trkpt lat="50.7583891" lon="4.3862497" />
+      <trkpt lat="50.7583492" lon="4.3862891" />
+      <trkpt lat="50.7583168" lon="4.3863128" />
+      <trkpt lat="50.7582719" lon="4.3863562" />
+      <trkpt lat="50.7582469" lon="4.3863877" />
+      <trkpt lat="50.7582402" lon="4.3864355" />
+      <trkpt lat="50.7582507" lon="4.3864934" />
+      <trkpt lat="50.7582422" lon="4.3865004" />
+      <trkpt lat="50.7582273" lon="4.3865126" />
+      <trkpt lat="50.7583075" lon="4.3868872" />
+      <trkpt lat="50.7583343" lon="4.3870112" />
+      <trkpt lat="50.7583443" lon="4.3870732" />
+      <trkpt lat="50.7583382" lon="4.3871012" />
+      <trkpt lat="50.7583348" lon="4.3871170" />
+      <trkpt lat="50.7582922" lon="4.3872544" />
+      <trkpt lat="50.7582624" lon="4.3873473" />
+      <trkpt lat="50.7582317" lon="4.3873847" />
+      <trkpt lat="50.7581835" lon="4.3874014" />
+      <trkpt lat="50.7581492" lon="4.3873972" />
+      <trkpt lat="50.7581045" lon="4.3873820" />
+      <trkpt lat="50.7580729" lon="4.3873792" />
+      <trkpt lat="50.7580335" lon="4.3873861" />
+      <trkpt lat="50.7579799" lon="4.3874152" />
+      <trkpt lat="50.7579439" lon="4.3874541" />
+      <trkpt lat="50.7579158" lon="4.3875137" />
+      <trkpt lat="50.7579027" lon="4.3875761" />
+      <trkpt lat="50.7578913" lon="4.3876357" />
+      <trkpt lat="50.7578623" lon="4.3877050" />
+      <trkpt lat="50.7578273" lon="4.3877397" />
+      <trkpt lat="50.7577808" lon="4.3877522" />
+      <trkpt lat="50.7577387" lon="4.3877577" />
+      <trkpt lat="50.7577001" lon="4.3877619" />
+      <trkpt lat="50.7576773" lon="4.3877785" />
+      <trkpt lat="50.7576711" lon="4.3878090" />
+      <trkpt lat="50.7576615" lon="4.3878603" />
+      <trkpt lat="50.7576518" lon="4.3879074" />
+      <trkpt lat="50.7575794" lon="4.3880980" />
+      <trkpt lat="50.7575540" lon="4.3881534" />
+      <trkpt lat="50.7575180" lon="4.3881687" />
+      <trkpt lat="50.7574759" lon="4.3881742" />
+      <trkpt lat="50.7574400" lon="4.3882089" />
+      <trkpt lat="50.7573957" lon="4.3883004" />
+      <trkpt lat="50.7573747" lon="4.3883406" />
+      <trkpt lat="50.7573545" lon="4.3883600" />
+      <trkpt lat="50.7573370" lon="4.3883669" />
+      <trkpt lat="50.7573220" lon="4.3883545" />
+      <trkpt lat="50.7573071" lon="4.3883226" />
+      <trkpt lat="50.7572966" lon="4.3882741" />
+      <trkpt lat="50.7572835" lon="4.3882560" />
+      <trkpt lat="50.7572624" lon="4.3882560" />
+      <trkpt lat="50.7572370" lon="4.3882948" />
+      <trkpt lat="50.7572115" lon="4.3883115" />
+      <trkpt lat="50.7571203" lon="4.3883046" />
+      <trkpt lat="50.7570817" lon="4.3883059" />
+      <trkpt lat="50.7570484" lon="4.3883226" />
+      <trkpt lat="50.7569247" lon="4.3884460" />
+      <trkpt lat="50.7568476" lon="4.3885624" />
+      <trkpt lat="50.7568265" lon="4.3885708" />
+      <trkpt lat="50.7568019" lon="4.3885555" />
+      <trkpt lat="50.7567712" lon="4.3885527" />
+      <trkpt lat="50.7567397" lon="4.3885555" />
+      <trkpt lat="50.7567248" lon="4.3885763" />
+      <trkpt lat="50.7567134" lon="4.3886567" />
+      <trkpt lat="50.7566967" lon="4.3887163" />
+      <trkpt lat="50.7566607" lon="4.3888092" />
+      <trkpt lat="50.7566335" lon="4.3888594" />
+      <trkpt lat="50.7565958" lon="4.3888788" />
+      <trkpt lat="50.7565757" lon="4.3889093" />
+      <trkpt lat="50.7565458" lon="4.3889662" />
+      <trkpt lat="50.7565072" lon="4.3890022" />
+      <trkpt lat="50.7564739" lon="4.3890244" />
+      <trkpt lat="50.7564265" lon="4.3890452" />
+      <trkpt lat="50.7563950" lon="4.3890355" />
+      <trkpt lat="50.7563774" lon="4.3890092" />
+      <trkpt lat="50.7563529" lon="4.3889925" />
+      <trkpt lat="50.7563143" lon="4.3889939" />
+      <trkpt lat="50.7562599" lon="4.3890230" />
+      <trkpt lat="50.7561669" lon="4.3890646" />
+      <trkpt lat="50.7561169" lon="4.3890743" />
+      <trkpt lat="50.7560862" lon="4.3890771" />
+      <trkpt lat="50.7560753" lon="4.3890774" />
+      <trkpt lat="50.7560231" lon="4.3890788" />
+      <trkpt lat="50.7559905" lon="4.3890797" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1049392962</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1049392962, highway=footway, surface=ground, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7583382" lon="4.3871012" />
+      <trkpt lat="50.7583762" lon="4.3872589" />
+      <trkpt lat="50.7584275" lon="4.3874466" />
+      <trkpt lat="50.7584675" lon="4.3876055" />
+      <trkpt lat="50.7585301" lon="4.3878587" />
+      <trkpt lat="50.7585455" lon="4.3879809" />
+      <trkpt lat="50.7585462" lon="4.3880419" />
+      <trkpt lat="50.7585118" lon="4.3881275" />
+      <trkpt lat="50.7584366" lon="4.3882563" />
+      <trkpt lat="50.7583748" lon="4.3883185" />
+      <trkpt lat="50.7582785" lon="4.3885980" />
+      <trkpt lat="50.7581956" lon="4.3888024" />
+      <trkpt lat="50.7580860" lon="4.3890544" />
+      <trkpt lat="50.7580593" lon="4.3891078" />
+      <trkpt lat="50.7580284" lon="4.3891466" />
+      <trkpt lat="50.7579539" lon="4.3891711" />
+      <trkpt lat="50.7578043" lon="4.3892055" />
+      <trkpt lat="50.7576602" lon="4.3892355" />
+      <trkpt lat="50.7575923" lon="4.3893099" />
+      <trkpt lat="50.7575024" lon="4.3893255" />
+      <trkpt lat="50.7574251" lon="4.3893299" />
+      <trkpt lat="50.7572185" lon="4.3892921" />
+      <trkpt lat="50.7571510" lon="4.3893032" />
+      <trkpt lat="50.7570520" lon="4.3892833" />
+      <trkpt lat="50.7569093" lon="4.3892988" />
+      <trkpt lat="50.7568138" lon="4.3893521" />
+      <trkpt lat="50.7567253" lon="4.3893499" />
+      <trkpt lat="50.7565693" lon="4.3893321" />
+      <trkpt lat="50.7564779" lon="4.3893377" />
+      <trkpt lat="50.7563992" lon="4.3893466" />
+      <trkpt lat="50.7562545" lon="4.3893166" />
+      <trkpt lat="50.7561990" lon="4.3893021" />
+      <trkpt lat="50.7561477" lon="4.3893144" />
+      <trkpt lat="50.7561112" lon="4.3893266" />
+      <trkpt lat="50.7560873" lon="4.3893166" />
+      <trkpt lat="50.7560774" lon="4.3892833" />
+      <trkpt lat="50.7560753" lon="4.3891789" />
+      <trkpt lat="50.7560753" lon="4.3890774" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Preumontpad - Sentier Preumont</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1050520820, highway=track, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7510283" lon="4.4009532" />
+      <trkpt lat="50.7512169" lon="4.4011896" />
+      <trkpt lat="50.7517277" lon="4.4018212" />
+      <trkpt lat="50.7521116" lon="4.4022888" />
+      <trkpt lat="50.7521731" lon="4.4024090" />
+      <trkpt lat="50.7522010" lon="4.4025115" />
+      <trkpt lat="50.7522188" lon="4.4026114" />
+      <trkpt lat="50.7522225" lon="4.4027579" />
+      <trkpt lat="50.7522011" lon="4.4034217" />
+      <trkpt lat="50.7521745" lon="4.4038238" />
+      <trkpt lat="50.7521816" lon="4.4040051" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1055382245</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1055382245, highway=cycleway, surface=compacted, bicycle=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7430271" lon="4.4071865" />
+      <trkpt lat="50.7428756" lon="4.4075034" />
+      <trkpt lat="50.7426820" lon="4.4077954" />
+      <trkpt lat="50.7423934" lon="4.4080425" />
+      <trkpt lat="50.7421748" lon="4.4082523" />
+      <trkpt lat="50.7421242" lon="4.4083624" />
+      <trkpt lat="50.7421119" lon="4.4085072" />
+      <trkpt lat="50.7421116" lon="4.4086003" />
+      <trkpt lat="50.7421271" lon="4.4087933" />
+      <trkpt lat="50.7421345" lon="4.4091132" />
+      <trkpt lat="50.7421405" lon="4.4093529" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schone Beukweg - Chemin du Beau Hêtre</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1055382246, highway=track, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7427895" lon="4.4056062" />
+      <trkpt lat="50.7428079" lon="4.4056351" />
+      <trkpt lat="50.7428509" lon="4.4058228" />
+      <trkpt lat="50.7430271" lon="4.4071865" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève des Bonniers - Bundersdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1056482491, highway=track, surface=compacted, tracktype=grade2, smoothness=bad, bicycle=yes, foot=yes, access=forestry</desc>
+    <trkseg>
+      <trkpt lat="50.7703497" lon="4.4059926" />
+      <trkpt lat="50.7703694" lon="4.4060253" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1059056953</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1059056953, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7331712" lon="4.3325854" />
+      <trkpt lat="50.7330306" lon="4.3325829" />
+      <trkpt lat="50.7328443" lon="4.3325489" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1073271436</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1073271436, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7391824" lon="4.3481448" />
+      <trkpt lat="50.7391820" lon="4.3484938" />
+      <trkpt lat="50.7391427" lon="4.3487896" />
+      <trkpt lat="50.7390399" lon="4.3490452" />
+      <trkpt lat="50.7389544" lon="4.3491894" />
+      <trkpt lat="50.7388539" lon="4.3497682" />
+      <trkpt lat="50.7387487" lon="4.3502976" />
+      <trkpt lat="50.7387437" lon="4.3508315" />
+      <trkpt lat="50.7387977" lon="4.3511814" />
+      <trkpt lat="50.7388988" lon="4.3516036" />
+      <trkpt lat="50.7390217" lon="4.3518680" />
+      <trkpt lat="50.7391635" lon="4.3521215" />
+      <trkpt lat="50.7392263" lon="4.3522140" />
+      <trkpt lat="50.7392266" lon="4.3523166" />
+      <trkpt lat="50.7391849" lon="4.3524360" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087695873</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1087695873, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7206076" lon="4.3277546" />
+      <trkpt lat="50.7205270" lon="4.3269616" />
+      <trkpt lat="50.7204110" lon="4.3271195" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087695874</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1087695874, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7202846" lon="4.3289608" />
+      <trkpt lat="50.7204302" lon="4.3290939" />
+      <trkpt lat="50.7203912" lon="4.3292200" />
+      <trkpt lat="50.7202553" lon="4.3294185" />
+      <trkpt lat="50.7201343" lon="4.3295741" />
+      <trkpt lat="50.7199836" lon="4.3297752" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087695875</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1087695875, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7201343" lon="4.3295741" />
+      <trkpt lat="50.7200373" lon="4.3294384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087695876</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1087695876, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7391461" lon="4.3478380" />
+      <trkpt lat="50.7390500" lon="4.3482671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087695877</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1087695877, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7384467" lon="4.3458398" />
+      <trkpt lat="50.7384359" lon="4.3458084" />
+      <trkpt lat="50.7382490" lon="4.3452636" />
+      <trkpt lat="50.7382058" lon="4.3451375" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087695878</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1087695878, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7382490" lon="4.3452636" />
+      <trkpt lat="50.7383396" lon="4.3452054" />
+      <trkpt lat="50.7384379" lon="4.3451026" />
+      <trkpt lat="50.7384746" lon="4.3450584" />
+      <trkpt lat="50.7385508" lon="4.3449668" />
+      <trkpt lat="50.7386933" lon="4.3450114" />
+      <trkpt lat="50.7387326" lon="4.3452132" />
+      <trkpt lat="50.7387915" lon="4.3454771" />
+      <trkpt lat="50.7388443" lon="4.3456342" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087695879</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1087695879, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7387915" lon="4.3454771" />
+      <trkpt lat="50.7386798" lon="4.3455858" />
+      <trkpt lat="50.7386454" lon="4.3456013" />
+      <trkpt lat="50.7385815" lon="4.3454208" />
+      <trkpt lat="50.7385079" lon="4.3451317" />
+      <trkpt lat="50.7384746" lon="4.3450584" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087695880</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1087695880, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7386454" lon="4.3456013" />
+      <trkpt lat="50.7385766" lon="4.3456110" />
+      <trkpt lat="50.7385128" lon="4.3457080" />
+      <trkpt lat="50.7384359" lon="4.3458084" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève de l'Infante - Infantedreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1099737304, highway=path, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7704114" lon="4.4178795" />
+      <trkpt lat="50.7703031" lon="4.4182521" />
+      <trkpt lat="50.7701056" lon="4.4188932" />
+      <trkpt lat="50.7699947" lon="4.4192739" />
+      <trkpt lat="50.7699689" lon="4.4193649" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sentier des Moines</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1112285735, highway=path, surface=dirt, mtb:scale=0, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7169251" lon="4.3350010" />
+      <trkpt lat="50.7171633" lon="4.3347113" />
+      <trkpt lat="50.7177554" lon="4.3339690" />
+      <trkpt lat="50.7179434" lon="4.3337497" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132478932</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1132478932, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7361938" lon="4.3800868" />
+      <trkpt lat="50.7356199" lon="4.3803906" />
+      <trkpt lat="50.7355283" lon="4.3804014" />
+      <trkpt lat="50.7354570" lon="4.3803048" />
+      <trkpt lat="50.7349756" lon="4.3780366" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1162974829</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1162974829, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7433178" lon="4.3497384" />
+      <trkpt lat="50.7433031" lon="4.3498577" />
+      <trkpt lat="50.7432666" lon="4.3498468" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1162974830</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1162974830, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7433031" lon="4.3498577" />
+      <trkpt lat="50.7433111" lon="4.3498604" />
+      <trkpt lat="50.7433027" lon="4.3499239" />
+      <trkpt lat="50.7432894" lon="4.3500246" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1162974831</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1162974831, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7433027" lon="4.3499239" />
+      <trkpt lat="50.7432587" lon="4.3499131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1164475983</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1164475983, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7429907" lon="4.3478205" />
+      <trkpt lat="50.7429828" lon="4.3477466" />
+      <trkpt lat="50.7429108" lon="4.3476310" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Reebokweg - Chemin du Brocard</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1175446816, highway=path, surface=compacted, tracktype=grade3, mtb:scale=0, bicycle=mtb, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7488722" lon="4.4015079" />
+      <trkpt lat="50.7484970" lon="4.4010297" />
+      <trkpt lat="50.7481702" lon="4.4004749" />
+      <trkpt lat="50.7476390" lon="4.3995839" />
+      <trkpt lat="50.7473991" lon="4.3993256" />
+      <trkpt lat="50.7470957" lon="4.3989993" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1175446817</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1175446817, highway=path, mtb:scale=1</desc>
+    <trkseg>
+      <trkpt lat="50.7497295" lon="4.4047871" />
+      <trkpt lat="50.7498780" lon="4.4049278" />
+      <trkpt lat="50.7499745" lon="4.4050941" />
+      <trkpt lat="50.7500826" lon="4.4053204" />
+      <trkpt lat="50.7502258" lon="4.4054266" />
+      <trkpt lat="50.7503602" lon="4.4054774" />
+      <trkpt lat="50.7505173" lon="4.4055128" />
+      <trkpt lat="50.7505677" lon="4.4055559" />
+      <trkpt lat="50.7506373" lon="4.4056722" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Reebokweg - Chemin du Brocard</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1175446818, highway=track, surface=compacted, tracktype=grade3, mtb:scale=0, bicycle=designated, foot=no</desc>
+    <trkseg>
+      <trkpt lat="50.7463168" lon="4.4004083" />
+      <trkpt lat="50.7470306" lon="4.4013049" />
+      <trkpt lat="50.7476408" lon="4.4021399" />
+      <trkpt lat="50.7480833" lon="4.4027314" />
+      <trkpt lat="50.7489199" lon="4.4038538" />
+      <trkpt lat="50.7493048" lon="4.4043187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1197161074</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1197161074, highway=path, surface=dirt, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.7634317" lon="4.4190399" />
+      <trkpt lat="50.7634716" lon="4.4190948" />
+      <trkpt lat="50.7635118" lon="4.4192067" />
+      <trkpt lat="50.7635252" lon="4.4193762" />
+      <trkpt lat="50.7635291" lon="4.4195214" />
+      <trkpt lat="50.7635674" lon="4.4196425" />
+      <trkpt lat="50.7636382" lon="4.4197635" />
+      <trkpt lat="50.7637109" lon="4.4200510" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1200000330</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1200000330, highway=path, surface=dirt, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.7360647" lon="4.3734813" />
+      <trkpt lat="50.7368986" lon="4.3724936" />
+      <trkpt lat="50.7375685" lon="4.3717010" />
+      <trkpt lat="50.7381471" lon="4.3711393" />
+      <trkpt lat="50.7383196" lon="4.3708975" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1206370874</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1206370874, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7205270" lon="4.3269616" />
+      <trkpt lat="50.7205185" lon="4.3267865" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1206370875</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1206370875, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7204054" lon="4.3277134" />
+      <trkpt lat="50.7203555" lon="4.3279015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1213066330</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1213066330, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7343227" lon="4.3755658" />
+      <trkpt lat="50.7343451" lon="4.3757719" />
+      <trkpt lat="50.7348580" lon="4.3781744" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Varkensdreef - Drève des Cochons</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1225457101, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7303785" lon="4.3781906" />
+      <trkpt lat="50.7303645" lon="4.3780595" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1226698331</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1226698331, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7509629" lon="4.3926587" />
+      <trkpt lat="50.7509262" lon="4.3926575" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1226698334</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1226698334, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7552778" lon="4.3884025" />
+      <trkpt lat="50.7552361" lon="4.3883172" />
+      <trkpt lat="50.7552045" lon="4.3882421" />
+      <trkpt lat="50.7551358" lon="4.3882670" />
+      <trkpt lat="50.7550311" lon="4.3882208" />
+      <trkpt lat="50.7550314" lon="4.3883655" />
+      <trkpt lat="50.7549916" lon="4.3884514" />
+      <trkpt lat="50.7550088" lon="4.3885241" />
+      <trkpt lat="50.7550436" lon="4.3886187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1226698335</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1226698335, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7592874" lon="4.3844301" />
+      <trkpt lat="50.7592874" lon="4.3844777" />
+      <trkpt lat="50.7593237" lon="4.3846147" />
+      <trkpt lat="50.7593472" lon="4.3846948" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1226698339</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1226698339, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7591550" lon="4.3838288" />
+      <trkpt lat="50.7591814" lon="4.3840063" />
+      <trkpt lat="50.7592719" lon="4.3842143" />
+      <trkpt lat="50.7592874" lon="4.3842463" />
+      <trkpt lat="50.7592874" lon="4.3844301" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Steentijdpad - Chemin de l'Âge de Pierre</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1256862983, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7481096" lon="4.3881585" />
+      <trkpt lat="50.7481050" lon="4.3881298" />
+      <trkpt lat="50.7476771" lon="4.3853989" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1273162522</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1273162522, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7466939" lon="4.3618930" />
+      <trkpt lat="50.7465765" lon="4.3619670" />
+      <trkpt lat="50.7464387" lon="4.3620453" />
+      <trkpt lat="50.7456691" lon="4.3627157" />
+      <trkpt lat="50.7452331" lon="4.3633014" />
+      <trkpt lat="50.7450837" lon="4.3634369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zevenbronnen</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1359123369, highway=residential, surface=unhewn_cobblestone, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7183001" lon="4.3285141" />
+      <trkpt lat="50.7183489" lon="4.3285502" />
+      <trkpt lat="50.7184397" lon="4.3286401" />
+      <trkpt lat="50.7185346" lon="4.3287776" />
+      <trkpt lat="50.7187216" lon="4.3291008" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zevenbronnen</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1359123370, highway=residential, surface=unhewn_cobblestone, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7187216" lon="4.3291008" />
+      <trkpt lat="50.7188764" lon="4.3293801" />
+      <trkpt lat="50.7189192" lon="4.3294910" />
+      <trkpt lat="50.7189466" lon="4.3295628" />
+      <trkpt lat="50.7190540" lon="4.3296674" />
+      <trkpt lat="50.7191214" lon="4.3297023" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brassinelaan - Avenue Brassine</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1367734690, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7450518" lon="4.4015067" />
+      <trkpt lat="50.7449750" lon="4.4016537" />
+      <trkpt lat="50.7444556" lon="4.4025875" />
+      <trkpt lat="50.7438524" lon="4.4036843" />
+      <trkpt lat="50.7437947" lon="4.4037757" />
+      <trkpt lat="50.7437728" lon="4.4038151" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwademarasch</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1470047323, highway=path, surface=dirt, tracktype=grade5, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7226485" lon="4.3271779" />
+      <trkpt lat="50.7226497" lon="4.3270783" />
+      <trkpt lat="50.7228021" lon="4.3263972" />
+      <trkpt lat="50.7227903" lon="4.3259591" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwademarasch</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1470047324, highway=path, surface=wood, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7227903" lon="4.3259591" />
+      <trkpt lat="50.7227876" lon="4.3258646" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwademarasch</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1470047325, highway=path, surface=dirt, tracktype=grade5, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7227876" lon="4.3258646" />
+      <trkpt lat="50.7227743" lon="4.3252273" />
+      <trkpt lat="50.7228759" lon="4.3241437" />
+      <trkpt lat="50.7229056" lon="4.3238081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwademarasch</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1470047326, highway=path, surface=wood, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7229056" lon="4.3238081" />
+      <trkpt lat="50.7229239" lon="4.3236411" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Drève du Comte - Graafdreef</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1484043459, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7731331" lon="4.4158723" />
+      <trkpt lat="50.7736735" lon="4.4155045" />
+      <trkpt lat="50.7790818" lon="4.4115393" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1554261026</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1554261026, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7185395" lon="4.3240972" />
+      <trkpt lat="50.7204401" lon="4.3268635" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1567367703</name>
+    <desc>gemeente=Sint-Genesius-Rode - Rhode-Saint-Genèse, osm_way_id=1567367703, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7465671" lon="4.3619227" />
+      <trkpt lat="50.7465765" lon="4.3619670" />
+    </trkseg>
+  </trk>
+</gpx>

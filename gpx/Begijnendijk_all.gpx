@@ -1,0 +1,3260 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Way 25736340</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=25736340, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0127258" lon="4.8037418" />
+      <trkpt lat="51.0122525" lon="4.8019252" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Van Gestelstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=25736343, highway=unclassified, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0054840" lon="4.8021008" />
+      <trkpt lat="51.0053327" lon="4.8012148" />
+      <trkpt lat="51.0051937" lon="4.8008847" />
+      <trkpt lat="51.0049413" lon="4.8005233" />
+      <trkpt lat="51.0046859" lon="4.8002560" />
+      <trkpt lat="51.0044866" lon="4.8000481" />
+      <trkpt lat="51.0043479" lon="4.7996743" />
+      <trkpt lat="51.0042794" lon="4.7994219" />
+      <trkpt lat="51.0042236" lon="4.7987715" />
+      <trkpt lat="51.0042236" lon="4.7983234" />
+      <trkpt lat="51.0042897" lon="4.7979524" />
+      <trkpt lat="51.0044635" lon="4.7972310" />
+      <trkpt lat="51.0044863" lon="4.7970142" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heuvelstraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=26549468, highway=track, surface=gravel, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.9829120" lon="4.7824996" />
+      <trkpt lat="50.9828111" lon="4.7829133" />
+      <trkpt lat="50.9827756" lon="4.7830988" />
+      <trkpt lat="50.9827605" lon="4.7832847" />
+      <trkpt lat="50.9827648" lon="4.7834664" />
+      <trkpt lat="50.9827850" lon="4.7836580" />
+      <trkpt lat="50.9828433" lon="4.7839482" />
+      <trkpt lat="50.9830333" lon="4.7845908" />
+      <trkpt lat="50.9834026" lon="4.7859964" />
+      <trkpt lat="50.9834270" lon="4.7860630" />
+      <trkpt lat="50.9834630" lon="4.7861023" />
+      <trkpt lat="50.9835161" lon="4.7861161" />
+      <trkpt lat="50.9835600" lon="4.7861166" />
+      <trkpt lat="50.9838509" lon="4.7860366" />
+      <trkpt lat="50.9839989" lon="4.7860073" />
+      <trkpt lat="50.9841010" lon="4.7860370" />
+      <trkpt lat="50.9841936" lon="4.7860898" />
+      <trkpt lat="50.9843584" lon="4.7862513" />
+      <trkpt lat="50.9844558" lon="4.7863675" />
+      <trkpt lat="50.9846288" lon="4.7865703" />
+      <trkpt lat="50.9848897" lon="4.7868484" />
+      <trkpt lat="50.9850521" lon="4.7870549" />
+      <trkpt lat="50.9850920" lon="4.7871290" />
+      <trkpt lat="50.9851320" lon="4.7872250" />
+      <trkpt lat="50.9851622" lon="4.7873760" />
+      <trkpt lat="50.9851799" lon="4.7875632" />
+      <trkpt lat="50.9851777" lon="4.7878457" />
+      <trkpt lat="50.9852063" lon="4.7880673" />
+      <trkpt lat="50.9853302" lon="4.7884906" />
+      <trkpt lat="50.9855272" lon="4.7890870" />
+      <trkpt lat="50.9857154" lon="4.7895552" />
+      <trkpt lat="50.9857617" lon="4.7896647" />
+      <trkpt lat="50.9858725" lon="4.7898573" />
+      <trkpt lat="50.9862838" lon="4.7906816" />
+      <trkpt lat="50.9863686" lon="4.7908254" />
+      <trkpt lat="50.9865617" lon="4.7910171" />
+      <trkpt lat="50.9868344" lon="4.7912572" />
+      <trkpt lat="50.9869393" lon="4.7913743" />
+      <trkpt lat="50.9870056" lon="4.7914797" />
+      <trkpt lat="50.9870472" lon="4.7916023" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26653049</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=26653049, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9859447" lon="4.7669747" />
+      <trkpt lat="50.9859068" lon="4.7670095" />
+      <trkpt lat="50.9853758" lon="4.7674968" />
+      <trkpt lat="50.9852487" lon="4.7676284" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geetvellegoorstraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=26653364, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0079673" lon="4.7703423" />
+      <trkpt lat="51.0080743" lon="4.7705741" />
+      <trkpt lat="51.0083201" lon="4.7712759" />
+      <trkpt lat="51.0084278" lon="4.7713452" />
+      <trkpt lat="51.0086177" lon="4.7714674" />
+      <trkpt lat="51.0089703" lon="4.7720611" />
+      <trkpt lat="51.0090466" lon="4.7721263" />
+      <trkpt lat="51.0091893" lon="4.7722481" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hannekensweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=26690004, highway=path, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9973861" lon="4.7783393" />
+      <trkpt lat="50.9975285" lon="4.7781622" />
+      <trkpt lat="50.9984046" lon="4.7774944" />
+      <trkpt lat="50.9991288" lon="4.7768855" />
+      <trkpt lat="50.9991929" lon="4.7764617" />
+      <trkpt lat="50.9992098" lon="4.7762471" />
+      <trkpt lat="50.9992554" lon="4.7761694" />
+      <trkpt lat="50.9993904" lon="4.7760326" />
+      <trkpt lat="50.9995288" lon="4.7759253" />
+      <trkpt lat="50.9997179" lon="4.7757590" />
+      <trkpt lat="50.9999570" lon="4.7755371" />
+      <trkpt lat="50.9999593" lon="4.7754956" />
+      <trkpt lat="50.9999821" lon="4.7754433" />
+      <trkpt lat="51.0005061" lon="4.7750321" />
+      <trkpt lat="51.0007830" lon="4.7748041" />
+      <trkpt lat="51.0008032" lon="4.7748551" />
+      <trkpt lat="51.0009619" lon="4.7747397" />
+      <trkpt lat="51.0010480" lon="4.7746915" />
+      <trkpt lat="51.0012933" lon="4.7747119" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26734246</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=26734246, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9894481" lon="4.7724480" />
+      <trkpt lat="50.9894438" lon="4.7722507" />
+      <trkpt lat="50.9893670" lon="4.7716190" />
+      <trkpt lat="50.9893235" lon="4.7710769" />
+      <trkpt lat="50.9891932" lon="4.7705447" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=26734340, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9931711" lon="4.7809656" />
+      <trkpt lat="50.9931356" lon="4.7810766" />
+      <trkpt lat="50.9930804" lon="4.7811977" />
+      <trkpt lat="50.9929318" lon="4.7814856" />
+      <trkpt lat="50.9927815" lon="4.7817484" />
+      <trkpt lat="50.9927136" lon="4.7818998" />
+      <trkpt lat="50.9926684" lon="4.7820642" />
+      <trkpt lat="50.9926271" lon="4.7824904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molestraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=26734341, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9910708" lon="4.7821625" />
+      <trkpt lat="50.9915507" lon="4.7822285" />
+      <trkpt lat="50.9917975" lon="4.7822928" />
+      <trkpt lat="50.9921526" lon="4.7823195" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26734404</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=26734404, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0077432" lon="4.7766307" />
+      <trkpt lat="51.0078658" lon="4.7765513" />
+      <trkpt lat="51.0080677" lon="4.7763287" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35013906</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=35013906, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0250602" lon="4.7809262" />
+      <trkpt lat="51.0262563" lon="4.7807157" />
+      <trkpt lat="51.0263126" lon="4.7806993" />
+      <trkpt lat="51.0267185" lon="4.7805945" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35013909</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=35013909, highway=path, surface=compacted, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0023707" lon="4.7926706" />
+      <trkpt lat="51.0023430" lon="4.7927566" />
+      <trkpt lat="51.0021945" lon="4.7932185" />
+      <trkpt lat="51.0019461" lon="4.7937841" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35083152</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=35083152, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0246833" lon="4.7766066" />
+      <trkpt lat="51.0247857" lon="4.7778276" />
+      <trkpt lat="51.0248580" lon="4.7786899" />
+      <trkpt lat="51.0249663" lon="4.7798877" />
+      <trkpt lat="51.0250602" lon="4.7809262" />
+      <trkpt lat="51.0241306" lon="4.7810858" />
+      <trkpt lat="51.0236161" lon="4.7811819" />
+      <trkpt lat="51.0231078" lon="4.7812596" />
+      <trkpt lat="51.0229477" lon="4.7813542" />
+      <trkpt lat="51.0228046" lon="4.7814250" />
+      <trkpt lat="51.0224660" lon="4.7816619" />
+      <trkpt lat="51.0223661" lon="4.7818235" />
+      <trkpt lat="51.0222915" lon="4.7819285" />
+      <trkpt lat="51.0222331" lon="4.7820168" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Strooiselhoeve</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=35083225, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0367134" lon="4.7808988" />
+      <trkpt lat="51.0366534" lon="4.7808211" />
+      <trkpt lat="51.0365629" lon="4.7808085" />
+      <trkpt lat="51.0364019" lon="4.7808833" />
+      <trkpt lat="51.0362057" lon="4.7810003" />
+      <trkpt lat="51.0360073" lon="4.7811139" />
+      <trkpt lat="51.0358803" lon="4.7811846" />
+      <trkpt lat="51.0356930" lon="4.7813007" />
+      <trkpt lat="51.0354311" lon="4.7814320" />
+      <trkpt lat="51.0352422" lon="4.7815153" />
+      <trkpt lat="51.0351120" lon="4.7815809" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dorpsstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=60217708, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="51.0251063" lon="4.7719061" />
+      <trkpt lat="51.0250692" lon="4.7719288" />
+      <trkpt lat="51.0250543" lon="4.7719379" />
+      <trkpt lat="51.0249720" lon="4.7719873" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moleweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=88503575, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9914092" lon="4.7905574" />
+      <trkpt lat="50.9913259" lon="4.7908092" />
+      <trkpt lat="50.9912182" lon="4.7910945" />
+      <trkpt lat="50.9911115" lon="4.7913556" />
+      <trkpt lat="50.9910865" lon="4.7914791" />
+      <trkpt lat="50.9910857" lon="4.7916428" />
+      <trkpt lat="50.9913049" lon="4.7926841" />
+      <trkpt lat="50.9913587" lon="4.7928749" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 88720799</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=88720799, highway=track, surface=compacted, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9845347" lon="4.7629526" />
+      <trkpt lat="50.9845440" lon="4.7627385" />
+      <trkpt lat="50.9844996" lon="4.7624684" />
+      <trkpt lat="50.9844109" lon="4.7621336" />
+      <trkpt lat="50.9839118" lon="4.7601017" />
+      <trkpt lat="50.9837876" lon="4.7595131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 88868743</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=88868743, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9831128" lon="4.7626435" />
+      <trkpt lat="50.9829766" lon="4.7624001" />
+      <trkpt lat="50.9829347" lon="4.7622676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91280814</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=91280814, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0246833" lon="4.7766066" />
+      <trkpt lat="51.0246743" lon="4.7765460" />
+      <trkpt lat="51.0246280" lon="4.7760465" />
+      <trkpt lat="51.0245519" lon="4.7753051" />
+      <trkpt lat="51.0245317" lon="4.7750916" />
+      <trkpt lat="51.0245028" lon="4.7747850" />
+      <trkpt lat="51.0244759" lon="4.7745006" />
+      <trkpt lat="51.0244277" lon="4.7738845" />
+      <trkpt lat="51.0243954" lon="4.7737535" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91280819</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=91280819, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0246833" lon="4.7766066" />
+      <trkpt lat="51.0244560" lon="4.7766554" />
+      <trkpt lat="51.0241972" lon="4.7767038" />
+      <trkpt lat="51.0241357" lon="4.7767153" />
+      <trkpt lat="51.0240602" lon="4.7767294" />
+      <trkpt lat="51.0237935" lon="4.7767900" />
+      <trkpt lat="51.0233384" lon="4.7768708" />
+      <trkpt lat="51.0231115" lon="4.7769294" />
+      <trkpt lat="51.0229870" lon="4.7769616" />
+      <trkpt lat="51.0227841" lon="4.7770001" />
+      <trkpt lat="51.0225667" lon="4.7770413" />
+      <trkpt lat="51.0225256" lon="4.7770491" />
+      <trkpt lat="51.0221844" lon="4.7771216" />
+      <trkpt lat="51.0221384" lon="4.7771121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91280820</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=91280820, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0258560" lon="4.7760757" />
+      <trkpt lat="51.0257999" lon="4.7761304" />
+      <trkpt lat="51.0257290" lon="4.7761996" />
+      <trkpt lat="51.0254734" lon="4.7763719" />
+      <trkpt lat="51.0253447" lon="4.7764472" />
+      <trkpt lat="51.0251008" lon="4.7765065" />
+      <trkpt lat="51.0246833" lon="4.7766066" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 91445494</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=91445494, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0179699" lon="4.7981960" />
+      <trkpt lat="51.0186442" lon="4.7994707" />
+      <trkpt lat="51.0187447" lon="4.7996606" />
+      <trkpt lat="51.0189744" lon="4.8000861" />
+      <trkpt lat="51.0192607" lon="4.7998653" />
+      <trkpt lat="51.0193028" lon="4.7997247" />
+      <trkpt lat="51.0193267" lon="4.7996136" />
+      <trkpt lat="51.0193346" lon="4.7995555" />
+      <trkpt lat="51.0193267" lon="4.7994823" />
+      <trkpt lat="51.0193157" lon="4.7993079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vennestraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=91445584, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0156448" lon="4.8079566" />
+      <trkpt lat="51.0156686" lon="4.8082942" />
+      <trkpt lat="51.0157023" lon="4.8086666" />
+      <trkpt lat="51.0157381" lon="4.8091020" />
+      <trkpt lat="51.0157639" lon="4.8094112" />
+      <trkpt lat="51.0157817" lon="4.8094743" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hoekje</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=100217118, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0255786" lon="4.7666925" />
+      <trkpt lat="51.0254583" lon="4.7676235" />
+      <trkpt lat="51.0254537" lon="4.7677439" />
+      <trkpt lat="51.0254676" lon="4.7679134" />
+      <trkpt lat="51.0257183" lon="4.7695341" />
+      <trkpt lat="51.0258938" lon="4.7702320" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 108635065</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=108635065, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0264210" lon="4.7756740" />
+      <trkpt lat="51.0262303" lon="4.7758254" />
+      <trkpt lat="51.0259526" lon="4.7759977" />
+      <trkpt lat="51.0258815" lon="4.7760484" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=108693118, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0238539" lon="4.7943681" />
+      <trkpt lat="51.0232326" lon="4.7935650" />
+      <trkpt lat="51.0231940" lon="4.7935177" />
+      <trkpt lat="51.0231455" lon="4.7934817" />
+      <trkpt lat="51.0231037" lon="4.7934592" />
+      <trkpt lat="51.0230461" lon="4.7934511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=108693135, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0229079" lon="4.7965326" />
+      <trkpt lat="51.0237045" lon="4.7947101" />
+      <trkpt lat="51.0238539" lon="4.7943681" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 116407969</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=116407969, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9799360" lon="4.7773116" />
+      <trkpt lat="50.9800421" lon="4.7773059" />
+      <trkpt lat="50.9802338" lon="4.7772351" />
+      <trkpt lat="50.9807259" lon="4.7769872" />
+      <trkpt lat="50.9808343" lon="4.7769588" />
+      <trkpt lat="50.9809728" lon="4.7769392" />
+      <trkpt lat="50.9810976" lon="4.7769247" />
+      <trkpt lat="50.9812223" lon="4.7768853" />
+      <trkpt lat="50.9815444" lon="4.7766957" />
+      <trkpt lat="50.9819197" lon="4.7764516" />
+      <trkpt lat="50.9819757" lon="4.7764176" />
+      <trkpt lat="50.9820342" lon="4.7764104" />
+      <trkpt lat="50.9824213" lon="4.7764251" />
+      <trkpt lat="50.9825192" lon="4.7764400" />
+      <trkpt lat="50.9828359" lon="4.7765046" />
+      <trkpt lat="50.9831708" lon="4.7766025" />
+      <trkpt lat="50.9835906" lon="4.7767080" />
+      <trkpt lat="50.9840939" lon="4.7768642" />
+      <trkpt lat="50.9842488" lon="4.7769030" />
+      <trkpt lat="50.9843232" lon="4.7769162" />
+      <trkpt lat="50.9844382" lon="4.7769153" />
+      <trkpt lat="50.9845590" lon="4.7769014" />
+      <trkpt lat="50.9847539" lon="4.7768623" />
+      <trkpt lat="50.9851414" lon="4.7767625" />
+      <trkpt lat="50.9852185" lon="4.7767695" />
+      <trkpt lat="50.9852817" lon="4.7768019" />
+      <trkpt lat="50.9853406" lon="4.7768434" />
+      <trkpt lat="50.9853830" lon="4.7768585" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Betecombroekstraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=116407976, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9853830" lon="4.7768585" />
+      <trkpt lat="50.9854469" lon="4.7769312" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Betecombroekstraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=116407980, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9855198" lon="4.7769934" />
+      <trkpt lat="50.9859062" lon="4.7773943" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tolhuisstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=116407981, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9860203" lon="4.7746525" />
+      <trkpt lat="50.9860447" lon="4.7746685" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vier Bunderpad</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=116407982, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9803355" lon="4.7692811" />
+      <trkpt lat="50.9802428" lon="4.7690986" />
+      <trkpt lat="50.9801847" lon="4.7689974" />
+      <trkpt lat="50.9801474" lon="4.7688264" />
+      <trkpt lat="50.9801058" lon="4.7687410" />
+      <trkpt lat="50.9800333" lon="4.7686989" />
+      <trkpt lat="50.9798688" lon="4.7686339" />
+      <trkpt lat="50.9798121" lon="4.7685868" />
+      <trkpt lat="50.9797767" lon="4.7685272" />
+      <trkpt lat="50.9797349" lon="4.7683648" />
+      <trkpt lat="50.9797132" lon="4.7682822" />
+      <trkpt lat="50.9796781" lon="4.7682123" />
+      <trkpt lat="50.9795493" lon="4.7682059" />
+      <trkpt lat="50.9792589" lon="4.7682595" />
+      <trkpt lat="50.9788445" lon="4.7683770" />
+      <trkpt lat="50.9787330" lon="4.7683774" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 126935236</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=126935236, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9796319" lon="4.7704071" />
+      <trkpt lat="50.9798922" lon="4.7716555" />
+      <trkpt lat="50.9799052" lon="4.7718749" />
+      <trkpt lat="50.9798933" lon="4.7719956" />
+      <trkpt lat="50.9798613" lon="4.7720895" />
+      <trkpt lat="50.9797633" lon="4.7721807" />
+      <trkpt lat="50.9792871" lon="4.7724167" />
+      <trkpt lat="50.9792398" lon="4.7725079" />
+      <trkpt lat="50.9792567" lon="4.7726796" />
+      <trkpt lat="50.9797025" lon="4.7750039" />
+      <trkpt lat="50.9797859" lon="4.7754846" />
+      <trkpt lat="50.9798950" lon="4.7760001" />
+      <trkpt lat="50.9799670" lon="4.7762198" />
+      <trkpt lat="50.9799817" lon="4.7763065" />
+      <trkpt lat="50.9799671" lon="4.7763977" />
+      <trkpt lat="50.9798818" lon="4.7765302" />
+      <trkpt lat="50.9798567" lon="4.7766094" />
+      <trkpt lat="50.9798837" lon="4.7769367" />
+      <trkpt lat="50.9799265" lon="4.7771887" />
+      <trkpt lat="50.9799360" lon="4.7773116" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 133322157</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=133322157, highway=track, surface=ground, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0187326" lon="4.7737849" />
+      <trkpt lat="51.0189151" lon="4.7738981" />
+      <trkpt lat="51.0189525" lon="4.7738973" />
+      <trkpt lat="51.0189879" lon="4.7738670" />
+      <trkpt lat="51.0190161" lon="4.7737944" />
+      <trkpt lat="51.0190383" lon="4.7736960" />
+      <trkpt lat="51.0190838" lon="4.7733619" />
+      <trkpt lat="51.0190999" lon="4.7731860" />
+      <trkpt lat="51.0199086" lon="4.7711148" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136071195</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=136071195, highway=footway, surface=gravel, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9893911" lon="4.7840236" />
+      <trkpt lat="50.9893898" lon="4.7838466" />
+      <trkpt lat="50.9894101" lon="4.7837596" />
+      <trkpt lat="50.9894737" lon="4.7836922" />
+      <trkpt lat="50.9900271" lon="4.7836599" />
+      <trkpt lat="50.9900740" lon="4.7837554" />
+      <trkpt lat="50.9901845" lon="4.7844856" />
+      <trkpt lat="50.9901668" lon="4.7845853" />
+      <trkpt lat="50.9901473" lon="4.7846724" />
+      <trkpt lat="50.9900563" lon="4.7848044" />
+      <trkpt lat="50.9899953" lon="4.7848157" />
+      <trkpt lat="50.9899219" lon="4.7847988" />
+      <trkpt lat="50.9898848" lon="4.7847398" />
+      <trkpt lat="50.9898192" lon="4.7846061" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 156817472</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=156817472, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9863454" lon="4.7627138" />
+      <trkpt lat="50.9863782" lon="4.7629744" />
+      <trkpt lat="50.9864581" lon="4.7631877" />
+      <trkpt lat="50.9865727" lon="4.7636533" />
+      <trkpt lat="50.9866319" lon="4.7638440" />
+      <trkpt lat="50.9868545" lon="4.7643596" />
+      <trkpt lat="50.9869751" lon="4.7646720" />
+      <trkpt lat="50.9870037" lon="4.7648046" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hulschebroekstraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158754013, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9847479" lon="4.7901478" />
+      <trkpt lat="50.9846931" lon="4.7901355" />
+      <trkpt lat="50.9846402" lon="4.7901315" />
+      <trkpt lat="50.9845691" lon="4.7901621" />
+      <trkpt lat="50.9838471" lon="4.7905535" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158754015</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158754015, highway=service, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9849665" lon="4.7857658" />
+      <trkpt lat="50.9849741" lon="4.7859400" />
+      <trkpt lat="50.9849533" lon="4.7859731" />
+      <trkpt lat="50.9849022" lon="4.7859971" />
+      <trkpt lat="50.9844124" lon="4.7861863" />
+      <trkpt lat="50.9843584" lon="4.7862513" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bembstraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158754017, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9856903" lon="4.7954719" />
+      <trkpt lat="50.9857249" lon="4.7955067" />
+      <trkpt lat="50.9861048" lon="4.7964630" />
+      <trkpt lat="50.9861369" lon="4.7965032" />
+      <trkpt lat="50.9861715" lon="4.7965159" />
+      <trkpt lat="50.9862129" lon="4.7965079" />
+      <trkpt lat="50.9862513" lon="4.7964884" />
+      <trkpt lat="50.9864735" lon="4.7963333" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Welzaerestraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158754018, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9853579" lon="4.7926545" />
+      <trkpt lat="50.9854515" lon="4.7926206" />
+      <trkpt lat="50.9860912" lon="4.7923410" />
+      <trkpt lat="50.9865878" lon="4.7921107" />
+      <trkpt lat="50.9868639" lon="4.7919545" />
+      <trkpt lat="50.9870322" lon="4.7918524" />
+      <trkpt lat="50.9870967" lon="4.7918154" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Peerdufsels</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158754613, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9868704" lon="4.8005048" />
+      <trkpt lat="50.9874750" lon="4.8003490" />
+      <trkpt lat="50.9879175" lon="4.8002709" />
+      <trkpt lat="50.9885206" lon="4.8001297" />
+      <trkpt lat="50.9886000" lon="4.8000727" />
+      <trkpt lat="50.9886360" lon="4.8000156" />
+      <trkpt lat="50.9887027" lon="4.8000036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158754615</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158754615, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9871129" lon="4.8030565" />
+      <trkpt lat="50.9871731" lon="4.8030331" />
+      <trkpt lat="50.9872426" lon="4.8029779" />
+      <trkpt lat="50.9872894" lon="4.8029503" />
+      <trkpt lat="50.9873897" lon="4.8029906" />
+      <trkpt lat="50.9874940" lon="4.8030629" />
+      <trkpt lat="50.9876812" lon="4.8031138" />
+      <trkpt lat="50.9878135" lon="4.8031669" />
+      <trkpt lat="50.9880606" lon="4.8032474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158854802</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158854802, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0121548" lon="4.8062291" />
+      <trkpt lat="51.0121749" lon="4.8054448" />
+      <trkpt lat="51.0121548" lon="4.8053863" />
+      <trkpt lat="51.0120912" lon="4.8053305" />
+      <trkpt lat="51.0119156" lon="4.8053021" />
+      <trkpt lat="51.0117266" lon="4.8052826" />
+      <trkpt lat="51.0115961" lon="4.8052348" />
+      <trkpt lat="51.0115008" lon="4.8050859" />
+      <trkpt lat="51.0114506" lon="4.8050646" />
+      <trkpt lat="51.0114138" lon="4.8051205" />
+      <trkpt lat="51.0112984" lon="4.8054581" />
+      <trkpt lat="51.0113768" lon="4.8064141" />
+      <trkpt lat="51.0121192" lon="4.8062979" />
+      <trkpt lat="51.0121548" lon="4.8062291" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158854805</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158854805, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0119156" lon="4.8053021" />
+      <trkpt lat="51.0118605" lon="4.8039428" />
+      <trkpt lat="51.0118609" lon="4.8037974" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158855726</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158855726, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0018301" lon="4.7789117" />
+      <trkpt lat="51.0018364" lon="4.7784014" />
+      <trkpt lat="51.0018492" lon="4.7778908" />
+      <trkpt lat="51.0018748" lon="4.7774962" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158856073</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158856073, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9987939" lon="4.7790265" />
+      <trkpt lat="50.9987263" lon="4.7790874" />
+      <trkpt lat="50.9980362" lon="4.7795342" />
+      <trkpt lat="50.9978404" lon="4.7796604" />
+      <trkpt lat="50.9977972" lon="4.7797038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158897327</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158897327, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0152655" lon="4.7801778" />
+      <trkpt lat="51.0152800" lon="4.7800316" />
+      <trkpt lat="51.0152876" lon="4.7799124" />
+      <trkpt lat="51.0152772" lon="4.7798173" />
+      <trkpt lat="51.0152482" lon="4.7797538" />
+      <trkpt lat="51.0152169" lon="4.7796851" />
+      <trkpt lat="51.0147523" lon="4.7788918" />
+      <trkpt lat="51.0147207" lon="4.7788006" />
+      <trkpt lat="51.0147351" lon="4.7786821" />
+      <trkpt lat="51.0151165" lon="4.7780164" />
+      <trkpt lat="51.0151797" lon="4.7779070" />
+      <trkpt lat="51.0152657" lon="4.7778386" />
+      <trkpt lat="51.0155920" lon="4.7777197" />
+      <trkpt lat="51.0158826" lon="4.7775414" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 158903187</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=158903187, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0103264" lon="4.7911066" />
+      <trkpt lat="51.0103837" lon="4.7911870" />
+      <trkpt lat="51.0104731" lon="4.7911629" />
+      <trkpt lat="51.0108490" lon="4.7910852" />
+      <trkpt lat="51.0109063" lon="4.7910932" />
+      <trkpt lat="51.0109655" lon="4.7911759" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159033813</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159033813, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0206937" lon="4.7604353" />
+      <trkpt lat="51.0208232" lon="4.7605322" />
+      <trkpt lat="51.0208791" lon="4.7606896" />
+      <trkpt lat="51.0211584" lon="4.7620419" />
+      <trkpt lat="51.0211609" lon="4.7622397" />
+      <trkpt lat="51.0211076" lon="4.7624658" />
+      <trkpt lat="51.0210365" lon="4.7626111" />
+      <trkpt lat="51.0209223" lon="4.7627443" />
+      <trkpt lat="51.0208232" lon="4.7627807" />
+      <trkpt lat="51.0207013" lon="4.7627766" />
+      <trkpt lat="51.0206201" lon="4.7627201" />
+      <trkpt lat="51.0205388" lon="4.7626273" />
+      <trkpt lat="51.0204931" lon="4.7625102" />
+      <trkpt lat="51.0202874" lon="4.7609641" />
+      <trkpt lat="51.0202925" lon="4.7608471" />
+      <trkpt lat="51.0203357" lon="4.7606452" />
+      <trkpt lat="51.0203941" lon="4.7605524" />
+      <trkpt lat="51.0204779" lon="4.7604838" />
+      <trkpt lat="51.0205744" lon="4.7604515" />
+      <trkpt lat="51.0206937" lon="4.7604353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159033814</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159033814, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="51.0234375" lon="4.7724726" />
+      <trkpt lat="51.0233192" lon="4.7724826" />
+      <trkpt lat="51.0231887" lon="4.7724761" />
+      <trkpt lat="51.0229788" lon="4.7724937" />
+      <trkpt lat="51.0228854" lon="4.7724252" />
+      <trkpt lat="51.0227311" lon="4.7720573" />
+      <trkpt lat="51.0225118" lon="4.7714994" />
+      <trkpt lat="51.0224653" lon="4.7713816" />
+      <trkpt lat="51.0223532" lon="4.7710971" />
+      <trkpt lat="51.0222317" lon="4.7707591" />
+      <trkpt lat="51.0220887" lon="4.7706546" />
+      <trkpt lat="51.0219680" lon="4.7706203" />
+      <trkpt lat="51.0219213" lon="4.7705928" />
+      <trkpt lat="51.0217964" lon="4.7706519" />
+      <trkpt lat="51.0215073" lon="4.7712146" />
+      <trkpt lat="51.0213071" lon="4.7717140" />
+      <trkpt lat="51.0214387" lon="4.7720466" />
+      <trkpt lat="51.0216581" lon="4.7724543" />
+      <trkpt lat="51.0217492" lon="4.7726581" />
+      <trkpt lat="51.0217838" lon="4.7728762" />
+      <trkpt lat="51.0220596" lon="4.7734253" />
+      <trkpt lat="51.0223836" lon="4.7730444" />
+      <trkpt lat="51.0222958" lon="4.7727279" />
+      <trkpt lat="51.0221474" lon="4.7724543" />
+      <trkpt lat="51.0220571" lon="4.7723183" />
+      <trkpt lat="51.0220360" lon="4.7722397" />
+      <trkpt lat="51.0220596" lon="4.7720949" />
+      <trkpt lat="51.0221372" lon="4.7719554" />
+      <trkpt lat="51.0221710" lon="4.7718159" />
+      <trkpt lat="51.0222182" lon="4.7716443" />
+      <trkpt lat="51.0223296" lon="4.7714619" />
+      <trkpt lat="51.0224038" lon="4.7713761" />
+      <trkpt lat="51.0224653" lon="4.7713816" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159034815</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159034815, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0154980" lon="4.7661887" />
+      <trkpt lat="51.0158307" lon="4.7658981" />
+      <trkpt lat="51.0161292" lon="4.7656534" />
+      <trkpt lat="51.0162850" lon="4.7655224" />
+      <trkpt lat="51.0164303" lon="4.7654017" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159034816</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159034816, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0166051" lon="4.7689886" />
+      <trkpt lat="51.0171145" lon="4.7685272" />
+      <trkpt lat="51.0171855" lon="4.7684791" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159034957</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159034957, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0149253" lon="4.7603611" />
+      <trkpt lat="51.0151379" lon="4.7610577" />
+      <trkpt lat="51.0152385" lon="4.7613690" />
+      <trkpt lat="51.0153444" lon="4.7616984" />
+      <trkpt lat="51.0154442" lon="4.7620053" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Van Gestelstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159037977, highway=unclassified, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0044863" lon="4.7970142" />
+      <trkpt lat="51.0044838" lon="4.7958830" />
+      <trkpt lat="51.0046084" lon="4.7956306" />
+      <trkpt lat="51.0046956" lon="4.7954722" />
+      <trkpt lat="51.0046956" lon="4.7952841" />
+      <trkpt lat="51.0045343" lon="4.7941533" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159037978</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159037978, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0061084" lon="4.7986527" />
+      <trkpt lat="51.0071953" lon="4.7981411" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Van Gestelstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159037981, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0044863" lon="4.7970142" />
+      <trkpt lat="51.0045658" lon="4.7970226" />
+      <trkpt lat="51.0049953" lon="4.7971083" />
+      <trkpt lat="51.0050705" lon="4.7971150" />
+      <trkpt lat="51.0051221" lon="4.7971055" />
+      <trkpt lat="51.0053155" lon="4.7970060" />
+      <trkpt lat="51.0057323" lon="4.7968967" />
+      <trkpt lat="51.0059047" lon="4.7968515" />
+      <trkpt lat="51.0061856" lon="4.7967594" />
+      <trkpt lat="51.0068569" lon="4.7965431" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159209675</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159209675, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9942100" lon="4.7962868" />
+      <trkpt lat="50.9942205" lon="4.7959980" />
+      <trkpt lat="50.9942832" lon="4.7954735" />
+      <trkpt lat="50.9945673" lon="4.7936157" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159348971</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159348971, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0051741" lon="4.7718127" />
+      <trkpt lat="51.0049021" lon="4.7726565" />
+      <trkpt lat="51.0048183" lon="4.7727423" />
+      <trkpt lat="51.0044829" lon="4.7733848" />
+      <trkpt lat="51.0044354" lon="4.7734897" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159357237</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159357237, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0101150" lon="4.7998550" />
+      <trkpt lat="51.0104060" lon="4.7995860" />
+      <trkpt lat="51.0106533" lon="4.7993573" />
+      <trkpt lat="51.0106949" lon="4.7993538" />
+      <trkpt lat="51.0107299" lon="4.7993817" />
+      <trkpt lat="51.0110582" lon="4.8003293" />
+      <trkpt lat="51.0114725" lon="4.8016969" />
+      <trkpt lat="51.0114462" lon="4.8018745" />
+      <trkpt lat="51.0112951" lon="4.8023967" />
+      <trkpt lat="51.0112250" lon="4.8024350" />
+      <trkpt lat="51.0111483" lon="4.8024141" />
+      <trkpt lat="51.0110118" lon="4.8023369" />
+      <trkpt lat="51.0107873" lon="4.8032415" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159357249</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=159357249, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0104060" lon="4.7995860" />
+      <trkpt lat="51.0104490" lon="4.7992904" />
+      <trkpt lat="51.0101022" lon="4.7980994" />
+      <trkpt lat="51.0114857" lon="4.7989256" />
+      <trkpt lat="51.0116740" lon="4.7990823" />
+      <trkpt lat="51.0117178" lon="4.7991658" />
+      <trkpt lat="51.0117726" lon="4.7993956" />
+      <trkpt lat="51.0117638" lon="4.7995627" />
+      <trkpt lat="51.0117507" lon="4.7997368" />
+      <trkpt lat="51.0110582" lon="4.8003293" />
+      <trkpt lat="51.0105162" lon="4.8008327" />
+      <trkpt lat="51.0104921" lon="4.8008715" />
+      <trkpt lat="51.0104742" lon="4.8009190" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moleweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=160221857, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9918824" lon="4.7856335" />
+      <trkpt lat="50.9919167" lon="4.7857187" />
+      <trkpt lat="50.9919632" lon="4.7859022" />
+      <trkpt lat="50.9921707" lon="4.7868745" />
+      <trkpt lat="50.9921137" lon="4.7870452" />
+      <trkpt lat="50.9920680" lon="4.7872288" />
+      <trkpt lat="50.9919606" lon="4.7875054" />
+      <trkpt lat="50.9919136" lon="4.7876275" />
+      <trkpt lat="50.9918832" lon="4.7877406" />
+      <trkpt lat="50.9918847" lon="4.7878667" />
+      <trkpt lat="50.9919383" lon="4.7882516" />
+      <trkpt lat="50.9919450" lon="4.7883945" />
+      <trkpt lat="50.9919001" lon="4.7884629" />
+      <trkpt lat="50.9918036" lon="4.7884925" />
+      <trkpt lat="50.9914737" lon="4.7886061" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 160221858</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=160221858, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9914690" lon="4.7887473" />
+      <trkpt lat="50.9914585" lon="4.7886678" />
+      <trkpt lat="50.9914737" lon="4.7886061" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koekoeksdreef</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=160495867, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0196024" lon="4.7664890" />
+      <trkpt lat="51.0197038" lon="4.7664441" />
+      <trkpt lat="51.0212179" lon="4.7657344" />
+      <trkpt lat="51.0216869" lon="4.7655083" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Cor Vissersdreef</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=168678060, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0199086" lon="4.7711148" />
+      <trkpt lat="51.0205452" lon="4.7719844" />
+      <trkpt lat="51.0207747" lon="4.7716142" />
+      <trkpt lat="51.0209046" lon="4.7714345" />
+      <trkpt lat="51.0209974" lon="4.7716330" />
+      <trkpt lat="51.0210784" lon="4.7717510" />
+      <trkpt lat="51.0211366" lon="4.7717739" />
+      <trkpt lat="51.0211636" lon="4.7717417" />
+      <trkpt lat="51.0212269" lon="4.7716518" />
+      <trkpt lat="51.0213071" lon="4.7717140" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 179606242</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=179606242, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0245183" lon="4.7928468" />
+      <trkpt lat="51.0245342" lon="4.7927967" />
+      <trkpt lat="51.0245778" lon="4.7927776" />
+      <trkpt lat="51.0246066" lon="4.7927830" />
+      <trkpt lat="51.0247367" lon="4.7928074" />
+      <trkpt lat="51.0248008" lon="4.7929254" />
+      <trkpt lat="51.0248379" lon="4.7930113" />
+      <trkpt lat="51.0252823" lon="4.7925340" />
+      <trkpt lat="51.0253474" lon="4.7924641" />
+      <trkpt lat="51.0260829" lon="4.7914824" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 179606987</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=179606987, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9805241" lon="4.7935796" />
+      <trkpt lat="50.9805926" lon="4.7935430" />
+      <trkpt lat="50.9806592" lon="4.7934605" />
+      <trkpt lat="50.9808515" lon="4.7930871" />
+      <trkpt lat="50.9809177" lon="4.7929041" />
+      <trkpt lat="50.9809908" lon="4.7927159" />
+      <trkpt lat="50.9810392" lon="4.7926240" />
+      <trkpt lat="50.9811272" lon="4.7925715" />
+      <trkpt lat="50.9814408" lon="4.7924177" />
+      <trkpt lat="50.9814991" lon="4.7924064" />
+      <trkpt lat="50.9815284" lon="4.7923388" />
+      <trkpt lat="50.9815218" lon="4.7922058" />
+      <trkpt lat="50.9814644" lon="4.7919968" />
+      <trkpt lat="50.9814439" lon="4.7918618" />
+      <trkpt lat="50.9821635" lon="4.7914818" />
+      <trkpt lat="50.9826262" lon="4.7912082" />
+      <trkpt lat="50.9833016" lon="4.7908810" />
+      <trkpt lat="50.9836157" lon="4.7907093" />
+      <trkpt lat="50.9837108" lon="4.7906488" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 179608204</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=179608204, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="51.0288913" lon="4.7891447" />
+      <trkpt lat="51.0294734" lon="4.7888012" />
+      <trkpt lat="51.0301969" lon="4.7883382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 185082837</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=185082837, highway=track, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0147351" lon="4.7786821" />
+      <trkpt lat="51.0146615" lon="4.7787564" />
+      <trkpt lat="51.0145265" lon="4.7788959" />
+      <trkpt lat="51.0143240" lon="4.7790568" />
+      <trkpt lat="51.0141553" lon="4.7790461" />
+      <trkpt lat="51.0136985" lon="4.7773378" />
+      <trkpt lat="51.0134177" lon="4.7762947" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 185084501</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=185084501, highway=track, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0162875" lon="4.7819690" />
+      <trkpt lat="51.0162382" lon="4.7819171" />
+      <trkpt lat="51.0158902" lon="4.7812873" />
+      <trkpt lat="51.0157684" lon="4.7810739" />
+      <trkpt lat="51.0155822" lon="4.7807933" />
+      <trkpt lat="51.0155687" lon="4.7806942" />
+      <trkpt lat="51.0152655" lon="4.7801778" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 216611031</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=216611031, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9898192" lon="4.7846061" />
+      <trkpt lat="50.9898167" lon="4.7845900" />
+      <trkpt lat="50.9896672" lon="4.7841448" />
+      <trkpt lat="50.9895801" lon="4.7839489" />
+      <trkpt lat="50.9893911" lon="4.7840236" />
+      <trkpt lat="50.9893627" lon="4.7840359" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 216611036</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=216611036, highway=path, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0018558" lon="4.7939832" />
+      <trkpt lat="51.0017856" lon="4.7941286" />
+      <trkpt lat="51.0013563" lon="4.7950866" />
+      <trkpt lat="51.0001394" lon="4.7976513" />
+      <trkpt lat="50.9999241" lon="4.7980577" />
+      <trkpt lat="50.9998088" lon="4.7982650" />
+      <trkpt lat="50.9996969" lon="4.7984494" />
+      <trkpt lat="50.9996832" lon="4.7984731" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 217480999</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=217480999, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0259912" lon="4.8004783" />
+      <trkpt lat="51.0260513" lon="4.8007706" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Baelebergweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=297875330, highway=track, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9968830" lon="4.7744071" />
+      <trkpt lat="50.9968653" lon="4.7743874" />
+      <trkpt lat="50.9968085" lon="4.7743906" />
+      <trkpt lat="50.9967573" lon="4.7744017" />
+      <trkpt lat="50.9965422" lon="4.7745053" />
+      <trkpt lat="50.9962083" lon="4.7746627" />
+      <trkpt lat="50.9960333" lon="4.7747425" />
+      <trkpt lat="50.9959871" lon="4.7747331" />
+      <trkpt lat="50.9959632" lon="4.7747108" />
+      <trkpt lat="50.9959081" lon="4.7745265" />
+      <trkpt lat="50.9958963" lon="4.7744916" />
+      <trkpt lat="50.9958743" lon="4.7744420" />
+      <trkpt lat="50.9958498" lon="4.7744085" />
+      <trkpt lat="50.9958169" lon="4.7743884" />
+      <trkpt lat="50.9957781" lon="4.7743884" />
+      <trkpt lat="50.9956582" lon="4.7744353" />
+      <trkpt lat="50.9955088" lon="4.7744970" />
+      <trkpt lat="50.9954244" lon="4.7745252" />
+      <trkpt lat="50.9953240" lon="4.7745654" />
+      <trkpt lat="50.9952143" lon="4.7746016" />
+      <trkpt lat="50.9945753" lon="4.7747545" />
+      <trkpt lat="50.9940950" lon="4.7748551" />
+      <trkpt lat="50.9934332" lon="4.7749771" />
+      <trkpt lat="50.9933580" lon="4.7749921" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blindejennestraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=335305840, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="51.0344441" lon="4.7787934" />
+      <trkpt lat="51.0344542" lon="4.7787221" />
+      <trkpt lat="51.0344788" lon="4.7786473" />
+      <trkpt lat="51.0356336" lon="4.7766288" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 372741914</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=372741914, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0126369" lon="4.7593667" />
+      <trkpt lat="51.0121349" lon="4.7600812" />
+      <trkpt lat="51.0116963" lon="4.7606786" />
+      <trkpt lat="51.0111603" lon="4.7613815" />
+      <trkpt lat="51.0106828" lon="4.7620084" />
+      <trkpt lat="51.0105410" lon="4.7622608" />
+      <trkpt lat="51.0104206" lon="4.7625225" />
+      <trkpt lat="51.0103557" lon="4.7627138" />
+      <trkpt lat="51.0103158" lon="4.7628006" />
+      <trkpt lat="51.0102471" lon="4.7629180" />
+      <trkpt lat="51.0100433" lon="4.7632477" />
+      <trkpt lat="51.0099833" lon="4.7633191" />
+      <trkpt lat="51.0099317" lon="4.7633397" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 372741915</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=372741915, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0138681" lon="4.7760041" />
+      <trkpt lat="51.0141829" lon="4.7771635" />
+      <trkpt lat="51.0144658" lon="4.7781985" />
+      <trkpt lat="51.0147351" lon="4.7786821" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380811669</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=380811669, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0295887" lon="4.7699035" />
+      <trkpt lat="51.0293854" lon="4.7701147" />
+      <trkpt lat="51.0293265" lon="4.7701748" />
+      <trkpt lat="51.0290754" lon="4.7704307" />
+      <trkpt lat="51.0289909" lon="4.7705201" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Preterstraat landweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=382171376, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9828363" lon="4.7623214" />
+      <trkpt lat="50.9826321" lon="4.7624618" />
+      <trkpt lat="50.9825238" lon="4.7625170" />
+      <trkpt lat="50.9824590" lon="4.7625306" />
+      <trkpt lat="50.9823693" lon="4.7625211" />
+      <trkpt lat="50.9822731" lon="4.7624832" />
+      <trkpt lat="50.9822283" lon="4.7624612" />
+      <trkpt lat="50.9821969" lon="4.7624198" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389210000</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=389210000, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9822760" lon="4.7940952" />
+      <trkpt lat="50.9823395" lon="4.7940672" />
+      <trkpt lat="50.9836111" lon="4.7934988" />
+      <trkpt lat="50.9838726" lon="4.7933866" />
+      <trkpt lat="50.9839121" lon="4.7933707" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389210001</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=389210001, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9805241" lon="4.7935796" />
+      <trkpt lat="50.9805506" lon="4.7936562" />
+      <trkpt lat="50.9807278" lon="4.7944109" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389210003</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=389210003, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9805241" lon="4.7935796" />
+      <trkpt lat="50.9803751" lon="4.7936084" />
+      <trkpt lat="50.9802419" lon="4.7936668" />
+      <trkpt lat="50.9801932" lon="4.7936812" />
+      <trkpt lat="50.9801102" lon="4.7936937" />
+      <trkpt lat="50.9800631" lon="4.7937244" />
+      <trkpt lat="50.9800145" lon="4.7937774" />
+      <trkpt lat="50.9799314" lon="4.7939068" />
+      <trkpt lat="50.9799018" lon="4.7939242" />
+      <trkpt lat="50.9798385" lon="4.7939068" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 435017940</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=435017940, highway=footway, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0298174" lon="4.7796228" />
+      <trkpt lat="51.0299418" lon="4.7793676" />
+      <trkpt lat="51.0308789" lon="4.7781292" />
+      <trkpt lat="51.0315453" lon="4.7772219" />
+      <trkpt lat="51.0315403" lon="4.7771427" />
+      <trkpt lat="51.0321565" lon="4.7762560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Aerschotschenweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=435450538, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9886458" lon="4.8013953" />
+      <trkpt lat="50.9886278" lon="4.8013806" />
+      <trkpt lat="50.9884421" lon="4.8013647" />
+      <trkpt lat="50.9883269" lon="4.8010933" />
+      <trkpt lat="50.9886148" lon="4.8001332" />
+      <trkpt lat="50.9887027" lon="4.8000036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 473812874</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=473812874, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0233987" lon="4.7986805" />
+      <trkpt lat="51.0240489" lon="4.7996098" />
+      <trkpt lat="51.0239847" lon="4.7997916" />
+      <trkpt lat="51.0238531" lon="4.7999820" />
+      <trkpt lat="51.0237594" lon="4.8001604" />
+      <trkpt lat="51.0237000" lon="4.8003932" />
+      <trkpt lat="51.0236304" lon="4.8005815" />
+      <trkpt lat="51.0236135" lon="4.8007075" />
+      <trkpt lat="51.0235641" lon="4.8007863" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 473812875</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=473812875, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0240489" lon="4.7996098" />
+      <trkpt lat="51.0242141" lon="4.7993356" />
+      <trkpt lat="51.0244098" lon="4.7990540" />
+      <trkpt lat="51.0245211" lon="4.7988099" />
+      <trkpt lat="51.0246527" lon="4.7984505" />
+      <trkpt lat="51.0248120" lon="4.7981148" />
+      <trkpt lat="51.0248526" lon="4.7981900" />
+      <trkpt lat="51.0248704" lon="4.7982118" />
+      <trkpt lat="51.0250424" lon="4.7979010" />
+      <trkpt lat="51.0252351" lon="4.7975312" />
+      <trkpt lat="51.0253849" lon="4.7972408" />
+      <trkpt lat="51.0255581" lon="4.7969329" />
+      <trkpt lat="51.0257445" lon="4.7964857" />
+      <trkpt lat="51.0258387" lon="4.7962671" />
+      <trkpt lat="51.0259146" lon="4.7961703" />
+      <trkpt lat="51.0260023" lon="4.7960693" />
+      <trkpt lat="51.0261484" lon="4.7959742" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 482728128</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=482728128, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0325257" lon="4.7823190" />
+      <trkpt lat="51.0334122" lon="4.7846969" />
+      <trkpt lat="51.0338245" lon="4.7858030" />
+      <trkpt lat="51.0338521" lon="4.7858750" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 482728129</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=482728129, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0217237" lon="4.7838161" />
+      <trkpt lat="51.0218191" lon="4.7841710" />
+      <trkpt lat="51.0218353" lon="4.7842311" />
+      <trkpt lat="51.0218875" lon="4.7843152" />
+      <trkpt lat="51.0225343" lon="4.7837656" />
+      <trkpt lat="51.0227091" lon="4.7836218" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 500262728</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=500262728, highway=footway, surface=unpaved, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="51.0212798" lon="4.7570475" />
+      <trkpt lat="51.0219989" lon="4.7591658" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 512497265</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=512497265, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9926960" lon="4.7922680" />
+      <trkpt lat="50.9921760" lon="4.7923181" />
+      <trkpt lat="50.9918693" lon="4.7924939" />
+      <trkpt lat="50.9913587" lon="4.7928749" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 519563070</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=519563070, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="51.0168939" lon="4.7870645" />
+      <trkpt lat="51.0176429" lon="4.7872663" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 519563071</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=519563071, highway=path, surface=wood, bicycle=dismount</desc>
+    <trkseg>
+      <trkpt lat="51.0167634" lon="4.7862960" />
+      <trkpt lat="51.0167610" lon="4.7863627" />
+      <trkpt lat="51.0168193" lon="4.7866812" />
+      <trkpt lat="51.0168939" lon="4.7870645" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geetvellegoorstraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=519563075, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="51.0091893" lon="4.7722481" />
+      <trkpt lat="51.0097358" lon="4.7730666" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geetvellegoorstraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=519563076, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0097358" lon="4.7730666" />
+      <trkpt lat="51.0097311" lon="4.7731907" />
+      <trkpt lat="51.0097754" lon="4.7733018" />
+      <trkpt lat="51.0102512" lon="4.7740540" />
+      <trkpt lat="51.0103736" lon="4.7743037" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geetvellegoorstraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=519563077, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0103736" lon="4.7743037" />
+      <trkpt lat="51.0111699" lon="4.7768837" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 519563078</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=519563078, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0142161" lon="4.7824940" />
+      <trkpt lat="51.0142901" lon="4.7824387" />
+      <trkpt lat="51.0144419" lon="4.7824588" />
+      <trkpt lat="51.0148947" lon="4.7818075" />
+      <trkpt lat="51.0153859" lon="4.7810682" />
+      <trkpt lat="51.0155822" lon="4.7807933" />
+      <trkpt lat="51.0163754" lon="4.7796109" />
+      <trkpt lat="51.0159677" lon="4.7788165" />
+      <trkpt lat="51.0152482" lon="4.7797538" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 519563079</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=519563079, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="51.0167634" lon="4.7862960" />
+      <trkpt lat="51.0168295" lon="4.7862311" />
+      <trkpt lat="51.0168135" lon="4.7856701" />
+      <trkpt lat="51.0165122" lon="4.7851828" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 519563080</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=519563080, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="51.0168939" lon="4.7870645" />
+      <trkpt lat="51.0166912" lon="4.7870478" />
+      <trkpt lat="51.0165560" lon="4.7881034" />
+      <trkpt lat="51.0165636" lon="4.7886403" />
+      <trkpt lat="51.0171129" lon="4.7889182" />
+      <trkpt lat="51.0176429" lon="4.7872663" />
+      <trkpt lat="51.0177371" lon="4.7871935" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 521059823</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=521059823, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9792455" lon="4.7816584" />
+      <trkpt lat="50.9792646" lon="4.7817419" />
+      <trkpt lat="50.9792962" lon="4.7818804" />
+      <trkpt lat="50.9793451" lon="4.7820311" />
+      <trkpt lat="50.9793993" lon="4.7822386" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544645273</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=544645273, highway=footway, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="51.0189146" lon="4.7898995" />
+      <trkpt lat="51.0195647" lon="4.7890234" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544645274</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=544645274, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="51.0245440" lon="4.7735287" />
+      <trkpt lat="51.0246165" lon="4.7735164" />
+      <trkpt lat="51.0246686" lon="4.7735110" />
+      <trkpt lat="51.0247184" lon="4.7735202" />
+      <trkpt lat="51.0247662" lon="4.7735541" />
+      <trkpt lat="51.0248347" lon="4.7736279" />
+      <trkpt lat="51.0248837" lon="4.7737482" />
+      <trkpt lat="51.0249549" lon="4.7738969" />
+      <trkpt lat="51.0250618" lon="4.7741021" />
+      <trkpt lat="51.0251330" lon="4.7743357" />
+      <trkpt lat="51.0251954" lon="4.7746330" />
+      <trkpt lat="51.0252844" lon="4.7747675" />
+      <trkpt lat="51.0253690" lon="4.7749799" />
+      <trkpt lat="51.0254205" lon="4.7751291" />
+      <trkpt lat="51.0254447" lon="4.7751993" />
+      <trkpt lat="51.0256450" lon="4.7756877" />
+      <trkpt lat="51.0257999" lon="4.7761304" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544645276</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=544645276, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="51.0257999" lon="4.7761304" />
+      <trkpt lat="51.0257830" lon="4.7763814" />
+      <trkpt lat="51.0257474" lon="4.7766857" />
+      <trkpt lat="51.0257252" lon="4.7769193" />
+      <trkpt lat="51.0258142" lon="4.7775422" />
+      <trkpt lat="51.0259656" lon="4.7786040" />
+      <trkpt lat="51.0260769" lon="4.7795171" />
+      <trkpt lat="51.0261926" lon="4.7803594" />
+      <trkpt lat="51.0262563" lon="4.7807157" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 544645277</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=544645277, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0218411" lon="4.7808069" />
+      <trkpt lat="51.0226488" lon="4.7801846" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086086</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086086, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0337840" lon="4.7885156" />
+      <trkpt lat="51.0337334" lon="4.7885263" />
+      <trkpt lat="51.0327714" lon="4.7894406" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086087</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086087, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0347761" lon="4.7836847" />
+      <trkpt lat="51.0334871" lon="4.7845459" />
+      <trkpt lat="51.0334264" lon="4.7846425" />
+      <trkpt lat="51.0334122" lon="4.7846969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086088</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086088, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0352738" lon="4.7843335" />
+      <trkpt lat="51.0348871" lon="4.7829983" />
+      <trkpt lat="51.0348702" lon="4.7830009" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086089</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086089, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0338852" lon="4.7797769" />
+      <trkpt lat="51.0345733" lon="4.7819656" />
+      <trkpt lat="51.0348702" lon="4.7830009" />
+      <trkpt lat="51.0347761" lon="4.7836847" />
+      <trkpt lat="51.0347285" lon="4.7840309" />
+      <trkpt lat="51.0347141" lon="4.7848613" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086117</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086117, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0298174" lon="4.7796228" />
+      <trkpt lat="51.0298132" lon="4.7797823" />
+      <trkpt lat="51.0304846" lon="4.7816276" />
+      <trkpt lat="51.0306465" lon="4.7821051" />
+      <trkpt lat="51.0309492" lon="4.7831837" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086158</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086158, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0282636" lon="4.7776835" />
+      <trkpt lat="51.0298174" lon="4.7796228" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086163</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086163, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0293265" lon="4.7701748" />
+      <trkpt lat="51.0288622" lon="4.7692534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086164</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086164, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0299452" lon="4.7743326" />
+      <trkpt lat="51.0289909" lon="4.7705201" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086231</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086231, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0305670" lon="4.7684968" />
+      <trkpt lat="51.0306803" lon="4.7685787" />
+      <trkpt lat="51.0313224" lon="4.7679160" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086737</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086737, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0222553" lon="4.7846532" />
+      <trkpt lat="51.0221744" lon="4.7846854" />
+      <trkpt lat="51.0220934" lon="4.7847444" />
+      <trkpt lat="51.0220158" lon="4.7846907" />
+      <trkpt lat="51.0219618" lon="4.7846103" />
+      <trkpt lat="51.0219280" lon="4.7845191" />
+      <trkpt lat="51.0218943" lon="4.7844064" />
+      <trkpt lat="51.0218875" lon="4.7843152" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086738</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086738, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0225343" lon="4.7837656" />
+      <trkpt lat="51.0223768" lon="4.7841060" />
+      <trkpt lat="51.0222790" lon="4.7844225" />
+      <trkpt lat="51.0222553" lon="4.7846532" />
+      <trkpt lat="51.0223161" lon="4.7848297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086739</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086739, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0230137" lon="4.7784161" />
+      <trkpt lat="51.0229808" lon="4.7787309" />
+      <trkpt lat="51.0230483" lon="4.7789132" />
+      <trkpt lat="51.0231563" lon="4.7790849" />
+      <trkpt lat="51.0232575" lon="4.7792888" />
+      <trkpt lat="51.0232710" lon="4.7794282" />
+      <trkpt lat="51.0232508" lon="4.7796750" />
+      <trkpt lat="51.0232035" lon="4.7798788" />
+      <trkpt lat="51.0231900" lon="4.7800076" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086740</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086740, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0247857" lon="4.7778276" />
+      <trkpt lat="51.0242548" lon="4.7779293" />
+      <trkpt lat="51.0233182" lon="4.7781086" />
+      <trkpt lat="51.0230137" lon="4.7784161" />
+      <trkpt lat="51.0228189" lon="4.7786128" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086741</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086741, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="51.0239459" lon="4.7802436" />
+      <trkpt lat="51.0241213" lon="4.7800720" />
+      <trkpt lat="51.0242698" lon="4.7800076" />
+      <trkpt lat="51.0244790" lon="4.7799110" />
+      <trkpt lat="51.0249663" lon="4.7798877" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086742</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086742, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0241306" lon="4.7810858" />
+      <trkpt lat="51.0241146" lon="4.7808981" />
+      <trkpt lat="51.0241146" lon="4.7807372" />
+      <trkpt lat="51.0241078" lon="4.7805548" />
+      <trkpt lat="51.0240471" lon="4.7803831" />
+      <trkpt lat="51.0239459" lon="4.7802436" />
+      <trkpt lat="51.0238649" lon="4.7800827" />
+      <trkpt lat="51.0237434" lon="4.7800827" />
+      <trkpt lat="51.0236017" lon="4.7801149" />
+      <trkpt lat="51.0233992" lon="4.7802973" />
+      <trkpt lat="51.0232778" lon="4.7803295" />
+      <trkpt lat="51.0231900" lon="4.7800076" />
+      <trkpt lat="51.0230348" lon="4.7799432" />
+      <trkpt lat="51.0229606" lon="4.7802222" />
+      <trkpt lat="51.0228391" lon="4.7803295" />
+      <trkpt lat="51.0227176" lon="4.7804260" />
+      <trkpt lat="51.0226906" lon="4.7805655" />
+      <trkpt lat="51.0227446" lon="4.7807372" />
+      <trkpt lat="51.0229477" lon="4.7813542" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086743</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086743, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0227841" lon="4.7770001" />
+      <trkpt lat="51.0225422" lon="4.7771644" />
+      <trkpt lat="51.0224409" lon="4.7773790" />
+      <trkpt lat="51.0224409" lon="4.7775614" />
+      <trkpt lat="51.0225489" lon="4.7777760" />
+      <trkpt lat="51.0226704" lon="4.7780013" />
+      <trkpt lat="51.0227784" lon="4.7782802" />
+      <trkpt lat="51.0228054" lon="4.7785056" />
+      <trkpt lat="51.0228189" lon="4.7786128" />
+      <trkpt lat="51.0227716" lon="4.7787523" />
+      <trkpt lat="51.0226366" lon="4.7788918" />
+      <trkpt lat="51.0230348" lon="4.7799432" />
+      <trkpt lat="51.0226488" lon="4.7801846" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086744</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086744, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0236721" lon="4.7757000" />
+      <trkpt lat="51.0234609" lon="4.7760406" />
+      <trkpt lat="51.0231765" lon="4.7764993" />
+      <trkpt lat="51.0231115" lon="4.7769294" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086745</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086745, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0234348" lon="4.7752041" />
+      <trkpt lat="51.0235814" lon="4.7755015" />
+      <trkpt lat="51.0236721" lon="4.7757000" />
+      <trkpt lat="51.0241357" lon="4.7767153" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564086746</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564086746, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0245028" lon="4.7747850" />
+      <trkpt lat="51.0236219" lon="4.7752869" />
+      <trkpt lat="51.0235814" lon="4.7755015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087208</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564087208, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0376736" lon="4.7846657" />
+      <trkpt lat="51.0371438" lon="4.7850072" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564087209</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=564087209, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0374590" lon="4.7838320" />
+      <trkpt lat="51.0376736" lon="4.7846657" />
+      <trkpt lat="51.0379837" lon="4.7858709" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565043394</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=565043394, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9893627" lon="4.7840359" />
+      <trkpt lat="50.9886929" lon="4.7843075" />
+      <trkpt lat="50.9886754" lon="4.7841918" />
+      <trkpt lat="50.9884913" lon="4.7842615" />
+      <trkpt lat="50.9885074" lon="4.7843933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heuvelstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=565051305, highway=track, surface=gravel, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.9870472" lon="4.7916023" />
+      <trkpt lat="50.9870967" lon="4.7918154" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565051332</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=565051332, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9853830" lon="4.7768585" />
+      <trkpt lat="50.9854127" lon="4.7768386" />
+      <trkpt lat="50.9854364" lon="4.7767935" />
+      <trkpt lat="50.9854478" lon="4.7766883" />
+      <trkpt lat="50.9854598" lon="4.7764819" />
+      <trkpt lat="50.9854774" lon="4.7763265" />
+      <trkpt lat="50.9855122" lon="4.7761848" />
+      <trkpt lat="50.9855641" lon="4.7760348" />
+      <trkpt lat="50.9857418" lon="4.7757086" />
+      <trkpt lat="50.9858225" lon="4.7755367" />
+      <trkpt lat="50.9858816" lon="4.7753593" />
+      <trkpt lat="50.9860018" lon="4.7747390" />
+      <trkpt lat="50.9860203" lon="4.7746525" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 620657377</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=620657377, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0252823" lon="4.7925340" />
+      <trkpt lat="51.0251658" lon="4.7919062" />
+      <trkpt lat="51.0250877" lon="4.7912403" />
+      <trkpt lat="51.0250025" lon="4.7904616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 620657799</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=620657799, highway=track, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0152655" lon="4.7801778" />
+      <trkpt lat="51.0146900" lon="4.7813171" />
+      <trkpt lat="51.0148947" lon="4.7818075" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651988200</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=651988200, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9887027" lon="4.8000036" />
+      <trkpt lat="50.9893715" lon="4.7998834" />
+      <trkpt lat="50.9899377" lon="4.7997382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651988201</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=651988201, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9868487" lon="4.7961157" />
+      <trkpt lat="50.9869178" lon="4.7969806" />
+      <trkpt lat="50.9869178" lon="4.7973910" />
+      <trkpt lat="50.9868428" lon="4.7977154" />
+      <trkpt lat="50.9868936" lon="4.7978640" />
+      <trkpt lat="50.9870374" lon="4.7980438" />
+      <trkpt lat="50.9872032" lon="4.7982305" />
+      <trkpt lat="50.9874936" lon="4.7985390" />
+      <trkpt lat="50.9876591" lon="4.7985685" />
+      <trkpt lat="50.9878076" lon="4.7984344" />
+      <trkpt lat="50.9880677" lon="4.7989681" />
+      <trkpt lat="50.9883007" lon="4.7992042" />
+      <trkpt lat="50.9885725" lon="4.7997621" />
+      <trkpt lat="50.9887027" lon="4.8000036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Welzaerestraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=651988202, highway=track, surface=earth, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9840055" lon="4.7933272" />
+      <trkpt lat="50.9844501" lon="4.7931111" />
+      <trkpt lat="50.9845144" lon="4.7930684" />
+      <trkpt lat="50.9847861" lon="4.7929223" />
+      <trkpt lat="50.9849727" lon="4.7928348" />
+      <trkpt lat="50.9853579" lon="4.7926545" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bembstraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=651988203, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9852698" lon="4.7956937" />
+      <trkpt lat="50.9856405" lon="4.7954826" />
+      <trkpt lat="50.9856903" lon="4.7954719" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651988204</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=651988204, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9853579" lon="4.7926545" />
+      <trkpt lat="50.9862556" lon="4.7949689" />
+      <trkpt lat="50.9858161" lon="4.7953029" />
+      <trkpt lat="50.9856903" lon="4.7954719" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 659282403</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=659282403, highway=track, surface=compacted, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0344441" lon="4.7787934" />
+      <trkpt lat="51.0343937" lon="4.7788100" />
+      <trkpt lat="51.0339644" lon="4.7795650" />
+      <trkpt lat="51.0338852" lon="4.7797769" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 689601645</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=689601645, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9881059" lon="4.7839939" />
+      <trkpt lat="50.9881171" lon="4.7839847" />
+      <trkpt lat="50.9881349" lon="4.7839781" />
+      <trkpt lat="50.9881551" lon="4.7839769" />
+      <trkpt lat="50.9883791" lon="4.7839787" />
+      <trkpt lat="50.9885827" lon="4.7839835" />
+      <trkpt lat="50.9887961" lon="4.7839853" />
+      <trkpt lat="50.9890023" lon="4.7839883" />
+      <trkpt lat="50.9893038" lon="4.7839968" />
+      <trkpt lat="50.9893628" lon="4.7839974" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Baelschenweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=698210587, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9866323" lon="4.7701193" />
+      <trkpt lat="50.9876439" lon="4.7697642" />
+      <trkpt lat="50.9875189" lon="4.7688442" />
+      <trkpt lat="50.9882382" lon="4.7686136" />
+      <trkpt lat="50.9882314" lon="4.7685599" />
+      <trkpt lat="50.9887312" lon="4.7683722" />
+      <trkpt lat="50.9885252" lon="4.7671518" />
+      <trkpt lat="50.9888680" lon="4.7669560" />
+      <trkpt lat="50.9889220" lon="4.7669211" />
+      <trkpt lat="50.9891820" lon="4.7664383" />
+      <trkpt lat="50.9894049" lon="4.7660145" />
+      <trkpt lat="50.9899603" lon="4.7655719" />
+      <trkpt lat="50.9899873" lon="4.7655398" />
+      <trkpt lat="50.9904432" lon="4.7651737" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 698211111</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=698211111, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9968830" lon="4.7744071" />
+      <trkpt lat="50.9968903" lon="4.7745297" />
+      <trkpt lat="50.9969150" lon="4.7746784" />
+      <trkpt lat="50.9970459" lon="4.7754158" />
+      <trkpt lat="50.9971159" lon="4.7758551" />
+      <trkpt lat="50.9971556" lon="4.7761806" />
+      <trkpt lat="50.9972015" lon="4.7765564" />
+      <trkpt lat="50.9972989" lon="4.7773401" />
+      <trkpt lat="50.9973861" lon="4.7783393" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hannekensweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=698211527, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="51.0013153" lon="4.7742262" />
+      <trkpt lat="51.0018446" lon="4.7743039" />
+      <trkpt lat="51.0019156" lon="4.7742904" />
+      <trkpt lat="51.0019253" lon="4.7738970" />
+      <trkpt lat="51.0019604" lon="4.7738234" />
+      <trkpt lat="51.0027966" lon="4.7742569" />
+      <trkpt lat="51.0028675" lon="4.7736669" />
+      <trkpt lat="51.0030802" lon="4.7738761" />
+      <trkpt lat="51.0031215" lon="4.7738358" />
+      <trkpt lat="51.0034102" lon="4.7741094" />
+      <trkpt lat="51.0033984" lon="4.7741926" />
+      <trkpt lat="51.0034175" lon="4.7741993" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 702298643</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=702298643, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0260829" lon="4.7914824" />
+      <trkpt lat="51.0269902" lon="4.7902791" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 702298644</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=702298644, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0241861" lon="4.7917708" />
+      <trkpt lat="51.0246066" lon="4.7927830" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 702298645</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=702298645, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0250025" lon="4.7904616" />
+      <trkpt lat="51.0248392" lon="4.7902698" />
+      <trkpt lat="51.0245198" lon="4.7903375" />
+      <trkpt lat="51.0245837" lon="4.7914886" />
+      <trkpt lat="51.0241861" lon="4.7917708" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldstraat</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=702298646, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0238539" lon="4.7943681" />
+      <trkpt lat="51.0245183" lon="4.7928468" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molestraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=704181657, highway=path, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.9931356" lon="4.7810766" />
+      <trkpt lat="50.9931087" lon="4.7810763" />
+      <trkpt lat="50.9930506" lon="4.7810691" />
+      <trkpt lat="50.9929802" lon="4.7811460" />
+      <trkpt lat="50.9929333" lon="4.7811805" />
+      <trkpt lat="50.9929003" lon="4.7811606" />
+      <trkpt lat="50.9928485" lon="4.7811397" />
+      <trkpt lat="50.9927301" lon="4.7811252" />
+      <trkpt lat="50.9926442" lon="4.7811066" />
+      <trkpt lat="50.9925813" lon="4.7811309" />
+      <trkpt lat="50.9925158" lon="4.7811844" />
+      <trkpt lat="50.9924545" lon="4.7811231" />
+      <trkpt lat="50.9923609" lon="4.7811120" />
+      <trkpt lat="50.9922751" lon="4.7811037" />
+      <trkpt lat="50.9921609" lon="4.7811179" />
+      <trkpt lat="50.9921082" lon="4.7811906" />
+      <trkpt lat="50.9920836" lon="4.7812752" />
+      <trkpt lat="50.9920579" lon="4.7813468" />
+      <trkpt lat="50.9920019" lon="4.7813569" />
+      <trkpt lat="50.9919456" lon="4.7813323" />
+      <trkpt lat="50.9919030" lon="4.7813323" />
+      <trkpt lat="50.9918370" lon="4.7813415" />
+      <trkpt lat="50.9917785" lon="4.7813169" />
+      <trkpt lat="50.9917150" lon="4.7813410" />
+      <trkpt lat="50.9916725" lon="4.7813988" />
+      <trkpt lat="50.9916218" lon="4.7814682" />
+      <trkpt lat="50.9915915" lon="4.7815412" />
+      <trkpt lat="50.9915994" lon="4.7816233" />
+      <trkpt lat="50.9915909" lon="4.7817091" />
+      <trkpt lat="50.9915968" lon="4.7818116" />
+      <trkpt lat="50.9915960" lon="4.7819051" />
+      <trkpt lat="50.9916007" lon="4.7820337" />
+      <trkpt lat="50.9916374" lon="4.7820981" />
+      <trkpt lat="50.9917114" lon="4.7821696" />
+      <trkpt lat="50.9918110" lon="4.7821709" />
+      <trkpt lat="50.9918883" lon="4.7821746" />
+      <trkpt lat="50.9919670" lon="4.7821854" />
+      <trkpt lat="50.9920336" lon="4.7822095" />
+      <trkpt lat="50.9920980" lon="4.7822182" />
+      <trkpt lat="50.9921433" lon="4.7822431" />
+      <trkpt lat="50.9921769" lon="4.7822354" />
+      <trkpt lat="50.9922443" lon="4.7822843" />
+      <trkpt lat="50.9922966" lon="4.7823120" />
+      <trkpt lat="50.9923509" lon="4.7823367" />
+      <trkpt lat="50.9924886" lon="4.7823798" />
+      <trkpt lat="50.9925817" lon="4.7824353" />
+      <trkpt lat="50.9926271" lon="4.7824904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 788222058</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=788222058, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9862556" lon="4.7949689" />
+      <trkpt lat="50.9866452" lon="4.7962290" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 797545658</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=797545658, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9982419" lon="4.7815316" />
+      <trkpt lat="50.9988330" lon="4.7837409" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 797547102</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=797547102, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9897797" lon="4.7750981" />
+      <trkpt lat="50.9898185" lon="4.7754532" />
+      <trkpt lat="50.9898438" lon="4.7759199" />
+      <trkpt lat="50.9898371" lon="4.7762981" />
+      <trkpt lat="50.9898134" lon="4.7763893" />
+      <trkpt lat="50.9897037" lon="4.7764564" />
+      <trkpt lat="50.9895973" lon="4.7765154" />
+      <trkpt lat="50.9895045" lon="4.7765556" />
+      <trkpt lat="50.9894369" lon="4.7766039" />
+      <trkpt lat="50.9893947" lon="4.7766763" />
+      <trkpt lat="50.9893947" lon="4.7768292" />
+      <trkpt lat="50.9893981" lon="4.7769552" />
+      <trkpt lat="50.9893964" lon="4.7771537" />
+      <trkpt lat="50.9893542" lon="4.7773468" />
+      <trkpt lat="50.9893204" lon="4.7775882" />
+      <trkpt lat="50.9893238" lon="4.7777733" />
+      <trkpt lat="50.9893761" lon="4.7781649" />
+      <trkpt lat="50.9894052" lon="4.7783285" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 797547737</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=797547737, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9887060" lon="4.7943106" />
+      <trkpt lat="50.9895939" lon="4.7939256" />
+      <trkpt lat="50.9903132" lon="4.7936091" />
+      <trkpt lat="50.9902862" lon="4.7934052" />
+      <trkpt lat="50.9904027" lon="4.7933328" />
+      <trkpt lat="50.9906660" lon="4.7931960" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 806502938</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=806502938, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0223725" lon="4.8121374" />
+      <trkpt lat="51.0215679" lon="4.8087711" />
+      <trkpt lat="51.0215321" lon="4.8087244" />
+      <trkpt lat="51.0214784" lon="4.8087122" />
+      <trkpt lat="51.0211777" lon="4.8089175" />
+      <trkpt lat="51.0211227" lon="4.8089195" />
+      <trkpt lat="51.0210715" lon="4.8089663" />
+      <trkpt lat="51.0210114" lon="4.8090943" />
+      <trkpt lat="51.0208306" lon="4.8092103" />
+      <trkpt lat="51.0205801" lon="4.8094672" />
+      <trkpt lat="51.0200117" lon="4.8100698" />
+      <trkpt lat="51.0199468" lon="4.8101335" />
+      <trkpt lat="51.0196638" lon="4.8095110" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813067658</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=813067658, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="51.0087023" lon="4.7803969" />
+      <trkpt lat="51.0088391" lon="4.7805824" />
+      <trkpt lat="51.0091998" lon="4.7811699" />
+      <trkpt lat="51.0094314" lon="4.7815026" />
+      <trkpt lat="51.0096897" lon="4.7819273" />
+      <trkpt lat="51.0097877" lon="4.7821255" />
+      <trkpt lat="51.0097922" lon="4.7822458" />
+      <trkpt lat="51.0097788" lon="4.7823945" />
+      <trkpt lat="51.0098501" lon="4.7826635" />
+      <trkpt lat="51.0100772" lon="4.7834562" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813067659</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=813067659, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0109679" lon="4.7827272" />
+      <trkpt lat="51.0107942" lon="4.7829041" />
+      <trkpt lat="51.0105315" lon="4.7831094" />
+      <trkpt lat="51.0100772" lon="4.7834562" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813067660</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=813067660, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0109679" lon="4.7827272" />
+      <trkpt lat="51.0109857" lon="4.7825077" />
+      <trkpt lat="51.0109189" lon="4.7821326" />
+      <trkpt lat="51.0107909" lon="4.7816027" />
+      <trkpt lat="51.0107145" lon="4.7813973" />
+      <trkpt lat="51.0106176" lon="4.7814533" />
+      <trkpt lat="51.0104325" lon="4.7816354" />
+      <trkpt lat="51.0101386" lon="4.7819063" />
+      <trkpt lat="51.0098742" lon="4.7821491" />
+      <trkpt lat="51.0097922" lon="4.7822458" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 826189865</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=826189865, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9839456" lon="4.7979290" />
+      <trkpt lat="50.9842956" lon="4.7993463" />
+      <trkpt lat="50.9847448" lon="4.7991747" />
+      <trkpt lat="50.9848900" lon="4.7998881" />
+      <trkpt lat="50.9850892" lon="4.8000705" />
+      <trkpt lat="50.9852277" lon="4.8009186" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 826189866</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=826189866, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9861715" lon="4.7965159" />
+      <trkpt lat="50.9860787" lon="4.7967687" />
+      <trkpt lat="50.9860348" lon="4.7968438" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 826190604</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=826190604, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9815170" lon="4.7814583" />
+      <trkpt lat="50.9815389" lon="4.7816057" />
+      <trkpt lat="50.9815980" lon="4.7817787" />
+      <trkpt lat="50.9816483" lon="4.7819958" />
+      <trkpt lat="50.9820484" lon="4.7831602" />
+      <trkpt lat="50.9821136" lon="4.7834276" />
+      <trkpt lat="50.9821775" lon="4.7841824" />
+      <trkpt lat="50.9821922" lon="4.7843054" />
+      <trkpt lat="50.9824483" lon="4.7852164" />
+      <trkpt lat="50.9826679" lon="4.7859751" />
+      <trkpt lat="50.9827401" lon="4.7863135" />
+      <trkpt lat="50.9827755" lon="4.7865347" />
+      <trkpt lat="50.9828029" lon="4.7868580" />
+      <trkpt lat="50.9827953" lon="4.7872913" />
+      <trkpt lat="50.9828029" lon="4.7876036" />
+      <trkpt lat="50.9828347" lon="4.7880628" />
+      <trkpt lat="50.9828401" lon="4.7881401" />
+      <trkpt lat="50.9828561" lon="4.7886386" />
+      <trkpt lat="50.9828772" lon="4.7888160" />
+      <trkpt lat="50.9829371" lon="4.7891401" />
+      <trkpt lat="50.9830971" lon="4.7895327" />
+      <trkpt lat="50.9832028" lon="4.7898630" />
+      <trkpt lat="50.9832576" lon="4.7900314" />
+      <trkpt lat="50.9833095" lon="4.7901410" />
+      <trkpt lat="50.9835054" lon="4.7904156" />
+      <trkpt lat="50.9837108" lon="4.7906488" />
+      <trkpt lat="50.9837913" lon="4.7907524" />
+      <trkpt lat="50.9838330" lon="4.7908546" />
+      <trkpt lat="50.9838415" lon="4.7909967" />
+      <trkpt lat="50.9838885" lon="4.7914338" />
+      <trkpt lat="50.9838704" lon="4.7916269" />
+      <trkpt lat="50.9838441" lon="4.7918091" />
+      <trkpt lat="50.9838999" lon="4.7932792" />
+      <trkpt lat="50.9838726" lon="4.7933866" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 826190605</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=826190605, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9835272" lon="4.7966140" />
+      <trkpt lat="50.9833973" lon="4.7959399" />
+      <trkpt lat="50.9827624" lon="4.7961652" />
+      <trkpt lat="50.9822760" lon="4.7940952" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 826190606</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=826190606, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9840525" lon="4.7963798" />
+      <trkpt lat="50.9835272" lon="4.7966140" />
+      <trkpt lat="50.9808644" lon="4.7978443" />
+      <trkpt lat="50.9807470" lon="4.7978684" />
+      <trkpt lat="50.9806102" lon="4.7979261" />
+      <trkpt lat="50.9801382" lon="4.7981139" />
+      <trkpt lat="50.9799648" lon="4.7982387" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 826190607</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=826190607, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9843222" lon="4.7977389" />
+      <trkpt lat="50.9843159" lon="4.7976726" />
+      <trkpt lat="50.9840525" lon="4.7963798" />
+      <trkpt lat="50.9851162" lon="4.7957790" />
+      <trkpt lat="50.9851669" lon="4.7957602" />
+      <trkpt lat="50.9851863" lon="4.7957414" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 826190609</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=826190609, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9867693" lon="4.8005396" />
+      <trkpt lat="50.9866865" lon="4.7999632" />
+      <trkpt lat="50.9866359" lon="4.7997647" />
+      <trkpt lat="50.9865346" lon="4.7996923" />
+      <trkpt lat="50.9864501" lon="4.7996467" />
+      <trkpt lat="50.9863319" lon="4.7996038" />
+      <trkpt lat="50.9862391" lon="4.7995073" />
+      <trkpt lat="50.9861901" lon="4.7993866" />
+      <trkpt lat="50.9861563" lon="4.7991773" />
+      <trkpt lat="50.9862492" lon="4.7986490" />
+      <trkpt lat="50.9862560" lon="4.7984719" />
+      <trkpt lat="50.9862441" lon="4.7983539" />
+      <trkpt lat="50.9861682" lon="4.7980535" />
+      <trkpt lat="50.9859520" lon="4.7969162" />
+      <trkpt lat="50.9858744" lon="4.7966963" />
+      <trkpt lat="50.9858136" lon="4.7965810" />
+      <trkpt lat="50.9856954" lon="4.7964334" />
+      <trkpt lat="50.9855586" lon="4.7963315" />
+      <trkpt lat="50.9854185" lon="4.7962296" />
+      <trkpt lat="50.9853037" lon="4.7960526" />
+      <trkpt lat="50.9851669" lon="4.7957602" />
+      <trkpt lat="50.9850931" lon="4.7955064" />
+      <trkpt lat="50.9850458" lon="4.7953643" />
+      <trkpt lat="50.9850070" lon="4.7953106" />
+      <trkpt lat="50.9849563" lon="4.7952784" />
+      <trkpt lat="50.9848804" lon="4.7952516" />
+      <trkpt lat="50.9846305" lon="4.7952409" />
+      <trkpt lat="50.9845173" lon="4.7952033" />
+      <trkpt lat="50.9842083" lon="4.7950505" />
+      <trkpt lat="50.9838267" lon="4.7948171" />
+      <trkpt lat="50.9837727" lon="4.7947769" />
+      <trkpt lat="50.9837473" lon="4.7947366" />
+      <trkpt lat="50.9837186" lon="4.7946803" />
+      <trkpt lat="50.9837068" lon="4.7946293" />
+      <trkpt lat="50.9837068" lon="4.7944470" />
+      <trkpt lat="50.9838031" lon="4.7935672" />
+      <trkpt lat="50.9838726" lon="4.7933866" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857851449</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=857851449, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9859563" lon="4.7969124" />
+      <trkpt lat="50.9859520" lon="4.7969162" />
+      <trkpt lat="50.9843222" lon="4.7977389" />
+      <trkpt lat="50.9839456" lon="4.7979290" />
+      <trkpt lat="50.9826678" lon="4.7985738" />
+      <trkpt lat="50.9825530" lon="4.7986060" />
+      <trkpt lat="50.9824990" lon="4.7986275" />
+      <trkpt lat="50.9821055" lon="4.7987106" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857852223</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=857852223, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9867831" lon="4.8005288" />
+      <trkpt lat="50.9867693" lon="4.8005396" />
+      <trkpt lat="50.9859098" lon="4.8007840" />
+      <trkpt lat="50.9852277" lon="4.8009186" />
+      <trkpt lat="50.9848224" lon="4.8009986" />
+      <trkpt lat="50.9839849" lon="4.8012426" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molestraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=879229629, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9926271" lon="4.7824904" />
+      <trkpt lat="50.9927765" lon="4.7825511" />
+      <trkpt lat="50.9930378" lon="4.7826619" />
+      <trkpt lat="50.9931335" lon="4.7827016" />
+      <trkpt lat="50.9932698" lon="4.7828093" />
+      <trkpt lat="50.9933941" lon="4.7829036" />
+      <trkpt lat="50.9934838" lon="4.7829360" />
+      <trkpt lat="50.9935870" lon="4.7829019" />
+      <trkpt lat="50.9937109" lon="4.7828320" />
+      <trkpt lat="50.9938706" lon="4.7827414" />
+      <trkpt lat="50.9940031" lon="4.7826780" />
+      <trkpt lat="50.9940771" lon="4.7826648" />
+      <trkpt lat="50.9941349" lon="4.7826680" />
+      <trkpt lat="50.9942154" lon="4.7826875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moleweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=879229635, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9914737" lon="4.7886061" />
+      <trkpt lat="50.9912425" lon="4.7886806" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moleweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=879229636, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9908654" lon="4.7887962" />
+      <trkpt lat="50.9909517" lon="4.7887705" />
+      <trkpt lat="50.9912001" lon="4.7886919" />
+      <trkpt lat="50.9912425" lon="4.7886806" />
+      <trkpt lat="50.9913912" lon="4.7886933" />
+      <trkpt lat="50.9914690" lon="4.7887473" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 879229639</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=879229639, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9799360" lon="4.7773116" />
+      <trkpt lat="50.9799308" lon="4.7774110" />
+      <trkpt lat="50.9799221" lon="4.7775773" />
+      <trkpt lat="50.9800481" lon="4.7796733" />
+      <trkpt lat="50.9800943" lon="4.7804419" />
+      <trkpt lat="50.9801590" lon="4.7806828" />
+      <trkpt lat="50.9802212" lon="4.7808942" />
+      <trkpt lat="50.9802268" lon="4.7810886" />
+      <trkpt lat="50.9801992" lon="4.7812573" />
+      <trkpt lat="50.9801746" lon="4.7815204" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 896560503</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=896560503, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0174963" lon="4.7815222" />
+      <trkpt lat="51.0173824" lon="4.7813738" />
+      <trkpt lat="51.0172575" lon="4.7811968" />
+      <trkpt lat="51.0171867" lon="4.7810841" />
+      <trkpt lat="51.0169741" lon="4.7807837" />
+      <trkpt lat="51.0168053" lon="4.7804565" />
+      <trkpt lat="51.0166636" lon="4.7802106" />
+      <trkpt lat="51.0166197" lon="4.7801346" />
+      <trkpt lat="51.0165772" lon="4.7800569" />
+      <trkpt lat="51.0164409" lon="4.7798074" />
+      <trkpt lat="51.0163754" lon="4.7796109" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 896560504</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=896560504, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0166636" lon="4.7802106" />
+      <trkpt lat="51.0163599" lon="4.7806174" />
+      <trkpt lat="51.0161169" lon="4.7809393" />
+      <trkpt lat="51.0158902" lon="4.7812873" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 900751666</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=900751666, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="51.0254205" lon="4.7751291" />
+      <trkpt lat="51.0251582" lon="4.7751304" />
+      <trkpt lat="51.0249434" lon="4.7751060" />
+      <trkpt lat="51.0248513" lon="4.7750979" />
+      <trkpt lat="51.0245317" lon="4.7750916" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 900751667</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=900751667, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0234609" lon="4.7760406" />
+      <trkpt lat="51.0233508" lon="4.7759649" />
+      <trkpt lat="51.0232528" lon="4.7759649" />
+      <trkpt lat="51.0231549" lon="4.7759791" />
+      <trkpt lat="51.0230970" lon="4.7760357" />
+      <trkpt lat="51.0230480" lon="4.7761348" />
+      <trkpt lat="51.0229990" lon="4.7762339" />
+      <trkpt lat="51.0229322" lon="4.7763330" />
+      <trkpt lat="51.0228432" lon="4.7763896" />
+      <trkpt lat="51.0227720" lon="4.7764321" />
+      <trkpt lat="51.0227096" lon="4.7765312" />
+      <trkpt lat="51.0226473" lon="4.7766869" />
+      <trkpt lat="51.0226206" lon="4.7768002" />
+      <trkpt lat="51.0225667" lon="4.7770413" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 900752292</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=900752292, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0096552" lon="4.7885663" />
+      <trkpt lat="51.0092302" lon="4.7857288" />
+      <trkpt lat="51.0092496" lon="4.7856658" />
+      <trkpt lat="51.0103658" lon="4.7847120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 900752384</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=900752384, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9920579" lon="4.7813468" />
+      <trkpt lat="50.9920885" lon="4.7814684" />
+      <trkpt lat="50.9921527" lon="4.7816092" />
+      <trkpt lat="50.9921532" lon="4.7818465" />
+      <trkpt lat="50.9921592" lon="4.7820072" />
+      <trkpt lat="50.9921647" lon="4.7821556" />
+      <trkpt lat="50.9921769" lon="4.7822354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 910483241</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=910483241, highway=path, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="51.0227176" lon="4.7804260" />
+      <trkpt lat="51.0226488" lon="4.7801846" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koekoeksdreef</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=914241755, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0228283" lon="4.7649661" />
+      <trkpt lat="51.0230183" lon="4.7660141" />
+      <trkpt lat="51.0230216" lon="4.7661185" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koekoeksdreef</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=914250433, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0217488" lon="4.7654777" />
+      <trkpt lat="51.0221863" lon="4.7652647" />
+      <trkpt lat="51.0227254" lon="4.7650138" />
+      <trkpt lat="51.0228283" lon="4.7649661" />
+      <trkpt lat="51.0229158" lon="4.7648962" />
+      <trkpt lat="51.0230141" lon="4.7647652" />
+      <trkpt lat="51.0230438" lon="4.7642136" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koekoeksdreef</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=914250434, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0216869" lon="4.7655083" />
+      <trkpt lat="51.0217488" lon="4.7654777" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 916688654</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=916688654, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9911115" lon="4.7913556" />
+      <trkpt lat="50.9903817" lon="4.7917582" />
+      <trkpt lat="50.9906660" lon="4.7931960" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 916689303</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=916689303, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9821922" lon="4.7843054" />
+      <trkpt lat="50.9802583" lon="4.7841394" />
+      <trkpt lat="50.9801867" lon="4.7841898" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 916694624</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=916694624, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9828562" lon="4.7862857" />
+      <trkpt lat="50.9833934" lon="4.7861558" />
+      <trkpt lat="50.9834630" lon="4.7861023" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 916694626</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=916694626, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9827401" lon="4.7863135" />
+      <trkpt lat="50.9827788" lon="4.7863026" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 922849727</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=922849727, highway=path, surface=ground, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.9814439" lon="4.7918618" />
+      <trkpt lat="50.9812867" lon="4.7910284" />
+      <trkpt lat="50.9812960" lon="4.7909654" />
+      <trkpt lat="50.9813002" lon="4.7909050" />
+      <trkpt lat="50.9812841" lon="4.7907830" />
+      <trkpt lat="50.9813036" lon="4.7907012" />
+      <trkpt lat="50.9813263" lon="4.7906341" />
+      <trkpt lat="50.9813601" lon="4.7905738" />
+      <trkpt lat="50.9815653" lon="4.7905094" />
+      <trkpt lat="50.9815535" lon="4.7903458" />
+      <trkpt lat="50.9815737" lon="4.7902908" />
+      <trkpt lat="50.9816041" lon="4.7902412" />
+      <trkpt lat="50.9816050" lon="4.7901728" />
+      <trkpt lat="50.9816067" lon="4.7901312" />
+      <trkpt lat="50.9816193" lon="4.7901044" />
+      <trkpt lat="50.9816168" lon="4.7900641" />
+      <trkpt lat="50.9816235" lon="4.7900051" />
+      <trkpt lat="50.9816421" lon="4.7899810" />
+      <trkpt lat="50.9816463" lon="4.7899354" />
+      <trkpt lat="50.9816590" lon="4.7898952" />
+      <trkpt lat="50.9816615" lon="4.7898536" />
+      <trkpt lat="50.9816599" lon="4.7897932" />
+      <trkpt lat="50.9816514" lon="4.7897302" />
+      <trkpt lat="50.9816438" lon="4.7896551" />
+      <trkpt lat="50.9816354" lon="4.7896189" />
+      <trkpt lat="50.9816219" lon="4.7895813" />
+      <trkpt lat="50.9815661" lon="4.7892930" />
+      <trkpt lat="50.9816396" lon="4.7891750" />
+      <trkpt lat="50.9823404" lon="4.7888437" />
+      <trkpt lat="50.9823623" lon="4.7888142" />
+      <trkpt lat="50.9823784" lon="4.7887713" />
+      <trkpt lat="50.9823902" lon="4.7887190" />
+      <trkpt lat="50.9823978" lon="4.7886680" />
+      <trkpt lat="50.9824020" lon="4.7886131" />
+      <trkpt lat="50.9824180" lon="4.7884776" />
+      <trkpt lat="50.9824282" lon="4.7884374" />
+      <trkpt lat="50.9824425" lon="4.7884038" />
+      <trkpt lat="50.9824636" lon="4.7883837" />
+      <trkpt lat="50.9826198" lon="4.7882791" />
+      <trkpt lat="50.9826418" lon="4.7882617" />
+      <trkpt lat="50.9828347" lon="4.7880628" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 931679639</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=931679639, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9848251" lon="4.7903750" />
+      <trkpt lat="50.9848132" lon="4.7902798" />
+      <trkpt lat="50.9848099" lon="4.7902114" />
+      <trkpt lat="50.9848128" lon="4.7901899" />
+      <trkpt lat="50.9848219" lon="4.7901373" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Betecombroekstraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=948787353, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9854469" lon="4.7769312" />
+      <trkpt lat="50.9855198" lon="4.7769934" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 949177711</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=949177711, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9807278" lon="4.7944109" />
+      <trkpt lat="50.9807736" lon="4.7946829" />
+      <trkpt lat="50.9808141" lon="4.7947265" />
+      <trkpt lat="50.9808617" lon="4.7947397" />
+      <trkpt lat="50.9817103" lon="4.7943485" />
+      <trkpt lat="50.9822760" lon="4.7940952" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hulschebroekstraet</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=949177712, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9857617" lon="4.7896647" />
+      <trkpt lat="50.9856729" lon="4.7896988" />
+      <trkpt lat="50.9848219" lon="4.7901373" />
+      <trkpt lat="50.9847479" lon="4.7901478" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 949177713</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=949177713, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9837108" lon="4.7906488" />
+      <trkpt lat="50.9837351" lon="4.7906261" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vier Bunderpad</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=949177714, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9788445" lon="4.7683770" />
+      <trkpt lat="50.9788732" lon="4.7684487" />
+      <trkpt lat="50.9791246" lon="4.7703676" />
+      <trkpt lat="50.9791322" lon="4.7703796" />
+      <trkpt lat="50.9791496" lon="4.7704073" />
+      <trkpt lat="50.9791806" lon="4.7703922" />
+      <trkpt lat="50.9792116" lon="4.7703051" />
+      <trkpt lat="50.9795369" lon="4.7697582" />
+      <trkpt lat="50.9797346" lon="4.7694441" />
+      <trkpt lat="50.9798550" lon="4.7693059" />
+      <trkpt lat="50.9800039" lon="4.7691678" />
+      <trkpt lat="50.9801326" lon="4.7690467" />
+      <trkpt lat="50.9801847" lon="4.7689974" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 949177715</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=949177715, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9851522" lon="4.7677255" />
+      <trkpt lat="50.9845890" lon="4.7682810" />
+      <trkpt lat="50.9838511" lon="4.7689756" />
+      <trkpt lat="50.9837460" lon="4.7690353" />
+      <trkpt lat="50.9836384" lon="4.7690360" />
+      <trkpt lat="50.9823720" lon="4.7688150" />
+      <trkpt lat="50.9820505" lon="4.7687857" />
+      <trkpt lat="50.9819119" lon="4.7688081" />
+      <trkpt lat="50.9817165" lon="4.7688398" />
+      <trkpt lat="50.9811751" lon="4.7689672" />
+      <trkpt lat="50.9806323" lon="4.7691460" />
+      <trkpt lat="50.9804423" lon="4.7692227" />
+      <trkpt lat="50.9803355" lon="4.7692811" />
+      <trkpt lat="50.9797142" lon="4.7700880" />
+      <trkpt lat="50.9796488" lon="4.7702048" />
+      <trkpt lat="50.9796275" lon="4.7702964" />
+      <trkpt lat="50.9796319" lon="4.7704071" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moleweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=949177716, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9914690" lon="4.7887473" />
+      <trkpt lat="50.9915462" lon="4.7891332" />
+      <trkpt lat="50.9915977" lon="4.7895053" />
+      <trkpt lat="50.9915943" lon="4.7896848" />
+      <trkpt lat="50.9915701" lon="4.7898081" />
+      <trkpt lat="50.9914092" lon="4.7905574" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=949177718, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9942154" lon="4.7826875" />
+      <trkpt lat="50.9942611" lon="4.7826879" />
+      <trkpt lat="50.9942994" lon="4.7827651" />
+      <trkpt lat="50.9944693" lon="4.7830488" />
+      <trkpt lat="50.9945414" lon="4.7831692" />
+      <trkpt lat="50.9946082" lon="4.7832872" />
+      <trkpt lat="50.9946515" lon="4.7833268" />
+      <trkpt lat="50.9947000" lon="4.7833555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vaessevinneweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=975645611, highway=unclassified, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9996832" lon="4.7984731" />
+      <trkpt lat="50.9996208" lon="4.7985782" />
+      <trkpt lat="50.9994180" lon="4.7989199" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 975645612</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=975645612, highway=path, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9993938" lon="4.7989524" />
+      <trkpt lat="50.9993687" lon="4.7989849" />
+      <trkpt lat="50.9977887" lon="4.8010984" />
+      <trkpt lat="50.9975794" lon="4.8013344" />
+      <trkpt lat="50.9971364" lon="4.8018472" />
+      <trkpt lat="50.9970831" lon="4.8019073" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1001357182</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1001357182, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0208232" lon="4.7605322" />
+      <trkpt lat="51.0207983" lon="4.7601263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019225628</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1019225628, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0173834" lon="4.7789631" />
+      <trkpt lat="51.0172162" lon="4.7791524" />
+      <trkpt lat="51.0169864" lon="4.7795126" />
+      <trkpt lat="51.0168789" lon="4.7796317" />
+      <trkpt lat="51.0165772" lon="4.7800569" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019225939</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1019225939, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0177955" lon="4.7825619" />
+      <trkpt lat="51.0178710" lon="4.7826621" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019925378</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1019925378, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0193346" lon="4.7995555" />
+      <trkpt lat="51.0193795" lon="4.7997259" />
+      <trkpt lat="51.0195027" lon="4.8001631" />
+      <trkpt lat="51.0195037" lon="4.8002702" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019925379</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1019925379, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0189744" lon="4.8000861" />
+      <trkpt lat="51.0190007" lon="4.8001550" />
+      <trkpt lat="51.0195465" lon="4.8011595" />
+      <trkpt lat="51.0195703" lon="4.8013022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019925380</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1019925380, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0186442" lon="4.7994707" />
+      <trkpt lat="51.0189585" lon="4.7992149" />
+      <trkpt lat="51.0193157" lon="4.7993079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1019968191</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1019968191, highway=path, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0205527" lon="4.7949120" />
+      <trkpt lat="51.0203417" lon="4.7951928" />
+      <trkpt lat="51.0203254" lon="4.7952259" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1020298356</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1020298356, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="51.0283619" lon="4.7894385" />
+      <trkpt lat="51.0281420" lon="4.7897894" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1020298357</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1020298357, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="51.0283619" lon="4.7894385" />
+      <trkpt lat="51.0288310" lon="4.7891803" />
+      <trkpt lat="51.0288913" lon="4.7891447" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1071027580</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1071027580, highway=path, surface=compacted, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9881027" lon="4.7831471" />
+      <trkpt lat="50.9875727" lon="4.7831412" />
+      <trkpt lat="50.9875714" lon="4.7828577" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moleweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1076576848, highway=track, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9913587" lon="4.7928749" />
+      <trkpt lat="50.9914367" lon="4.7931444" />
+      <trkpt lat="50.9915369" lon="4.7934042" />
+      <trkpt lat="50.9916819" lon="4.7937520" />
+      <trkpt lat="50.9918162" lon="4.7941703" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1076576849</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1076576849, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9913587" lon="4.7928749" />
+      <trkpt lat="50.9911185" lon="4.7929761" />
+      <trkpt lat="50.9906660" lon="4.7931960" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1076583966</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1076583966, highway=path, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.9925158" lon="4.7811844" />
+      <trkpt lat="50.9924404" lon="4.7813313" />
+      <trkpt lat="50.9923948" lon="4.7815043" />
+      <trkpt lat="50.9923070" lon="4.7816800" />
+      <trkpt lat="50.9922216" lon="4.7818510" />
+      <trkpt lat="50.9921592" lon="4.7820072" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085364757</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085364757, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0110118" lon="4.8023369" />
+      <trkpt lat="51.0104925" lon="4.8010333" />
+      <trkpt lat="51.0104781" lon="4.8009752" />
+      <trkpt lat="51.0104742" lon="4.8009190" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085370247</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085370247, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0109695" lon="4.7930691" />
+      <trkpt lat="51.0108812" lon="4.7941388" />
+      <trkpt lat="51.0107915" lon="4.7945678" />
+      <trkpt lat="51.0108778" lon="4.7954925" />
+      <trkpt lat="51.0107546" lon="4.7957070" />
+      <trkpt lat="51.0107672" lon="4.7962106" />
+      <trkpt lat="51.0109973" lon="4.7968915" />
+      <trkpt lat="51.0114389" lon="4.7968524" />
+      <trkpt lat="51.0115975" lon="4.7978999" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085370248</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085370248, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0109973" lon="4.7968915" />
+      <trkpt lat="51.0104698" lon="4.7971741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085372891</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085372891, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0119917" lon="4.7937481" />
+      <trkpt lat="51.0120775" lon="4.7935228" />
+      <trkpt lat="51.0123726" lon="4.7933752" />
+      <trkpt lat="51.0123761" lon="4.7932860" />
+      <trkpt lat="51.0123172" lon="4.7928731" />
+      <trkpt lat="51.0122604" lon="4.7927024" />
+      <trkpt lat="51.0118890" lon="4.7924117" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085381950</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085381950, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0092302" lon="4.7857288" />
+      <trkpt lat="51.0091911" lon="4.7855771" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085381951</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085381951, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0096053" lon="4.7838350" />
+      <trkpt lat="51.0099280" lon="4.7849760" />
+      <trkpt lat="51.0103208" lon="4.7846479" />
+      <trkpt lat="51.0100259" lon="4.7834974" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085382375</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085382375, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0099280" lon="4.7849760" />
+      <trkpt lat="51.0094771" lon="4.7853501" />
+      <trkpt lat="51.0091514" lon="4.7841993" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085383612</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085383612, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0052113" lon="4.7854900" />
+      <trkpt lat="51.0057144" lon="4.7852850" />
+      <trkpt lat="51.0061945" lon="4.7851326" />
+      <trkpt lat="51.0063115" lon="4.7851805" />
+      <trkpt lat="51.0080036" lon="4.7846480" />
+      <trkpt lat="51.0080585" lon="4.7845991" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085384674</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085384674, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0080585" lon="4.7845991" />
+      <trkpt lat="51.0081489" lon="4.7843437" />
+      <trkpt lat="51.0089504" lon="4.7836973" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085385089</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085385089, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0068681" lon="4.7818756" />
+      <trkpt lat="51.0068942" lon="4.7819961" />
+      <trkpt lat="51.0068103" lon="4.7839238" />
+      <trkpt lat="51.0068318" lon="4.7840218" />
+      <trkpt lat="51.0068824" lon="4.7840989" />
+      <trkpt lat="51.0069666" lon="4.7841507" />
+      <trkpt lat="51.0070397" lon="4.7841958" />
+      <trkpt lat="51.0070570" lon="4.7842442" />
+      <trkpt lat="51.0070494" lon="4.7842993" />
+      <trkpt lat="51.0070196" lon="4.7843290" />
+      <trkpt lat="51.0069891" lon="4.7843004" />
+      <trkpt lat="51.0069666" lon="4.7841507" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085395449</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085395449, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0102512" lon="4.7740540" />
+      <trkpt lat="51.0100164" lon="4.7744097" />
+      <trkpt lat="51.0099317" lon="4.7744019" />
+      <trkpt lat="51.0094604" lon="4.7737620" />
+      <trkpt lat="51.0094604" lon="4.7735982" />
+      <trkpt lat="51.0096629" lon="4.7732939" />
+      <trkpt lat="51.0097754" lon="4.7733018" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085395918</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085395918, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0103736" lon="4.7743037" />
+      <trkpt lat="51.0104863" lon="4.7741013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085395919</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085395919, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0103736" lon="4.7743037" />
+      <trkpt lat="51.0095199" lon="4.7754521" />
+      <trkpt lat="51.0090793" lon="4.7749903" />
+      <trkpt lat="51.0087665" lon="4.7743540" />
+      <trkpt lat="51.0082639" lon="4.7734482" />
+      <trkpt lat="51.0081147" lon="4.7732175" />
+      <trkpt lat="51.0085607" lon="4.7726952" />
+      <trkpt lat="51.0089774" lon="4.7722073" />
+      <trkpt lat="51.0090466" lon="4.7721263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085396097</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085396097, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0094604" lon="4.7735982" />
+      <trkpt lat="51.0093808" lon="4.7736733" />
+      <trkpt lat="51.0090767" lon="4.7733921" />
+      <trkpt lat="51.0085607" lon="4.7726952" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085553765</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085553765, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0032957" lon="4.7866196" />
+      <trkpt lat="51.0039584" lon="4.7864735" />
+      <trkpt lat="51.0038440" lon="4.7848589" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085553766</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085553766, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0032957" lon="4.7866196" />
+      <trkpt lat="51.0031497" lon="4.7849800" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085554999</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085554999, highway=track, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="51.0018654" lon="4.7847850" />
+      <trkpt lat="51.0019036" lon="4.7847537" />
+      <trkpt lat="51.0024394" lon="4.7846714" />
+      <trkpt lat="51.0024987" lon="4.7847384" />
+      <trkpt lat="51.0031138" lon="4.7846407" />
+      <trkpt lat="51.0031553" lon="4.7845594" />
+      <trkpt lat="51.0032160" lon="4.7845692" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085555000</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085555000, highway=track, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="51.0031553" lon="4.7845594" />
+      <trkpt lat="51.0031664" lon="4.7844654" />
+      <trkpt lat="51.0030484" lon="4.7836187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085557044</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085557044, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0017088" lon="4.7820801" />
+      <trkpt lat="51.0021152" lon="4.7820765" />
+      <trkpt lat="51.0029291" lon="4.7820237" />
+      <trkpt lat="51.0029775" lon="4.7820631" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085563436</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085563436, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0018301" lon="4.7789117" />
+      <trkpt lat="51.0018702" lon="4.7798394" />
+      <trkpt lat="51.0019350" lon="4.7805366" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085563437</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085563437, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="51.0050966" lon="4.7831200" />
+      <trkpt lat="51.0044410" lon="4.7833524" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085570184</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085570184, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9857730" lon="4.7744578" />
+      <trkpt lat="50.9859596" lon="4.7731891" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085591575</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085591575, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9971556" lon="4.7761806" />
+      <trkpt lat="50.9970873" lon="4.7762111" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085591576</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085591576, highway=service, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9975680" lon="4.7789137" />
+      <trkpt lat="50.9975167" lon="4.7789561" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085593241</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085593241, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9942599" lon="4.7804839" />
+      <trkpt lat="50.9943601" lon="4.7804556" />
+      <trkpt lat="50.9949098" lon="4.7802720" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085597614</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085597614, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9957034" lon="4.7858587" />
+      <trkpt lat="50.9957842" lon="4.7862881" />
+      <trkpt lat="50.9958724" lon="4.7866939" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085598792</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1085598792, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9955347" lon="4.7832758" />
+      <trkpt lat="50.9957634" lon="4.7843703" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087953697</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1087953697, highway=path, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0019461" lon="4.7937841" />
+      <trkpt lat="51.0018998" lon="4.7938853" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087953698</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1087953698, highway=cycleway, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="51.0018998" lon="4.7938853" />
+      <trkpt lat="51.0018769" lon="4.7939348" />
+      <trkpt lat="51.0018558" lon="4.7939832" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1088073320</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1088073320, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9997809" lon="4.8008804" />
+      <trkpt lat="51.0001802" lon="4.8007548" />
+      <trkpt lat="51.0003916" lon="4.8006911" />
+      <trkpt lat="51.0007970" lon="4.8005443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1088382765</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1088382765, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0035171" lon="4.7767440" />
+      <trkpt lat="51.0035264" lon="4.7767808" />
+      <trkpt lat="51.0035420" lon="4.7768121" />
+      <trkpt lat="51.0035640" lon="4.7768387" />
+      <trkpt lat="51.0036132" lon="4.7768820" />
+      <trkpt lat="51.0041669" lon="4.7772623" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1088382771</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1088382771, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0019168" lon="4.7768653" />
+      <trkpt lat="51.0019324" lon="4.7768272" />
+      <trkpt lat="51.0019465" lon="4.7767413" />
+      <trkpt lat="51.0019645" lon="4.7766340" />
+      <trkpt lat="51.0019982" lon="4.7764310" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molestraetjen</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1099845512, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9921526" lon="4.7823195" />
+      <trkpt lat="50.9926271" lon="4.7824904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1102073462</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1102073462, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0186870" lon="4.7821054" />
+      <trkpt lat="51.0187546" lon="4.7820155" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1103231625</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1103231625, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0190234" lon="4.7833019" />
+      <trkpt lat="51.0190171" lon="4.7834280" />
+      <trkpt lat="51.0190213" lon="4.7835841" />
+      <trkpt lat="51.0186916" lon="4.7839437" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1108274544</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1108274544, highway=track, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="51.0234968" lon="4.7921504" />
+      <trkpt lat="51.0232406" lon="4.7923104" />
+      <trkpt lat="51.0232158" lon="4.7923399" />
+      <trkpt lat="51.0232066" lon="4.7923854" />
+      <trkpt lat="51.0231129" lon="4.7931226" />
+      <trkpt lat="51.0230812" lon="4.7933552" />
+      <trkpt lat="51.0230461" lon="4.7934511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1110533916</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1110533916, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9969196" lon="4.7742918" />
+      <trkpt lat="50.9968995" lon="4.7743293" />
+      <trkpt lat="50.9968830" lon="4.7744071" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vaessevinneweg</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1110533925, highway=unclassified, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9994180" lon="4.7989199" />
+      <trkpt lat="50.9993938" lon="4.7989524" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1110533936</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1110533936, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9881059" lon="4.7839939" />
+      <trkpt lat="50.9880834" lon="4.7840319" />
+      <trkpt lat="50.9880275" lon="4.7841880" />
+      <trkpt lat="50.9880124" lon="4.7842360" />
+      <trkpt lat="50.9880035" lon="4.7842827" />
+      <trkpt lat="50.9880006" lon="4.7843140" />
+      <trkpt lat="50.9880008" lon="4.7843518" />
+      <trkpt lat="50.9880109" lon="4.7843848" />
+      <trkpt lat="50.9880820" lon="4.7846112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119354329</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1119354329, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9867198" lon="4.7579837" />
+      <trkpt lat="50.9879084" lon="4.7576481" />
+      <trkpt lat="50.9880861" lon="4.7575947" />
+      <trkpt lat="50.9886872" lon="4.7574044" />
+      <trkpt lat="50.9888964" lon="4.7573353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1271180720</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1271180720, highway=path</desc>
+    <trkseg>
+      <trkpt lat="51.0089774" lon="4.7722073" />
+      <trkpt lat="51.0088884" lon="4.7721099" />
+      <trkpt lat="51.0087851" lon="4.7719406" />
+      <trkpt lat="51.0086196" lon="4.7716931" />
+      <trkpt lat="51.0085671" lon="4.7715836" />
+      <trkpt lat="51.0084278" lon="4.7713452" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1435840148</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1435840148, highway=track</desc>
+    <trkseg>
+      <trkpt lat="51.0248965" lon="4.7627281" />
+      <trkpt lat="51.0242537" lon="4.7629643" />
+      <trkpt lat="51.0242462" lon="4.7629671" />
+      <trkpt lat="51.0242099" lon="4.7629810" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1454975639</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1454975639, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9802574" lon="4.7902598" />
+      <trkpt lat="50.9803059" lon="4.7901772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1454975640</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1454975640, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9799779" lon="4.7928152" />
+      <trkpt lat="50.9798237" lon="4.7931466" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1454975641</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1454975641, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9796361" lon="4.7946532" />
+      <trkpt lat="50.9797068" lon="4.7946373" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1454975642</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1454975642, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9799980" lon="4.7978372" />
+      <trkpt lat="50.9799368" lon="4.7978312" />
+      <trkpt lat="50.9795731" lon="4.7977956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1530456706</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1530456706, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9889645" lon="4.7887714" />
+      <trkpt lat="50.9884051" lon="4.7890110" />
+      <trkpt lat="50.9883939" lon="4.7889540" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1554360587</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1554360587, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9791596" lon="4.7806500" />
+      <trkpt lat="50.9790543" lon="4.7806644" />
+      <trkpt lat="50.9789651" lon="4.7806537" />
+      <trkpt lat="50.9788983" lon="4.7806467" />
+      <trkpt lat="50.9788359" lon="4.7806219" />
+      <trkpt lat="50.9787000" lon="4.7805511" />
+      <trkpt lat="50.9785818" lon="4.7804520" />
+      <trkpt lat="50.9784816" lon="4.7803565" />
+      <trkpt lat="50.9783991" lon="4.7802715" />
+      <trkpt lat="50.9783702" lon="4.7802361" />
+      <trkpt lat="50.9783501" lon="4.7801901" />
+      <trkpt lat="50.9783367" lon="4.7801229" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1568041466</name>
+    <desc>gemeente=Begijnendijk, osm_way_id=1568041466, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9817165" lon="4.7688398" />
+      <trkpt lat="50.9817036" lon="4.7686404" />
+      <trkpt lat="50.9812933" lon="4.7665268" />
+      <trkpt lat="50.9813304" lon="4.7664410" />
+      <trkpt lat="50.9813389" lon="4.7663847" />
+      <trkpt lat="50.9814098" lon="4.7662854" />
+      <trkpt lat="50.9814250" lon="4.7662371" />
+      <trkpt lat="50.9814377" lon="4.7661298" />
+    </trkseg>
+  </trk>
+</gpx>

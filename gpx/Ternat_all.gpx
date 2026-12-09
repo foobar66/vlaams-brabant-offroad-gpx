@@ -1,0 +1,3651 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Way 28961498</name>
+    <desc>gemeente=Ternat, osm_way_id=28961498, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8836765" lon="4.1464390" />
+      <trkpt lat="50.8835158" lon="4.1465753" />
+      <trkpt lat="50.8825985" lon="4.1471119" />
+      <trkpt lat="50.8829174" lon="4.1452000" />
+      <trkpt lat="50.8829323" lon="4.1445979" />
+      <trkpt lat="50.8829299" lon="4.1445070" />
+      <trkpt lat="50.8829071" lon="4.1436478" />
+      <trkpt lat="50.8829039" lon="4.1435283" />
+      <trkpt lat="50.8829433" lon="4.1433098" />
+      <trkpt lat="50.8830387" lon="4.1428176" />
+      <trkpt lat="50.8831402" lon="4.1423929" />
+      <trkpt lat="50.8832214" lon="4.1420776" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28961537</name>
+    <desc>gemeente=Ternat, osm_way_id=28961537, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8825985" lon="4.1471119" />
+      <trkpt lat="50.8816320" lon="4.1477687" />
+      <trkpt lat="50.8814860" lon="4.1478639" />
+      <trkpt lat="50.8813443" lon="4.1479056" />
+      <trkpt lat="50.8812198" lon="4.1479657" />
+      <trkpt lat="50.8811256" lon="4.1479508" />
+      <trkpt lat="50.8810653" lon="4.1479739" />
+      <trkpt lat="50.8810051" lon="4.1480681" />
+      <trkpt lat="50.8809585" lon="4.1481769" />
+      <trkpt lat="50.8809250" lon="4.1482972" />
+      <trkpt lat="50.8809140" lon="4.1484459" />
+      <trkpt lat="50.8809077" lon="4.1487263" />
+      <trkpt lat="50.8809123" lon="4.1489435" />
+      <trkpt lat="50.8808642" lon="4.1490577" />
+      <trkpt lat="50.8807960" lon="4.1491775" />
+      <trkpt lat="50.8806844" lon="4.1493026" />
+      <trkpt lat="50.8806489" lon="4.1493408" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28961633</name>
+    <desc>gemeente=Ternat, osm_way_id=28961633, highway=track, tracktype=grade3, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8806489" lon="4.1493408" />
+      <trkpt lat="50.8806900" lon="4.1493950" />
+      <trkpt lat="50.8806891" lon="4.1495622" />
+      <trkpt lat="50.8806891" lon="4.1496480" />
+      <trkpt lat="50.8806783" lon="4.1497682" />
+      <trkpt lat="50.8806458" lon="4.1498969" />
+      <trkpt lat="50.8806295" lon="4.1499913" />
+      <trkpt lat="50.8808560" lon="4.1516090" />
+      <trkpt lat="50.8808732" lon="4.1517766" />
+      <trkpt lat="50.8808461" lon="4.1519654" />
+      <trkpt lat="50.8808136" lon="4.1520856" />
+      <trkpt lat="50.8807974" lon="4.1522315" />
+      <trkpt lat="50.8807703" lon="4.1524890" />
+      <trkpt lat="50.8807487" lon="4.1526692" />
+      <trkpt lat="50.8807378" lon="4.1528924" />
+      <trkpt lat="50.8807270" lon="4.1530469" />
+      <trkpt lat="50.8807107" lon="4.1532271" />
+      <trkpt lat="50.8806945" lon="4.1533730" />
+      <trkpt lat="50.8806728" lon="4.1535275" />
+      <trkpt lat="50.8806728" lon="4.1536305" />
+      <trkpt lat="50.8806837" lon="4.1537421" />
+      <trkpt lat="50.8807270" lon="4.1538279" />
+      <trkpt lat="50.8807448" lon="4.1538456" />
+      <trkpt lat="50.8809436" lon="4.1540425" />
+      <trkpt lat="50.8811538" lon="4.1543111" />
+      <trkpt lat="50.8812784" lon="4.1545165" />
+      <trkpt lat="50.8814103" lon="4.1547752" />
+      <trkpt lat="50.8814841" lon="4.1549197" />
+      <trkpt lat="50.8815450" lon="4.1550313" />
+      <trkpt lat="50.8816476" lon="4.1551412" />
+      <trkpt lat="50.8817021" lon="4.1552467" />
+      <trkpt lat="50.8817779" lon="4.1554663" />
+      <trkpt lat="50.8819292" lon="4.1558535" />
+      <trkpt lat="50.8821805" lon="4.1563696" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heyselweg</name>
+    <desc>gemeente=Ternat, osm_way_id=35801590, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8704341" lon="4.1757298" />
+      <trkpt lat="50.8704818" lon="4.1756415" />
+      <trkpt lat="50.8706832" lon="4.1754668" />
+      <trkpt lat="50.8714711" lon="4.1751490" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Notestraat</name>
+    <desc>gemeente=Ternat, osm_way_id=35802061, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8734461" lon="4.1508084" />
+      <trkpt lat="50.8735221" lon="4.1504224" />
+      <trkpt lat="50.8736147" lon="4.1498620" />
+      <trkpt lat="50.8737222" lon="4.1488457" />
+      <trkpt lat="50.8737832" lon="4.1469626" />
+      <trkpt lat="50.8737899" lon="4.1468618" />
+      <trkpt lat="50.8738230" lon="4.1458984" />
+      <trkpt lat="50.8738236" lon="4.1458774" />
+      <trkpt lat="50.8738145" lon="4.1456129" />
+      <trkpt lat="50.8737694" lon="4.1453143" />
+      <trkpt lat="50.8736117" lon="4.1445319" />
+      <trkpt lat="50.8734252" lon="4.1434093" />
+      <trkpt lat="50.8733070" lon="4.1427057" />
+      <trkpt lat="50.8732898" lon="4.1425060" />
+      <trkpt lat="50.8732380" lon="4.1421246" />
+      <trkpt lat="50.8731873" lon="4.1415632" />
+      <trkpt lat="50.8731548" lon="4.1408935" />
+      <trkpt lat="50.8731718" lon="4.1405339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fossebaan</name>
+    <desc>gemeente=Ternat, osm_way_id=35802474, highway=track, surface=gravel, tracktype=grade3, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8645093" lon="4.1296106" />
+      <trkpt lat="50.8645547" lon="4.1295694" />
+      <trkpt lat="50.8646784" lon="4.1295473" />
+      <trkpt lat="50.8652312" lon="4.1295435" />
+      <trkpt lat="50.8659799" lon="4.1295289" />
+      <trkpt lat="50.8661305" lon="4.1295162" />
+      <trkpt lat="50.8662712" lon="4.1295196" />
+      <trkpt lat="50.8674897" lon="4.1294829" />
+      <trkpt lat="50.8675735" lon="4.1294554" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43221532</name>
+    <desc>gemeente=Ternat, osm_way_id=43221532, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8633152" lon="4.1941376" />
+      <trkpt lat="50.8644039" lon="4.1951960" />
+      <trkpt lat="50.8661265" lon="4.1970499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43555497</name>
+    <desc>gemeente=Ternat, osm_way_id=43555497, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8486632" lon="4.1895139" />
+      <trkpt lat="50.8478941" lon="4.1883981" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg nr. 52</name>
+    <desc>gemeente=Ternat, osm_way_id=75117033, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8707533" lon="4.1892957" />
+      <trkpt lat="50.8711635" lon="4.1899323" />
+      <trkpt lat="50.8712468" lon="4.1900722" />
+      <trkpt lat="50.8715505" lon="4.1905824" />
+      <trkpt lat="50.8715956" lon="4.1906830" />
+      <trkpt lat="50.8717810" lon="4.1910964" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83598697</name>
+    <desc>gemeente=Ternat, osm_way_id=83598697, highway=track, surface=pebblestone, tracktype=grade2, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8692733" lon="4.1216774" />
+      <trkpt lat="50.8690222" lon="4.1215678" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83599176</name>
+    <desc>gemeente=Ternat, osm_way_id=83599176, highway=track, surface=ground, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8678832" lon="4.1278442" />
+      <trkpt lat="50.8682302" lon="4.1279985" />
+      <trkpt lat="50.8691478" lon="4.1284114" />
+      <trkpt lat="50.8692458" lon="4.1284709" />
+      <trkpt lat="50.8695658" lon="4.1286433" />
+      <trkpt lat="50.8696540" lon="4.1287212" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83599695</name>
+    <desc>gemeente=Ternat, osm_way_id=83599695, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8747902" lon="4.1448770" />
+      <trkpt lat="50.8750929" lon="4.1450685" />
+      <trkpt lat="50.8752253" lon="4.1451870" />
+      <trkpt lat="50.8752643" lon="4.1452344" />
+      <trkpt lat="50.8752916" lon="4.1452677" />
+      <trkpt lat="50.8758958" lon="4.1460027" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 14</name>
+    <desc>gemeente=Ternat, osm_way_id=83599696, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8723410" lon="4.1435846" />
+      <trkpt lat="50.8723526" lon="4.1436450" />
+      <trkpt lat="50.8724086" lon="4.1438446" />
+      <trkpt lat="50.8724646" lon="4.1441274" />
+      <trkpt lat="50.8724600" lon="4.1442309" />
+      <trkpt lat="50.8724742" lon="4.1443057" />
+      <trkpt lat="50.8724877" lon="4.1443769" />
+      <trkpt lat="50.8725371" lon="4.1445101" />
+      <trkpt lat="50.8725703" lon="4.1446035" />
+      <trkpt lat="50.8726301" lon="4.1447358" />
+      <trkpt lat="50.8726974" lon="4.1448713" />
+      <trkpt lat="50.8728039" lon="4.1450643" />
+      <trkpt lat="50.8728739" lon="4.1452029" />
+      <trkpt lat="50.8729481" lon="4.1453200" />
+      <trkpt lat="50.8730243" lon="4.1454302" />
+      <trkpt lat="50.8731573" lon="4.1455855" />
+      <trkpt lat="50.8733484" lon="4.1457563" />
+      <trkpt lat="50.8734127" lon="4.1458959" />
+      <trkpt lat="50.8735456" lon="4.1461732" />
+      <trkpt lat="50.8736436" lon="4.1465113" />
+      <trkpt lat="50.8737310" lon="4.1468274" />
+      <trkpt lat="50.8737708" lon="4.1469066" />
+      <trkpt lat="50.8737832" lon="4.1469626" />
+      <trkpt lat="50.8738192" lon="4.1470505" />
+      <trkpt lat="50.8738429" lon="4.1471229" />
+      <trkpt lat="50.8739072" lon="4.1472839" />
+      <trkpt lat="50.8739563" lon="4.1474569" />
+      <trkpt lat="50.8740468" lon="4.1476554" />
+      <trkpt lat="50.8741458" lon="4.1477922" />
+      <trkpt lat="50.8742288" lon="4.1478914" />
+      <trkpt lat="50.8743583" lon="4.1480657" />
+      <trkpt lat="50.8744886" lon="4.1481824" />
+      <trkpt lat="50.8747662" lon="4.1485190" />
+      <trkpt lat="50.8749473" lon="4.1486987" />
+      <trkpt lat="50.8751478" lon="4.1489978" />
+      <trkpt lat="50.8751921" lon="4.1491182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83599699</name>
+    <desc>gemeente=Ternat, osm_way_id=83599699, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8757625" lon="4.1528680" />
+      <trkpt lat="50.8758434" lon="4.1527014" />
+      <trkpt lat="50.8759895" lon="4.1525281" />
+      <trkpt lat="50.8761616" lon="4.1522607" />
+      <trkpt lat="50.8762801" lon="4.1524565" />
+      <trkpt lat="50.8763060" lon="4.1524422" />
+      <trkpt lat="50.8764492" lon="4.1518508" />
+      <trkpt lat="50.8763502" lon="4.1516879" />
+      <trkpt lat="50.8762869" lon="4.1515761" />
+      <trkpt lat="50.8763499" lon="4.1514686" />
+      <trkpt lat="50.8765286" lon="4.1512490" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brusselweg - Voetweg 32</name>
+    <desc>gemeente=Ternat, osm_way_id=83599826, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8802361" lon="4.1334133" />
+      <trkpt lat="50.8801218" lon="4.1342059" />
+      <trkpt lat="50.8799307" lon="4.1361382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brusselweg - Voetweg 32</name>
+    <desc>gemeente=Ternat, osm_way_id=83599827, highway=track, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8788567" lon="4.1404336" />
+      <trkpt lat="50.8786646" lon="4.1409994" />
+      <trkpt lat="50.8785117" lon="4.1414613" />
+      <trkpt lat="50.8783252" lon="4.1420424" />
+      <trkpt lat="50.8781420" lon="4.1426602" />
+      <trkpt lat="50.8779759" lon="4.1431567" />
+      <trkpt lat="50.8778453" lon="4.1435413" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brusselweg - Voetweg 32</name>
+    <desc>gemeente=Ternat, osm_way_id=83599829, highway=path, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8799307" lon="4.1361382" />
+      <trkpt lat="50.8799087" lon="4.1364919" />
+      <trkpt lat="50.8798952" lon="4.1367092" />
+      <trkpt lat="50.8798615" lon="4.1371331" />
+      <trkpt lat="50.8797680" lon="4.1375718" />
+      <trkpt lat="50.8796978" lon="4.1378017" />
+      <trkpt lat="50.8796122" lon="4.1380850" />
+      <trkpt lat="50.8792288" lon="4.1392883" />
+      <trkpt lat="50.8788567" lon="4.1404336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83599887</name>
+    <desc>gemeente=Ternat, osm_way_id=83599887, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8774926" lon="4.1270694" />
+      <trkpt lat="50.8774445" lon="4.1269883" />
+      <trkpt lat="50.8774120" lon="4.1267582" />
+      <trkpt lat="50.8773292" lon="4.1267883" />
+      <trkpt lat="50.8768382" lon="4.1269629" />
+      <trkpt lat="50.8768413" lon="4.1269879" />
+      <trkpt lat="50.8768672" lon="4.1271877" />
+      <trkpt lat="50.8767803" lon="4.1273372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg nr. 8</name>
+    <desc>gemeente=Ternat, osm_way_id=83600366, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8843684" lon="4.1164356" />
+      <trkpt lat="50.8841737" lon="4.1158610" />
+      <trkpt lat="50.8839908" lon="4.1153533" />
+      <trkpt lat="50.8838380" lon="4.1150929" />
+      <trkpt lat="50.8833239" lon="4.1142292" />
+      <trkpt lat="50.8830194" lon="4.1136783" />
+      <trkpt lat="50.8828059" lon="4.1133399" />
+      <trkpt lat="50.8826646" lon="4.1130682" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Poodtstraat</name>
+    <desc>gemeente=Ternat, osm_way_id=101399906, highway=residential, surface=cobblestone, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8712322" lon="4.1770755" />
+      <trkpt lat="50.8713057" lon="4.1770034" />
+      <trkpt lat="50.8715912" lon="4.1764834" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 107877374</name>
+    <desc>gemeente=Ternat, osm_way_id=107877374, highway=track, surface=ground, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8738692" lon="4.1153694" />
+      <trkpt lat="50.8754139" lon="4.1147467" />
+      <trkpt lat="50.8794935" lon="4.1128534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 110978390</name>
+    <desc>gemeente=Ternat, osm_way_id=110978390, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8624387" lon="4.1778718" />
+      <trkpt lat="50.8647123" lon="4.1798727" />
+      <trkpt lat="50.8647462" lon="4.1799210" />
+      <trkpt lat="50.8647631" lon="4.1799733" />
+      <trkpt lat="50.8647691" lon="4.1800350" />
+      <trkpt lat="50.8647589" lon="4.1801020" />
+      <trkpt lat="50.8639006" lon="4.1830458" />
+      <trkpt lat="50.8644034" lon="4.1835485" />
+      <trkpt lat="50.8655273" lon="4.1845248" />
+      <trkpt lat="50.8657052" lon="4.1848335" />
+      <trkpt lat="50.8658745" lon="4.1851822" />
+      <trkpt lat="50.8660643" lon="4.1856091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 117396486</name>
+    <desc>gemeente=Ternat, osm_way_id=117396486, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8606823" lon="4.1648483" />
+      <trkpt lat="50.8629075" lon="4.1667209" />
+      <trkpt lat="50.8629736" lon="4.1668421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 119514724</name>
+    <desc>gemeente=Ternat, osm_way_id=119514724, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8744047" lon="4.1630917" />
+      <trkpt lat="50.8744221" lon="4.1630003" />
+      <trkpt lat="50.8745678" lon="4.1624439" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 120135340</name>
+    <desc>gemeente=Ternat, osm_way_id=120135340, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8708525" lon="4.1887604" />
+      <trkpt lat="50.8712871" lon="4.1893943" />
+      <trkpt lat="50.8713399" lon="4.1894713" />
+      <trkpt lat="50.8714282" lon="4.1899904" />
+      <trkpt lat="50.8715505" lon="4.1905824" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 120135353</name>
+    <desc>gemeente=Ternat, osm_way_id=120135353, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8739510" lon="4.1831236" />
+      <trkpt lat="50.8735075" lon="4.1839657" />
+      <trkpt lat="50.8734606" lon="4.1840520" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg nr. 52</name>
+    <desc>gemeente=Ternat, osm_way_id=120135354, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8718261" lon="4.1911942" />
+      <trkpt lat="50.8718324" lon="4.1912073" />
+      <trkpt lat="50.8718443" lon="4.1912317" />
+      <trkpt lat="50.8719909" lon="4.1915345" />
+      <trkpt lat="50.8721267" lon="4.1918673" />
+      <trkpt lat="50.8721856" lon="4.1920117" />
+      <trkpt lat="50.8723543" lon="4.1923850" />
+      <trkpt lat="50.8723911" lon="4.1924689" />
+      <trkpt lat="50.8724194" lon="4.1925554" />
+      <trkpt lat="50.8724308" lon="4.1926191" />
+      <trkpt lat="50.8724414" lon="4.1926788" />
+      <trkpt lat="50.8724557" lon="4.1927387" />
+      <trkpt lat="50.8724742" lon="4.1927946" />
+      <trkpt lat="50.8725155" lon="4.1929037" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 120197205</name>
+    <desc>gemeente=Ternat, osm_way_id=120197205, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8829908" lon="4.1700417" />
+      <trkpt lat="50.8830087" lon="4.1699626" />
+      <trkpt lat="50.8830360" lon="4.1698183" />
+      <trkpt lat="50.8830512" lon="4.1697243" />
+      <trkpt lat="50.8830602" lon="4.1696375" />
+      <trkpt lat="50.8830656" lon="4.1695323" />
+      <trkpt lat="50.8830688" lon="4.1693553" />
+      <trkpt lat="50.8830653" lon="4.1691144" />
+      <trkpt lat="50.8830688" lon="4.1690349" />
+      <trkpt lat="50.8831106" lon="4.1685624" />
+      <trkpt lat="50.8831125" lon="4.1684976" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 38</name>
+    <desc>gemeente=Ternat, osm_way_id=122830938, highway=track, surface=ground, tracktype=grade3, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8616147" lon="4.1212750" />
+      <trkpt lat="50.8613859" lon="4.1226104" />
+      <trkpt lat="50.8611371" lon="4.1239248" />
+      <trkpt lat="50.8608949" lon="4.1252786" />
+      <trkpt lat="50.8606689" lon="4.1266108" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 38</name>
+    <desc>gemeente=Ternat, osm_way_id=122830940, highway=track, surface=ground, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8621987" lon="4.1176999" />
+      <trkpt lat="50.8620841" lon="4.1182921" />
+      <trkpt lat="50.8620617" lon="4.1184110" />
+      <trkpt lat="50.8619120" lon="4.1192377" />
+      <trkpt lat="50.8617647" lon="4.1200921" />
+      <trkpt lat="50.8616147" lon="4.1212750" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kattestraat</name>
+    <desc>gemeente=Ternat, osm_way_id=122830942, highway=service, surface=ground, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8633406" lon="4.1219170" />
+      <trkpt lat="50.8631597" lon="4.1229069" />
+      <trkpt lat="50.8629450" lon="4.1242374" />
+      <trkpt lat="50.8625635" lon="4.1263404" />
+      <trkpt lat="50.8623717" lon="4.1273864" />
+      <trkpt lat="50.8621999" lon="4.1284347" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fossebaan</name>
+    <desc>gemeente=Ternat, osm_way_id=122834296, highway=track, surface=fine_gravel, tracktype=grade2, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8690222" lon="4.1215678" />
+      <trkpt lat="50.8687753" lon="4.1229091" />
+      <trkpt lat="50.8683164" lon="4.1254541" />
+      <trkpt lat="50.8683007" lon="4.1255260" />
+      <trkpt lat="50.8682864" lon="4.1255911" />
+      <trkpt lat="50.8680850" lon="4.1266801" />
+      <trkpt lat="50.8678832" lon="4.1278442" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122834299</name>
+    <desc>gemeente=Ternat, osm_way_id=122834299, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8738692" lon="4.1153694" />
+      <trkpt lat="50.8739313" lon="4.1157368" />
+      <trkpt lat="50.8739389" lon="4.1158010" />
+      <trkpt lat="50.8739348" lon="4.1158638" />
+      <trkpt lat="50.8739238" lon="4.1159337" />
+      <trkpt lat="50.8739054" lon="4.1160005" />
+      <trkpt lat="50.8737741" lon="4.1163687" />
+      <trkpt lat="50.8737157" lon="4.1165262" />
+      <trkpt lat="50.8736552" lon="4.1166529" />
+      <trkpt lat="50.8735861" lon="4.1167488" />
+      <trkpt lat="50.8735083" lon="4.1168105" />
+      <trkpt lat="50.8732179" lon="4.1169558" />
+      <trkpt lat="50.8730976" lon="4.1170639" />
+      <trkpt lat="50.8730036" lon="4.1171581" />
+      <trkpt lat="50.8729246" lon="4.1172764" />
+      <trkpt lat="50.8728891" lon="4.1173927" />
+      <trkpt lat="50.8728636" lon="4.1175406" />
+      <trkpt lat="50.8728282" lon="4.1177553" />
+      <trkpt lat="50.8727874" lon="4.1178128" />
+      <trkpt lat="50.8726928" lon="4.1178668" />
+      <trkpt lat="50.8726014" lon="4.1179016" />
+      <trkpt lat="50.8725412" lon="4.1179094" />
+      <trkpt lat="50.8721947" lon="4.1176633" />
+      <trkpt lat="50.8721021" lon="4.1176535" />
+      <trkpt lat="50.8720368" lon="4.1177257" />
+      <trkpt lat="50.8718597" lon="4.1180255" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122836560</name>
+    <desc>gemeente=Ternat, osm_way_id=122836560, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8714571" lon="4.1189395" />
+      <trkpt lat="50.8714356" lon="4.1190521" />
+      <trkpt lat="50.8714010" lon="4.1192216" />
+      <trkpt lat="50.8713902" lon="4.1193278" />
+      <trkpt lat="50.8714042" lon="4.1194665" />
+      <trkpt lat="50.8714529" lon="4.1196018" />
+      <trkpt lat="50.8715102" lon="4.1197080" />
+      <trkpt lat="50.8716139" lon="4.1198278" />
+      <trkpt lat="50.8717425" lon="4.1199768" />
+      <trkpt lat="50.8718226" lon="4.1201035" />
+      <trkpt lat="50.8718700" lon="4.1202354" />
+      <trkpt lat="50.8718959" lon="4.1204169" />
+      <trkpt lat="50.8718938" lon="4.1206258" />
+      <trkpt lat="50.8718506" lon="4.1207902" />
+      <trkpt lat="50.8717674" lon="4.1209666" />
+      <trkpt lat="50.8716496" lon="4.1212081" />
+      <trkpt lat="50.8716063" lon="4.1213519" />
+      <trkpt lat="50.8715912" lon="4.1214872" />
+      <trkpt lat="50.8715880" lon="4.1216122" />
+      <trkpt lat="50.8716107" lon="4.1217612" />
+      <trkpt lat="50.8716582" lon="4.1218725" />
+      <trkpt lat="50.8717360" lon="4.1219598" />
+      <trkpt lat="50.8718257" lon="4.1220112" />
+      <trkpt lat="50.8719240" lon="4.1220369" />
+      <trkpt lat="50.8721211" lon="4.1220179" />
+      <trkpt lat="50.8721408" lon="4.1220132" />
+      <trkpt lat="50.8728551" lon="4.1216109" />
+      <trkpt lat="50.8731309" lon="4.1210482" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122836561</name>
+    <desc>gemeente=Ternat, osm_way_id=122836561, highway=track, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8760685" lon="4.1185387" />
+      <trkpt lat="50.8753082" lon="4.1188503" />
+      <trkpt lat="50.8746231" lon="4.1191769" />
+      <trkpt lat="50.8745946" lon="4.1192413" />
+      <trkpt lat="50.8745929" lon="4.1193127" />
+      <trkpt lat="50.8746196" lon="4.1194554" />
+      <trkpt lat="50.8747329" lon="4.1199125" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122836562</name>
+    <desc>gemeente=Ternat, osm_way_id=122836562, highway=path, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8782993" lon="4.1208197" />
+      <trkpt lat="50.8763198" lon="4.1251353" />
+      <trkpt lat="50.8759837" lon="4.1258750" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122836563</name>
+    <desc>gemeente=Ternat, osm_way_id=122836563, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8746231" lon="4.1191769" />
+      <trkpt lat="50.8745061" lon="4.1192130" />
+      <trkpt lat="50.8742279" lon="4.1192988" />
+      <trkpt lat="50.8739881" lon="4.1193312" />
+      <trkpt lat="50.8737990" lon="4.1192970" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122836565</name>
+    <desc>gemeente=Ternat, osm_way_id=122836565, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8747329" lon="4.1199125" />
+      <trkpt lat="50.8748585" lon="4.1205894" />
+      <trkpt lat="50.8749303" lon="4.1210317" />
+      <trkpt lat="50.8751946" lon="4.1224805" />
+      <trkpt lat="50.8752845" lon="4.1229822" />
+      <trkpt lat="50.8756175" lon="4.1249344" />
+      <trkpt lat="50.8756950" lon="4.1253457" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rietstraat</name>
+    <desc>gemeente=Ternat, osm_way_id=122836566, highway=residential, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8794753" lon="4.1184775" />
+      <trkpt lat="50.8791553" lon="4.1189927" />
+      <trkpt lat="50.8785258" lon="4.1203448" />
+      <trkpt lat="50.8782993" lon="4.1208197" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122837490</name>
+    <desc>gemeente=Ternat, osm_way_id=122837490, highway=track, surface=ground, tracktype=grade4, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8699617" lon="4.1286701" />
+      <trkpt lat="50.8718439" lon="4.1280782" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fossebaan</name>
+    <desc>gemeente=Ternat, osm_way_id=122841119, highway=track, surface=pebblestone, tracktype=grade4, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8693223" lon="4.1295462" />
+      <trkpt lat="50.8694919" lon="4.1293839" />
+      <trkpt lat="50.8696540" lon="4.1287212" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122857200</name>
+    <desc>gemeente=Ternat, osm_way_id=122857200, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8589869" lon="4.1465202" />
+      <trkpt lat="50.8595789" lon="4.1459339" />
+      <trkpt lat="50.8597788" lon="4.1454558" />
+      <trkpt lat="50.8599443" lon="4.1450038" />
+      <trkpt lat="50.8603048" lon="4.1439421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123182644</name>
+    <desc>gemeente=Ternat, osm_way_id=123182644, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8603052" lon="4.1526228" />
+      <trkpt lat="50.8611865" lon="4.1532609" />
+      <trkpt lat="50.8627542" lon="4.1543880" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123184815</name>
+    <desc>gemeente=Ternat, osm_way_id=123184815, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8716826" lon="4.1183446" />
+      <trkpt lat="50.8715141" lon="4.1186515" />
+      <trkpt lat="50.8714571" lon="4.1189395" />
+      <trkpt lat="50.8713627" lon="4.1188972" />
+      <trkpt lat="50.8712870" lon="4.1189168" />
+      <trkpt lat="50.8712351" lon="4.1189425" />
+      <trkpt lat="50.8708488" lon="4.1190874" />
+      <trkpt lat="50.8706899" lon="4.1191377" />
+      <trkpt lat="50.8705646" lon="4.1191565" />
+      <trkpt lat="50.8704250" lon="4.1191549" />
+      <trkpt lat="50.8701036" lon="4.1190032" />
+      <trkpt lat="50.8697516" lon="4.1188691" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124811188</name>
+    <desc>gemeente=Ternat, osm_way_id=124811188, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8692465" lon="4.1168098" />
+      <trkpt lat="50.8692666" lon="4.1169191" />
+      <trkpt lat="50.8692688" lon="4.1170411" />
+      <trkpt lat="50.8692388" lon="4.1173411" />
+      <trkpt lat="50.8692373" lon="4.1175290" />
+      <trkpt lat="50.8692564" lon="4.1177932" />
+      <trkpt lat="50.8692838" lon="4.1179980" />
+      <trkpt lat="50.8693302" lon="4.1181998" />
+      <trkpt lat="50.8694017" lon="4.1184063" />
+      <trkpt lat="50.8695296" lon="4.1187655" />
+      <trkpt lat="50.8696630" lon="4.1188278" />
+      <trkpt lat="50.8697516" lon="4.1188691" />
+      <trkpt lat="50.8697698" lon="4.1189304" />
+      <trkpt lat="50.8695595" lon="4.1201163" />
+      <trkpt lat="50.8695212" lon="4.1203011" />
+      <trkpt lat="50.8693956" lon="4.1209794" />
+      <trkpt lat="50.8693228" lon="4.1214318" />
+      <trkpt lat="50.8692809" lon="4.1216450" />
+      <trkpt lat="50.8692733" lon="4.1216774" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124811239</name>
+    <desc>gemeente=Ternat, osm_way_id=124811239, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8743656" lon="4.1099758" />
+      <trkpt lat="50.8744455" lon="4.1100461" />
+      <trkpt lat="50.8745144" lon="4.1101218" />
+      <trkpt lat="50.8745664" lon="4.1102923" />
+      <trkpt lat="50.8746311" lon="4.1105229" />
+      <trkpt lat="50.8748935" lon="4.1120473" />
+      <trkpt lat="50.8753149" lon="4.1144960" />
+      <trkpt lat="50.8753430" lon="4.1145723" />
+      <trkpt lat="50.8753896" lon="4.1146218" />
+      <trkpt lat="50.8753939" lon="4.1146439" />
+      <trkpt lat="50.8754139" lon="4.1147467" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Baron Liebaertstraat</name>
+    <desc>gemeente=Ternat, osm_way_id=125297322, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8592019" lon="4.1902341" />
+      <trkpt lat="50.8591156" lon="4.1903052" />
+      <trkpt lat="50.8590264" lon="4.1901823" />
+      <trkpt lat="50.8585323" lon="4.1895278" />
+      <trkpt lat="50.8581801" lon="4.1890236" />
+      <trkpt lat="50.8576586" lon="4.1884013" />
+      <trkpt lat="50.8572794" lon="4.1879475" />
+      <trkpt lat="50.8570897" lon="4.1878005" />
+      <trkpt lat="50.8569806" lon="4.1877763" />
+      <trkpt lat="50.8564599" lon="4.1876610" />
+      <trkpt lat="50.8563583" lon="4.1875645" />
+      <trkpt lat="50.8556576" lon="4.1860022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125299956</name>
+    <desc>gemeente=Ternat, osm_way_id=125299956, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8431098" lon="4.1611402" />
+      <trkpt lat="50.8426171" lon="4.1610627" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125506808</name>
+    <desc>gemeente=Ternat, osm_way_id=125506808, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8577290" lon="4.1954845" />
+      <trkpt lat="50.8577676" lon="4.1952894" />
+      <trkpt lat="50.8577693" lon="4.1951963" />
+      <trkpt lat="50.8570548" lon="4.1944532" />
+      <trkpt lat="50.8570495" lon="4.1944258" />
+      <trkpt lat="50.8575331" lon="4.1930759" />
+      <trkpt lat="50.8578469" lon="4.1922229" />
+      <trkpt lat="50.8575354" lon="4.1918367" />
+      <trkpt lat="50.8576844" lon="4.1915363" />
+      <trkpt lat="50.8581043" lon="4.1910857" />
+      <trkpt lat="50.8591156" lon="4.1903052" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Opalfeneweg</name>
+    <desc>gemeente=Ternat, osm_way_id=127093846, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8739245" lon="4.1916070" />
+      <trkpt lat="50.8739598" lon="4.1917903" />
+      <trkpt lat="50.8743864" lon="4.1924555" />
+      <trkpt lat="50.8745218" lon="4.1926486" />
+      <trkpt lat="50.8745803" lon="4.1927757" />
+      <trkpt lat="50.8745329" lon="4.1929152" />
+      <trkpt lat="50.8743085" lon="4.1933594" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 53</name>
+    <desc>gemeente=Ternat, osm_way_id=127093851, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8745803" lon="4.1927757" />
+      <trkpt lat="50.8746707" lon="4.1929275" />
+      <trkpt lat="50.8747790" lon="4.1931314" />
+      <trkpt lat="50.8748197" lon="4.1932496" />
+      <trkpt lat="50.8748782" lon="4.1934195" />
+      <trkpt lat="50.8749286" lon="4.1936494" />
+      <trkpt lat="50.8749821" lon="4.1938931" />
+      <trkpt lat="50.8750769" lon="4.1946334" />
+      <trkpt lat="50.8751005" lon="4.1947836" />
+      <trkpt lat="50.8751259" lon="4.1948960" />
+      <trkpt lat="50.8751639" lon="4.1952044" />
+      <trkpt lat="50.8751317" lon="4.1953410" />
+      <trkpt lat="50.8751188" lon="4.1956823" />
+      <trkpt lat="50.8751197" lon="4.1958013" />
+      <trkpt lat="50.8752897" lon="4.1961163" />
+      <trkpt lat="50.8755670" lon="4.1967609" />
+      <trkpt lat="50.8757103" lon="4.1972158" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Opalfeneweg</name>
+    <desc>gemeente=Ternat, osm_way_id=127093856, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8736262" lon="4.1947463" />
+      <trkpt lat="50.8736653" lon="4.1947729" />
+      <trkpt lat="50.8742950" lon="4.1952986" />
+      <trkpt lat="50.8743559" lon="4.1951323" />
+      <trkpt lat="50.8746199" lon="4.1954435" />
+      <trkpt lat="50.8748679" lon="4.1956937" />
+      <trkpt lat="50.8749753" lon="4.1957546" />
+      <trkpt lat="50.8751197" lon="4.1958013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130874206</name>
+    <desc>gemeente=Ternat, osm_way_id=130874206, highway=track, surface=grass, tracktype=grade3, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8667761" lon="4.1433261" />
+      <trkpt lat="50.8668573" lon="4.1433426" />
+      <trkpt lat="50.8680414" lon="4.1418758" />
+      <trkpt lat="50.8683819" lon="4.1414540" />
+      <trkpt lat="50.8683988" lon="4.1404167" />
+      <trkpt lat="50.8684133" lon="4.1403692" />
+      <trkpt lat="50.8684421" lon="4.1403363" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130874207</name>
+    <desc>gemeente=Ternat, osm_way_id=130874207, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8634673" lon="4.1409419" />
+      <trkpt lat="50.8633248" lon="4.1411616" />
+      <trkpt lat="50.8629881" lon="4.1415720" />
+      <trkpt lat="50.8628950" lon="4.1415560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130874209</name>
+    <desc>gemeente=Ternat, osm_way_id=130874209, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8640555" lon="4.1429364" />
+      <trkpt lat="50.8639819" lon="4.1430238" />
+      <trkpt lat="50.8635347" lon="4.1442038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130874210</name>
+    <desc>gemeente=Ternat, osm_way_id=130874210, highway=footway, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8635347" lon="4.1442038" />
+      <trkpt lat="50.8628725" lon="4.1460051" />
+      <trkpt lat="50.8628324" lon="4.1460809" />
+      <trkpt lat="50.8627850" lon="4.1461238" />
+      <trkpt lat="50.8627477" lon="4.1461345" />
+      <trkpt lat="50.8627003" lon="4.1461560" />
+      <trkpt lat="50.8626495" lon="4.1462016" />
+      <trkpt lat="50.8626055" lon="4.1462606" />
+      <trkpt lat="50.8624904" lon="4.1465020" />
+      <trkpt lat="50.8623499" lon="4.1468127" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130883567</name>
+    <desc>gemeente=Ternat, osm_way_id=130883567, highway=footway, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8602754" lon="4.1423469" />
+      <trkpt lat="50.8606789" lon="4.1410570" />
+      <trkpt lat="50.8607263" lon="4.1410409" />
+      <trkpt lat="50.8613222" lon="4.1414432" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130883568</name>
+    <desc>gemeente=Ternat, osm_way_id=130883568, highway=footway, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8623054" lon="4.1426833" />
+      <trkpt lat="50.8628950" lon="4.1415560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130883571</name>
+    <desc>gemeente=Ternat, osm_way_id=130883571, highway=footway, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8648739" lon="4.1439057" />
+      <trkpt lat="50.8644175" lon="4.1451701" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130883572</name>
+    <desc>gemeente=Ternat, osm_way_id=130883572, highway=track, surface=ground, tracktype=grade3, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8710054" lon="4.1352049" />
+      <trkpt lat="50.8702223" lon="4.1349440" />
+      <trkpt lat="50.8699752" lon="4.1348654" />
+      <trkpt lat="50.8699276" lon="4.1348859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bosstraat</name>
+    <desc>gemeente=Ternat, osm_way_id=130883575, highway=residential, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8712407" lon="4.1320118" />
+      <trkpt lat="50.8712083" lon="4.1323436" />
+      <trkpt lat="50.8711160" lon="4.1331207" />
+      <trkpt lat="50.8710537" lon="4.1336449" />
+      <trkpt lat="50.8709309" lon="4.1346792" />
+      <trkpt lat="50.8710054" lon="4.1352049" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130883577</name>
+    <desc>gemeente=Ternat, osm_way_id=130883577, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8673220" lon="4.1528516" />
+      <trkpt lat="50.8674415" lon="4.1529153" />
+      <trkpt lat="50.8674985" lon="4.1529834" />
+      <trkpt lat="50.8675472" lon="4.1530735" />
+      <trkpt lat="50.8676287" lon="4.1531485" />
+      <trkpt lat="50.8679885" lon="4.1533763" />
+      <trkpt lat="50.8681106" lon="4.1533822" />
+      <trkpt lat="50.8682558" lon="4.1534257" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130888317</name>
+    <desc>gemeente=Ternat, osm_way_id=130888317, highway=footway, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8777516" lon="4.1528624" />
+      <trkpt lat="50.8777964" lon="4.1529148" />
+      <trkpt lat="50.8783976" lon="4.1532824" />
+      <trkpt lat="50.8787584" lon="4.1535021" />
+      <trkpt lat="50.8797464" lon="4.1537463" />
+      <trkpt lat="50.8804574" lon="4.1539190" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkpleinweg</name>
+    <desc>gemeente=Ternat, osm_way_id=130888318, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8741101" lon="4.1568456" />
+      <trkpt lat="50.8745088" lon="4.1558936" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130888320</name>
+    <desc>gemeente=Ternat, osm_way_id=130888320, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8674854" lon="4.1538363" />
+      <trkpt lat="50.8674724" lon="4.1539762" />
+      <trkpt lat="50.8674903" lon="4.1540079" />
+      <trkpt lat="50.8675255" lon="4.1540063" />
+      <trkpt lat="50.8675716" lon="4.1538481" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130888321</name>
+    <desc>gemeente=Ternat, osm_way_id=130888321, highway=path, surface=fine_gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8723094" lon="4.1621037" />
+      <trkpt lat="50.8723586" lon="4.1620323" />
+      <trkpt lat="50.8725230" lon="4.1614815" />
+      <trkpt lat="50.8723944" lon="4.1608056" />
+      <trkpt lat="50.8724544" lon="4.1606173" />
+      <trkpt lat="50.8726517" lon="4.1599982" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130888324</name>
+    <desc>gemeente=Ternat, osm_way_id=130888324, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8672646" lon="4.1543970" />
+      <trkpt lat="50.8673806" lon="4.1543242" />
+      <trkpt lat="50.8674903" lon="4.1540079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130888325</name>
+    <desc>gemeente=Ternat, osm_way_id=130888325, highway=footway, surface=pebblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8703026" lon="4.1477022" />
+      <trkpt lat="50.8702513" lon="4.1478592" />
+      <trkpt lat="50.8697200" lon="4.1494115" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Poodtstraat</name>
+    <desc>gemeente=Ternat, osm_way_id=130889672, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8720529" lon="4.1767559" />
+      <trkpt lat="50.8723931" lon="4.1769887" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130889673</name>
+    <desc>gemeente=Ternat, osm_way_id=130889673, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8684329" lon="4.1781851" />
+      <trkpt lat="50.8684557" lon="4.1780404" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkplein</name>
+    <desc>gemeente=Ternat, osm_way_id=130889683, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8715912" lon="4.1764834" />
+      <trkpt lat="50.8717774" lon="4.1766869" />
+      <trkpt lat="50.8719086" lon="4.1768183" />
+      <trkpt lat="50.8720410" lon="4.1767794" />
+      <trkpt lat="50.8720529" lon="4.1767559" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130892498</name>
+    <desc>gemeente=Ternat, osm_way_id=130892498, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8704504" lon="4.1547076" />
+      <trkpt lat="50.8725626" lon="4.1552253" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 130894010</name>
+    <desc>gemeente=Ternat, osm_way_id=130894010, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8740296" lon="4.1642302" />
+      <trkpt lat="50.8740723" lon="4.1641311" />
+      <trkpt lat="50.8741563" lon="4.1641376" />
+      <trkpt lat="50.8742003" lon="4.1641466" />
+      <trkpt lat="50.8744740" lon="4.1641772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 134067177</name>
+    <desc>gemeente=Ternat, osm_way_id=134067177, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8647119" lon="4.1195592" />
+      <trkpt lat="50.8647200" lon="4.1195054" />
+      <trkpt lat="50.8648291" lon="4.1187857" />
+      <trkpt lat="50.8637376" lon="4.1183410" />
+      <trkpt lat="50.8626535" lon="4.1178749" />
+      <trkpt lat="50.8624521" lon="4.1177948" />
+      <trkpt lat="50.8621987" lon="4.1176999" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 134067178</name>
+    <desc>gemeente=Ternat, osm_way_id=134067178, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8644016" lon="4.1262121" />
+      <trkpt lat="50.8648854" lon="4.1264528" />
+      <trkpt lat="50.8652013" lon="4.1265951" />
+      <trkpt lat="50.8658218" lon="4.1268842" />
+      <trkpt lat="50.8668502" lon="4.1273768" />
+      <trkpt lat="50.8678832" lon="4.1278442" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 134067179</name>
+    <desc>gemeente=Ternat, osm_way_id=134067179, highway=track, surface=ground, tracktype=grade4, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8636347" lon="4.1258385" />
+      <trkpt lat="50.8644016" lon="4.1262121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136225901</name>
+    <desc>gemeente=Ternat, osm_way_id=136225901, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8674658" lon="4.1321071" />
+      <trkpt lat="50.8674335" lon="4.1315782" />
+      <trkpt lat="50.8676832" lon="4.1313236" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136225902</name>
+    <desc>gemeente=Ternat, osm_way_id=136225902, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8672187" lon="4.1321359" />
+      <trkpt lat="50.8672088" lon="4.1318083" />
+      <trkpt lat="50.8674335" lon="4.1315782" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136845379</name>
+    <desc>gemeente=Ternat, osm_way_id=136845379, highway=track, surface=ground, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8718116" lon="4.1300766" />
+      <trkpt lat="50.8717960" lon="4.1297545" />
+      <trkpt lat="50.8717642" lon="4.1292943" />
+      <trkpt lat="50.8717520" lon="4.1287689" />
+      <trkpt lat="50.8718439" lon="4.1280782" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 139172745</name>
+    <desc>gemeente=Ternat, osm_way_id=139172745, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8790671" lon="4.1587484" />
+      <trkpt lat="50.8791503" lon="4.1583769" />
+      <trkpt lat="50.8791673" lon="4.1582314" />
+      <trkpt lat="50.8792218" lon="4.1574911" />
+      <trkpt lat="50.8793369" lon="4.1570405" />
+      <trkpt lat="50.8798398" lon="4.1557396" />
+      <trkpt lat="50.8805440" lon="4.1540176" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 140737974</name>
+    <desc>gemeente=Ternat, osm_way_id=140737974, highway=footway, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8806574" lon="4.1540122" />
+      <trkpt lat="50.8807448" lon="4.1538456" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 140738017</name>
+    <desc>gemeente=Ternat, osm_way_id=140738017, highway=path, surface=dirt, tracktype=grade4, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8718439" lon="4.1280782" />
+      <trkpt lat="50.8724188" lon="4.1278733" />
+      <trkpt lat="50.8739944" lon="4.1272441" />
+      <trkpt lat="50.8750261" lon="4.1268113" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 141267731</name>
+    <desc>gemeente=Ternat, osm_way_id=141267731, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8487121" lon="4.1734556" />
+      <trkpt lat="50.8488416" lon="4.1726648" />
+      <trkpt lat="50.8489413" lon="4.1717477" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 141268867</name>
+    <desc>gemeente=Ternat, osm_way_id=141268867, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8531740" lon="4.1573386" />
+      <trkpt lat="50.8528063" lon="4.1566112" />
+      <trkpt lat="50.8524515" lon="4.1571048" />
+      <trkpt lat="50.8522966" lon="4.1568578" />
+      <trkpt lat="50.8520915" lon="4.1565209" />
+      <trkpt lat="50.8518154" lon="4.1559537" />
+      <trkpt lat="50.8516410" lon="4.1555603" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 141625942</name>
+    <desc>gemeente=Ternat, osm_way_id=141625942, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8823234" lon="4.1598676" />
+      <trkpt lat="50.8820475" lon="4.1597764" />
+      <trkpt lat="50.8818048" lon="4.1596770" />
+      <trkpt lat="50.8815608" lon="4.1595187" />
+      <trkpt lat="50.8813686" lon="4.1593859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143477504</name>
+    <desc>gemeente=Ternat, osm_way_id=143477504, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8483983" lon="4.1772164" />
+      <trkpt lat="50.8485331" lon="4.1765756" />
+      <trkpt lat="50.8486489" lon="4.1759684" />
+      <trkpt lat="50.8488612" lon="4.1741309" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143477521</name>
+    <desc>gemeente=Ternat, osm_way_id=143477521, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8488612" lon="4.1741309" />
+      <trkpt lat="50.8486293" lon="4.1740180" />
+      <trkpt lat="50.8487121" lon="4.1734556" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143582445</name>
+    <desc>gemeente=Ternat, osm_way_id=143582445, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8484736" lon="4.1590837" />
+      <trkpt lat="50.8485598" lon="4.1584560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143582458</name>
+    <desc>gemeente=Ternat, osm_way_id=143582458, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8531115" lon="4.1581468" />
+      <trkpt lat="50.8528745" lon="4.1583816" />
+      <trkpt lat="50.8524906" lon="4.1589690" />
+      <trkpt lat="50.8521282" lon="4.1595054" />
+      <trkpt lat="50.8520024" lon="4.1597131" />
+      <trkpt lat="50.8519369" lon="4.1598231" />
+      <trkpt lat="50.8519335" lon="4.1600267" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144525894</name>
+    <desc>gemeente=Ternat, osm_way_id=144525894, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8682067" lon="4.1769310" />
+      <trkpt lat="50.8682388" lon="4.1769183" />
+      <trkpt lat="50.8683776" lon="4.1769800" />
+      <trkpt lat="50.8684199" lon="4.1769585" />
+      <trkpt lat="50.8686463" lon="4.1770525" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144526203</name>
+    <desc>gemeente=Ternat, osm_way_id=144526203, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8624315" lon="4.1393533" />
+      <trkpt lat="50.8624137" lon="4.1393239" />
+      <trkpt lat="50.8623961" lon="4.1392913" />
+      <trkpt lat="50.8623730" lon="4.1392127" />
+      <trkpt lat="50.8623625" lon="4.1391697" />
+      <trkpt lat="50.8623549" lon="4.1389624" />
+      <trkpt lat="50.8623667" lon="4.1386271" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144743475</name>
+    <desc>gemeente=Ternat, osm_way_id=144743475, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8578505" lon="4.1359871" />
+      <trkpt lat="50.8580234" lon="4.1369182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144781305</name>
+    <desc>gemeente=Ternat, osm_way_id=144781305, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8496014" lon="4.1669770" />
+      <trkpt lat="50.8497564" lon="4.1683562" />
+      <trkpt lat="50.8499478" lon="4.1689590" />
+      <trkpt lat="50.8501670" lon="4.1696205" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144830246</name>
+    <desc>gemeente=Ternat, osm_way_id=144830246, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8614103" lon="4.1610934" />
+      <trkpt lat="50.8609598" lon="4.1606345" />
+      <trkpt lat="50.8607978" lon="4.1605360" />
+      <trkpt lat="50.8606878" lon="4.1605008" />
+      <trkpt lat="50.8606162" lon="4.1605038" />
+      <trkpt lat="50.8604786" lon="4.1605876" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Overnelleweg</name>
+    <desc>gemeente=Ternat, osm_way_id=146984750, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8859104" lon="4.1511003" />
+      <trkpt lat="50.8856848" lon="4.1516706" />
+      <trkpt lat="50.8854168" lon="4.1523061" />
+      <trkpt lat="50.8851100" lon="4.1530071" />
+      <trkpt lat="50.8848030" lon="4.1536916" />
+      <trkpt lat="50.8844305" lon="4.1545342" />
+      <trkpt lat="50.8843732" lon="4.1546733" />
+      <trkpt lat="50.8843406" lon="4.1547867" />
+      <trkpt lat="50.8843080" lon="4.1550258" />
+      <trkpt lat="50.8840411" lon="4.1570953" />
+      <trkpt lat="50.8840382" lon="4.1571927" />
+      <trkpt lat="50.8840582" lon="4.1572717" />
+      <trkpt lat="50.8840906" lon="4.1573437" />
+      <trkpt lat="50.8841373" lon="4.1573939" />
+      <trkpt lat="50.8842729" lon="4.1574444" />
+      <trkpt lat="50.8844218" lon="4.1574819" />
+      <trkpt lat="50.8848387" lon="4.1577174" />
+      <trkpt lat="50.8848911" lon="4.1577654" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147196262</name>
+    <desc>gemeente=Ternat, osm_way_id=147196262, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8853856" lon="4.1457235" />
+      <trkpt lat="50.8851851" lon="4.1458829" />
+      <trkpt lat="50.8848533" lon="4.1461903" />
+      <trkpt lat="50.8845407" lon="4.1468125" />
+      <trkpt lat="50.8846021" lon="4.1474891" />
+      <trkpt lat="50.8845492" lon="4.1481606" />
+      <trkpt lat="50.8844531" lon="4.1487551" />
+      <trkpt lat="50.8844261" lon="4.1489536" />
+      <trkpt lat="50.8846460" lon="4.1494310" />
+      <trkpt lat="50.8845607" lon="4.1499779" />
+      <trkpt lat="50.8844216" lon="4.1508441" />
+      <trkpt lat="50.8841644" lon="4.1527001" />
+      <trkpt lat="50.8836848" lon="4.1562868" />
+      <trkpt lat="50.8834682" lon="4.1566677" />
+      <trkpt lat="50.8829517" lon="4.1577693" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159798683</name>
+    <desc>gemeente=Ternat, osm_way_id=159798683, highway=bridleway, surface=pebblestone, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8696884" lon="4.1356174" />
+      <trkpt lat="50.8695796" lon="4.1356249" />
+      <trkpt lat="50.8695835" lon="4.1356978" />
+      <trkpt lat="50.8692585" lon="4.1357736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159798684</name>
+    <desc>gemeente=Ternat, osm_way_id=159798684, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8685734" lon="4.1343102" />
+      <trkpt lat="50.8692692" lon="4.1342687" />
+      <trkpt lat="50.8691555" lon="4.1332898" />
+      <trkpt lat="50.8691102" lon="4.1328717" />
+      <trkpt lat="50.8690926" lon="4.1327098" />
+      <trkpt lat="50.8690508" lon="4.1321196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159798685</name>
+    <desc>gemeente=Ternat, osm_way_id=159798685, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8697015" lon="4.1354344" />
+      <trkpt lat="50.8695427" lon="4.1345474" />
+      <trkpt lat="50.8694785" lon="4.1343084" />
+      <trkpt lat="50.8692692" lon="4.1342687" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159798686</name>
+    <desc>gemeente=Ternat, osm_way_id=159798686, highway=footway, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8699276" lon="4.1348859" />
+      <trkpt lat="50.8697801" lon="4.1352257" />
+      <trkpt lat="50.8697015" lon="4.1354344" />
+      <trkpt lat="50.8696884" lon="4.1356174" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 161630364</name>
+    <desc>gemeente=Ternat, osm_way_id=161630364, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8531115" lon="4.1581468" />
+      <trkpt lat="50.8531325" lon="4.1583286" />
+      <trkpt lat="50.8531253" lon="4.1590615" />
+      <trkpt lat="50.8531128" lon="4.1593262" />
+      <trkpt lat="50.8530461" lon="4.1595804" />
+      <trkpt lat="50.8529030" lon="4.1601257" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163127885</name>
+    <desc>gemeente=Ternat, osm_way_id=163127885, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8749778" lon="4.1120121" />
+      <trkpt lat="50.8765572" lon="4.1112899" />
+      <trkpt lat="50.8789088" lon="4.1102754" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165216641</name>
+    <desc>gemeente=Ternat, osm_way_id=165216641, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8770336" lon="4.1503919" />
+      <trkpt lat="50.8777060" lon="4.1512294" />
+      <trkpt lat="50.8782621" lon="4.1519801" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldweg</name>
+    <desc>gemeente=Ternat, osm_way_id=167806673, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8461849" lon="4.1498714" />
+      <trkpt lat="50.8459882" lon="4.1505400" />
+      <trkpt lat="50.8459655" lon="4.1505982" />
+      <trkpt lat="50.8453714" lon="4.1515552" />
+      <trkpt lat="50.8439490" lon="4.1533307" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldweg</name>
+    <desc>gemeente=Ternat, osm_way_id=168003226, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8459655" lon="4.1505982" />
+      <trkpt lat="50.8465613" lon="4.1513474" />
+      <trkpt lat="50.8467711" lon="4.1516422" />
+      <trkpt lat="50.8475393" lon="4.1531731" />
+      <trkpt lat="50.8483232" lon="4.1547488" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tiendagwandlos</name>
+    <desc>gemeente=Ternat, osm_way_id=168938864, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8712042" lon="4.2030596" />
+      <trkpt lat="50.8717895" lon="4.2024582" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169117093</name>
+    <desc>gemeente=Ternat, osm_way_id=169117093, highway=path, surface=fine_gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8664795" lon="4.1583403" />
+      <trkpt lat="50.8661857" lon="4.1591741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169117094</name>
+    <desc>gemeente=Ternat, osm_way_id=169117094, highway=path, surface=fine_gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8664795" lon="4.1583403" />
+      <trkpt lat="50.8662868" lon="4.1582178" />
+      <trkpt lat="50.8663329" lon="4.1580609" />
+      <trkpt lat="50.8663267" lon="4.1579312" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapelleveld</name>
+    <desc>gemeente=Ternat, osm_way_id=169117095, highway=path, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8731871" lon="4.1605379" />
+      <trkpt lat="50.8742577" lon="4.1608236" />
+      <trkpt lat="50.8747965" lon="4.1610202" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169856860</name>
+    <desc>gemeente=Ternat, osm_way_id=169856860, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8565144" lon="4.1819612" />
+      <trkpt lat="50.8542201" lon="4.1793531" />
+      <trkpt lat="50.8550751" lon="4.1765519" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 170660173</name>
+    <desc>gemeente=Ternat, osm_way_id=170660173, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8639006" lon="4.1830458" />
+      <trkpt lat="50.8627426" lon="4.1862477" />
+      <trkpt lat="50.8627274" lon="4.1863127" />
+      <trkpt lat="50.8627253" lon="4.1863697" />
+      <trkpt lat="50.8627329" lon="4.1864254" />
+      <trkpt lat="50.8627469" lon="4.1864743" />
+      <trkpt lat="50.8631379" lon="4.1872092" />
+      <trkpt lat="50.8631608" lon="4.1872602" />
+      <trkpt lat="50.8631654" lon="4.1873058" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zevendagwandweg - Voetweg 31</name>
+    <desc>gemeente=Ternat, osm_way_id=170737780, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8772318" lon="4.1353943" />
+      <trkpt lat="50.8766512" lon="4.1353307" />
+      <trkpt lat="50.8760168" lon="4.1352317" />
+      <trkpt lat="50.8757402" lon="4.1351234" />
+      <trkpt lat="50.8754900" lon="4.1349525" />
+      <trkpt lat="50.8752754" lon="4.1348151" />
+      <trkpt lat="50.8751508" lon="4.1347834" />
+      <trkpt lat="50.8750296" lon="4.1347795" />
+      <trkpt lat="50.8745127" lon="4.1349853" />
+      <trkpt lat="50.8744613" lon="4.1349922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 170737784</name>
+    <desc>gemeente=Ternat, osm_way_id=170737784, highway=footway, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8760685" lon="4.1185387" />
+      <trkpt lat="50.8766905" lon="4.1220250" />
+      <trkpt lat="50.8767236" lon="4.1220483" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Verhard voetpad</name>
+    <desc>gemeente=Ternat, osm_way_id=172680981, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8781244" lon="4.1777561" />
+      <trkpt lat="50.8777471" lon="4.1782054" />
+      <trkpt lat="50.8777237" lon="4.1782124" />
+      <trkpt lat="50.8776978" lon="4.1782101" />
+      <trkpt lat="50.8767102" lon="4.1776322" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lippensputweg</name>
+    <desc>gemeente=Ternat, osm_way_id=177573464, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8758625" lon="4.1581578" />
+      <trkpt lat="50.8756647" lon="4.1584058" />
+      <trkpt lat="50.8755388" lon="4.1587684" />
+      <trkpt lat="50.8753739" lon="4.1592381" />
+      <trkpt lat="50.8751515" lon="4.1596009" />
+      <trkpt lat="50.8751004" lon="4.1596480" />
+      <trkpt lat="50.8750644" lon="4.1596500" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 41</name>
+    <desc>gemeente=Ternat, osm_way_id=177673075, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8766269" lon="4.1774515" />
+      <trkpt lat="50.8762537" lon="4.1781075" />
+      <trkpt lat="50.8760611" lon="4.1784535" />
+      <trkpt lat="50.8759199" lon="4.1785552" />
+      <trkpt lat="50.8752575" lon="4.1795196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 25</name>
+    <desc>gemeente=Ternat, osm_way_id=177676191, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8771604" lon="4.1787841" />
+      <trkpt lat="50.8775053" lon="4.1796093" />
+      <trkpt lat="50.8775377" lon="4.1808505" />
+      <trkpt lat="50.8777694" lon="4.1818061" />
+      <trkpt lat="50.8779447" lon="4.1825972" />
+      <trkpt lat="50.8780660" lon="4.1831885" />
+      <trkpt lat="50.8782492" lon="4.1835125" />
+      <trkpt lat="50.8783298" lon="4.1836525" />
+      <trkpt lat="50.8783812" lon="4.1837499" />
+      <trkpt lat="50.8784054" lon="4.1838203" />
+      <trkpt lat="50.8783791" lon="4.1840087" />
+      <trkpt lat="50.8783493" lon="4.1842420" />
+      <trkpt lat="50.8783377" lon="4.1843285" />
+      <trkpt lat="50.8783485" lon="4.1844738" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 184010750</name>
+    <desc>gemeente=Ternat, osm_way_id=184010750, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8504641" lon="4.1637733" />
+      <trkpt lat="50.8505708" lon="4.1650087" />
+      <trkpt lat="50.8508634" lon="4.1665092" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 192217474</name>
+    <desc>gemeente=Ternat, osm_way_id=192217474, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8664344" lon="4.1484423" />
+      <trkpt lat="50.8668060" lon="4.1485779" />
+      <trkpt lat="50.8676327" lon="4.1488619" />
+      <trkpt lat="50.8677221" lon="4.1489023" />
+      <trkpt lat="50.8681502" lon="4.1490785" />
+      <trkpt lat="50.8683309" lon="4.1491626" />
+      <trkpt lat="50.8688387" lon="4.1497098" />
+      <trkpt lat="50.8691587" lon="4.1497192" />
+      <trkpt lat="50.8697323" lon="4.1496432" />
+      <trkpt lat="50.8697485" lon="4.1496796" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 192217482</name>
+    <desc>gemeente=Ternat, osm_way_id=192217482, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8646200" lon="4.1512013" />
+      <trkpt lat="50.8647282" lon="4.1511888" />
+      <trkpt lat="50.8648673" lon="4.1511265" />
+      <trkpt lat="50.8651899" lon="4.1505243" />
+      <trkpt lat="50.8654742" lon="4.1498361" />
+      <trkpt lat="50.8660872" lon="4.1483156" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 194255427</name>
+    <desc>gemeente=Ternat, osm_way_id=194255427, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8867957" lon="4.1704034" />
+      <trkpt lat="50.8867555" lon="4.1703834" />
+      <trkpt lat="50.8862307" lon="4.1701202" />
+      <trkpt lat="50.8856326" lon="4.1698332" />
+      <trkpt lat="50.8854784" lon="4.1697735" />
+      <trkpt lat="50.8851012" lon="4.1695686" />
+      <trkpt lat="50.8847623" lon="4.1694032" />
+      <trkpt lat="50.8841095" lon="4.1690476" />
+      <trkpt lat="50.8837802" lon="4.1688949" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 195267969</name>
+    <desc>gemeente=Ternat, osm_way_id=195267969, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8540037" lon="4.1646161" />
+      <trkpt lat="50.8538899" lon="4.1652636" />
+      <trkpt lat="50.8537748" lon="4.1659476" />
+      <trkpt lat="50.8537240" lon="4.1662131" />
+      <trkpt lat="50.8536105" lon="4.1667120" />
+      <trkpt lat="50.8535242" lon="4.1671224" />
+      <trkpt lat="50.8535107" lon="4.1671787" />
+      <trkpt lat="50.8534869" lon="4.1672779" />
+      <trkpt lat="50.8534513" lon="4.1674174" />
+      <trkpt lat="50.8534361" lon="4.1674120" />
+      <trkpt lat="50.8533514" lon="4.1673664" />
+      <trkpt lat="50.8529078" lon="4.1671063" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tiendagwandlos</name>
+    <desc>gemeente=Ternat, osm_way_id=199248795, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8701526" lon="4.2039469" />
+      <trkpt lat="50.8704670" lon="4.2037350" />
+      <trkpt lat="50.8707722" lon="4.2034957" />
+      <trkpt lat="50.8710001" lon="4.2033032" />
+      <trkpt lat="50.8712042" lon="4.2030596" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199248800</name>
+    <desc>gemeente=Ternat, osm_way_id=199248800, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8747008" lon="4.1979177" />
+      <trkpt lat="50.8741230" lon="4.1979450" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199858313</name>
+    <desc>gemeente=Ternat, osm_way_id=199858313, highway=path, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8819723" lon="4.1799170" />
+      <trkpt lat="50.8820440" lon="4.1798443" />
+      <trkpt lat="50.8829692" lon="4.1790650" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199859193</name>
+    <desc>gemeente=Ternat, osm_way_id=199859193, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8799093" lon="4.1685073" />
+      <trkpt lat="50.8799315" lon="4.1684467" />
+      <trkpt lat="50.8799505" lon="4.1683241" />
+      <trkpt lat="50.8799763" lon="4.1681636" />
+      <trkpt lat="50.8800254" lon="4.1678149" />
+      <trkpt lat="50.8801337" lon="4.1673375" />
+      <trkpt lat="50.8802784" lon="4.1666669" />
+      <trkpt lat="50.8804776" lon="4.1658180" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heyselweg</name>
+    <desc>gemeente=Ternat, osm_way_id=202380430, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8714711" lon="4.1751490" />
+      <trkpt lat="50.8716293" lon="4.1750065" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 218115752</name>
+    <desc>gemeente=Ternat, osm_way_id=218115752, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8822327" lon="4.1484935" />
+      <trkpt lat="50.8816320" lon="4.1477687" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 220786578</name>
+    <desc>gemeente=Ternat, osm_way_id=220786578, highway=track, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8677573" lon="4.1794494" />
+      <trkpt lat="50.8680125" lon="4.1795669" />
+      <trkpt lat="50.8681352" lon="4.1796125" />
+      <trkpt lat="50.8682574" lon="4.1796449" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 225320718</name>
+    <desc>gemeente=Ternat, osm_way_id=225320718, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8700980" lon="4.1722660" />
+      <trkpt lat="50.8705668" lon="4.1720795" />
+      <trkpt lat="50.8711448" lon="4.1718073" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 225320726</name>
+    <desc>gemeente=Ternat, osm_way_id=225320726, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8700980" lon="4.1722660" />
+      <trkpt lat="50.8700522" lon="4.1723934" />
+      <trkpt lat="50.8700044" lon="4.1724951" />
+      <trkpt lat="50.8699344" lon="4.1725961" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 225838717</name>
+    <desc>gemeente=Ternat, osm_way_id=225838717, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8703617" lon="4.1702574" />
+      <trkpt lat="50.8703447" lon="4.1705264" />
+      <trkpt lat="50.8703515" lon="4.1707999" />
+      <trkpt lat="50.8703955" lon="4.1709877" />
+      <trkpt lat="50.8704169" lon="4.1710271" />
+      <trkpt lat="50.8705004" lon="4.1711808" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldweg 39</name>
+    <desc>gemeente=Ternat, osm_way_id=235988208, highway=footway, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8738646" lon="4.1773223" />
+      <trkpt lat="50.8742130" lon="4.1770259" />
+      <trkpt lat="50.8747733" lon="4.1765914" />
+      <trkpt lat="50.8751780" lon="4.1773605" />
+      <trkpt lat="50.8751936" lon="4.1773901" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236628413</name>
+    <desc>gemeente=Ternat, osm_way_id=236628413, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8707744" lon="4.1646992" />
+      <trkpt lat="50.8707566" lon="4.1652925" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236628415</name>
+    <desc>gemeente=Ternat, osm_way_id=236628415, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8695343" lon="4.1656824" />
+      <trkpt lat="50.8698976" lon="4.1655859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 239488219</name>
+    <desc>gemeente=Ternat, osm_way_id=239488219, highway=footway, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8623499" lon="4.1468127" />
+      <trkpt lat="50.8623201" lon="4.1468786" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 239488221</name>
+    <desc>gemeente=Ternat, osm_way_id=239488221, highway=footway, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8623201" lon="4.1468786" />
+      <trkpt lat="50.8622976" lon="4.1469284" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 239800292</name>
+    <desc>gemeente=Ternat, osm_way_id=239800292, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8597780" lon="4.1361472" />
+      <trkpt lat="50.8597049" lon="4.1358870" />
+      <trkpt lat="50.8596323" lon="4.1355759" />
+      <trkpt lat="50.8594584" lon="4.1348204" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 239800294</name>
+    <desc>gemeente=Ternat, osm_way_id=239800294, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8597780" lon="4.1361472" />
+      <trkpt lat="50.8597540" lon="4.1361641" />
+      <trkpt lat="50.8594596" lon="4.1363943" />
+      <trkpt lat="50.8591316" lon="4.1366037" />
+      <trkpt lat="50.8589172" lon="4.1366723" />
+      <trkpt lat="50.8587048" lon="4.1367224" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 240185163</name>
+    <desc>gemeente=Ternat, osm_way_id=240185163, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8668779" lon="4.1462661" />
+      <trkpt lat="50.8668819" lon="4.1463423" />
+      <trkpt lat="50.8668858" lon="4.1464298" />
+      <trkpt lat="50.8660872" lon="4.1483156" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 240187983</name>
+    <desc>gemeente=Ternat, osm_way_id=240187983, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8565795" lon="4.1574078" />
+      <trkpt lat="50.8565491" lon="4.1575580" />
+      <trkpt lat="50.8565558" lon="4.1576921" />
+      <trkpt lat="50.8565830" lon="4.1577390" />
+      <trkpt lat="50.8567509" lon="4.1578369" />
+      <trkpt lat="50.8568380" lon="4.1578677" />
+      <trkpt lat="50.8568762" lon="4.1578585" />
+      <trkpt lat="50.8571979" lon="4.1567669" />
+      <trkpt lat="50.8574172" lon="4.1558234" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 240317264</name>
+    <desc>gemeente=Ternat, osm_way_id=240317264, highway=footway, surface=grass, tracktype=grade4, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8676858" lon="4.1312139" />
+      <trkpt lat="50.8677701" lon="4.1311946" />
+      <trkpt lat="50.8678094" lon="4.1311800" />
+      <trkpt lat="50.8678710" lon="4.1311492" />
+      <trkpt lat="50.8680562" lon="4.1309378" />
+      <trkpt lat="50.8683832" lon="4.1306430" />
+      <trkpt lat="50.8684417" lon="4.1305400" />
+      <trkpt lat="50.8685572" lon="4.1304053" />
+      <trkpt lat="50.8689372" lon="4.1299621" />
+      <trkpt lat="50.8691617" lon="4.1297022" />
+      <trkpt lat="50.8692287" lon="4.1296316" />
+      <trkpt lat="50.8693223" lon="4.1295462" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 240317273</name>
+    <desc>gemeente=Ternat, osm_way_id=240317273, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8679009" lon="4.1253339" />
+      <trkpt lat="50.8683007" lon="4.1255260" />
+      <trkpt lat="50.8689125" lon="4.1257976" />
+      <trkpt lat="50.8691798" lon="4.1259226" />
+      <trkpt lat="50.8692689" lon="4.1259814" />
+      <trkpt lat="50.8697872" lon="4.1261868" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 245522775</name>
+    <desc>gemeente=Ternat, osm_way_id=245522775, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8695682" lon="4.1450657" />
+      <trkpt lat="50.8694429" lon="4.1452937" />
+      <trkpt lat="50.8693587" lon="4.1455100" />
+      <trkpt lat="50.8692786" lon="4.1457154" />
+      <trkpt lat="50.8690261" lon="4.1463616" />
+      <trkpt lat="50.8690066" lon="4.1464263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 248493979</name>
+    <desc>gemeente=Ternat, osm_way_id=248493979, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8600412" lon="4.1600451" />
+      <trkpt lat="50.8599363" lon="4.1601837" />
+      <trkpt lat="50.8593760" lon="4.1613684" />
+      <trkpt lat="50.8593221" lon="4.1614915" />
+      <trkpt lat="50.8592610" lon="4.1616460" />
+      <trkpt lat="50.8592017" lon="4.1618217" />
+      <trkpt lat="50.8591677" lon="4.1619555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekweg</name>
+    <desc>gemeente=Ternat, osm_way_id=248499903, highway=footway, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8638732" lon="4.1515639" />
+      <trkpt lat="50.8636988" lon="4.1514359" />
+      <trkpt lat="50.8635346" lon="4.1512929" />
+      <trkpt lat="50.8634611" lon="4.1511966" />
+      <trkpt lat="50.8634289" lon="4.1511276" />
+      <trkpt lat="50.8634168" lon="4.1510045" />
+      <trkpt lat="50.8634304" lon="4.1508987" />
+      <trkpt lat="50.8634426" lon="4.1508359" />
+      <trkpt lat="50.8634515" lon="4.1507697" />
+      <trkpt lat="50.8634042" lon="4.1507126" />
+      <trkpt lat="50.8630161" lon="4.1502596" />
+      <trkpt lat="50.8623758" lon="4.1494508" />
+      <trkpt lat="50.8621620" lon="4.1493449" />
+      <trkpt lat="50.8620503" lon="4.1492805" />
+      <trkpt lat="50.8617219" lon="4.1490069" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 249687327</name>
+    <desc>gemeente=Ternat, osm_way_id=249687327, highway=footway, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8514055" lon="4.1807695" />
+      <trkpt lat="50.8518078" lon="4.1798515" />
+      <trkpt lat="50.8519171" lon="4.1797119" />
+      <trkpt lat="50.8520224" lon="4.1796603" />
+      <trkpt lat="50.8526259" lon="4.1799426" />
+      <trkpt lat="50.8528079" lon="4.1800609" />
+      <trkpt lat="50.8529995" lon="4.1802460" />
+      <trkpt lat="50.8531298" lon="4.1804372" />
+      <trkpt lat="50.8532505" lon="4.1806405" />
+      <trkpt lat="50.8533501" lon="4.1807983" />
+      <trkpt lat="50.8534918" lon="4.1809076" />
+      <trkpt lat="50.8536489" lon="4.1809986" />
+      <trkpt lat="50.8537256" lon="4.1810441" />
+      <trkpt lat="50.8538099" lon="4.1811352" />
+      <trkpt lat="50.8540493" lon="4.1815236" />
+      <trkpt lat="50.8541911" lon="4.1817633" />
+      <trkpt lat="50.8544076" lon="4.1820425" />
+      <trkpt lat="50.8546164" lon="4.1823429" />
+      <trkpt lat="50.8547754" lon="4.1825857" />
+      <trkpt lat="50.8550034" lon="4.1828710" />
+      <trkpt lat="50.8553463" lon="4.1832564" />
+      <trkpt lat="50.8554018" lon="4.1833322" />
+      <trkpt lat="50.8554612" lon="4.1834263" />
+      <trkpt lat="50.8555896" lon="4.1836357" />
+      <trkpt lat="50.8558578" lon="4.1840697" />
+      <trkpt lat="50.8559882" lon="4.1843251" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 249816529</name>
+    <desc>gemeente=Ternat, osm_way_id=249816529, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8796605" lon="4.1423876" />
+      <trkpt lat="50.8796762" lon="4.1425630" />
+      <trkpt lat="50.8796741" lon="4.1427363" />
+      <trkpt lat="50.8796294" lon="4.1438421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 251408998</name>
+    <desc>gemeente=Ternat, osm_way_id=251408998, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8731849" lon="4.1209348" />
+      <trkpt lat="50.8731649" lon="4.1205862" />
+      <trkpt lat="50.8731775" lon="4.1201566" />
+      <trkpt lat="50.8732292" lon="4.1197118" />
+      <trkpt lat="50.8735136" lon="4.1195616" />
+      <trkpt lat="50.8736930" lon="4.1193471" />
+      <trkpt lat="50.8737990" lon="4.1192970" />
+      <trkpt lat="50.8736321" lon="4.1190788" />
+      <trkpt lat="50.8735039" lon="4.1187661" />
+      <trkpt lat="50.8734434" lon="4.1186222" />
+      <trkpt lat="50.8734045" lon="4.1184853" />
+      <trkpt lat="50.8733040" lon="4.1179681" />
+      <trkpt lat="50.8732689" lon="4.1178499" />
+      <trkpt lat="50.8731776" lon="4.1177814" />
+      <trkpt lat="50.8730600" lon="4.1177377" />
+      <trkpt lat="50.8728282" lon="4.1177553" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 251408999</name>
+    <desc>gemeente=Ternat, osm_way_id=251408999, highway=footway, surface=dirt, bicycle=no, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8731309" lon="4.1210482" />
+      <trkpt lat="50.8731849" lon="4.1209348" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Spoorwegbaan</name>
+    <desc>gemeente=Ternat, osm_way_id=284885974, highway=residential, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8830202" lon="4.1111562" />
+      <trkpt lat="50.8833462" lon="4.1101626" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 285188758</name>
+    <desc>gemeente=Ternat, osm_way_id=285188758, highway=unclassified, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8718116" lon="4.1300766" />
+      <trkpt lat="50.8718802" lon="4.1310308" />
+      <trkpt lat="50.8719239" lon="4.1318675" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 285188764</name>
+    <desc>gemeente=Ternat, osm_way_id=285188764, highway=track, surface=pebblestone, tracktype=grade4, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8699617" lon="4.1286701" />
+      <trkpt lat="50.8699641" lon="4.1286926" />
+      <trkpt lat="50.8699976" lon="4.1290110" />
+      <trkpt lat="50.8700444" lon="4.1298022" />
+      <trkpt lat="50.8700703" lon="4.1305737" />
+      <trkpt lat="50.8700780" lon="4.1307798" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 285188767</name>
+    <desc>gemeente=Ternat, osm_way_id=285188767, highway=track, surface=ground, tracktype=grade2, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8647119" lon="4.1195592" />
+      <trkpt lat="50.8647070" lon="4.1195875" />
+      <trkpt lat="50.8636347" lon="4.1258385" />
+      <trkpt lat="50.8634000" lon="4.1272192" />
+      <trkpt lat="50.8631305" lon="4.1287119" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fossebaan</name>
+    <desc>gemeente=Ternat, osm_way_id=285188775, highway=track, surface=fine_gravel, tracktype=grade2, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8678832" lon="4.1278442" />
+      <trkpt lat="50.8675924" lon="4.1294224" />
+      <trkpt lat="50.8675735" lon="4.1294554" />
+      <trkpt lat="50.8675820" lon="4.1294964" />
+      <trkpt lat="50.8676294" lon="4.1303021" />
+      <trkpt lat="50.8676858" lon="4.1312139" />
+      <trkpt lat="50.8676832" lon="4.1313236" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 285188780</name>
+    <desc>gemeente=Ternat, osm_way_id=285188780, highway=track, surface=pebblestone, tracktype=grade4, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8696540" lon="4.1287212" />
+      <trkpt lat="50.8699617" lon="4.1286701" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 285188787</name>
+    <desc>gemeente=Ternat, osm_way_id=285188787, highway=track, surface=ground, tracktype=grade2, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8690222" lon="4.1215678" />
+      <trkpt lat="50.8686078" lon="4.1213558" />
+      <trkpt lat="50.8655516" lon="4.1199364" />
+      <trkpt lat="50.8649590" lon="4.1196482" />
+      <trkpt lat="50.8647119" lon="4.1195592" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 285189080</name>
+    <desc>gemeente=Ternat, osm_way_id=285189080, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8531115" lon="4.1581468" />
+      <trkpt lat="50.8524515" lon="4.1571048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 290754683</name>
+    <desc>gemeente=Ternat, osm_way_id=290754683, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8664920" lon="4.1459201" />
+      <trkpt lat="50.8681893" lon="4.1421158" />
+      <trkpt lat="50.8681938" lon="4.1420685" />
+      <trkpt lat="50.8681723" lon="4.1420255" />
+      <trkpt lat="50.8680414" lon="4.1418758" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 295608081</name>
+    <desc>gemeente=Ternat, osm_way_id=295608081, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8679837" lon="4.1504824" />
+      <trkpt lat="50.8681462" lon="4.1491146" />
+      <trkpt lat="50.8681502" lon="4.1490785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 326168058</name>
+    <desc>gemeente=Ternat, osm_way_id=326168058, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8800167" lon="4.1837143" />
+      <trkpt lat="50.8799761" lon="4.1837009" />
+      <trkpt lat="50.8799287" lon="4.1837009" />
+      <trkpt lat="50.8798644" lon="4.1837170" />
+      <trkpt lat="50.8788185" lon="4.1842373" />
+      <trkpt lat="50.8787407" lon="4.1842454" />
+      <trkpt lat="50.8786756" lon="4.1842193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 354180119</name>
+    <desc>gemeente=Ternat, osm_way_id=354180119, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8671527" lon="4.1384493" />
+      <trkpt lat="50.8672326" lon="4.1379858" />
+      <trkpt lat="50.8672614" lon="4.1376362" />
+      <trkpt lat="50.8673014" lon="4.1370309" />
+      <trkpt lat="50.8672486" lon="4.1367269" />
+      <trkpt lat="50.8672184" lon="4.1366185" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hulstweg</name>
+    <desc>gemeente=Ternat, osm_way_id=366030106, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8765550" lon="4.1865275" />
+      <trkpt lat="50.8766589" lon="4.1868101" />
+      <trkpt lat="50.8769361" lon="4.1872157" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379079513</name>
+    <desc>gemeente=Ternat, osm_way_id=379079513, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8797538" lon="4.1591432" />
+      <trkpt lat="50.8797013" lon="4.1591432" />
+      <trkpt lat="50.8796252" lon="4.1591084" />
+      <trkpt lat="50.8790561" lon="4.1587977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 385322568</name>
+    <desc>gemeente=Ternat, osm_way_id=385322568, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8837719" lon="4.1464373" />
+      <trkpt lat="50.8836765" lon="4.1464390" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 385322569</name>
+    <desc>gemeente=Ternat, osm_way_id=385322569, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8845407" lon="4.1468125" />
+      <trkpt lat="50.8844224" lon="4.1466428" />
+      <trkpt lat="50.8842054" lon="4.1465779" />
+      <trkpt lat="50.8837719" lon="4.1464373" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 390312613</name>
+    <desc>gemeente=Ternat, osm_way_id=390312613, highway=path, surface=gravel, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8819422" lon="4.1799475" />
+      <trkpt lat="50.8819723" lon="4.1799170" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 390312614</name>
+    <desc>gemeente=Ternat, osm_way_id=390312614, highway=path, surface=gravel, bicycle=yes, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8819018" lon="4.1799884" />
+      <trkpt lat="50.8819422" lon="4.1799475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rozenstraat</name>
+    <desc>gemeente=Ternat, osm_way_id=427372625, highway=residential, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8808994" lon="4.1102116" />
+      <trkpt lat="50.8809898" lon="4.1102628" />
+      <trkpt lat="50.8810331" lon="4.1103297" />
+      <trkpt lat="50.8811440" lon="4.1105531" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 427372630</name>
+    <desc>gemeente=Ternat, osm_way_id=427372630, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8810782" lon="4.1118025" />
+      <trkpt lat="50.8794361" lon="4.1122363" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 452325710</name>
+    <desc>gemeente=Ternat, osm_way_id=452325710, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9067055" lon="5.1436196" />
+      <trkpt lat="47.9069808" lon="5.1435488" />
+      <trkpt lat="47.9075076" lon="5.1432618" />
+      <trkpt lat="47.9076562" lon="5.1432730" />
+      <trkpt lat="47.9080288" lon="5.1435767" />
+      <trkpt lat="47.9083395" lon="5.1436432" />
+      <trkpt lat="47.9085990" lon="5.1435193" />
+      <trkpt lat="47.9091233" lon="5.1430826" />
+      <trkpt lat="47.9097208" lon="5.1427790" />
+      <trkpt lat="47.9101575" lon="5.1425038" />
+      <trkpt lat="47.9113800" lon="5.1414953" />
+      <trkpt lat="47.9120634" lon="5.1411751" />
+      <trkpt lat="47.9125213" lon="5.1410227" />
+      <trkpt lat="47.9137531" lon="5.1408086" />
+      <trkpt lat="47.9143841" lon="5.1408248" />
+      <trkpt lat="47.9145084" lon="5.1407754" />
+      <trkpt lat="47.9146390" lon="5.1406176" />
+      <trkpt lat="47.9149774" lon="5.1399530" />
+      <trkpt lat="47.9151855" lon="5.1397593" />
+      <trkpt lat="47.9154462" lon="5.1396574" />
+      <trkpt lat="47.9159771" lon="5.1395550" />
+      <trkpt lat="47.9165290" lon="5.1395014" />
+      <trkpt lat="47.9167509" lon="5.1394602" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Notestraat</name>
+    <desc>gemeente=Ternat, osm_way_id=457494301, highway=residential, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8718551" lon="4.1434527" />
+      <trkpt lat="50.8715512" lon="4.1428299" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 463709067</name>
+    <desc>gemeente=Ternat, osm_way_id=463709067, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8542262" lon="4.1610665" />
+      <trkpt lat="50.8541603" lon="4.1610445" />
+      <trkpt lat="50.8539868" lon="4.1609560" />
+      <trkpt lat="50.8538852" lon="4.1608729" />
+      <trkpt lat="50.8538005" lon="4.1607790" />
+      <trkpt lat="50.8537302" lon="4.1606838" />
+      <trkpt lat="50.8536676" lon="4.1606020" />
+      <trkpt lat="50.8535988" lon="4.1605376" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 465004257</name>
+    <desc>gemeente=Ternat, osm_way_id=465004257, highway=footway, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8804574" lon="4.1539190" />
+      <trkpt lat="50.8805139" lon="4.1539800" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 465004258</name>
+    <desc>gemeente=Ternat, osm_way_id=465004258, highway=footway, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8805139" lon="4.1539800" />
+      <trkpt lat="50.8805440" lon="4.1540176" />
+      <trkpt lat="50.8806201" lon="4.1539746" />
+      <trkpt lat="50.8806574" lon="4.1540122" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472362561</name>
+    <desc>gemeente=Ternat, osm_way_id=472362561, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8657947" lon="4.1426947" />
+      <trkpt lat="50.8653342" lon="4.1435852" />
+      <trkpt lat="50.8652124" lon="4.1438347" />
+      <trkpt lat="50.8651275" lon="4.1440368" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472363627</name>
+    <desc>gemeente=Ternat, osm_way_id=472363627, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8727300" lon="4.1469940" />
+      <trkpt lat="50.8734127" lon="4.1458959" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472363629</name>
+    <desc>gemeente=Ternat, osm_way_id=472363629, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8721131" lon="4.1479441" />
+      <trkpt lat="50.8725945" lon="4.1472068" />
+      <trkpt lat="50.8727300" lon="4.1469940" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472364075</name>
+    <desc>gemeente=Ternat, osm_way_id=472364075, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8751267" lon="4.1582437" />
+      <trkpt lat="50.8751545" lon="4.1582481" />
+      <trkpt lat="50.8755209" lon="4.1587496" />
+      <trkpt lat="50.8755388" lon="4.1587684" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472364541</name>
+    <desc>gemeente=Ternat, osm_way_id=472364541, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8728347" lon="4.1863080" />
+      <trkpt lat="50.8728785" lon="4.1860895" />
+      <trkpt lat="50.8728802" lon="4.1860077" />
+      <trkpt lat="50.8729310" lon="4.1857600" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 473274249</name>
+    <desc>gemeente=Ternat, osm_way_id=473274249, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8500296" lon="4.1727314" />
+      <trkpt lat="50.8501697" lon="4.1719028" />
+      <trkpt lat="50.8503007" lon="4.1710918" />
+      <trkpt lat="50.8502270" lon="4.1706479" />
+      <trkpt lat="50.8502211" lon="4.1705795" />
+      <trkpt lat="50.8502135" lon="4.1703488" />
+      <trkpt lat="50.8501999" lon="4.1701839" />
+      <trkpt lat="50.8501807" lon="4.1699847" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478443835</name>
+    <desc>gemeente=Ternat, osm_way_id=478443835, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8676855" lon="4.1568106" />
+      <trkpt lat="50.8677416" lon="4.1569546" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 496989809</name>
+    <desc>gemeente=Ternat, osm_way_id=496989809, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8531637" lon="4.1869819" />
+      <trkpt lat="50.8531307" lon="4.1868706" />
+      <trkpt lat="50.8531366" lon="4.1867137" />
+      <trkpt lat="50.8531663" lon="4.1863583" />
+      <trkpt lat="50.8531798" lon="4.1860284" />
+      <trkpt lat="50.8531747" lon="4.1856877" />
+      <trkpt lat="50.8531542" lon="4.1855588" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 508053745</name>
+    <desc>gemeente=Ternat, osm_way_id=508053745, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8623617" lon="4.1176415" />
+      <trkpt lat="50.8626543" lon="4.1177359" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 508053747</name>
+    <desc>gemeente=Ternat, osm_way_id=508053747, highway=track, surface=grass, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8622124" lon="4.1175772" />
+      <trkpt lat="50.8622038" lon="4.1176700" />
+      <trkpt lat="50.8621987" lon="4.1176999" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 517934825</name>
+    <desc>gemeente=Ternat, osm_way_id=517934825, highway=service, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8692733" lon="4.1216774" />
+      <trkpt lat="50.8695570" lon="4.1218171" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 519570680</name>
+    <desc>gemeente=Ternat, osm_way_id=519570680, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8748935" lon="4.1120473" />
+      <trkpt lat="50.8749778" lon="4.1120121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 534129292</name>
+    <desc>gemeente=Ternat, osm_way_id=534129292, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8751901" lon="4.1660245" />
+      <trkpt lat="50.8748120" lon="4.1654346" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 543978380</name>
+    <desc>gemeente=Ternat, osm_way_id=543978380, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8766909" lon="4.1914687" />
+      <trkpt lat="50.8767488" lon="4.1918968" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 547002073</name>
+    <desc>gemeente=Ternat, osm_way_id=547002073, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8766939" lon="4.2009266" />
+      <trkpt lat="50.8769771" lon="4.2020295" />
+      <trkpt lat="50.8771920" lon="4.2036104" />
+      <trkpt lat="50.8773347" lon="4.2046863" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 548841826</name>
+    <desc>gemeente=Ternat, osm_way_id=548841826, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8689267" lon="4.1740419" />
+      <trkpt lat="50.8689354" lon="4.1739710" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 548841827</name>
+    <desc>gemeente=Ternat, osm_way_id=548841827, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8687692" lon="4.1740212" />
+      <trkpt lat="50.8687725" lon="4.1739418" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552555685</name>
+    <desc>gemeente=Ternat, osm_way_id=552555685, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8739348" lon="4.1158638" />
+      <trkpt lat="50.8739595" lon="4.1159174" />
+      <trkpt lat="50.8745061" lon="4.1192130" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552649181</name>
+    <desc>gemeente=Ternat, osm_way_id=552649181, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8701526" lon="4.2039469" />
+      <trkpt lat="50.8698745" lon="4.2041212" />
+      <trkpt lat="50.8697797" lon="4.2041722" />
+      <trkpt lat="50.8697577" lon="4.2040917" />
+      <trkpt lat="50.8696578" lon="4.2036116" />
+      <trkpt lat="50.8695800" lon="4.2033622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkplein</name>
+    <desc>gemeente=Ternat, osm_way_id=580590312, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8720529" lon="4.1767559" />
+      <trkpt lat="50.8721544" lon="4.1765233" />
+      <trkpt lat="50.8721408" lon="4.1762875" />
+      <trkpt lat="50.8721151" lon="4.1760995" />
+      <trkpt lat="50.8720927" lon="4.1760380" />
+      <trkpt lat="50.8720628" lon="4.1759818" />
+      <trkpt lat="50.8720129" lon="4.1759022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 34</name>
+    <desc>gemeente=Ternat, osm_way_id=584972975, highway=path, surface=grass, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.8466951" lon="4.1555197" />
+      <trkpt lat="50.8464200" lon="4.1556235" />
+      <trkpt lat="50.8459431" lon="4.1568431" />
+      <trkpt lat="50.8459325" lon="4.1568825" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598499105</name>
+    <desc>gemeente=Ternat, osm_way_id=598499105, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8432983" lon="4.1568661" />
+      <trkpt lat="50.8438679" lon="4.1570296" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 625295206</name>
+    <desc>gemeente=Ternat, osm_way_id=625295206, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8809172" lon="4.1337253" />
+      <trkpt lat="50.8808240" lon="4.1340876" />
+      <trkpt lat="50.8806833" lon="4.1346224" />
+      <trkpt lat="50.8803253" lon="4.1357845" />
+      <trkpt lat="50.8801104" lon="4.1365007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zevendagwandweg - Voetweg 31</name>
+    <desc>gemeente=Ternat, osm_way_id=625296716, highway=track, surface=ground, tracktype=grade5, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8772318" lon="4.1353943" />
+      <trkpt lat="50.8782719" lon="4.1356426" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 644584080</name>
+    <desc>gemeente=Ternat, osm_way_id=644584080, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8828980" lon="4.1391528" />
+      <trkpt lat="50.8827036" lon="4.1388309" />
+      <trkpt lat="50.8826638" lon="4.1388108" />
+      <trkpt lat="50.8822991" lon="4.1388067" />
+      <trkpt lat="50.8822382" lon="4.1388429" />
+      <trkpt lat="50.8821722" lon="4.1389301" />
+      <trkpt lat="50.8820571" lon="4.1389998" />
+      <trkpt lat="50.8819505" lon="4.1390253" />
+      <trkpt lat="50.8817678" lon="4.1389918" />
+      <trkpt lat="50.8816265" lon="4.1389127" />
+      <trkpt lat="50.8815909" lon="4.1388684" />
+      <trkpt lat="50.8815554" lon="4.1387424" />
+      <trkpt lat="50.8815325" lon="4.1386525" />
+      <trkpt lat="50.8814945" lon="4.1386136" />
+      <trkpt lat="50.8813312" lon="4.1385010" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zevendagwandweg - Voetweg 31</name>
+    <desc>gemeente=Ternat, osm_way_id=659545962, highway=path, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8782719" lon="4.1356426" />
+      <trkpt lat="50.8786155" lon="4.1357400" />
+      <trkpt lat="50.8790631" lon="4.1358776" />
+      <trkpt lat="50.8793932" lon="4.1359739" />
+      <trkpt lat="50.8796807" lon="4.1360436" />
+      <trkpt lat="50.8799307" lon="4.1361382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 674919599</name>
+    <desc>gemeente=Ternat, osm_way_id=674919599, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8838148" lon="4.1087642" />
+      <trkpt lat="50.8838622" lon="4.1087213" />
+      <trkpt lat="50.8838719" lon="4.1086549" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 681223533</name>
+    <desc>gemeente=Ternat, osm_way_id=681223533, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8498151" lon="4.1779191" />
+      <trkpt lat="50.8497592" lon="4.1781333" />
+      <trkpt lat="50.8496983" lon="4.1784927" />
+      <trkpt lat="50.8496695" lon="4.1790614" />
+      <trkpt lat="50.8496136" lon="4.1797882" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 722324589</name>
+    <desc>gemeente=Ternat, osm_way_id=722324589, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8513963" lon="4.1723823" />
+      <trkpt lat="50.8510335" lon="4.1722093" />
+      <trkpt lat="50.8509616" lon="4.1721989" />
+      <trkpt lat="50.8509070" lon="4.1722994" />
+      <trkpt lat="50.8501697" lon="4.1719028" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 722324590</name>
+    <desc>gemeente=Ternat, osm_way_id=722324590, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8500296" lon="4.1727314" />
+      <trkpt lat="50.8495416" lon="4.1726057" />
+      <trkpt lat="50.8492882" lon="4.1726196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 746498948</name>
+    <desc>gemeente=Ternat, osm_way_id=746498948, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8847623" lon="4.1694032" />
+      <trkpt lat="50.8847269" lon="4.1695768" />
+      <trkpt lat="50.8847292" lon="4.1696273" />
+      <trkpt lat="50.8847311" lon="4.1696685" />
+      <trkpt lat="50.8847526" lon="4.1697441" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409559</name>
+    <desc>gemeente=Ternat, osm_way_id=754409559, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9248716" lon="5.1287300" />
+      <trkpt lat="47.9215229" lon="5.1123074" />
+      <trkpt lat="47.9214345" lon="5.1121059" />
+      <trkpt lat="47.9209466" lon="5.1093772" />
+      <trkpt lat="47.9188732" lon="5.1080371" />
+      <trkpt lat="47.9166401" lon="5.1082143" />
+      <trkpt lat="47.9146487" lon="5.1086425" />
+      <trkpt lat="47.9135916" lon="5.1098565" />
+      <trkpt lat="47.9098868" lon="5.1119540" />
+      <trkpt lat="47.9063464" lon="5.1142765" />
+      <trkpt lat="47.9066575" lon="5.1164562" />
+      <trkpt lat="47.9078638" lon="5.1202420" />
+      <trkpt lat="47.9081720" lon="5.1206428" />
+      <trkpt lat="47.9086145" lon="5.1207607" />
+      <trkpt lat="47.9094838" lon="5.1206075" />
+      <trkpt lat="47.9097367" lon="5.1203717" />
+      <trkpt lat="47.9099339" lon="5.1204912" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409562</name>
+    <desc>gemeente=Ternat, osm_way_id=754409562, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9118464" lon="5.1187455" />
+      <trkpt lat="47.9117578" lon="5.1188631" />
+      <trkpt lat="47.9113932" lon="5.1190311" />
+      <trkpt lat="47.9113069" lon="5.1191331" />
+      <trkpt lat="47.9112566" lon="5.1193637" />
+      <trkpt lat="47.9110660" lon="5.1204152" />
+      <trkpt lat="47.9109689" lon="5.1211340" />
+      <trkpt lat="47.9106525" lon="5.1222820" />
+      <trkpt lat="47.9104898" lon="5.1229659" />
+      <trkpt lat="47.9104494" lon="5.1231263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409565</name>
+    <desc>gemeente=Ternat, osm_way_id=754409565, highway=track, surface=fine_gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="47.9055945" lon="5.1564932" />
+      <trkpt lat="47.9055182" lon="5.1548374" />
+      <trkpt lat="47.9058513" lon="5.1505507" />
+      <trkpt lat="47.9058979" lon="5.1493884" />
+      <trkpt lat="47.9062493" lon="5.1454036" />
+      <trkpt lat="47.9066594" lon="5.1446695" />
+      <trkpt lat="47.9067055" lon="5.1436196" />
+      <trkpt lat="47.9063246" lon="5.1413882" />
+      <trkpt lat="47.9059859" lon="5.1405461" />
+      <trkpt lat="47.9057427" lon="5.1388361" />
+      <trkpt lat="47.9057514" lon="5.1381106" />
+      <trkpt lat="47.9063195" lon="5.1362831" />
+      <trkpt lat="47.9064058" lon="5.1356233" />
+      <trkpt lat="47.9064454" lon="5.1348294" />
+      <trkpt lat="47.9063770" lon="5.1342929" />
+      <trkpt lat="47.9061685" lon="5.1334775" />
+      <trkpt lat="47.9060893" lon="5.1329411" />
+      <trkpt lat="47.9060426" lon="5.1323832" />
+      <trkpt lat="47.9060929" lon="5.1319487" />
+      <trkpt lat="47.9062260" lon="5.1313478" />
+      <trkpt lat="47.9062763" lon="5.1308329" />
+      <trkpt lat="47.9062907" lon="5.1302696" />
+      <trkpt lat="47.9062871" lon="5.1294488" />
+      <trkpt lat="47.9063195" lon="5.1292557" />
+      <trkpt lat="47.9064094" lon="5.1288909" />
+      <trkpt lat="47.9064633" lon="5.1285476" />
+      <trkpt lat="47.9064813" lon="5.1283599" />
+      <trkpt lat="47.9064705" lon="5.1281024" />
+      <trkpt lat="47.9064489" lon="5.1279736" />
+      <trkpt lat="47.9063986" lon="5.1277430" />
+      <trkpt lat="47.9063806" lon="5.1275016" />
+      <trkpt lat="47.9063794" lon="5.1273631" />
+      <trkpt lat="47.9063943" lon="5.1272414" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409569</name>
+    <desc>gemeente=Ternat, osm_way_id=754409569, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9104494" lon="5.1231263" />
+      <trkpt lat="47.9102318" lon="5.1234353" />
+      <trkpt lat="47.9100768" lon="5.1236334" />
+      <trkpt lat="47.9098399" lon="5.1238216" />
+      <trkpt lat="47.9094911" lon="5.1241005" />
+      <trkpt lat="47.9089420" lon="5.1244629" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409573</name>
+    <desc>gemeente=Ternat, osm_way_id=754409573, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9064205" lon="5.1183177" />
+      <trkpt lat="47.9063626" lon="5.1188702" />
+      <trkpt lat="47.9063698" lon="5.1192886" />
+      <trkpt lat="47.9063483" lon="5.1194710" />
+      <trkpt lat="47.9063627" lon="5.1195879" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409575</name>
+    <desc>gemeente=Ternat, osm_way_id=754409575, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9140082" lon="5.1310000" />
+      <trkpt lat="47.9139960" lon="5.1308405" />
+      <trkpt lat="47.9141309" lon="5.1282442" />
+      <trkpt lat="47.9140698" lon="5.1280805" />
+      <trkpt lat="47.9128527" lon="5.1274154" />
+      <trkpt lat="47.9126603" lon="5.1273242" />
+      <trkpt lat="47.9124194" lon="5.1272973" />
+      <trkpt lat="47.9122468" lon="5.1273027" />
+      <trkpt lat="47.9121354" lon="5.1272625" />
+      <trkpt lat="47.9120509" lon="5.1271471" />
+      <trkpt lat="47.9118369" lon="5.1265785" />
+      <trkpt lat="47.9117362" lon="5.1263183" />
+      <trkpt lat="47.9115619" lon="5.1260877" />
+      <trkpt lat="47.9114759" lon="5.1259620" />
+      <trkpt lat="47.9114256" lon="5.1253290" />
+      <trkpt lat="47.9114615" lon="5.1249213" />
+      <trkpt lat="47.9117724" lon="5.1236252" />
+      <trkpt lat="47.9118695" lon="5.1229386" />
+      <trkpt lat="47.9118571" lon="5.1217724" />
+      <trkpt lat="47.9119558" lon="5.1209216" />
+      <trkpt lat="47.9119450" lon="5.1203690" />
+      <trkpt lat="47.9118515" lon="5.1190333" />
+      <trkpt lat="47.9118464" lon="5.1187455" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Chemin du Moulin</name>
+    <desc>gemeente=Ternat, osm_way_id=754409579, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9098722" lon="5.1364709" />
+      <trkpt lat="47.9098399" lon="5.1364065" />
+      <trkpt lat="47.9097958" lon="5.1363783" />
+      <trkpt lat="47.9097388" lon="5.1363592" />
+      <trkpt lat="47.9095572" lon="5.1363444" />
+      <trkpt lat="47.9094874" lon="5.1363207" />
+      <trkpt lat="47.9094503" lon="5.1362988" />
+      <trkpt lat="47.9093976" lon="5.1362509" />
+      <trkpt lat="47.9093577" lon="5.1361875" />
+      <trkpt lat="47.9093436" lon="5.1361383" />
+      <trkpt lat="47.9093307" lon="5.1360521" />
+      <trkpt lat="47.9093293" lon="5.1359559" />
+      <trkpt lat="47.9093446" lon="5.1356568" />
+      <trkpt lat="47.9093374" lon="5.1355214" />
+      <trkpt lat="47.9093163" lon="5.1354003" />
+      <trkpt lat="47.9092879" lon="5.1352826" />
+      <trkpt lat="47.9089765" lon="5.1340364" />
+      <trkpt lat="47.9089285" lon="5.1337948" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409580</name>
+    <desc>gemeente=Ternat, osm_way_id=754409580, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9118464" lon="5.1187455" />
+      <trkpt lat="47.9116357" lon="5.1187382" />
+      <trkpt lat="47.9114090" lon="5.1187719" />
+      <trkpt lat="47.9111924" lon="5.1189118" />
+      <trkpt lat="47.9108143" lon="5.1193852" />
+      <trkpt lat="47.9099339" lon="5.1204912" />
+      <trkpt lat="47.9098578" lon="5.1205868" />
+      <trkpt lat="47.9093289" lon="5.1210129" />
+      <trkpt lat="47.9088744" lon="5.1212226" />
+      <trkpt lat="47.9083458" lon="5.1217080" />
+      <trkpt lat="47.9081031" lon="5.1217885" />
+      <trkpt lat="47.9077444" lon="5.1217845" />
+      <trkpt lat="47.9076703" lon="5.1217747" />
+      <trkpt lat="47.9076128" lon="5.1217626" />
+      <trkpt lat="47.9075481" lon="5.1217358" />
+      <trkpt lat="47.9074869" lon="5.1216942" />
+      <trkpt lat="47.9074243" lon="5.1216436" />
+      <trkpt lat="47.9073728" lon="5.1215775" />
+      <trkpt lat="47.9071205" lon="5.1211594" />
+      <trkpt lat="47.9068891" lon="5.1207501" />
+      <trkpt lat="47.9068139" lon="5.1206083" />
+      <trkpt lat="47.9067749" lon="5.1205140" />
+      <trkpt lat="47.9067435" lon="5.1204322" />
+      <trkpt lat="47.9066949" lon="5.1203021" />
+      <trkpt lat="47.9066356" lon="5.1200970" />
+      <trkpt lat="47.9065560" lon="5.1198385" />
+      <trkpt lat="47.9065142" lon="5.1197174" />
+      <trkpt lat="47.9064774" lon="5.1196530" />
+      <trkpt lat="47.9064396" lon="5.1196142" />
+      <trkpt lat="47.9064031" lon="5.1195984" />
+      <trkpt lat="47.9063627" lon="5.1195879" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409584</name>
+    <desc>gemeente=Ternat, osm_way_id=754409584, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9209891" lon="5.1265842" />
+      <trkpt lat="47.9226004" lon="5.1298447" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754409587</name>
+    <desc>gemeente=Ternat, osm_way_id=754409587, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9118135" lon="5.1316036" />
+      <trkpt lat="47.9116014" lon="5.1318437" />
+      <trkpt lat="47.9114756" lon="5.1320194" />
+      <trkpt lat="47.9113057" lon="5.1323077" />
+      <trkpt lat="47.9111672" lon="5.1326108" />
+      <trkpt lat="47.9110049" lon="5.1329638" />
+      <trkpt lat="47.9108826" lon="5.1332039" />
+      <trkpt lat="47.9107316" lon="5.1334453" />
+      <trkpt lat="47.9106800" lon="5.1336605" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 50-46</name>
+    <desc>gemeente=Ternat, osm_way_id=761197016, highway=path, surface=grass, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8711585" lon="4.1958721" />
+      <trkpt lat="50.8706810" lon="4.1963265" />
+      <trkpt lat="50.8704613" lon="4.1965439" />
+      <trkpt lat="50.8700439" lon="4.1969569" />
+      <trkpt lat="50.8694316" lon="4.1978415" />
+      <trkpt lat="50.8692166" lon="4.1983557" />
+      <trkpt lat="50.8689363" lon="4.1985337" />
+      <trkpt lat="50.8688645" lon="4.1986025" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 787554498</name>
+    <desc>gemeente=Ternat, osm_way_id=787554498, highway=path, surface=grass, smoothness=bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8752845" lon="4.1229822" />
+      <trkpt lat="50.8759340" lon="4.1226974" />
+      <trkpt lat="50.8760051" lon="4.1225539" />
+      <trkpt lat="50.8760537" lon="4.1225318" />
+      <trkpt lat="50.8767179" lon="4.1222298" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 844434177</name>
+    <desc>gemeente=Ternat, osm_way_id=844434177, highway=path, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8759837" lon="4.1258750" />
+      <trkpt lat="50.8759805" lon="4.1259690" />
+      <trkpt lat="50.8760003" lon="4.1260754" />
+      <trkpt lat="50.8760719" lon="4.1261782" />
+      <trkpt lat="50.8761984" lon="4.1262601" />
+      <trkpt lat="50.8762297" lon="4.1263150" />
+      <trkpt lat="50.8762403" lon="4.1263707" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rietstraat</name>
+    <desc>gemeente=Ternat, osm_way_id=844434197, highway=residential, surface=dirt, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8796660" lon="4.1181971" />
+      <trkpt lat="50.8796147" lon="4.1182534" />
+      <trkpt lat="50.8795366" lon="4.1183788" />
+      <trkpt lat="50.8794753" lon="4.1184775" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg nr. 51</name>
+    <desc>gemeente=Ternat, osm_way_id=860178870, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8718324" lon="4.1912073" />
+      <trkpt lat="50.8716560" lon="4.1916919" />
+      <trkpt lat="50.8715968" lon="4.1918716" />
+      <trkpt lat="50.8714850" lon="4.1921315" />
+      <trkpt lat="50.8715409" lon="4.1925046" />
+      <trkpt lat="50.8715866" lon="4.1927849" />
+      <trkpt lat="50.8715579" lon="4.1931228" />
+      <trkpt lat="50.8715729" lon="4.1934032" />
+      <trkpt lat="50.8716322" lon="4.1937413" />
+      <trkpt lat="50.8716755" lon="4.1938336" />
+      <trkpt lat="50.8717436" lon="4.1940293" />
+      <trkpt lat="50.8718462" lon="4.1943682" />
+      <trkpt lat="50.8719717" lon="4.1945779" />
+      <trkpt lat="50.8720986" lon="4.1947737" />
+      <trkpt lat="50.8721951" lon="4.1953370" />
+      <trkpt lat="50.8721765" lon="4.1959860" />
+      <trkpt lat="50.8719996" lon="4.1963482" />
+      <trkpt lat="50.8718980" lon="4.1965199" />
+      <trkpt lat="50.8717134" lon="4.1967825" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Voetweg nr. 75</name>
+    <desc>gemeente=Ternat, osm_way_id=872776997, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8861773" lon="4.1635723" />
+      <trkpt lat="50.8861505" lon="4.1632284" />
+      <trkpt lat="50.8861491" lon="4.1629694" />
+      <trkpt lat="50.8863580" lon="4.1625512" />
+      <trkpt lat="50.8865053" lon="4.1622286" />
+      <trkpt lat="50.8864183" lon="4.1617022" />
+      <trkpt lat="50.8863179" lon="4.1613731" />
+      <trkpt lat="50.8861344" lon="4.1611481" />
+      <trkpt lat="50.8859965" lon="4.1609698" />
+      <trkpt lat="50.8861290" lon="4.1604243" />
+      <trkpt lat="50.8863473" lon="4.1597875" />
+      <trkpt lat="50.8863299" lon="4.1594754" />
+      <trkpt lat="50.8864424" lon="4.1588704" />
+      <trkpt lat="50.8865214" lon="4.1585817" />
+      <trkpt lat="50.8865897" lon="4.1581657" />
+      <trkpt lat="50.8865710" lon="4.1580383" />
+      <trkpt lat="50.8862268" lon="4.1579237" />
+      <trkpt lat="50.8860058" lon="4.1578770" />
+      <trkpt lat="50.8856269" lon="4.1577602" />
+      <trkpt lat="50.8854809" lon="4.1577072" />
+      <trkpt lat="50.8853255" lon="4.1576117" />
+      <trkpt lat="50.8851488" lon="4.1575076" />
+      <trkpt lat="50.8850530" lon="4.1573998" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Voetweg nr. 75</name>
+    <desc>gemeente=Ternat, osm_way_id=872776998, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8865459" lon="4.1663225" />
+      <trkpt lat="50.8863795" lon="4.1662448" />
+      <trkpt lat="50.8862415" lon="4.1661790" />
+      <trkpt lat="50.8862670" lon="4.1659306" />
+      <trkpt lat="50.8863366" lon="4.1655676" />
+      <trkpt lat="50.8864036" lon="4.1652195" />
+      <trkpt lat="50.8864678" lon="4.1648565" />
+      <trkpt lat="50.8864839" lon="4.1647101" />
+      <trkpt lat="50.8864933" lon="4.1645933" />
+      <trkpt lat="50.8863969" lon="4.1643237" />
+      <trkpt lat="50.8862897" lon="4.1640074" />
+      <trkpt lat="50.8861987" lon="4.1637739" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 892412818</name>
+    <desc>gemeente=Ternat, osm_way_id=892412818, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8591677" lon="4.1619555" />
+      <trkpt lat="50.8591393" lon="4.1619528" />
+      <trkpt lat="50.8591049" lon="4.1619438" />
+      <trkpt lat="50.8590538" lon="4.1619116" />
+      <trkpt lat="50.8587318" lon="4.1614422" />
+      <trkpt lat="50.8583201" lon="4.1608180" />
+      <trkpt lat="50.8579853" lon="4.1604310" />
+      <trkpt lat="50.8574759" lon="4.1598272" />
+      <trkpt lat="50.8573610" lon="4.1596947" />
+      <trkpt lat="50.8570098" lon="4.1592616" />
+      <trkpt lat="50.8567787" lon="4.1591327" />
+      <trkpt lat="50.8563638" lon="4.1589569" />
+      <trkpt lat="50.8560054" lon="4.1588101" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 892421569</name>
+    <desc>gemeente=Ternat, osm_way_id=892421569, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8552094" lon="4.1583174" />
+      <trkpt lat="50.8551764" lon="4.1582074" />
+      <trkpt lat="50.8551298" lon="4.1581458" />
+      <trkpt lat="50.8550596" lon="4.1580841" />
+      <trkpt lat="50.8549918" lon="4.1580358" />
+      <trkpt lat="50.8549343" lon="4.1580170" />
+      <trkpt lat="50.8548775" lon="4.1580331" />
+      <trkpt lat="50.8548293" lon="4.1580559" />
+      <trkpt lat="50.8548841" lon="4.1583171" />
+      <trkpt lat="50.8549002" lon="4.1584485" />
+      <trkpt lat="50.8549028" lon="4.1585437" />
+      <trkpt lat="50.8548926" lon="4.1586483" />
+      <trkpt lat="50.8548849" lon="4.1586908" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 892421573</name>
+    <desc>gemeente=Ternat, osm_way_id=892421573, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8537896" lon="4.1577703" />
+      <trkpt lat="50.8535032" lon="4.1579497" />
+      <trkpt lat="50.8532674" lon="4.1580631" />
+      <trkpt lat="50.8531115" lon="4.1581468" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 892426906</name>
+    <desc>gemeente=Ternat, osm_way_id=892426906, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8562392" lon="4.1624342" />
+      <trkpt lat="50.8562730" lon="4.1621593" />
+      <trkpt lat="50.8564003" lon="4.1616563" />
+      <trkpt lat="50.8564932" lon="4.1615866" />
+      <trkpt lat="50.8568081" lon="4.1614177" />
+      <trkpt lat="50.8568521" lon="4.1613989" />
+      <trkpt lat="50.8568925" lon="4.1614195" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 908092049</name>
+    <desc>gemeente=Ternat, osm_way_id=908092049, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8498070" lon="4.1515671" />
+      <trkpt lat="50.8492237" lon="4.1522965" />
+      <trkpt lat="50.8479420" lon="4.1539576" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 16</name>
+    <desc>gemeente=Ternat, osm_way_id=908094446, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8699795" lon="4.1993862" />
+      <trkpt lat="50.8701627" lon="4.2001666" />
+      <trkpt lat="50.8701506" lon="4.2001945" />
+      <trkpt lat="50.8702478" lon="4.2005892" />
+      <trkpt lat="50.8702571" lon="4.2007956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 46</name>
+    <desc>gemeente=Ternat, osm_way_id=908094447, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8694316" lon="4.1978415" />
+      <trkpt lat="50.8695091" lon="4.1979354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 911307086</name>
+    <desc>gemeente=Ternat, osm_way_id=911307086, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8591677" lon="4.1619555" />
+      <trkpt lat="50.8591458" lon="4.1620655" />
+      <trkpt lat="50.8591272" lon="4.1621433" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 930278790</name>
+    <desc>gemeente=Ternat, osm_way_id=930278790, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8765286" lon="4.1512490" />
+      <trkpt lat="50.8765543" lon="4.1512039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 930278791</name>
+    <desc>gemeente=Ternat, osm_way_id=930278791, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8765543" lon="4.1512039" />
+      <trkpt lat="50.8768986" lon="4.1507280" />
+      <trkpt lat="50.8770336" lon="4.1503919" />
+      <trkpt lat="50.8776859" lon="4.1487405" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 971647333</name>
+    <desc>gemeente=Ternat, osm_way_id=971647333, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8702571" lon="4.2007956" />
+      <trkpt lat="50.8704301" lon="4.2014227" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 46</name>
+    <desc>gemeente=Ternat, osm_way_id=971647334, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8695091" lon="4.1979354" />
+      <trkpt lat="50.8695836" lon="4.1980389" />
+      <trkpt lat="50.8695885" lon="4.1981556" />
+      <trkpt lat="50.8696477" lon="4.1984100" />
+      <trkpt lat="50.8696077" lon="4.1986463" />
+      <trkpt lat="50.8697780" lon="4.1992492" />
+      <trkpt lat="50.8699795" lon="4.1993862" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 993388092</name>
+    <desc>gemeente=Ternat, osm_way_id=993388092, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8787260" lon="4.1496475" />
+      <trkpt lat="50.8789125" lon="4.1491806" />
+      <trkpt lat="50.8791011" lon="4.1487322" />
+      <trkpt lat="50.8792079" lon="4.1483738" />
+      <trkpt lat="50.8794711" lon="4.1472899" />
+      <trkpt lat="50.8796264" lon="4.1465641" />
+      <trkpt lat="50.8797405" lon="4.1455566" />
+      <trkpt lat="50.8791224" lon="4.1453133" />
+      <trkpt lat="50.8784753" lon="4.1450746" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006574588</name>
+    <desc>gemeente=Ternat, osm_way_id=1006574588, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8683832" lon="4.1306430" />
+      <trkpt lat="50.8683930" lon="4.1311933" />
+      <trkpt lat="50.8684090" lon="4.1320662" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010713732</name>
+    <desc>gemeente=Ternat, osm_way_id=1010713732, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8707566" lon="4.1652925" />
+      <trkpt lat="50.8706328" lon="4.1653579" />
+      <trkpt lat="50.8705313" lon="4.1653794" />
+      <trkpt lat="50.8703992" lon="4.1653633" />
+      <trkpt lat="50.8702537" lon="4.1653955" />
+      <trkpt lat="50.8701843" lon="4.1654491" />
+      <trkpt lat="50.8700743" lon="4.1655108" />
+      <trkpt lat="50.8699998" lon="4.1655377" />
+      <trkpt lat="50.8698976" lon="4.1655859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010749634</name>
+    <desc>gemeente=Ternat, osm_way_id=1010749634, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8771500" lon="4.1926484" />
+      <trkpt lat="50.8772829" lon="4.1928050" />
+      <trkpt lat="50.8773277" lon="4.1931215" />
+      <trkpt lat="50.8775697" lon="4.1929337" />
+      <trkpt lat="50.8778118" lon="4.1927285" />
+      <trkpt lat="50.8778245" lon="4.1927044" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010749635</name>
+    <desc>gemeente=Ternat, osm_way_id=1010749635, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8777082" lon="4.1920031" />
+      <trkpt lat="50.8774332" lon="4.1921264" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010749636</name>
+    <desc>gemeente=Ternat, osm_way_id=1010749636, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8775697" lon="4.1929337" />
+      <trkpt lat="50.8775630" lon="4.1929083" />
+      <trkpt lat="50.8774332" lon="4.1921264" />
+      <trkpt lat="50.8772718" lon="4.1911538" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010749637</name>
+    <desc>gemeente=Ternat, osm_way_id=1010749637, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8766558" lon="4.1923316" />
+      <trkpt lat="50.8770290" lon="4.1921948" />
+      <trkpt lat="50.8770518" lon="4.1921901" />
+      <trkpt lat="50.8770825" lon="4.1921701" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1053588070</name>
+    <desc>gemeente=Ternat, osm_way_id=1053588070, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8722884" lon="4.1676337" />
+      <trkpt lat="50.8721733" lon="4.1676337" />
+      <trkpt lat="50.8721090" lon="4.1677839" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Route de Bugnières</name>
+    <desc>gemeente=Ternat, osm_way_id=1090558789, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9063627" lon="5.1195879" />
+      <trkpt lat="47.9063164" lon="5.1196074" />
+      <trkpt lat="47.9062733" lon="5.1196356" />
+      <trkpt lat="47.9062377" lon="5.1196843" />
+      <trkpt lat="47.9062113" lon="5.1197402" />
+      <trkpt lat="47.9061960" lon="5.1198193" />
+      <trkpt lat="47.9061972" lon="5.1199082" />
+      <trkpt lat="47.9062122" lon="5.1200044" />
+      <trkpt lat="47.9062376" lon="5.1200973" />
+      <trkpt lat="47.9066581" lon="5.1216057" />
+      <trkpt lat="47.9069242" lon="5.1225713" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1126726363</name>
+    <desc>gemeente=Ternat, osm_way_id=1126726363, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9167896" lon="5.1388698" />
+      <trkpt lat="47.9168723" lon="5.1388791" />
+      <trkpt lat="47.9169982" lon="5.1388577" />
+      <trkpt lat="47.9171851" lon="5.1387799" />
+      <trkpt lat="47.9183320" lon="5.1382837" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132467667</name>
+    <desc>gemeente=Ternat, osm_way_id=1132467667, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8701506" lon="4.2001945" />
+      <trkpt lat="50.8695647" lon="4.2007363" />
+      <trkpt lat="50.8695546" lon="4.2008302" />
+      <trkpt lat="50.8695529" lon="4.2010903" />
+      <trkpt lat="50.8696274" lon="4.2013344" />
+      <trkpt lat="50.8697374" lon="4.2013827" />
+      <trkpt lat="50.8698170" lon="4.2016134" />
+      <trkpt lat="50.8698847" lon="4.2018414" />
+      <trkpt lat="50.8699287" lon="4.2019379" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132959092</name>
+    <desc>gemeente=Ternat, osm_way_id=1132959092, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8724742" lon="4.1443057" />
+      <trkpt lat="50.8724338" lon="4.1443509" />
+      <trkpt lat="50.8724008" lon="4.1443536" />
+      <trkpt lat="50.8723805" lon="4.1443482" />
+      <trkpt lat="50.8723348" lon="4.1443898" />
+      <trkpt lat="50.8720470" lon="4.1447680" />
+      <trkpt lat="50.8720293" lon="4.1447814" />
+      <trkpt lat="50.8720123" lon="4.1447559" />
+      <trkpt lat="50.8719235" lon="4.1445923" />
+      <trkpt lat="50.8718930" lon="4.1445386" />
+      <trkpt lat="50.8718685" lon="4.1445360" />
+      <trkpt lat="50.8717001" lon="4.1447934" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1135197913</name>
+    <desc>gemeente=Ternat, osm_way_id=1135197913, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8865237" lon="4.1497522" />
+      <trkpt lat="50.8859104" lon="4.1511003" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1135264999</name>
+    <desc>gemeente=Ternat, osm_way_id=1135264999, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8720039" lon="4.1830753" />
+      <trkpt lat="50.8719599" lon="4.1831088" />
+      <trkpt lat="50.8718566" lon="4.1833287" />
+      <trkpt lat="50.8716450" lon="4.1845626" />
+      <trkpt lat="50.8716891" lon="4.1848630" />
+      <trkpt lat="50.8716911" lon="4.1851084" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1146952201</name>
+    <desc>gemeente=Ternat, osm_way_id=1146952201, highway=path</desc>
+    <trkseg>
+      <trkpt lat="47.9225874" lon="5.1106955" />
+      <trkpt lat="47.9270346" lon="5.1159732" />
+      <trkpt lat="47.9273452" lon="5.1166255" />
+      <trkpt lat="47.9281274" lon="5.1189944" />
+      <trkpt lat="47.9289440" lon="5.1196982" />
+      <trkpt lat="47.9314400" lon="5.1212088" />
+      <trkpt lat="47.9316076" lon="5.1213421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1146952202</name>
+    <desc>gemeente=Ternat, osm_way_id=1146952202, highway=path</desc>
+    <trkseg>
+      <trkpt lat="47.9316076" lon="5.1213421" />
+      <trkpt lat="47.9320990" lon="5.1218816" />
+      <trkpt lat="47.9326447" lon="5.1222235" />
+      <trkpt lat="47.9330536" lon="5.1224309" />
+      <trkpt lat="47.9342497" lon="5.1226025" />
+      <trkpt lat="47.9339047" lon="5.1248341" />
+      <trkpt lat="47.9321565" lon="5.1350995" />
+      <trkpt lat="47.9323060" lon="5.1352711" />
+      <trkpt lat="47.9309603" lon="5.1454335" />
+      <trkpt lat="47.9304197" lon="5.1470471" />
+      <trkpt lat="47.9280288" lon="5.1558678" />
+      <trkpt lat="47.9315767" lon="5.1582956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 53</name>
+    <desc>gemeente=Ternat, osm_way_id=1149376699, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8716911" lon="4.1851084" />
+      <trkpt lat="50.8717503" lon="4.1853009" />
+      <trkpt lat="50.8717557" lon="4.1857362" />
+      <trkpt lat="50.8717309" lon="4.1863963" />
+      <trkpt lat="50.8717386" lon="4.1869233" />
+      <trkpt lat="50.8719390" lon="4.1878681" />
+      <trkpt lat="50.8719753" lon="4.1880734" />
+      <trkpt lat="50.8720171" lon="4.1882668" />
+      <trkpt lat="50.8720312" lon="4.1883319" />
+      <trkpt lat="50.8722211" lon="4.1891247" />
+      <trkpt lat="50.8724024" lon="4.1896610" />
+      <trkpt lat="50.8727466" lon="4.1903283" />
+      <trkpt lat="50.8726985" lon="4.1904462" />
+      <trkpt lat="50.8725199" lon="4.1912672" />
+      <trkpt lat="50.8721267" lon="4.1918673" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Marktplein</name>
+    <desc>gemeente=Ternat, osm_way_id=1151175469, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8707877" lon="4.1787327" />
+      <trkpt lat="50.8708412" lon="4.1787204" />
+      <trkpt lat="50.8711093" lon="4.1783935" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1175541359</name>
+    <desc>gemeente=Ternat, osm_way_id=1175541359, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8734631" lon="4.1640273" />
+      <trkpt lat="50.8734369" lon="4.1639853" />
+      <trkpt lat="50.8730707" lon="4.1647855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tweenagelbaen (Voetweg 18)</name>
+    <desc>gemeente=Ternat, osm_way_id=1247544938, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8660150" lon="4.1340981" />
+      <trkpt lat="50.8662945" lon="4.1338688" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tweenagelbaen (Voetweg 18)</name>
+    <desc>gemeente=Ternat, osm_way_id=1247544939, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8660150" lon="4.1340981" />
+      <trkpt lat="50.8649654" lon="4.1351375" />
+      <trkpt lat="50.8642633" lon="4.1358268" />
+      <trkpt lat="50.8641245" lon="4.1359864" />
+      <trkpt lat="50.8639332" lon="4.1362982" />
+      <trkpt lat="50.8637550" lon="4.1366315" />
+      <trkpt lat="50.8634697" lon="4.1372021" />
+      <trkpt lat="50.8632928" lon="4.1375455" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tweenagelbaen (Voetweg 18)</name>
+    <desc>gemeente=Ternat, osm_way_id=1247544940, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8626082" lon="4.1380861" />
+      <trkpt lat="50.8628599" lon="4.1380175" />
+      <trkpt lat="50.8631134" lon="4.1378070" />
+      <trkpt lat="50.8632928" lon="4.1375455" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1261867567</name>
+    <desc>gemeente=Ternat, osm_way_id=1261867567, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8779798" lon="4.1290956" />
+      <trkpt lat="50.8779533" lon="4.1289101" />
+      <trkpt lat="50.8779289" lon="4.1287146" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1261868249</name>
+    <desc>gemeente=Ternat, osm_way_id=1261868249, highway=path, surface=fine_gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8730227" lon="4.1610664" />
+      <trkpt lat="50.8724544" lon="4.1606173" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1274881902</name>
+    <desc>gemeente=Ternat, osm_way_id=1274881902, highway=path, surface=unpaved, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8721962" lon="4.1872543" />
+      <trkpt lat="50.8721820" lon="4.1874077" />
+      <trkpt lat="50.8719390" lon="4.1878681" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1287361628</name>
+    <desc>gemeente=Ternat, osm_way_id=1287361628, highway=path, surface=woodchips, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8688878" lon="4.1794641" />
+      <trkpt lat="50.8694848" lon="4.1802643" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294957686</name>
+    <desc>gemeente=Ternat, osm_way_id=1294957686, highway=track, surface=dirt, tracktype=grade3, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8651555" lon="4.1383569" />
+      <trkpt lat="50.8657766" lon="4.1404309" />
+      <trkpt lat="50.8667761" lon="4.1433261" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294958856</name>
+    <desc>gemeente=Ternat, osm_way_id=1294958856, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8660872" lon="4.1483156" />
+      <trkpt lat="50.8664344" lon="4.1484423" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294959511</name>
+    <desc>gemeente=Ternat, osm_way_id=1294959511, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8680574" lon="4.1462370" />
+      <trkpt lat="50.8680398" lon="4.1462980" />
+      <trkpt lat="50.8677689" lon="4.1473709" />
+      <trkpt lat="50.8676327" lon="4.1488619" />
+      <trkpt lat="50.8676359" lon="4.1489289" />
+      <trkpt lat="50.8674962" lon="4.1502123" />
+      <trkpt lat="50.8674803" lon="4.1503374" />
+      <trkpt lat="50.8674250" lon="4.1508345" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294959681</name>
+    <desc>gemeente=Ternat, osm_way_id=1294959681, highway=path, surface=wood, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8674250" lon="4.1508345" />
+      <trkpt lat="50.8672814" lon="4.1521238" />
+      <trkpt lat="50.8672472" lon="4.1525169" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294959813</name>
+    <desc>gemeente=Ternat, osm_way_id=1294959813, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8672472" lon="4.1525169" />
+      <trkpt lat="50.8672272" lon="4.1527461" />
+      <trkpt lat="50.8673220" lon="4.1528516" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294961311</name>
+    <desc>gemeente=Ternat, osm_way_id=1294961311, highway=footway, surface=fine_gravel, smoothness=intermediate, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8697200" lon="4.1494115" />
+      <trkpt lat="50.8697200" lon="4.1495725" />
+      <trkpt lat="50.8697323" lon="4.1496432" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294963681</name>
+    <desc>gemeente=Ternat, osm_way_id=1294963681, highway=path, surface=pebblestone, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8738236" lon="4.1458774" />
+      <trkpt lat="50.8741740" lon="4.1455159" />
+      <trkpt lat="50.8747902" lon="4.1448770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1294964439</name>
+    <desc>gemeente=Ternat, osm_way_id=1294964439, highway=path, surface=pebblestone, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8758958" lon="4.1460027" />
+      <trkpt lat="50.8760660" lon="4.1462097" />
+      <trkpt lat="50.8762232" lon="4.1464154" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Steenkappersstraat</name>
+    <desc>gemeente=Ternat, osm_way_id=1324657690, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8855611" lon="4.1664256" />
+      <trkpt lat="50.8855496" lon="4.1664918" />
+      <trkpt lat="50.8855457" lon="4.1665633" />
+      <trkpt lat="50.8855480" lon="4.1666644" />
+      <trkpt lat="50.8855566" lon="4.1668566" />
+      <trkpt lat="50.8855853" lon="4.1673668" />
+      <trkpt lat="50.8855978" lon="4.1676244" />
+      <trkpt lat="50.8856141" lon="4.1678968" />
+      <trkpt lat="50.8856172" lon="4.1679756" />
+      <trkpt lat="50.8856149" lon="4.1680175" />
+      <trkpt lat="50.8855812" lon="4.1682389" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1328867464</name>
+    <desc>gemeente=Ternat, osm_way_id=1328867464, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9209842" lon="5.1510891" />
+      <trkpt lat="47.9211502" lon="5.1508326" />
+      <trkpt lat="47.9216367" lon="5.1487115" />
+      <trkpt lat="47.9251574" lon="5.1378057" />
+      <trkpt lat="47.9237155" lon="5.1375371" />
+      <trkpt lat="47.9239566" lon="5.1359986" />
+      <trkpt lat="47.9242317" lon="5.1353000" />
+      <trkpt lat="47.9258760" lon="5.1334811" />
+      <trkpt lat="47.9248716" lon="5.1287300" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1345148361</name>
+    <desc>gemeente=Ternat, osm_way_id=1345148361, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8735553" lon="4.1653670" />
+      <trkpt lat="50.8730806" lon="4.1648554" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1349222358</name>
+    <desc>gemeente=Ternat, osm_way_id=1349222358, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8822875" lon="4.1170418" />
+      <trkpt lat="50.8822827" lon="4.1167760" />
+      <trkpt lat="50.8822482" lon="4.1165765" />
+      <trkpt lat="50.8822496" lon="4.1162422" />
+      <trkpt lat="50.8822438" lon="4.1162183" />
+      <trkpt lat="50.8822307" lon="4.1161960" />
+      <trkpt lat="50.8822176" lon="4.1161852" />
+      <trkpt lat="50.8822020" lon="4.1161798" />
+      <trkpt lat="50.8821275" lon="4.1161933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1349222363</name>
+    <desc>gemeente=Ternat, osm_way_id=1349222363, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8822827" lon="4.1167760" />
+      <trkpt lat="50.8822925" lon="4.1167587" />
+      <trkpt lat="50.8822947" lon="4.1165200" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1359388894</name>
+    <desc>gemeente=Ternat, osm_way_id=1359388894, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8752643" lon="4.1452344" />
+      <trkpt lat="50.8752858" lon="4.1451824" />
+      <trkpt lat="50.8755532" lon="4.1452427" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1359388895</name>
+    <desc>gemeente=Ternat, osm_way_id=1359388895, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8752028" lon="4.1454720" />
+      <trkpt lat="50.8750979" lon="4.1452521" />
+      <trkpt lat="50.8750285" lon="4.1451824" />
+      <trkpt lat="50.8749743" lon="4.1451730" />
+      <trkpt lat="50.8749100" lon="4.1451998" />
+      <trkpt lat="50.8748355" lon="4.1452803" />
+      <trkpt lat="50.8748186" lon="4.1454157" />
+      <trkpt lat="50.8748482" lon="4.1456303" />
+      <trkpt lat="50.8749100" lon="4.1456652" />
+      <trkpt lat="50.8749896" lon="4.1456598" />
+      <trkpt lat="50.8750284" lon="4.1456986" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1359388896</name>
+    <desc>gemeente=Ternat, osm_way_id=1359388896, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8752916" lon="4.1452677" />
+      <trkpt lat="50.8752028" lon="4.1454720" />
+      <trkpt lat="50.8751537" lon="4.1455954" />
+      <trkpt lat="50.8750691" lon="4.1456330" />
+      <trkpt lat="50.8750284" lon="4.1456986" />
+      <trkpt lat="50.8749709" lon="4.1457912" />
+      <trkpt lat="50.8748660" lon="4.1461641" />
+      <trkpt lat="50.8747848" lon="4.1463572" />
+      <trkpt lat="50.8747442" lon="4.1466039" />
+      <trkpt lat="50.8747289" lon="4.1468507" />
+      <trkpt lat="50.8746934" lon="4.1469821" />
+      <trkpt lat="50.8746291" lon="4.1469768" />
+      <trkpt lat="50.8745664" lon="4.1468400" />
+      <trkpt lat="50.8745986" lon="4.1464323" />
+      <trkpt lat="50.8746121" lon="4.1461641" />
+      <trkpt lat="50.8747018" lon="4.1459146" />
+      <trkpt lat="50.8747221" lon="4.1456357" />
+      <trkpt lat="50.8747171" lon="4.1453969" />
+      <trkpt lat="50.8747645" lon="4.1451609" />
+      <trkpt lat="50.8747902" lon="4.1448770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1381511191</name>
+    <desc>gemeente=Ternat, osm_way_id=1381511191, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8799087" lon="4.1364919" />
+      <trkpt lat="50.8800745" lon="4.1365330" />
+      <trkpt lat="50.8801104" lon="4.1365007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1412111164</name>
+    <desc>gemeente=Ternat, osm_way_id=1412111164, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8817091" lon="4.1338849" />
+      <trkpt lat="50.8817808" lon="4.1339531" />
+      <trkpt lat="50.8819436" lon="4.1341092" />
+      <trkpt lat="50.8821168" lon="4.1342852" />
+      <trkpt lat="50.8823573" lon="4.1345177" />
+      <trkpt lat="50.8825457" lon="4.1347039" />
+      <trkpt lat="50.8828002" lon="4.1349708" />
+      <trkpt lat="50.8828297" lon="4.1350015" />
+      <trkpt lat="50.8828694" lon="4.1350444" />
+      <trkpt lat="50.8830720" lon="4.1352556" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1424653551</name>
+    <desc>gemeente=Ternat, osm_way_id=1424653551, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8747871" lon="4.1660996" />
+      <trkpt lat="50.8747785" lon="4.1662507" />
+      <trkpt lat="50.8747492" lon="4.1666760" />
+      <trkpt lat="50.8747362" lon="4.1668280" />
+      <trkpt lat="50.8747402" lon="4.1668590" />
+      <trkpt lat="50.8747655" lon="4.1668783" />
+      <trkpt lat="50.8747907" lon="4.1668886" />
+      <trkpt lat="50.8748338" lon="4.1668950" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1468778557</name>
+    <desc>gemeente=Ternat, osm_way_id=1468778557, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8706348" lon="4.1909844" />
+      <trkpt lat="50.8705668" lon="4.1910884" />
+      <trkpt lat="50.8704873" lon="4.1912171" />
+      <trkpt lat="50.8704466" lon="4.1913164" />
+      <trkpt lat="50.8704111" lon="4.1913512" />
+      <trkpt lat="50.8703459" lon="4.1913284" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1468778558</name>
+    <desc>gemeente=Ternat, osm_way_id=1468778558, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8711959" lon="4.1903840" />
+      <trkpt lat="50.8712468" lon="4.1900722" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1468778559</name>
+    <desc>gemeente=Ternat, osm_way_id=1468778559, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8714707" lon="4.1907719" />
+      <trkpt lat="50.8712608" lon="4.1914961" />
+      <trkpt lat="50.8711897" lon="4.1917214" />
+      <trkpt lat="50.8711525" lon="4.1917911" />
+      <trkpt lat="50.8711102" lon="4.1918018" />
+      <trkpt lat="50.8706599" lon="4.1910455" />
+      <trkpt lat="50.8706348" lon="4.1909844" />
+      <trkpt lat="50.8706091" lon="4.1909221" />
+      <trkpt lat="50.8706447" lon="4.1907209" />
+      <trkpt lat="50.8707022" lon="4.1904581" />
+      <trkpt lat="50.8707225" lon="4.1902944" />
+      <trkpt lat="50.8707242" lon="4.1902006" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1468778560</name>
+    <desc>gemeente=Ternat, osm_way_id=1468778560, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8706041" lon="4.1900702" />
+      <trkpt lat="50.8707242" lon="4.1902006" />
+      <trkpt lat="50.8707750" lon="4.1901684" />
+      <trkpt lat="50.8709341" lon="4.1900262" />
+      <trkpt lat="50.8710086" lon="4.1900691" />
+      <trkpt lat="50.8711959" lon="4.1903840" />
+      <trkpt lat="50.8713133" lon="4.1905814" />
+      <trkpt lat="50.8714707" lon="4.1907719" />
+      <trkpt lat="50.8715956" lon="4.1906830" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1468778561</name>
+    <desc>gemeente=Ternat, osm_way_id=1468778561, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8717078" lon="4.1886704" />
+      <trkpt lat="50.8715299" lon="4.1889667" />
+      <trkpt lat="50.8714318" lon="4.1891867" />
+      <trkpt lat="50.8713319" lon="4.1893449" />
+      <trkpt lat="50.8712871" lon="4.1893943" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1492612790</name>
+    <desc>gemeente=Ternat, osm_way_id=1492612790, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8766905" lon="4.1220250" />
+      <trkpt lat="50.8765060" lon="4.1220081" />
+      <trkpt lat="50.8763698" lon="4.1220094" />
+      <trkpt lat="50.8762742" lon="4.1220939" />
+      <trkpt lat="50.8760973" lon="4.1222870" />
+      <trkpt lat="50.8760355" lon="4.1224051" />
+      <trkpt lat="50.8760537" lon="4.1225318" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1539456873</name>
+    <desc>gemeente=Ternat, osm_way_id=1539456873, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9104494" lon="5.1231263" />
+      <trkpt lat="47.9103541" lon="5.1234782" />
+      <trkpt lat="47.9102261" lon="5.1237783" />
+      <trkpt lat="47.9100556" lon="5.1240791" />
+      <trkpt lat="47.9099010" lon="5.1246638" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1539456874</name>
+    <desc>gemeente=Ternat, osm_way_id=1539456874, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9179560" lon="5.1155365" />
+      <trkpt lat="47.9176291" lon="5.1157933" />
+      <trkpt lat="47.9159897" lon="5.1167321" />
+      <trkpt lat="47.9143358" lon="5.1177835" />
+      <trkpt lat="47.9119484" lon="5.1187062" />
+      <trkpt lat="47.9118464" lon="5.1187455" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1539456875</name>
+    <desc>gemeente=Ternat, osm_way_id=1539456875, highway=track</desc>
+    <trkseg>
+      <trkpt lat="47.9225874" lon="5.1106955" />
+      <trkpt lat="47.9225265" lon="5.1109453" />
+      <trkpt lat="47.9214345" lon="5.1121059" />
+      <trkpt lat="47.9199983" lon="5.1136234" />
+      <trkpt lat="47.9193189" lon="5.1139989" />
+      <trkpt lat="47.9189108" lon="5.1143557" />
+      <trkpt lat="47.9179560" lon="5.1155365" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1556446674</name>
+    <desc>gemeente=Ternat, osm_way_id=1556446674, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8720171" lon="4.1882668" />
+      <trkpt lat="50.8717940" lon="4.1885269" />
+      <trkpt lat="50.8717509" lon="4.1885986" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1556446675</name>
+    <desc>gemeente=Ternat, osm_way_id=1556446675, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8717509" lon="4.1885986" />
+      <trkpt lat="50.8717078" lon="4.1886704" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1564637949</name>
+    <desc>gemeente=Ternat, osm_way_id=1564637949, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8709263" lon="4.1614153" />
+      <trkpt lat="50.8708900" lon="4.1616407" />
+      <trkpt lat="50.8708954" lon="4.1616743" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1575108456</name>
+    <desc>gemeente=Ternat, osm_way_id=1575108456, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8613266" lon="4.1574935" />
+      <trkpt lat="50.8612858" lon="4.1574488" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1581957721</name>
+    <desc>gemeente=Ternat, osm_way_id=1581957721, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8829688" lon="4.1947776" />
+      <trkpt lat="50.8830097" lon="4.1947845" />
+      <trkpt lat="50.8832190" lon="4.1948945" />
+    </trkseg>
+  </trk>
+</gpx>

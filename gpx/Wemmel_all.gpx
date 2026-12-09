@@ -1,0 +1,2540 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Way 24806192</name>
+    <desc>gemeente=Wemmel, osm_way_id=24806192, highway=track, surface=earth, tracktype=grade4, smoothness=very_horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8926201" lon="4.3034909" />
+      <trkpt lat="50.8923841" lon="4.3028367" />
+      <trkpt lat="50.8922423" lon="4.3023585" />
+      <trkpt lat="50.8921783" lon="4.3020716" />
+      <trkpt lat="50.8920684" lon="4.3016584" />
+      <trkpt lat="50.8920539" lon="4.3015779" />
+      <trkpt lat="50.8919206" lon="4.3010149" />
+      <trkpt lat="50.8918415" lon="4.3006858" />
+      <trkpt lat="50.8918237" lon="4.3004658" />
+      <trkpt lat="50.8917746" lon="4.3002830" />
+      <trkpt lat="50.8917222" lon="4.3000709" />
+      <trkpt lat="50.8916726" lon="4.2998532" />
+      <trkpt lat="50.8916058" lon="4.2995942" />
+      <trkpt lat="50.8915518" lon="4.2993584" />
+      <trkpt lat="50.8915033" lon="4.2990769" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 24904598</name>
+    <desc>gemeente=Wemmel, osm_way_id=24904598, highway=footway, surface=gravel, tracktype=grade2, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.9272654" lon="4.3288580" />
+      <trkpt lat="50.9272151" lon="4.3289212" />
+      <trkpt lat="50.9270692" lon="4.3291094" />
+      <trkpt lat="50.9268799" lon="4.3293240" />
+      <trkpt lat="50.9267529" lon="4.3293690" />
+      <trkpt lat="50.9266511" lon="4.3293744" />
+      <trkpt lat="50.9265387" lon="4.3293482" />
+      <trkpt lat="50.9264017" lon="4.3292865" />
+      <trkpt lat="50.9262732" lon="4.3292034" />
+      <trkpt lat="50.9261764" lon="4.3292183" />
+      <trkpt lat="50.9260729" lon="4.3292811" />
+      <trkpt lat="50.9259845" lon="4.3293857" />
+      <trkpt lat="50.9258282" lon="4.3297081" />
+      <trkpt lat="50.9257318" lon="4.3300135" />
+      <trkpt lat="50.9257060" lon="4.3304179" />
+      <trkpt lat="50.9257103" lon="4.3305450" />
+      <trkpt lat="50.9256974" lon="4.3307537" />
+      <trkpt lat="50.9257009" lon="4.3310304" />
+      <trkpt lat="50.9257202" lon="4.3312938" />
+      <trkpt lat="50.9257445" lon="4.3316409" />
+      <trkpt lat="50.9257322" lon="4.3318319" />
+      <trkpt lat="50.9256967" lon="4.3319982" />
+      <trkpt lat="50.9256267" lon="4.3321612" />
+      <trkpt lat="50.9253011" lon="4.3326247" />
+      <trkpt lat="50.9251829" lon="4.3324231" />
+      <trkpt lat="50.9250105" lon="4.3320737" />
+      <trkpt lat="50.9246975" lon="4.3313920" />
+      <trkpt lat="50.9246431" lon="4.3312725" />
+      <trkpt lat="50.9246114" lon="4.3311921" />
+      <trkpt lat="50.9244365" lon="4.3307573" />
+      <trkpt lat="50.9242737" lon="4.3303091" />
+      <trkpt lat="50.9241137" lon="4.3297602" />
+      <trkpt lat="50.9239867" lon="4.3291992" />
+      <trkpt lat="50.9238764" lon="4.3285210" />
+      <trkpt lat="50.9238296" lon="4.3280364" />
+      <trkpt lat="50.9238133" lon="4.3278193" />
+      <trkpt lat="50.9238137" lon="4.3275934" />
+      <trkpt lat="50.9238391" lon="4.3271201" />
+      <trkpt lat="50.9239312" lon="4.3265922" />
+      <trkpt lat="50.9240272" lon="4.3261805" />
+      <trkpt lat="50.9242837" lon="4.3252650" />
+      <trkpt lat="50.9245751" lon="4.3245518" />
+      <trkpt lat="50.9248084" lon="4.3239409" />
+      <trkpt lat="50.9250849" lon="4.3233025" />
+      <trkpt lat="50.9252631" lon="4.3229149" />
+      <trkpt lat="50.9256211" lon="4.3222003" />
+      <trkpt lat="50.9259393" lon="4.3216069" />
+      <trkpt lat="50.9260491" lon="4.3214149" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 26 - Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=27206355, highway=track, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9136416" lon="4.3174745" />
+      <trkpt lat="50.9132554" lon="4.3183499" />
+      <trkpt lat="50.9131804" lon="4.3185062" />
+      <trkpt lat="50.9131159" lon="4.3186120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 39</name>
+    <desc>gemeente=Wemmel, osm_way_id=27206727, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9106670" lon="4.3168088" />
+      <trkpt lat="50.9106360" lon="4.3167844" />
+      <trkpt lat="50.9103742" lon="4.3164586" />
+      <trkpt lat="50.9101394" lon="4.3161782" />
+      <trkpt lat="50.9100499" lon="4.3160762" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 17 - Ronkel</name>
+    <desc>gemeente=Wemmel, osm_way_id=29453936, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8985060" lon="4.3086412" />
+      <trkpt lat="50.8985012" lon="4.3086789" />
+      <trkpt lat="50.8984884" lon="4.3087214" />
+      <trkpt lat="50.8984505" lon="4.3088064" />
+      <trkpt lat="50.8975567" lon="4.3101224" />
+      <trkpt lat="50.8969835" lon="4.3111034" />
+      <trkpt lat="50.8968394" lon="4.3113031" />
+      <trkpt lat="50.8965292" lon="4.3117937" />
+      <trkpt lat="50.8965408" lon="4.3119476" />
+      <trkpt lat="50.8965440" lon="4.3119924" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 12 - Obbergen</name>
+    <desc>gemeente=Wemmel, osm_way_id=33428203, highway=track, surface=concrete:lanes, tracktype=grade1, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8935035" lon="4.2931885" />
+      <trkpt lat="50.8935382" lon="4.2933241" />
+      <trkpt lat="50.8937620" lon="4.2937903" />
+      <trkpt lat="50.8939192" lon="4.2941647" />
+      <trkpt lat="50.8941260" lon="4.2946808" />
+      <trkpt lat="50.8942128" lon="4.2948953" />
+      <trkpt lat="50.8942753" lon="4.2951139" />
+      <trkpt lat="50.8943131" lon="4.2952930" />
+      <trkpt lat="50.8943534" lon="4.2955820" />
+      <trkpt lat="50.8943711" lon="4.2957010" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 12bis - Zijp</name>
+    <desc>gemeente=Wemmel, osm_way_id=52288907, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9157734" lon="4.3286331" />
+      <trkpt lat="50.9158064" lon="4.3285643" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 12bis - Zijp</name>
+    <desc>gemeente=Wemmel, osm_way_id=52288909, highway=track, surface=ground, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9158064" lon="4.3285643" />
+      <trkpt lat="50.9159132" lon="4.3283901" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=52345429, highway=unclassified, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9148559" lon="4.3139456" />
+      <trkpt lat="50.9144598" lon="4.3153777" />
+      <trkpt lat="50.9144207" lon="4.3154957" />
+      <trkpt lat="50.9143719" lon="4.3156331" />
+      <trkpt lat="50.9138516" lon="4.3169567" />
+      <trkpt lat="50.9137097" lon="4.3173076" />
+      <trkpt lat="50.9136416" lon="4.3174745" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rue de Releghem - Relegemstraat</name>
+    <desc>gemeente=Wemmel, osm_way_id=53556123, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8899571" lon="4.3045613" />
+      <trkpt lat="50.8899688" lon="4.3044472" />
+      <trkpt lat="50.8900099" lon="4.3039991" />
+      <trkpt lat="50.8900132" lon="4.3038501" />
+      <trkpt lat="50.8900207" lon="4.3037031" />
+      <trkpt lat="50.8900799" lon="4.3034586" />
+      <trkpt lat="50.8901077" lon="4.3033321" />
+      <trkpt lat="50.8901574" lon="4.3031863" />
+      <trkpt lat="50.8902559" lon="4.3027774" />
+      <trkpt lat="50.8903603" lon="4.3022450" />
+      <trkpt lat="50.8904306" lon="4.3022037" />
+      <trkpt lat="50.8904887" lon="4.3021806" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 53556192</name>
+    <desc>gemeente=Wemmel, osm_way_id=53556192, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8891238" lon="4.3034933" />
+      <trkpt lat="50.8900799" lon="4.3034586" />
+      <trkpt lat="50.8905992" lon="4.3038510" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 53556209</name>
+    <desc>gemeente=Wemmel, osm_way_id=53556209, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8884576" lon="4.3016371" />
+      <trkpt lat="50.8885632" lon="4.3016921" />
+      <trkpt lat="50.8903773" lon="4.3016856" />
+      <trkpt lat="50.8904676" lon="4.3016869" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schapenweg - Chemin des Moutons</name>
+    <desc>gemeente=Wemmel, osm_way_id=53556218, highway=track, surface=unpaved, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.8909828" lon="4.3074317" />
+      <trkpt lat="50.8909750" lon="4.3073247" />
+      <trkpt lat="50.8909585" lon="4.3068373" />
+      <trkpt lat="50.8909723" lon="4.3063752" />
+      <trkpt lat="50.8909743" lon="4.3061801" />
+      <trkpt lat="50.8909761" lon="4.3060808" />
+      <trkpt lat="50.8909738" lon="4.3057619" />
+      <trkpt lat="50.8909128" lon="4.3053718" />
+      <trkpt lat="50.8908451" lon="4.3050283" />
+      <trkpt lat="50.8907658" lon="4.3047913" />
+      <trkpt lat="50.8907016" lon="4.3044784" />
+      <trkpt lat="50.8906278" lon="4.3041233" />
+      <trkpt lat="50.8906118" lon="4.3040002" />
+      <trkpt lat="50.8905992" lon="4.3038510" />
+      <trkpt lat="50.8905960" lon="4.3037324" />
+      <trkpt lat="50.8905977" lon="4.3033786" />
+      <trkpt lat="50.8905823" lon="4.3030766" />
+      <trkpt lat="50.8905500" lon="4.3026759" />
+      <trkpt lat="50.8905367" lon="4.3025250" />
+      <trkpt lat="50.8904887" lon="4.3021806" />
+      <trkpt lat="50.8904676" lon="4.3016869" />
+      <trkpt lat="50.8904297" lon="4.3012014" />
+      <trkpt lat="50.8904302" lon="4.3010565" />
+      <trkpt lat="50.8904251" lon="4.3010009" />
+      <trkpt lat="50.8904172" lon="4.3009565" />
+      <trkpt lat="50.8904029" lon="4.3009145" />
+      <trkpt lat="50.8903757" lon="4.3008697" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 64422708</name>
+    <desc>gemeente=Wemmel, osm_way_id=64422708, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9124004" lon="4.3010791" />
+      <trkpt lat="50.9128094" lon="4.3008926" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Wemmel, osm_way_id=64422715, highway=track, surface=cobblestone, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9179877" lon="4.3022091" />
+      <trkpt lat="50.9178885" lon="4.3022542" />
+      <trkpt lat="50.9178351" lon="4.3022984" />
+      <trkpt lat="50.9177604" lon="4.3023610" />
+      <trkpt lat="50.9176495" lon="4.3024542" />
+      <trkpt lat="50.9174929" lon="4.3025899" />
+      <trkpt lat="50.9173652" lon="4.3027096" />
+      <trkpt lat="50.9173309" lon="4.3027410" />
+      <trkpt lat="50.9171183" lon="4.3029397" />
+      <trkpt lat="50.9169059" lon="4.3031303" />
+      <trkpt lat="50.9167444" lon="4.3032602" />
+      <trkpt lat="50.9167153" lon="4.3032835" />
+      <trkpt lat="50.9164708" lon="4.3034717" />
+      <trkpt lat="50.9159527" lon="4.3038787" />
+      <trkpt lat="50.9156934" lon="4.3040910" />
+      <trkpt lat="50.9155426" lon="4.3042089" />
+      <trkpt lat="50.9153721" lon="4.3043249" />
+      <trkpt lat="50.9152072" lon="4.3044218" />
+      <trkpt lat="50.9148491" lon="4.3045982" />
+      <trkpt lat="50.9147775" lon="4.3046361" />
+      <trkpt lat="50.9147434" lon="4.3046541" />
+      <trkpt lat="50.9146214" lon="4.3046711" />
+      <trkpt lat="50.9144313" lon="4.3047237" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 80929862</name>
+    <desc>gemeente=Wemmel, osm_way_id=80929862, highway=service, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9038505" lon="4.3048578" />
+      <trkpt lat="50.9036485" lon="4.3046161" />
+      <trkpt lat="50.9035997" lon="4.3045457" />
+      <trkpt lat="50.9035146" lon="4.3043851" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 5 - Zavelberg</name>
+    <desc>gemeente=Wemmel, osm_way_id=80932572, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9113955" lon="4.2817343" />
+      <trkpt lat="50.9114751" lon="4.2819174" />
+      <trkpt lat="50.9116603" lon="4.2823329" />
+      <trkpt lat="50.9118709" lon="4.2828197" />
+      <trkpt lat="50.9119478" lon="4.2830491" />
+      <trkpt lat="50.9119791" lon="4.2831966" />
+      <trkpt lat="50.9119850" lon="4.2833039" />
+      <trkpt lat="50.9119732" lon="4.2834125" />
+      <trkpt lat="50.9119436" lon="4.2835104" />
+      <trkpt lat="50.9118760" lon="4.2836552" />
+      <trkpt lat="50.9118095" lon="4.2837840" />
+      <trkpt lat="50.9115038" lon="4.2842890" />
+      <trkpt lat="50.9112913" lon="4.2848963" />
+      <trkpt lat="50.9109685" lon="4.2856012" />
+      <trkpt lat="50.9109359" lon="4.2856737" />
+      <trkpt lat="50.9108880" lon="4.2857357" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 81870447</name>
+    <desc>gemeente=Wemmel, osm_way_id=81870447, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9087024" lon="4.3080012" />
+      <trkpt lat="50.9087104" lon="4.3080796" />
+      <trkpt lat="50.9087273" lon="4.3081789" />
+      <trkpt lat="50.9088800" lon="4.3086335" />
+      <trkpt lat="50.9090728" lon="4.3092129" />
+      <trkpt lat="50.9092576" lon="4.3097048" />
+      <trkpt lat="50.9092914" lon="4.3098633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 81870465</name>
+    <desc>gemeente=Wemmel, osm_way_id=81870465, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9084024" lon="4.3078123" />
+      <trkpt lat="50.9083937" lon="4.3078346" />
+      <trkpt lat="50.9083927" lon="4.3078740" />
+      <trkpt lat="50.9084034" lon="4.3079030" />
+      <trkpt lat="50.9084196" lon="4.3079185" />
+      <trkpt lat="50.9084391" lon="4.3079206" />
+      <trkpt lat="50.9084554" lon="4.3079098" />
+      <trkpt lat="50.9084689" lon="4.3078844" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 81870477</name>
+    <desc>gemeente=Wemmel, osm_way_id=81870477, highway=footway, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.9078832" lon="4.3068334" />
+      <trkpt lat="50.9080610" lon="4.3068049" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 81870487</name>
+    <desc>gemeente=Wemmel, osm_way_id=81870487, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9084024" lon="4.3078123" />
+      <trkpt lat="50.9083731" lon="4.3077144" />
+      <trkpt lat="50.9083311" lon="4.3074616" />
+      <trkpt lat="50.9082796" lon="4.3072750" />
+      <trkpt lat="50.9080610" lon="4.3068049" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 81870492</name>
+    <desc>gemeente=Wemmel, osm_way_id=81870492, highway=footway, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.9084689" lon="4.3078844" />
+      <trkpt lat="50.9085989" lon="4.3079661" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 81870509</name>
+    <desc>gemeente=Wemmel, osm_way_id=81870509, highway=footway, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.9084196" lon="4.3079185" />
+      <trkpt lat="50.9084041" lon="4.3079405" />
+      <trkpt lat="50.9083122" lon="4.3080420" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94169122</name>
+    <desc>gemeente=Wemmel, osm_way_id=94169122, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9088747" lon="4.3112265" />
+      <trkpt lat="50.9090442" lon="4.3112651" />
+      <trkpt lat="50.9093391" lon="4.3112775" />
+      <trkpt lat="50.9093962" lon="4.3112762" />
+      <trkpt lat="50.9094465" lon="4.3112654" />
+      <trkpt lat="50.9094859" lon="4.3112466" />
+      <trkpt lat="50.9095239" lon="4.3112158" />
+      <trkpt lat="50.9096034" lon="4.3111058" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94169149</name>
+    <desc>gemeente=Wemmel, osm_way_id=94169149, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9092626" lon="4.3126913" />
+      <trkpt lat="50.9093484" lon="4.3128701" />
+      <trkpt lat="50.9094120" lon="4.3129817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94169180</name>
+    <desc>gemeente=Wemmel, osm_way_id=94169180, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.9094120" lon="4.3129817" />
+      <trkpt lat="50.9095328" lon="4.3131678" />
+      <trkpt lat="50.9095937" lon="4.3132241" />
+      <trkpt lat="50.9096633" lon="4.3132545" />
+      <trkpt lat="50.9097586" lon="4.3132603" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94169203</name>
+    <desc>gemeente=Wemmel, osm_way_id=94169203, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.9090684" lon="4.3123040" />
+      <trkpt lat="50.9092626" lon="4.3126913" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94169209</name>
+    <desc>gemeente=Wemmel, osm_way_id=94169209, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9088167" lon="4.3113403" />
+      <trkpt lat="50.9088385" lon="4.3115799" />
+      <trkpt lat="50.9088694" lon="4.3117777" />
+      <trkpt lat="50.9088990" lon="4.3119004" />
+      <trkpt lat="50.9089729" lon="4.3120970" />
+      <trkpt lat="50.9090684" lon="4.3123040" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 53</name>
+    <desc>gemeente=Wemmel, osm_way_id=94170552, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9175936" lon="4.3209350" />
+      <trkpt lat="50.9175474" lon="4.3209742" />
+      <trkpt lat="50.9171476" lon="4.3214239" />
+      <trkpt lat="50.9163900" lon="4.3222509" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 95391344</name>
+    <desc>gemeente=Wemmel, osm_way_id=95391344, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8950461" lon="4.3039230" />
+      <trkpt lat="50.8952036" lon="4.3045429" />
+      <trkpt lat="50.8954287" lon="4.3052386" />
+      <trkpt lat="50.8956115" lon="4.3056534" />
+      <trkpt lat="50.8958253" lon="4.3059611" />
+      <trkpt lat="50.8963643" lon="4.3067040" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>D. Teniersweg - Chemin D. Teniers</name>
+    <desc>gemeente=Wemmel, osm_way_id=95394974, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8988320" lon="4.2952981" />
+      <trkpt lat="50.8989642" lon="4.2971686" />
+      <trkpt lat="50.8990390" lon="4.2981207" />
+      <trkpt lat="50.8991053" lon="4.2990337" />
+      <trkpt lat="50.8991330" lon="4.2994233" />
+      <trkpt lat="50.8991466" lon="4.2996082" />
+      <trkpt lat="50.8991733" lon="4.2997004" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 8 - Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=106951550, highway=path, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9125420" lon="4.3192881" />
+      <trkpt lat="50.9125713" lon="4.3194394" />
+      <trkpt lat="50.9125920" lon="4.3196299" />
+      <trkpt lat="50.9125809" lon="4.3199053" />
+      <trkpt lat="50.9125711" lon="4.3201670" />
+      <trkpt lat="50.9125411" lon="4.3203843" />
+      <trkpt lat="50.9124827" lon="4.3205399" />
+      <trkpt lat="50.9124447" lon="4.3206566" />
+      <trkpt lat="50.9124488" lon="4.3208471" />
+      <trkpt lat="50.9124963" lon="4.3210480" />
+      <trkpt lat="50.9125687" lon="4.3211995" />
+      <trkpt lat="50.9125833" lon="4.3212959" />
+      <trkpt lat="50.9125699" lon="4.3213130" />
+      <trkpt lat="50.9125383" lon="4.3213437" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=106951553, highway=footway, tracktype=grade1, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9100059" lon="4.3132875" />
+      <trkpt lat="50.9100057" lon="4.3130725" />
+      <trkpt lat="50.9099962" lon="4.3129352" />
+      <trkpt lat="50.9099831" lon="4.3128195" />
+      <trkpt lat="50.9099581" lon="4.3126719" />
+      <trkpt lat="50.9099273" lon="4.3125065" />
+      <trkpt lat="50.9098787" lon="4.3122883" />
+      <trkpt lat="50.9098639" lon="4.3122052" />
+      <trkpt lat="50.9098549" lon="4.3120994" />
+      <trkpt lat="50.9098464" lon="4.3119474" />
+      <trkpt lat="50.9098459" lon="4.3117732" />
+      <trkpt lat="50.9098446" lon="4.3115807" />
+      <trkpt lat="50.9098370" lon="4.3115250" />
+      <trkpt lat="50.9098328" lon="4.3114953" />
+      <trkpt lat="50.9098139" lon="4.3114256" />
+      <trkpt lat="50.9098057" lon="4.3113948" />
+      <trkpt lat="50.9097990" lon="4.3113685" />
+      <trkpt lat="50.9097789" lon="4.3112393" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 106951555</name>
+    <desc>gemeente=Wemmel, osm_way_id=106951555, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9144043" lon="4.3252448" />
+      <trkpt lat="50.9143467" lon="4.3253136" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 106951556</name>
+    <desc>gemeente=Wemmel, osm_way_id=106951556, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9150284" lon="4.3245123" />
+      <trkpt lat="50.9144043" lon="4.3252448" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 8 - Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=107098279, highway=footway, surface=gravel, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9125420" lon="4.3192881" />
+      <trkpt lat="50.9124906" lon="4.3192755" />
+      <trkpt lat="50.9124191" lon="4.3192043" />
+      <trkpt lat="50.9123848" lon="4.3190863" />
+      <trkpt lat="50.9123361" lon="4.3189833" />
+      <trkpt lat="50.9122766" lon="4.3188975" />
+      <trkpt lat="50.9122171" lon="4.3188202" />
+      <trkpt lat="50.9120926" lon="4.3185627" />
+      <trkpt lat="50.9119986" lon="4.3182800" />
+      <trkpt lat="50.9119444" lon="4.3180998" />
+      <trkpt lat="50.9119011" lon="4.3179796" />
+      <trkpt lat="50.9118579" lon="4.3179024" />
+      <trkpt lat="50.9117929" lon="4.3178337" />
+      <trkpt lat="50.9117280" lon="4.3177136" />
+      <trkpt lat="50.9117097" lon="4.3176597" />
+      <trkpt lat="50.9116522" lon="4.3174904" />
+      <trkpt lat="50.9116338" lon="4.3174377" />
+      <trkpt lat="50.9115981" lon="4.3173359" />
+      <trkpt lat="50.9115440" lon="4.3172329" />
+      <trkpt lat="50.9115083" lon="4.3171725" />
+      <trkpt lat="50.9114673" lon="4.3170896" />
+      <trkpt lat="50.9114049" lon="4.3169579" />
+      <trkpt lat="50.9113546" lon="4.3168381" />
+      <trkpt lat="50.9112734" lon="4.3166664" />
+      <trkpt lat="50.9111976" lon="4.3164948" />
+      <trkpt lat="50.9111764" lon="4.3164343" />
+      <trkpt lat="50.9111513" lon="4.3163436" />
+      <trkpt lat="50.9111197" lon="4.3162181" />
+      <trkpt lat="50.9110878" lon="4.3160946" />
+      <trkpt lat="50.9110407" lon="4.3159161" />
+      <trkpt lat="50.9110119" lon="4.3158049" />
+      <trkpt lat="50.9109802" lon="4.3157041" />
+      <trkpt lat="50.9109396" lon="4.3155953" />
+      <trkpt lat="50.9109025" lon="4.3155026" />
+      <trkpt lat="50.9108733" lon="4.3154115" />
+      <trkpt lat="50.9108313" lon="4.3152730" />
+      <trkpt lat="50.9107980" lon="4.3151767" />
+      <trkpt lat="50.9107728" lon="4.3150913" />
+      <trkpt lat="50.9107429" lon="4.3150054" />
+      <trkpt lat="50.9106959" lon="4.3149289" />
+      <trkpt lat="50.9106025" lon="4.3147565" />
+      <trkpt lat="50.9105710" lon="4.3147130" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Prins Boudewijnstraat - Rue Prince Baudouin</name>
+    <desc>gemeente=Wemmel, osm_way_id=110535863, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9008710" lon="4.3143063" />
+      <trkpt lat="50.9008191" lon="4.3146341" />
+      <trkpt lat="50.9007232" lon="4.3147053" />
+      <trkpt lat="50.9004367" lon="4.3149179" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 117164279</name>
+    <desc>gemeente=Wemmel, osm_way_id=117164279, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8936729" lon="4.3080058" />
+      <trkpt lat="50.8937747" lon="4.3084583" />
+      <trkpt lat="50.8939182" lon="4.3089446" />
+      <trkpt lat="50.8940248" lon="4.3093469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 117164280</name>
+    <desc>gemeente=Wemmel, osm_way_id=117164280, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8934970" lon="4.3068688" />
+      <trkpt lat="50.8934935" lon="4.3069974" />
+      <trkpt lat="50.8936239" lon="4.3071689" />
+      <trkpt lat="50.8936407" lon="4.3073835" />
+      <trkpt lat="50.8936594" lon="4.3077322" />
+      <trkpt lat="50.8936729" lon="4.3080058" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 117164281</name>
+    <desc>gemeente=Wemmel, osm_way_id=117164281, highway=track, surface=earth, tracktype=grade4, smoothness=very_horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8930936" lon="4.3053169" />
+      <trkpt lat="50.8932115" lon="4.3057980" />
+      <trkpt lat="50.8933121" lon="4.3061466" />
+      <trkpt lat="50.8934138" lon="4.3065145" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 117164282</name>
+    <desc>gemeente=Wemmel, osm_way_id=117164282, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8950556" lon="4.3128608" />
+      <trkpt lat="50.8949163" lon="4.3122115" />
+      <trkpt lat="50.8947472" lon="4.3114524" />
+      <trkpt lat="50.8946408" lon="4.3108927" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 117164284</name>
+    <desc>gemeente=Wemmel, osm_way_id=117164284, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8940248" lon="4.3093469" />
+      <trkpt lat="50.8942261" lon="4.3098377" />
+      <trkpt lat="50.8943005" lon="4.3099692" />
+      <trkpt lat="50.8943885" lon="4.3099880" />
+      <trkpt lat="50.8944647" lon="4.3101006" />
+      <trkpt lat="50.8945374" lon="4.3104144" />
+      <trkpt lat="50.8946408" lon="4.3108927" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 117164285</name>
+    <desc>gemeente=Wemmel, osm_way_id=117164285, highway=track, surface=earth, tracktype=grade4, smoothness=very_horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8926201" lon="4.3034909" />
+      <trkpt lat="50.8927071" lon="4.3037864" />
+      <trkpt lat="50.8928536" lon="4.3042615" />
+      <trkpt lat="50.8929580" lon="4.3046197" />
+      <trkpt lat="50.8930701" lon="4.3050126" />
+      <trkpt lat="50.8930936" lon="4.3053169" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180009084</name>
+    <desc>gemeente=Wemmel, osm_way_id=180009084, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9272217" lon="4.3260519" />
+      <trkpt lat="50.9270679" lon="4.3257541" />
+      <trkpt lat="50.9269817" lon="4.3254564" />
+      <trkpt lat="50.9269005" lon="4.3251372" />
+      <trkpt lat="50.9268312" lon="4.3247859" />
+      <trkpt lat="50.9267889" lon="4.3245793" />
+      <trkpt lat="50.9267677" lon="4.3243942" />
+      <trkpt lat="50.9267324" lon="4.3242293" />
+      <trkpt lat="50.9267256" lon="4.3241220" />
+      <trkpt lat="50.9266951" lon="4.3238646" />
+      <trkpt lat="50.9266765" lon="4.3236218" />
+      <trkpt lat="50.9266726" lon="4.3235546" />
+      <trkpt lat="50.9266790" lon="4.3233729" />
+      <trkpt lat="50.9266815" lon="4.3233353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180009085</name>
+    <desc>gemeente=Wemmel, osm_way_id=180009085, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9292488" lon="4.3254874" />
+      <trkpt lat="50.9287686" lon="4.3253625" />
+      <trkpt lat="50.9285522" lon="4.3253652" />
+      <trkpt lat="50.9282953" lon="4.3253974" />
+      <trkpt lat="50.9280797" lon="4.3255070" />
+      <trkpt lat="50.9278928" lon="4.3255831" />
+      <trkpt lat="50.9277492" lon="4.3256415" />
+      <trkpt lat="50.9277067" lon="4.3256625" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180009087</name>
+    <desc>gemeente=Wemmel, osm_way_id=180009087, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9257961" lon="4.3210693" />
+      <trkpt lat="50.9258453" lon="4.3210430" />
+      <trkpt lat="50.9258740" lon="4.3209730" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180009089</name>
+    <desc>gemeente=Wemmel, osm_way_id=180009089, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9266883" lon="4.3232602" />
+      <trkpt lat="50.9266815" lon="4.3233353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180009090</name>
+    <desc>gemeente=Wemmel, osm_way_id=180009090, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9259393" lon="4.3216069" />
+      <trkpt lat="50.9259600" lon="4.3216804" />
+      <trkpt lat="50.9260095" lon="4.3217496" />
+      <trkpt lat="50.9260852" lon="4.3218387" />
+      <trkpt lat="50.9262437" lon="4.3220104" />
+      <trkpt lat="50.9263629" lon="4.3221680" />
+      <trkpt lat="50.9264387" lon="4.3222686" />
+      <trkpt lat="50.9265231" lon="4.3223960" />
+      <trkpt lat="50.9265628" lon="4.3224758" />
+      <trkpt lat="50.9266216" lon="4.3226488" />
+      <trkpt lat="50.9266482" lon="4.3227588" />
+      <trkpt lat="50.9266723" lon="4.3228895" />
+      <trkpt lat="50.9266917" lon="4.3231960" />
+      <trkpt lat="50.9266883" lon="4.3232602" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180009191</name>
+    <desc>gemeente=Wemmel, osm_way_id=180009191, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9238137" lon="4.3275934" />
+      <trkpt lat="50.9240306" lon="4.3273850" />
+      <trkpt lat="50.9241759" lon="4.3273003" />
+      <trkpt lat="50.9242800" lon="4.3272776" />
+      <trkpt lat="50.9245144" lon="4.3271789" />
+      <trkpt lat="50.9248653" lon="4.3271058" />
+      <trkpt lat="50.9251659" lon="4.3270885" />
+      <trkpt lat="50.9255922" lon="4.3270887" />
+      <trkpt lat="50.9259047" lon="4.3271355" />
+      <trkpt lat="50.9261482" lon="4.3271703" />
+      <trkpt lat="50.9264119" lon="4.3272267" />
+      <trkpt lat="50.9266232" lon="4.3273071" />
+      <trkpt lat="50.9267906" lon="4.3273661" />
+      <trkpt lat="50.9268971" lon="4.3273983" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180014416</name>
+    <desc>gemeente=Wemmel, osm_way_id=180014416, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9266726" lon="4.3235546" />
+      <trkpt lat="50.9265083" lon="4.3236298" />
+      <trkpt lat="50.9263426" lon="4.3237586" />
+      <trkpt lat="50.9261871" lon="4.3239678" />
+      <trkpt lat="50.9260315" lon="4.3241716" />
+      <trkpt lat="50.9260082" lon="4.3242125" />
+      <trkpt lat="50.9259030" lon="4.3243969" />
+      <trkpt lat="50.9257373" lon="4.3247349" />
+      <trkpt lat="50.9256472" lon="4.3249196" />
+      <trkpt lat="50.9255987" lon="4.3250192" />
+      <trkpt lat="50.9254296" lon="4.3254215" />
+      <trkpt lat="50.9253045" lon="4.3257595" />
+      <trkpt lat="50.9252335" lon="4.3259580" />
+      <trkpt lat="50.9251929" lon="4.3261082" />
+      <trkpt lat="50.9254263" lon="4.3260867" />
+      <trkpt lat="50.9255750" lon="4.3260867" />
+      <trkpt lat="50.9257340" lon="4.3260706" />
+      <trkpt lat="50.9258354" lon="4.3260706" />
+      <trkpt lat="50.9258996" lon="4.3260653" />
+      <trkpt lat="50.9259504" lon="4.3258990" />
+      <trkpt lat="50.9260653" lon="4.3255986" />
+      <trkpt lat="50.9261769" lon="4.3253572" />
+      <trkpt lat="50.9262809" lon="4.3251646" />
+      <trkpt lat="50.9263189" lon="4.3250943" />
+      <trkpt lat="50.9264273" lon="4.3248871" />
+      <trkpt lat="50.9265624" lon="4.3246276" />
+      <trkpt lat="50.9266368" lon="4.3244506" />
+      <trkpt lat="50.9267324" lon="4.3242293" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180014493</name>
+    <desc>gemeente=Wemmel, osm_way_id=180014493, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9260082" lon="4.3242125" />
+      <trkpt lat="50.9260991" lon="4.3243218" />
+      <trkpt lat="50.9261693" lon="4.3244224" />
+      <trkpt lat="50.9262445" lon="4.3245284" />
+      <trkpt lat="50.9263113" lon="4.3246477" />
+      <trkpt lat="50.9263925" lon="4.3248207" />
+      <trkpt lat="50.9264273" lon="4.3248871" />
+      <trkpt lat="50.9264745" lon="4.3250246" />
+      <trkpt lat="50.9265100" lon="4.3251654" />
+      <trkpt lat="50.9265396" lon="4.3252955" />
+      <trkpt lat="50.9265590" lon="4.3254215" />
+      <trkpt lat="50.9265793" lon="4.3255811" />
+      <trkpt lat="50.9265953" lon="4.3257514" />
+      <trkpt lat="50.9265953" lon="4.3258842" />
+      <trkpt lat="50.9265768" lon="4.3260492" />
+      <trkpt lat="50.9265455" lon="4.3261685" />
+      <trkpt lat="50.9265024" lon="4.3262946" />
+      <trkpt lat="50.9264643" lon="4.3263938" />
+      <trkpt lat="50.9264322" lon="4.3265011" />
+      <trkpt lat="50.9265091" lon="4.3265950" />
+      <trkpt lat="50.9265894" lon="4.3266942" />
+      <trkpt lat="50.9266807" lon="4.3268029" />
+      <trkpt lat="50.9267517" lon="4.3269048" />
+      <trkpt lat="50.9268101" lon="4.3270040" />
+      <trkpt lat="50.9268295" lon="4.3270228" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180015023</name>
+    <desc>gemeente=Wemmel, osm_way_id=180015023, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9258996" lon="4.3260653" />
+      <trkpt lat="50.9259803" lon="4.3261255" />
+      <trkpt lat="50.9261059" lon="4.3262101" />
+      <trkpt lat="50.9262784" lon="4.3263603" />
+      <trkpt lat="50.9264322" lon="4.3265011" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180015024</name>
+    <desc>gemeente=Wemmel, osm_way_id=180015024, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9242837" lon="4.3252650" />
+      <trkpt lat="50.9243357" lon="4.3253584" />
+      <trkpt lat="50.9244651" lon="4.3256656" />
+      <trkpt lat="50.9245429" lon="4.3258681" />
+      <trkpt lat="50.9245919" lon="4.3259700" />
+      <trkpt lat="50.9246587" lon="4.3260545" />
+      <trkpt lat="50.9247939" lon="4.3261833" />
+      <trkpt lat="50.9249207" lon="4.3261913" />
+      <trkpt lat="50.9251067" lon="4.3261323" />
+      <trkpt lat="50.9251929" lon="4.3261082" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180032804</name>
+    <desc>gemeente=Wemmel, osm_way_id=180032804, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9238296" lon="4.3280364" />
+      <trkpt lat="50.9239265" lon="4.3280621" />
+      <trkpt lat="50.9240196" lon="4.3281206" />
+      <trkpt lat="50.9241046" lon="4.3281957" />
+      <trkpt lat="50.9241874" lon="4.3283042" />
+      <trkpt lat="50.9243659" lon="4.3286206" />
+      <trkpt lat="50.9245078" lon="4.3288801" />
+      <trkpt lat="50.9245366" lon="4.3289270" />
+      <trkpt lat="50.9246437" lon="4.3288867" />
+      <trkpt lat="50.9247852" lon="4.3287618" />
+      <trkpt lat="50.9248786" lon="4.3284783" />
+      <trkpt lat="50.9248490" lon="4.3275768" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180032807</name>
+    <desc>gemeente=Wemmel, osm_way_id=180032807, highway=footway, surface=compacted, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.9262732" lon="4.3292034" />
+      <trkpt lat="50.9263830" lon="4.3291671" />
+      <trkpt lat="50.9265194" lon="4.3290528" />
+      <trkpt lat="50.9266022" lon="4.3290085" />
+      <trkpt lat="50.9267577" lon="4.3289066" />
+      <trkpt lat="50.9268490" lon="4.3287564" />
+      <trkpt lat="50.9268862" lon="4.3285150" />
+      <trkpt lat="50.9268659" lon="4.3283058" />
+      <trkpt lat="50.9268118" lon="4.3281019" />
+      <trkpt lat="50.9267746" lon="4.3279893" />
+      <trkpt lat="50.9267577" lon="4.3278337" />
+      <trkpt lat="50.9268092" lon="4.3278033" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180033580</name>
+    <desc>gemeente=Wemmel, osm_way_id=180033580, highway=footway, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9257318" lon="4.3300135" />
+      <trkpt lat="50.9257096" lon="4.3299334" />
+      <trkpt lat="50.9256986" lon="4.3298405" />
+      <trkpt lat="50.9256895" lon="4.3297555" />
+      <trkpt lat="50.9256521" lon="4.3295402" />
+      <trkpt lat="50.9255636" lon="4.3292819" />
+      <trkpt lat="50.9254926" lon="4.3291549" />
+      <trkpt lat="50.9254880" lon="4.3290192" />
+      <trkpt lat="50.9254596" lon="4.3287574" />
+      <trkpt lat="50.9253295" lon="4.3282794" />
+      <trkpt lat="50.9252285" lon="4.3276968" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180033581</name>
+    <desc>gemeente=Wemmel, osm_way_id=180033581, highway=track, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9251982" lon="4.3274595" />
+      <trkpt lat="50.9251659" lon="4.3270885" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 180033582</name>
+    <desc>gemeente=Wemmel, osm_way_id=180033582, highway=track, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9251982" lon="4.3274595" />
+      <trkpt lat="50.9252285" lon="4.3276968" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181709198</name>
+    <desc>gemeente=Wemmel, osm_way_id=181709198, highway=track, surface=gravel, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9277067" lon="4.3256625" />
+      <trkpt lat="50.9276776" lon="4.3256768" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181709202</name>
+    <desc>gemeente=Wemmel, osm_way_id=181709202, highway=track, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9282287" lon="4.3272111" />
+      <trkpt lat="50.9280628" lon="4.3273255" />
+      <trkpt lat="50.9279301" lon="4.3274431" />
+      <trkpt lat="50.9279144" lon="4.3274570" />
+      <trkpt lat="50.9278076" lon="4.3275669" />
+      <trkpt lat="50.9277334" lon="4.3276461" />
+      <trkpt lat="50.9276600" lon="4.3277386" />
+      <trkpt lat="50.9276392" lon="4.3277646" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181709204</name>
+    <desc>gemeente=Wemmel, osm_way_id=181709204, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9276776" lon="4.3256768" />
+      <trkpt lat="50.9275480" lon="4.3257407" />
+      <trkpt lat="50.9273874" lon="4.3258641" />
+      <trkpt lat="50.9272589" lon="4.3260036" />
+      <trkpt lat="50.9272217" lon="4.3260519" />
+      <trkpt lat="50.9270932" lon="4.3262933" />
+      <trkpt lat="50.9269833" lon="4.3265212" />
+      <trkpt lat="50.9268802" lon="4.3267841" />
+      <trkpt lat="50.9268295" lon="4.3270228" />
+      <trkpt lat="50.9268633" lon="4.3272991" />
+      <trkpt lat="50.9268971" lon="4.3273983" />
+      <trkpt lat="50.9269749" lon="4.3274868" />
+      <trkpt lat="50.9270645" lon="4.3275298" />
+      <trkpt lat="50.9271676" lon="4.3275888" />
+      <trkpt lat="50.9272283" lon="4.3276514" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181743868</name>
+    <desc>gemeente=Wemmel, osm_way_id=181743868, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9155689" lon="4.2943806" />
+      <trkpt lat="50.9156744" lon="4.2945518" />
+      <trkpt lat="50.9157606" lon="4.2947556" />
+      <trkpt lat="50.9157996" lon="4.2948902" />
+      <trkpt lat="50.9161056" lon="4.2960646" />
+      <trkpt lat="50.9163085" lon="4.2962469" />
+      <trkpt lat="50.9165216" lon="4.2969980" />
+      <trkpt lat="50.9165066" lon="4.2973567" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 38</name>
+    <desc>gemeente=Wemmel, osm_way_id=201011208, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9078734" lon="4.3167267" />
+      <trkpt lat="50.9081309" lon="4.3169697" />
+      <trkpt lat="50.9086707" lon="4.3174735" />
+      <trkpt lat="50.9086854" lon="4.3175194" />
+      <trkpt lat="50.9087299" lon="4.3176901" />
+      <trkpt lat="50.9088689" lon="4.3184226" />
+      <trkpt lat="50.9089973" lon="4.3188978" />
+      <trkpt lat="50.9093622" lon="4.3200594" />
+      <trkpt lat="50.9094753" lon="4.3204727" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 30</name>
+    <desc>gemeente=Wemmel, osm_way_id=201012784, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9137720" lon="4.3099955" />
+      <trkpt lat="50.9144777" lon="4.3095427" />
+      <trkpt lat="50.9146189" lon="4.3094131" />
+      <trkpt lat="50.9151566" lon="4.3087850" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 230220056</name>
+    <desc>gemeente=Wemmel, osm_way_id=230220056, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8905248" lon="4.2988160" />
+      <trkpt lat="50.8906676" lon="4.2989365" />
+      <trkpt lat="50.8906881" lon="4.2990983" />
+      <trkpt lat="50.8906406" lon="4.2993237" />
+      <trkpt lat="50.8907652" lon="4.3001411" />
+      <trkpt lat="50.8908443" lon="4.3007602" />
+      <trkpt lat="50.8910200" lon="4.3021599" />
+      <trkpt lat="50.8910869" lon="4.3028807" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 230220064</name>
+    <desc>gemeente=Wemmel, osm_way_id=230220064, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8916359" lon="4.3019024" />
+      <trkpt lat="50.8916351" lon="4.3021726" />
+      <trkpt lat="50.8914456" lon="4.3025320" />
+      <trkpt lat="50.8913440" lon="4.3026822" />
+      <trkpt lat="50.8912256" lon="4.3027412" />
+      <trkpt lat="50.8910869" lon="4.3028807" />
+      <trkpt lat="50.8912663" lon="4.3042700" />
+      <trkpt lat="50.8913127" lon="4.3045592" />
+      <trkpt lat="50.8912992" lon="4.3047738" />
+      <trkpt lat="50.8913409" lon="4.3048678" />
+      <trkpt lat="50.8914527" lon="4.3051199" />
+      <trkpt lat="50.8916926" lon="4.3057078" />
+      <trkpt lat="50.8912626" lon="4.3058667" />
+      <trkpt lat="50.8911952" lon="4.3060457" />
+      <trkpt lat="50.8911110" lon="4.3060987" />
+      <trkpt lat="50.8909743" lon="4.3061801" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 289507686</name>
+    <desc>gemeente=Wemmel, osm_way_id=289507686, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9087518" lon="4.3037444" />
+      <trkpt lat="50.9087108" lon="4.3034693" />
+      <trkpt lat="50.9086700" lon="4.3031515" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 289507690</name>
+    <desc>gemeente=Wemmel, osm_way_id=289507690, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9085996" lon="4.3026204" />
+      <trkpt lat="50.9086955" lon="4.3026109" />
+      <trkpt lat="50.9087834" lon="4.3026162" />
+      <trkpt lat="50.9088477" lon="4.3026779" />
+      <trkpt lat="50.9088917" lon="4.3028040" />
+      <trkpt lat="50.9089120" lon="4.3030239" />
+      <trkpt lat="50.9089610" lon="4.3031420" />
+      <trkpt lat="50.9089509" lon="4.3031956" />
+      <trkpt lat="50.9087108" lon="4.3034693" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 316698588</name>
+    <desc>gemeente=Wemmel, osm_way_id=316698588, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9081049" lon="4.2943455" />
+      <trkpt lat="50.9081736" lon="4.2944047" />
+      <trkpt lat="50.9082065" lon="4.2944047" />
+      <trkpt lat="50.9086532" lon="4.2942996" />
+      <trkpt lat="50.9086931" lon="4.2942864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 365507692</name>
+    <desc>gemeente=Wemmel, osm_way_id=365507692, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9119669" lon="4.2796144" />
+      <trkpt lat="50.9119240" lon="4.2795802" />
+      <trkpt lat="50.9108658" lon="4.2785693" />
+      <trkpt lat="50.9108561" lon="4.2785443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 31</name>
+    <desc>gemeente=Wemmel, osm_way_id=374976124, highway=footway, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9198750" lon="4.3170513" />
+      <trkpt lat="50.9197068" lon="4.3167357" />
+      <trkpt lat="50.9195166" lon="4.3164021" />
+      <trkpt lat="50.9194029" lon="4.3162008" />
+      <trkpt lat="50.9193577" lon="4.3161198" />
+      <trkpt lat="50.9192778" lon="4.3159754" />
+      <trkpt lat="50.9191960" lon="4.3158023" />
+      <trkpt lat="50.9190948" lon="4.3155871" />
+      <trkpt lat="50.9190543" lon="4.3154969" />
+      <trkpt lat="50.9188793" lon="4.3150858" />
+      <trkpt lat="50.9187600" lon="4.3148550" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 378939387</name>
+    <desc>gemeente=Wemmel, osm_way_id=378939387, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9167869" lon="4.2927106" />
+      <trkpt lat="50.9166927" lon="4.2925991" />
+      <trkpt lat="50.9165035" lon="4.2923070" />
+      <trkpt lat="50.9164537" lon="4.2921958" />
+      <trkpt lat="50.9163820" lon="4.2920034" />
+      <trkpt lat="50.9163388" lon="4.2918876" />
+      <trkpt lat="50.9162508" lon="4.2916347" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384016941</name>
+    <desc>gemeente=Wemmel, osm_way_id=384016941, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9017092" lon="4.2984821" />
+      <trkpt lat="50.9011121" lon="4.2985265" />
+      <trkpt lat="50.9010190" lon="4.2985561" />
+      <trkpt lat="50.9009233" lon="4.2987464" />
+      <trkpt lat="50.9008162" lon="4.2987642" />
+      <trkpt lat="50.9007750" lon="4.2987701" />
+      <trkpt lat="50.9006240" lon="4.2987315" />
+      <trkpt lat="50.9005575" lon="4.2987270" />
+      <trkpt lat="50.9004787" lon="4.2987315" />
+      <trkpt lat="50.9004215" lon="4.2987776" />
+      <trkpt lat="50.9003925" lon="4.2988653" />
+      <trkpt lat="50.9003066" lon="4.2991368" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384016942</name>
+    <desc>gemeente=Wemmel, osm_way_id=384016942, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9004994" lon="4.2992978" />
+      <trkpt lat="50.9003066" lon="4.2991368" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384016943</name>
+    <desc>gemeente=Wemmel, osm_way_id=384016943, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9006240" lon="4.2987315" />
+      <trkpt lat="50.9006409" lon="4.2988667" />
+      <trkpt lat="50.9006325" lon="4.2989366" />
+      <trkpt lat="50.9006400" lon="4.2989678" />
+      <trkpt lat="50.9007309" lon="4.2990392" />
+      <trkpt lat="50.9007815" lon="4.2990778" />
+      <trkpt lat="50.9008106" lon="4.2991373" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 397599861</name>
+    <desc>gemeente=Wemmel, osm_way_id=397599861, highway=track, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9105710" lon="4.3147130" />
+      <trkpt lat="50.9105930" lon="4.3146989" />
+      <trkpt lat="50.9108315" lon="4.3145455" />
+      <trkpt lat="50.9111432" lon="4.3144490" />
+      <trkpt lat="50.9113358" lon="4.3142699" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Laermans Wandelpad</name>
+    <desc>gemeente=Wemmel, osm_way_id=397769962, highway=path, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.9114742" lon="4.3144557" />
+      <trkpt lat="50.9116224" lon="4.3144362" />
+      <trkpt lat="50.9119845" lon="4.3144082" />
+      <trkpt lat="50.9120647" lon="4.3147767" />
+      <trkpt lat="50.9121897" lon="4.3153715" />
+      <trkpt lat="50.9121878" lon="4.3156179" />
+      <trkpt lat="50.9127609" lon="4.3168320" />
+      <trkpt lat="50.9128095" lon="4.3172283" />
+      <trkpt lat="50.9129440" lon="4.3178971" />
+      <trkpt lat="50.9130843" lon="4.3184622" />
+      <trkpt lat="50.9131159" lon="4.3186120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 51</name>
+    <desc>gemeente=Wemmel, osm_way_id=397769963, highway=path, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.9130334" lon="4.3187323" />
+      <trkpt lat="50.9131805" lon="4.3195115" />
+      <trkpt lat="50.9131904" lon="4.3196378" />
+      <trkpt lat="50.9132019" lon="4.3197275" />
+      <trkpt lat="50.9132477" lon="4.3198810" />
+      <trkpt lat="50.9132781" lon="4.3200318" />
+      <trkpt lat="50.9133160" lon="4.3202498" />
+      <trkpt lat="50.9134325" lon="4.3206680" />
+      <trkpt lat="50.9134765" lon="4.3207818" />
+      <trkpt lat="50.9136295" lon="4.3211637" />
+      <trkpt lat="50.9137314" lon="4.3211021" />
+      <trkpt lat="50.9141631" lon="4.3208968" />
+      <trkpt lat="50.9144463" lon="4.3207670" />
+      <trkpt lat="50.9144921" lon="4.3207452" />
+      <trkpt lat="50.9152708" lon="4.3203740" />
+      <trkpt lat="50.9155892" lon="4.3217621" />
+      <trkpt lat="50.9161781" lon="4.3214814" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 397769964</name>
+    <desc>gemeente=Wemmel, osm_way_id=397769964, highway=path, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.9125833" lon="4.3212959" />
+      <trkpt lat="50.9126454" lon="4.3212324" />
+      <trkpt lat="50.9126741" lon="4.3212091" />
+      <trkpt lat="50.9127274" lon="4.3212070" />
+      <trkpt lat="50.9128056" lon="4.3211630" />
+      <trkpt lat="50.9128485" lon="4.3211078" />
+      <trkpt lat="50.9128726" lon="4.3210776" />
+      <trkpt lat="50.9128910" lon="4.3210482" />
+      <trkpt lat="50.9129045" lon="4.3210232" />
+      <trkpt lat="50.9129054" lon="4.3209714" />
+      <trkpt lat="50.9129398" lon="4.3209524" />
+      <trkpt lat="50.9129705" lon="4.3209333" />
+      <trkpt lat="50.9130073" lon="4.3209285" />
+      <trkpt lat="50.9130530" lon="4.3209117" />
+      <trkpt lat="50.9130984" lon="4.3208748" />
+      <trkpt lat="50.9131395" lon="4.3208459" />
+      <trkpt lat="50.9131568" lon="4.3207880" />
+      <trkpt lat="50.9131724" lon="4.3207507" />
+      <trkpt lat="50.9132186" lon="4.3207349" />
+      <trkpt lat="50.9132561" lon="4.3207034" />
+      <trkpt lat="50.9133040" lon="4.3207100" />
+      <trkpt lat="50.9133586" lon="4.3207052" />
+      <trkpt lat="50.9133968" lon="4.3206995" />
+      <trkpt lat="50.9134325" lon="4.3206680" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Laermans Wandelpad</name>
+    <desc>gemeente=Wemmel, osm_way_id=435978426, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9153672" lon="4.3086679" />
+      <trkpt lat="50.9152970" lon="4.3076398" />
+      <trkpt lat="50.9152952" lon="4.3076185" />
+      <trkpt lat="50.9152906" lon="4.3075502" />
+      <trkpt lat="50.9153024" lon="4.3074259" />
+      <trkpt lat="50.9153059" lon="4.3070899" />
+      <trkpt lat="50.9152924" lon="4.3069543" />
+      <trkpt lat="50.9152481" lon="4.3067985" />
+      <trkpt lat="50.9150217" lon="4.3059452" />
+      <trkpt lat="50.9148194" lon="4.3051305" />
+      <trkpt lat="50.9147745" lon="4.3049589" />
+      <trkpt lat="50.9147259" lon="4.3048293" />
+      <trkpt lat="50.9146615" lon="4.3047787" />
+      <trkpt lat="50.9146103" lon="4.3047610" />
+      <trkpt lat="50.9144313" lon="4.3047237" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 9 - Rotterikstraat / Drijpikkelstraat</name>
+    <desc>gemeente=Wemmel, osm_way_id=465965719, highway=path, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9125383" lon="4.3213437" />
+      <trkpt lat="50.9125143" lon="4.3213593" />
+      <trkpt lat="50.9124884" lon="4.3213806" />
+      <trkpt lat="50.9124006" lon="4.3215097" />
+      <trkpt lat="50.9122835" lon="4.3216252" />
+      <trkpt lat="50.9122504" lon="4.3216777" />
+      <trkpt lat="50.9122040" lon="4.3217512" />
+      <trkpt lat="50.9121178" lon="4.3218827" />
+      <trkpt lat="50.9121151" lon="4.3219241" />
+      <trkpt lat="50.9121043" lon="4.3220892" />
+      <trkpt lat="50.9121176" lon="4.3221734" />
+      <trkpt lat="50.9121516" lon="4.3223091" />
+      <trkpt lat="50.9121838" lon="4.3224084" />
+      <trkpt lat="50.9122189" lon="4.3225291" />
+      <trkpt lat="50.9122785" lon="4.3226767" />
+      <trkpt lat="50.9123088" lon="4.3227119" />
+      <trkpt lat="50.9123917" lon="4.3228083" />
+      <trkpt lat="50.9124643" lon="4.3229474" />
+      <trkpt lat="50.9125442" lon="4.3231423" />
+      <trkpt lat="50.9125624" lon="4.3231868" />
+      <trkpt lat="50.9126843" lon="4.3234544" />
+      <trkpt lat="50.9127904" lon="4.3236396" />
+      <trkpt lat="50.9128848" lon="4.3237992" />
+      <trkpt lat="50.9129532" lon="4.3239027" />
+      <trkpt lat="50.9129940" lon="4.3239761" />
+      <trkpt lat="50.9130358" lon="4.3240426" />
+      <trkpt lat="50.9131832" lon="4.3242963" />
+      <trkpt lat="50.9132669" lon="4.3244492" />
+      <trkpt lat="50.9133481" lon="4.3245953" />
+      <trkpt lat="50.9134217" lon="4.3247254" />
+      <trkpt lat="50.9134749" lon="4.3248703" />
+      <trkpt lat="50.9134837" lon="4.3248983" />
+      <trkpt lat="50.9134935" lon="4.3249477" />
+      <trkpt lat="50.9135067" lon="4.3250411" />
+      <trkpt lat="50.9135193" lon="4.3250997" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477966461</name>
+    <desc>gemeente=Wemmel, osm_way_id=477966461, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8992121" lon="4.3241346" />
+      <trkpt lat="50.8992730" lon="4.3242341" />
+      <trkpt lat="50.8994303" lon="4.3244031" />
+      <trkpt lat="50.8999277" lon="4.3248940" />
+      <trkpt lat="50.9002169" lon="4.3252212" />
+      <trkpt lat="50.9004888" lon="4.3255724" />
+      <trkpt lat="50.9006354" lon="4.3257327" />
+      <trkpt lat="50.9006741" lon="4.3257845" />
+      <trkpt lat="50.9007037" lon="4.3258314" />
+      <trkpt lat="50.9007397" lon="4.3258994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477966768</name>
+    <desc>gemeente=Wemmel, osm_way_id=477966768, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9082887" lon="4.3057242" />
+      <trkpt lat="50.9085104" lon="4.3059120" />
+      <trkpt lat="50.9086255" lon="4.3064121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477966804</name>
+    <desc>gemeente=Wemmel, osm_way_id=477966804, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9077719" lon="4.2984782" />
+      <trkpt lat="50.9077897" lon="4.2985518" />
+      <trkpt lat="50.9079663" lon="4.2994498" />
+      <trkpt lat="50.9080058" lon="4.2996482" />
+      <trkpt lat="50.9081033" lon="4.3001698" />
+      <trkpt lat="50.9080867" lon="4.3002195" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477966896</name>
+    <desc>gemeente=Wemmel, osm_way_id=477966896, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9094784" lon="4.2996615" />
+      <trkpt lat="50.9094933" lon="4.2997293" />
+      <trkpt lat="50.9096131" lon="4.3001962" />
+      <trkpt lat="50.9096699" lon="4.3002924" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477966968</name>
+    <desc>gemeente=Wemmel, osm_way_id=477966968, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8995871" lon="4.3017425" />
+      <trkpt lat="50.8992826" lon="4.3017747" />
+      <trkpt lat="50.8992217" lon="4.3017694" />
+      <trkpt lat="50.8991503" lon="4.3017094" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 46</name>
+    <desc>gemeente=Wemmel, osm_way_id=477966969, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8998078" lon="4.3024003" />
+      <trkpt lat="50.8995871" lon="4.3017425" />
+      <trkpt lat="50.8994856" lon="4.3013617" />
+      <trkpt lat="50.8993164" lon="4.3004336" />
+      <trkpt lat="50.8992877" lon="4.3003102" />
+      <trkpt lat="50.8992654" lon="4.3003236" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477967087</name>
+    <desc>gemeente=Wemmel, osm_way_id=477967087, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8936239" lon="4.3071689" />
+      <trkpt lat="50.8936949" lon="4.3072442" />
+      <trkpt lat="50.8938082" lon="4.3073809" />
+      <trkpt lat="50.8939537" lon="4.3073702" />
+      <trkpt lat="50.8941060" lon="4.3073622" />
+      <trkpt lat="50.8949112" lon="4.3076599" />
+      <trkpt lat="50.8955372" lon="4.3077672" />
+      <trkpt lat="50.8963966" lon="4.3077189" />
+      <trkpt lat="50.8967079" lon="4.3076123" />
+      <trkpt lat="50.8969804" lon="4.3074851" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 497075762</name>
+    <desc>gemeente=Wemmel, osm_way_id=497075762, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9137720" lon="4.3099955" />
+      <trkpt lat="50.9137362" lon="4.3100614" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Engelse Brug</name>
+    <desc>gemeente=Wemmel, osm_way_id=503542887, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9251001" lon="4.3275728" />
+      <trkpt lat="50.9253415" lon="4.3275675" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 33</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646843, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8942936" lon="4.2990409" />
+      <trkpt lat="50.8940742" lon="4.2991356" />
+      <trkpt lat="50.8934483" lon="4.2994409" />
+      <trkpt lat="50.8932968" lon="4.2994866" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646846</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646846, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8916351" lon="4.3021726" />
+      <trkpt lat="50.8917898" lon="4.3027043" />
+      <trkpt lat="50.8918618" lon="4.3032087" />
+      <trkpt lat="50.8920855" lon="4.3040539" />
+      <trkpt lat="50.8923414" lon="4.3049455" />
+      <trkpt lat="50.8923820" lon="4.3052888" />
+      <trkpt lat="50.8923613" lon="4.3058434" />
+      <trkpt lat="50.8924434" lon="4.3061934" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646847</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646847, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8911435" lon="4.3010724" />
+      <trkpt lat="50.8913837" lon="4.3012494" />
+      <trkpt lat="50.8914481" lon="4.3012956" />
+      <trkpt lat="50.8915902" lon="4.3015444" />
+      <trkpt lat="50.8916359" lon="4.3019024" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646848</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646848, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8905248" lon="4.2988160" />
+      <trkpt lat="50.8904670" lon="4.2992636" />
+      <trkpt lat="50.8906406" lon="4.2993237" />
+      <trkpt lat="50.8907963" lon="4.2995199" />
+      <trkpt lat="50.8908660" lon="4.2997634" />
+      <trkpt lat="50.8908829" lon="4.2999244" />
+      <trkpt lat="50.8909980" lon="4.3002516" />
+      <trkpt lat="50.8911401" lon="4.3007022" />
+      <trkpt lat="50.8911435" lon="4.3010724" />
+      <trkpt lat="50.8913120" lon="4.3023941" />
+      <trkpt lat="50.8913440" lon="4.3026822" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646849</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646849, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8920368" lon="4.3057179" />
+      <trkpt lat="50.8920267" lon="4.3053853" />
+      <trkpt lat="50.8916815" lon="4.3043554" />
+      <trkpt lat="50.8915122" lon="4.3036277" />
+      <trkpt lat="50.8914135" lon="4.3031461" />
+      <trkpt lat="50.8913440" lon="4.3026822" />
+      <trkpt lat="50.8913921" lon="4.3026931" />
+      <trkpt lat="50.8915227" lon="4.3028076" />
+      <trkpt lat="50.8916999" lon="4.3030220" />
+      <trkpt lat="50.8918618" lon="4.3032087" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646850</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646850, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8929953" lon="4.3071166" />
+      <trkpt lat="50.8929510" lon="4.3070461" />
+      <trkpt lat="50.8927876" lon="4.3067859" />
+      <trkpt lat="50.8926492" lon="4.3066829" />
+      <trkpt lat="50.8925683" lon="4.3066087" />
+      <trkpt lat="50.8924434" lon="4.3061934" />
+      <trkpt lat="50.8923617" lon="4.3061310" />
+      <trkpt lat="50.8922248" lon="4.3059636" />
+      <trkpt lat="50.8921180" lon="4.3059057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646851</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646851, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8925197" lon="4.3105876" />
+      <trkpt lat="50.8927041" lon="4.3104746" />
+      <trkpt lat="50.8931129" lon="4.3100846" />
+      <trkpt lat="50.8932922" lon="4.3096876" />
+      <trkpt lat="50.8932402" lon="4.3092387" />
+      <trkpt lat="50.8930957" lon="4.3086212" />
+      <trkpt lat="50.8931163" lon="4.3084345" />
+      <trkpt lat="50.8929674" lon="4.3079925" />
+      <trkpt lat="50.8929707" lon="4.3075365" />
+      <trkpt lat="50.8929761" lon="4.3074450" />
+      <trkpt lat="50.8929953" lon="4.3071166" />
+      <trkpt lat="50.8930090" lon="4.3070833" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646852</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646852, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8917685" lon="4.3070337" />
+      <trkpt lat="50.8917120" lon="4.3075418" />
+      <trkpt lat="50.8917492" lon="4.3078583" />
+      <trkpt lat="50.8918304" lon="4.3080300" />
+      <trkpt lat="50.8918710" lon="4.3084860" />
+      <trkpt lat="50.8919500" lon="4.3086707" />
+      <trkpt lat="50.8921417" lon="4.3091190" />
+      <trkpt lat="50.8921620" lon="4.3094140" />
+      <trkpt lat="50.8922299" lon="4.3095371" />
+      <trkpt lat="50.8922466" lon="4.3097573" />
+      <trkpt lat="50.8923392" lon="4.3100733" />
+      <trkpt lat="50.8923637" lon="4.3101570" />
+      <trkpt lat="50.8924187" lon="4.3101748" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646853</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646853, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8916926" lon="4.3057078" />
+      <trkpt lat="50.8918306" lon="4.3056543" />
+      <trkpt lat="50.8918879" lon="4.3056321" />
+      <trkpt lat="50.8920368" lon="4.3057179" />
+      <trkpt lat="50.8920546" lon="4.3058408" />
+      <trkpt lat="50.8921180" lon="4.3059057" />
+      <trkpt lat="50.8921263" lon="4.3062497" />
+      <trkpt lat="50.8920582" lon="4.3066435" />
+      <trkpt lat="50.8920240" lon="4.3069259" />
+      <trkpt lat="50.8920087" lon="4.3070518" />
+      <trkpt lat="50.8919184" lon="4.3074238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646854</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646854, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8912626" lon="4.3058667" />
+      <trkpt lat="50.8912655" lon="4.3062543" />
+      <trkpt lat="50.8911781" lon="4.3064298" />
+      <trkpt lat="50.8911292" lon="4.3065278" />
+      <trkpt lat="50.8910949" lon="4.3066624" />
+      <trkpt lat="50.8910406" lon="4.3068339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646855</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646855, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8925197" lon="4.3105876" />
+      <trkpt lat="50.8924511" lon="4.3105645" />
+      <trkpt lat="50.8924059" lon="4.3104969" />
+      <trkpt lat="50.8924087" lon="4.3103539" />
+      <trkpt lat="50.8924187" lon="4.3101748" />
+      <trkpt lat="50.8929234" lon="4.3096662" />
+      <trkpt lat="50.8929707" lon="4.3093443" />
+      <trkpt lat="50.8927323" lon="4.3084826" />
+      <trkpt lat="50.8926622" lon="4.3082888" />
+      <trkpt lat="50.8926565" lon="4.3082730" />
+      <trkpt lat="50.8925683" lon="4.3081857" />
+      <trkpt lat="50.8924922" lon="4.3081104" />
+      <trkpt lat="50.8924143" lon="4.3081841" />
+      <trkpt lat="50.8922945" lon="4.3081463" />
+      <trkpt lat="50.8921676" lon="4.3079624" />
+      <trkpt lat="50.8920808" lon="4.3078488" />
+      <trkpt lat="50.8919648" lon="4.3075241" />
+      <trkpt lat="50.8919184" lon="4.3074238" />
+      <trkpt lat="50.8919089" lon="4.3071403" />
+      <trkpt lat="50.8917685" lon="4.3070337" />
+      <trkpt lat="50.8915096" lon="4.3068347" />
+      <trkpt lat="50.8913059" lon="4.3066728" />
+      <trkpt lat="50.8910406" lon="4.3068339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552646940</name>
+    <desc>gemeente=Wemmel, osm_way_id=552646940, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8926326" lon="4.3115491" />
+      <trkpt lat="50.8927745" lon="4.3116242" />
+      <trkpt lat="50.8929301" lon="4.3116671" />
+      <trkpt lat="50.8931365" lon="4.3118173" />
+      <trkpt lat="50.8936272" lon="4.3118495" />
+      <trkpt lat="50.8938268" lon="4.3119353" />
+      <trkpt lat="50.8940231" lon="4.3122786" />
+      <trkpt lat="50.8940840" lon="4.3125683" />
+      <trkpt lat="50.8942430" lon="4.3128419" />
+      <trkpt lat="50.8943141" lon="4.3130887" />
+      <trkpt lat="50.8943488" lon="4.3132306" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564755903</name>
+    <desc>gemeente=Wemmel, osm_way_id=564755903, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9121242" lon="4.2895878" />
+      <trkpt lat="50.9118819" lon="4.2888576" />
+      <trkpt lat="50.9118041" lon="4.2888361" />
+      <trkpt lat="50.9115825" lon="4.2889220" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564755905</name>
+    <desc>gemeente=Wemmel, osm_way_id=564755905, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9117111" lon="4.3027219" />
+      <trkpt lat="50.9117314" lon="4.3025717" />
+      <trkpt lat="50.9117737" lon="4.3025154" />
+      <trkpt lat="50.9120704" lon="4.3023611" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564755906</name>
+    <desc>gemeente=Wemmel, osm_way_id=564755906, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9128261" lon="4.3030163" />
+      <trkpt lat="50.9126531" lon="4.3031001" />
+      <trkpt lat="50.9125042" lon="4.3030840" />
+      <trkpt lat="50.9123145" lon="4.3032901" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 49</name>
+    <desc>gemeente=Wemmel, osm_way_id=564756026, highway=path, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9097396" lon="4.2838966" />
+      <trkpt lat="50.9100875" lon="4.2842925" />
+      <trkpt lat="50.9105239" lon="4.2848369" />
+      <trkpt lat="50.9108880" lon="4.2857357" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 575988270</name>
+    <desc>gemeente=Wemmel, osm_way_id=575988270, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9257009" lon="4.3310304" />
+      <trkpt lat="50.9256368" lon="4.3311777" />
+      <trkpt lat="50.9255742" lon="4.3312575" />
+      <trkpt lat="50.9254941" lon="4.3312689" />
+      <trkpt lat="50.9253843" lon="4.3312445" />
+      <trkpt lat="50.9253278" lon="4.3311794" />
+      <trkpt lat="50.9253032" lon="4.3311289" />
+      <trkpt lat="50.9247081" lon="4.3312055" />
+      <trkpt lat="50.9246785" lon="4.3312360" />
+      <trkpt lat="50.9246431" lon="4.3312725" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=671185694, highway=footway, surface=gravel, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9105710" lon="4.3147130" />
+      <trkpt lat="50.9105374" lon="4.3146666" />
+      <trkpt lat="50.9104102" lon="4.3144472" />
+      <trkpt lat="50.9102937" lon="4.3142967" />
+      <trkpt lat="50.9102180" lon="4.3142066" />
+      <trkpt lat="50.9100436" lon="4.3139877" />
+      <trkpt lat="50.9099921" lon="4.3138946" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 12bis - Zijp</name>
+    <desc>gemeente=Wemmel, osm_way_id=671829977, highway=track, surface=ground, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9159132" lon="4.3283901" />
+      <trkpt lat="50.9162139" lon="4.3278993" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 673390591</name>
+    <desc>gemeente=Wemmel, osm_way_id=673390591, highway=track, surface=cobblestone, tracktype=grade3, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9144313" lon="4.3047237" />
+      <trkpt lat="50.9143305" lon="4.3047092" />
+      <trkpt lat="50.9140436" lon="4.3047052" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Wemmel, osm_way_id=673390592, highway=track, surface=cobblestone, tracktype=grade3, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9140436" lon="4.3047052" />
+      <trkpt lat="50.9139947" lon="4.3046979" />
+      <trkpt lat="50.9132982" lon="4.3046145" />
+      <trkpt lat="50.9132284" lon="4.3046107" />
+      <trkpt lat="50.9131648" lon="4.3045848" />
+      <trkpt lat="50.9131068" lon="4.3045265" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 699345521</name>
+    <desc>gemeente=Wemmel, osm_way_id=699345521, highway=path, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8999864" lon="4.2923230" />
+      <trkpt lat="50.9000337" lon="4.2924893" />
+      <trkpt lat="50.9001283" lon="4.2929527" />
+      <trkpt lat="50.9002807" lon="4.2936990" />
+      <trkpt lat="50.9003856" lon="4.2938063" />
+      <trkpt lat="50.9004600" lon="4.2939055" />
+      <trkpt lat="50.9004871" lon="4.2939779" />
+      <trkpt lat="50.9004718" lon="4.2940530" />
+      <trkpt lat="50.9004211" lon="4.2941013" />
+      <trkpt lat="50.9003145" lon="4.2941925" />
+      <trkpt lat="50.9002299" lon="4.2942703" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 710543338</name>
+    <desc>gemeente=Wemmel, osm_way_id=710543338, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9253801" lon="4.3299749" />
+      <trkpt lat="50.9253971" lon="4.3299729" />
+      <trkpt lat="50.9254133" lon="4.3302274" />
+      <trkpt lat="50.9254490" lon="4.3304702" />
+      <trkpt lat="50.9255245" lon="4.3306818" />
+      <trkpt lat="50.9255754" lon="4.3307085" />
+      <trkpt lat="50.9256230" lon="4.3306619" />
+      <trkpt lat="50.9256654" lon="4.3305419" />
+      <trkpt lat="50.9257060" lon="4.3304179" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 710543340</name>
+    <desc>gemeente=Wemmel, osm_way_id=710543340, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9253971" lon="4.3299729" />
+      <trkpt lat="50.9253885" lon="4.3297122" />
+      <trkpt lat="50.9253905" lon="4.3294574" />
+      <trkpt lat="50.9254225" lon="4.3292822" />
+      <trkpt lat="50.9254673" lon="4.3291907" />
+      <trkpt lat="50.9254926" lon="4.3291549" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 751281505</name>
+    <desc>gemeente=Wemmel, osm_way_id=751281505, highway=path, surface=wood, smoothness=good, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9002299" lon="4.2942703" />
+      <trkpt lat="50.9001478" lon="4.2940737" />
+      <trkpt lat="50.9000946" lon="4.2940181" />
+      <trkpt lat="50.9000017" lon="4.2939139" />
+      <trkpt lat="50.8998814" lon="4.2938222" />
+      <trkpt lat="50.8997819" lon="4.2937232" />
+      <trkpt lat="50.8996889" lon="4.2936227" />
+      <trkpt lat="50.8996477" lon="4.2935777" />
+      <trkpt lat="50.8995424" lon="4.2935425" />
+      <trkpt lat="50.8993807" lon="4.2935691" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 751281506</name>
+    <desc>gemeente=Wemmel, osm_way_id=751281506, highway=path, surface=grass, bicycle=no, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8992877" lon="4.2935729" />
+      <trkpt lat="50.8988906" lon="4.2937672" />
+      <trkpt lat="50.8986941" lon="4.2939746" />
+      <trkpt lat="50.8984732" lon="4.2940581" />
+      <trkpt lat="50.8981880" lon="4.2941365" />
+      <trkpt lat="50.8981509" lon="4.2941523" />
+      <trkpt lat="50.8979838" lon="4.2941450" />
+      <trkpt lat="50.8978203" lon="4.2941829" />
+      <trkpt lat="50.8977378" lon="4.2942994" />
+      <trkpt lat="50.8976268" lon="4.2943675" />
+      <trkpt lat="50.8975038" lon="4.2943774" />
+      <trkpt lat="50.8973426" lon="4.2943722" />
+      <trkpt lat="50.8972513" lon="4.2943651" />
+      <trkpt lat="50.8971326" lon="4.2944806" />
+      <trkpt lat="50.8969626" lon="4.2945874" />
+      <trkpt lat="50.8968542" lon="4.2946719" />
+      <trkpt lat="50.8967883" lon="4.2946578" />
+      <trkpt lat="50.8966828" lon="4.2946198" />
+      <trkpt lat="50.8966557" lon="4.2946092" />
+      <trkpt lat="50.8966221" lon="4.2945961" />
+      <trkpt lat="50.8965650" lon="4.2945998" />
+      <trkpt lat="50.8964897" lon="4.2946144" />
+      <trkpt lat="50.8964409" lon="4.2945998" />
+      <trkpt lat="50.8963954" lon="4.2945631" />
+      <trkpt lat="50.8963844" lon="4.2945090" />
+      <trkpt lat="50.8964139" lon="4.2944309" />
+      <trkpt lat="50.8964578" lon="4.2943687" />
+      <trkpt lat="50.8965266" lon="4.2943154" />
+      <trkpt lat="50.8966275" lon="4.2942562" />
+      <trkpt lat="50.8966799" lon="4.2942611" />
+      <trkpt lat="50.8968585" lon="4.2940932" />
+      <trkpt lat="50.8969206" lon="4.2940820" />
+      <trkpt lat="50.8969825" lon="4.2940790" />
+      <trkpt lat="50.8970638" lon="4.2941195" />
+      <trkpt lat="50.8971156" lon="4.2940772" />
+      <trkpt lat="50.8971873" lon="4.2941059" />
+      <trkpt lat="50.8972266" lon="4.2940814" />
+      <trkpt lat="50.8972821" lon="4.2940826" />
+      <trkpt lat="50.8973463" lon="4.2941188" />
+      <trkpt lat="50.8973927" lon="4.2941617" />
+      <trkpt lat="50.8974783" lon="4.2942133" />
+      <trkpt lat="50.8976013" lon="4.2941829" />
+      <trkpt lat="50.8977089" lon="4.2941408" />
+      <trkpt lat="50.8978203" lon="4.2941829" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 767898724</name>
+    <desc>gemeente=Wemmel, osm_way_id=767898724, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9084689" lon="4.3078844" />
+      <trkpt lat="50.9084726" lon="4.3078513" />
+      <trkpt lat="50.9084652" lon="4.3078193" />
+      <trkpt lat="50.9084465" lon="4.3077964" />
+      <trkpt lat="50.9084274" lon="4.3077926" />
+      <trkpt lat="50.9084024" lon="4.3078123" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 767898725</name>
+    <desc>gemeente=Wemmel, osm_way_id=767898725, highway=footway, surface=sand</desc>
+    <trkseg>
+      <trkpt lat="50.9080610" lon="4.3068049" />
+      <trkpt lat="50.9080594" lon="4.3065219" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 767903285</name>
+    <desc>gemeente=Wemmel, osm_way_id=767903285, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9084069" lon="4.3109076" />
+      <trkpt lat="50.9084702" lon="4.3109338" />
+      <trkpt lat="50.9087818" lon="4.3111797" />
+      <trkpt lat="50.9088747" lon="4.3112265" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 767903286</name>
+    <desc>gemeente=Wemmel, osm_way_id=767903286, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9087818" lon="4.3111797" />
+      <trkpt lat="50.9088167" lon="4.3113403" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=767903287, highway=footway, surface=gravel, tracktype=grade1, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9099921" lon="4.3138946" />
+      <trkpt lat="50.9099774" lon="4.3138593" />
+      <trkpt lat="50.9099657" lon="4.3138054" />
+      <trkpt lat="50.9099663" lon="4.3137666" />
+      <trkpt lat="50.9099844" lon="4.3136611" />
+      <trkpt lat="50.9099970" lon="4.3135011" />
+      <trkpt lat="50.9100059" lon="4.3132875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 26 - Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=767903487, highway=track, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9131159" lon="4.3186120" />
+      <trkpt lat="50.9130334" lon="4.3187323" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 26 - Jagersweg</name>
+    <desc>gemeente=Wemmel, osm_way_id=767903488, highway=track, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9130334" lon="4.3187323" />
+      <trkpt lat="50.9129224" lon="4.3188610" />
+      <trkpt lat="50.9127005" lon="4.3191013" />
+      <trkpt lat="50.9125673" lon="4.3192434" />
+      <trkpt lat="50.9125420" lon="4.3192881" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 794697095</name>
+    <desc>gemeente=Wemmel, osm_way_id=794697095, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8920539" lon="4.3015779" />
+      <trkpt lat="50.8921744" lon="4.3015278" />
+      <trkpt lat="50.8923054" lon="4.3014881" />
+      <trkpt lat="50.8925015" lon="4.3013583" />
+      <trkpt lat="50.8928828" lon="4.3011260" />
+      <trkpt lat="50.8932178" lon="4.3008802" />
+      <trkpt lat="50.8935392" lon="4.3005949" />
+      <trkpt lat="50.8936429" lon="4.3004843" />
+      <trkpt lat="50.8936373" lon="4.3004125" />
+      <trkpt lat="50.8935907" lon="4.3001298" />
+      <trkpt lat="50.8934952" lon="4.2997152" />
+      <trkpt lat="50.8934546" lon="4.2994791" />
+      <trkpt lat="50.8934483" lon="4.2994409" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 794697096</name>
+    <desc>gemeente=Wemmel, osm_way_id=794697096, highway=track, surface=dirt, tracktype=grade5, smoothness=very_horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8933521" lon="4.3069983" />
+      <trkpt lat="50.8934225" lon="4.3069625" />
+      <trkpt lat="50.8934970" lon="4.3068688" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 794697097</name>
+    <desc>gemeente=Wemmel, osm_way_id=794697097, highway=track, surface=dirt, tracktype=grade5, smoothness=very_horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8930090" lon="4.3070833" />
+      <trkpt lat="50.8933521" lon="4.3069983" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 25</name>
+    <desc>gemeente=Wemmel, osm_way_id=806763198, highway=path, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.9154321" lon="4.2838967" />
+      <trkpt lat="50.9150859" lon="4.2845899" />
+      <trkpt lat="50.9142008" lon="4.2851430" />
+      <trkpt lat="50.9140727" lon="4.2852337" />
+      <trkpt lat="50.9129228" lon="4.2860813" />
+      <trkpt lat="50.9116713" lon="4.2870093" />
+      <trkpt lat="50.9108664" lon="4.2877315" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813892055</name>
+    <desc>gemeente=Wemmel, osm_way_id=813892055, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8925009" lon="4.3070288" />
+      <trkpt lat="50.8925224" lon="4.3073991" />
+      <trkpt lat="50.8925507" lon="4.3075942" />
+      <trkpt lat="50.8926092" lon="4.3078093" />
+      <trkpt lat="50.8926137" lon="4.3079135" />
+      <trkpt lat="50.8925858" lon="4.3080299" />
+      <trkpt lat="50.8925729" lon="4.3081279" />
+      <trkpt lat="50.8925683" lon="4.3081857" />
+      <trkpt lat="50.8925998" lon="4.3082942" />
+      <trkpt lat="50.8926417" lon="4.3083200" />
+      <trkpt lat="50.8926622" lon="4.3082888" />
+      <trkpt lat="50.8927256" lon="4.3081519" />
+      <trkpt lat="50.8928037" lon="4.3079486" />
+      <trkpt lat="50.8928201" lon="4.3078784" />
+      <trkpt lat="50.8928807" lon="4.3077786" />
+      <trkpt lat="50.8929413" lon="4.3076917" />
+      <trkpt lat="50.8929483" lon="4.3075994" />
+      <trkpt lat="50.8929483" lon="4.3074700" />
+      <trkpt lat="50.8929761" lon="4.3074450" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813892056</name>
+    <desc>gemeente=Wemmel, osm_way_id=813892056, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8923282" lon="4.3069873" />
+      <trkpt lat="50.8922406" lon="4.3069900" />
+      <trkpt lat="50.8921809" lon="4.3069066" />
+      <trkpt lat="50.8921457" lon="4.3068847" />
+      <trkpt lat="50.8921346" lon="4.3068753" />
+      <trkpt lat="50.8921072" lon="4.3068521" />
+      <trkpt lat="50.8920927" lon="4.3068177" />
+      <trkpt lat="50.8920764" lon="4.3067790" />
+      <trkpt lat="50.8920764" lon="4.3066854" />
+      <trkpt lat="50.8920582" lon="4.3066435" />
+      <trkpt lat="50.8920149" lon="4.3065797" />
+      <trkpt lat="50.8919708" lon="4.3065708" />
+      <trkpt lat="50.8919354" lon="4.3064846" />
+      <trkpt lat="50.8918923" lon="4.3064367" />
+      <trkpt lat="50.8918446" lon="4.3063660" />
+      <trkpt lat="50.8917635" lon="4.3063668" />
+      <trkpt lat="50.8917020" lon="4.3064001" />
+      <trkpt lat="50.8916292" lon="4.3064018" />
+      <trkpt lat="50.8915366" lon="4.3064921" />
+      <trkpt lat="50.8914840" lon="4.3065431" />
+      <trkpt lat="50.8914389" lon="4.3065863" />
+      <trkpt lat="50.8914087" lon="4.3066090" />
+      <trkpt lat="50.8913404" lon="4.3066285" />
+      <trkpt lat="50.8913059" lon="4.3066728" />
+      <trkpt lat="50.8912884" lon="4.3066236" />
+      <trkpt lat="50.8912418" lon="4.3065091" />
+      <trkpt lat="50.8911823" lon="4.3064555" />
+      <trkpt lat="50.8911781" lon="4.3064298" />
+      <trkpt lat="50.8911613" lon="4.3063280" />
+      <trkpt lat="50.8911205" lon="4.3062134" />
+      <trkpt lat="50.8911110" lon="4.3060987" />
+      <trkpt lat="50.8911065" lon="4.3060452" />
+      <trkpt lat="50.8910762" lon="4.3058124" />
+      <trkpt lat="50.8910762" lon="4.3056368" />
+      <trkpt lat="50.8911299" lon="4.3055315" />
+      <trkpt lat="50.8911660" lon="4.3055149" />
+      <trkpt lat="50.8912499" lon="4.3054299" />
+      <trkpt lat="50.8912849" lon="4.3052857" />
+      <trkpt lat="50.8912861" lon="4.3051046" />
+      <trkpt lat="50.8913082" lon="4.3049975" />
+      <trkpt lat="50.8913409" lon="4.3048678" />
+      <trkpt lat="50.8914306" lon="4.3047868" />
+      <trkpt lat="50.8914924" lon="4.3048293" />
+      <trkpt lat="50.8915961" lon="4.3049864" />
+      <trkpt lat="50.8916766" lon="4.3050954" />
+      <trkpt lat="50.8917651" lon="4.3053578" />
+      <trkpt lat="50.8918013" lon="4.3055334" />
+      <trkpt lat="50.8918306" lon="4.3056543" />
+      <trkpt lat="50.8918339" lon="4.3056683" />
+      <trkpt lat="50.8918328" lon="4.3057736" />
+      <trkpt lat="50.8918129" lon="4.3058845" />
+      <trkpt lat="50.8917838" lon="4.3059454" />
+      <trkpt lat="50.8917803" lon="4.3059898" />
+      <trkpt lat="50.8918024" lon="4.3060471" />
+      <trkpt lat="50.8918269" lon="4.3061561" />
+      <trkpt lat="50.8918269" lon="4.3062282" />
+      <trkpt lat="50.8918446" lon="4.3063660" />
+      <trkpt lat="50.8917955" lon="4.3064740" />
+      <trkpt lat="50.8917418" lon="4.3065294" />
+      <trkpt lat="50.8917663" lon="4.3066735" />
+      <trkpt lat="50.8917360" lon="4.3067936" />
+      <trkpt lat="50.8917558" lon="4.3069119" />
+      <trkpt lat="50.8917826" lon="4.3069784" />
+      <trkpt lat="50.8918491" lon="4.3070080" />
+      <trkpt lat="50.8919225" lon="4.3070191" />
+      <trkpt lat="50.8919773" lon="4.3069581" />
+      <trkpt lat="50.8920240" lon="4.3069259" />
+      <trkpt lat="50.8920496" lon="4.3069082" />
+      <trkpt lat="50.8920927" lon="4.3068177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813892057</name>
+    <desc>gemeente=Wemmel, osm_way_id=813892057, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8910406" lon="4.3068339" />
+      <trkpt lat="50.8910212" lon="4.3069189" />
+      <trkpt lat="50.8910168" lon="4.3070144" />
+      <trkpt lat="50.8910145" lon="4.3071737" />
+      <trkpt lat="50.8910145" lon="4.3072710" />
+      <trkpt lat="50.8910096" lon="4.3073530" />
+      <trkpt lat="50.8909828" lon="4.3074317" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 874731117</name>
+    <desc>gemeente=Wemmel, osm_way_id=874731117, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8922945" lon="4.3081463" />
+      <trkpt lat="50.8922664" lon="4.3082332" />
+      <trkpt lat="50.8922979" lon="4.3083921" />
+      <trkpt lat="50.8923177" lon="4.3086287" />
+      <trkpt lat="50.8923806" lon="4.3088153" />
+      <trkpt lat="50.8924214" lon="4.3089391" />
+      <trkpt lat="50.8924412" lon="4.3091867" />
+      <trkpt lat="50.8923958" lon="4.3096801" />
+      <trkpt lat="50.8923375" lon="4.3100202" />
+      <trkpt lat="50.8923392" lon="4.3100733" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 874731118</name>
+    <desc>gemeente=Wemmel, osm_way_id=874731118, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8929510" lon="4.3070461" />
+      <trkpt lat="50.8928585" lon="4.3070782" />
+      <trkpt lat="50.8927828" lon="4.3070764" />
+      <trkpt lat="50.8927035" lon="4.3070117" />
+      <trkpt lat="50.8926079" lon="4.3069877" />
+      <trkpt lat="50.8925147" lon="4.3070339" />
+      <trkpt lat="50.8925009" lon="4.3070288" />
+      <trkpt lat="50.8924389" lon="4.3070062" />
+      <trkpt lat="50.8923773" lon="4.3069563" />
+      <trkpt lat="50.8923060" lon="4.3068897" />
+      <trkpt lat="50.8922198" lon="4.3068657" />
+      <trkpt lat="50.8921346" lon="4.3068753" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 874731119</name>
+    <desc>gemeente=Wemmel, osm_way_id=874731119, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8926492" lon="4.3066829" />
+      <trkpt lat="50.8924970" lon="4.3067298" />
+      <trkpt lat="50.8924246" lon="4.3068402" />
+      <trkpt lat="50.8923773" lon="4.3069563" />
+      <trkpt lat="50.8923282" lon="4.3069873" />
+      <trkpt lat="50.8923466" lon="4.3070382" />
+      <trkpt lat="50.8923359" lon="4.3070928" />
+      <trkpt lat="50.8922955" lon="4.3072519" />
+      <trkpt lat="50.8922442" lon="4.3073794" />
+      <trkpt lat="50.8920671" lon="4.3075070" />
+      <trkpt lat="50.8919648" lon="4.3075241" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 874731120</name>
+    <desc>gemeente=Wemmel, osm_way_id=874731120, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8920546" lon="4.3058408" />
+      <trkpt lat="50.8920263" lon="4.3058660" />
+      <trkpt lat="50.8919785" lon="4.3059085" />
+      <trkpt lat="50.8919598" lon="4.3059843" />
+      <trkpt lat="50.8919517" lon="4.3060988" />
+      <trkpt lat="50.8919015" lon="4.3061727" />
+      <trkpt lat="50.8918386" lon="4.3061561" />
+      <trkpt lat="50.8918269" lon="4.3061561" />
+      <trkpt lat="50.8917442" lon="4.3061561" />
+      <trkpt lat="50.8916940" lon="4.3061413" />
+      <trkpt lat="50.8916719" lon="4.3062042" />
+      <trkpt lat="50.8916176" lon="4.3063615" />
+      <trkpt lat="50.8915366" lon="4.3064921" />
+      <trkpt lat="50.8915520" lon="4.3066060" />
+      <trkpt lat="50.8915096" lon="4.3068347" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 893933035</name>
+    <desc>gemeente=Wemmel, osm_way_id=893933035, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9033574" lon="4.3248458" />
+      <trkpt lat="50.9033831" lon="4.3249672" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 893933037</name>
+    <desc>gemeente=Wemmel, osm_way_id=893933037, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9034111" lon="4.3251901" />
+      <trkpt lat="50.9034139" lon="4.3252465" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 915559278</name>
+    <desc>gemeente=Wemmel, osm_way_id=915559278, highway=track, surface=earth, tracktype=grade4, smoothness=very_horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8934138" lon="4.3065145" />
+      <trkpt lat="50.8934806" lon="4.3067560" />
+      <trkpt lat="50.8934970" lon="4.3068688" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 915559279</name>
+    <desc>gemeente=Wemmel, osm_way_id=915559279, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8925300" lon="4.3111165" />
+      <trkpt lat="50.8925197" lon="4.3105876" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 30</name>
+    <desc>gemeente=Wemmel, osm_way_id=922921803, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9232200" lon="4.3080222" />
+      <trkpt lat="50.9232088" lon="4.3080153" />
+      <trkpt lat="50.9230389" lon="4.3079951" />
+      <trkpt lat="50.9226416" lon="4.3079428" />
+      <trkpt lat="50.9225898" lon="4.3079522" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 945167912</name>
+    <desc>gemeente=Wemmel, osm_way_id=945167912, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8981880" lon="4.2941365" />
+      <trkpt lat="50.8981712" lon="4.2942488" />
+      <trkpt lat="50.8981213" lon="4.2943045" />
+      <trkpt lat="50.8981027" lon="4.2943514" />
+      <trkpt lat="50.8981171" lon="4.2944299" />
+      <trkpt lat="50.8981399" lon="4.2945452" />
+      <trkpt lat="50.8982651" lon="4.2954364" />
+      <trkpt lat="50.8985671" lon="4.2953230" />
+      <trkpt lat="50.8988081" lon="4.2952479" />
+      <trkpt lat="50.8988320" lon="4.2952981" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 945167914</name>
+    <desc>gemeente=Wemmel, osm_way_id=945167914, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8969206" lon="4.2940820" />
+      <trkpt lat="50.8969143" lon="4.2940745" />
+      <trkpt lat="50.8969228" lon="4.2938572" />
+      <trkpt lat="50.8969447" lon="4.2937875" />
+      <trkpt lat="50.8969532" lon="4.2936346" />
+      <trkpt lat="50.8970293" lon="4.2935917" />
+      <trkpt lat="50.8970463" lon="4.2934898" />
+      <trkpt lat="50.8970412" lon="4.2933771" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 945167916</name>
+    <desc>gemeente=Wemmel, osm_way_id=945167916, highway=path, bicycle=no, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8991576" lon="4.2928739" />
+      <trkpt lat="50.8988885" lon="4.2928916" />
+      <trkpt lat="50.8986466" lon="4.2931250" />
+      <trkpt lat="50.8984977" lon="4.2932698" />
+      <trkpt lat="50.8984064" lon="4.2932913" />
+      <trkpt lat="50.8983776" lon="4.2933476" />
+      <trkpt lat="50.8983708" lon="4.2935032" />
+      <trkpt lat="50.8983793" lon="4.2936346" />
+      <trkpt lat="50.8984047" lon="4.2938411" />
+      <trkpt lat="50.8984732" lon="4.2940581" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 945223195</name>
+    <desc>gemeente=Wemmel, osm_way_id=945223195, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9028842" lon="4.3223900" />
+      <trkpt lat="50.9029482" lon="4.3223028" />
+      <trkpt lat="50.9030161" lon="4.3222032" />
+      <trkpt lat="50.9030391" lon="4.3221801" />
+      <trkpt lat="50.9030861" lon="4.3221425" />
+      <trkpt lat="50.9032333" lon="4.3219547" />
+      <trkpt lat="50.9037426" lon="4.3211745" />
+      <trkpt lat="50.9037717" lon="4.3211573" />
+      <trkpt lat="50.9037940" lon="4.3211638" />
+      <trkpt lat="50.9038434" lon="4.3212156" />
+      <trkpt lat="50.9039586" lon="4.3213817" />
+      <trkpt lat="50.9042304" lon="4.3217683" />
+      <trkpt lat="50.9045368" lon="4.3221818" />
+      <trkpt lat="50.9046390" lon="4.3222926" />
+      <trkpt lat="50.9047717" lon="4.3224898" />
+      <trkpt lat="50.9049070" lon="4.3227231" />
+      <trkpt lat="50.9049938" lon="4.3229128" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 971647793</name>
+    <desc>gemeente=Wemmel, osm_way_id=971647793, highway=track, bicycle=no, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9173309" lon="4.3027410" />
+      <trkpt lat="50.9173762" lon="4.3027561" />
+      <trkpt lat="50.9174571" lon="4.3028288" />
+      <trkpt lat="50.9176072" lon="4.3029633" />
+      <trkpt lat="50.9177606" lon="4.3031005" />
+      <trkpt lat="50.9179689" lon="4.3032864" />
+      <trkpt lat="50.9181437" lon="4.3034430" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 972258151</name>
+    <desc>gemeente=Wemmel, osm_way_id=972258151, highway=track, surface=grass, tracktype=grade5, smoothness=very_bad, bicycle=no, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9189363" lon="4.3005607" />
+      <trkpt lat="50.9188740" lon="4.3006038" />
+      <trkpt lat="50.9188472" lon="4.3006231" />
+      <trkpt lat="50.9187638" lon="4.3006997" />
+      <trkpt lat="50.9186518" lon="4.3008346" />
+      <trkpt lat="50.9186030" lon="4.3009059" />
+      <trkpt lat="50.9185795" lon="4.3009495" />
+      <trkpt lat="50.9185468" lon="4.3010129" />
+      <trkpt lat="50.9184557" lon="4.3012153" />
+      <trkpt lat="50.9183698" lon="4.3014402" />
+      <trkpt lat="50.9183399" lon="4.3015061" />
+      <trkpt lat="50.9183285" lon="4.3015348" />
+      <trkpt lat="50.9181633" lon="4.3019247" />
+      <trkpt lat="50.9180829" lon="4.3020682" />
+      <trkpt lat="50.9180122" lon="4.3021481" />
+      <trkpt lat="50.9179877" lon="4.3022091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Wemmel, osm_way_id=972258152, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9179877" lon="4.3022091" />
+      <trkpt lat="50.9180969" lon="4.3022541" />
+      <trkpt lat="50.9182020" lon="4.3023440" />
+      <trkpt lat="50.9185340" lon="4.3027109" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 57</name>
+    <desc>gemeente=Wemmel, osm_way_id=972599215, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9111764" lon="4.3164343" />
+      <trkpt lat="50.9111249" lon="4.3164362" />
+      <trkpt lat="50.9111011" lon="4.3164375" />
+      <trkpt lat="50.9110661" lon="4.3164628" />
+      <trkpt lat="50.9109789" lon="4.3165535" />
+      <trkpt lat="50.9107525" lon="4.3167605" />
+      <trkpt lat="50.9106931" lon="4.3168088" />
+      <trkpt lat="50.9106670" lon="4.3168088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 51</name>
+    <desc>gemeente=Wemmel, osm_way_id=972600450, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9163900" lon="4.3222509" />
+      <trkpt lat="50.9163339" lon="4.3220319" />
+      <trkpt lat="50.9161781" lon="4.3214814" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 978661665</name>
+    <desc>gemeente=Wemmel, osm_way_id=978661665, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9272283" lon="4.3276514" />
+      <trkpt lat="50.9272881" lon="4.3277176" />
+      <trkpt lat="50.9273799" lon="4.3278344" />
+      <trkpt lat="50.9274515" lon="4.3279634" />
+      <trkpt lat="50.9274971" lon="4.3280470" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Adrienne Marivoetweg - Chemin Adrienne Marivoet</name>
+    <desc>gemeente=Wemmel, osm_way_id=1006715280, highway=living_street</desc>
+    <trkseg>
+      <trkpt lat="50.9006581" lon="4.3034181" />
+      <trkpt lat="50.9008298" lon="4.3030648" />
+      <trkpt lat="50.9010521" lon="4.3022901" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006715361</name>
+    <desc>gemeente=Wemmel, osm_way_id=1006715361, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9063925" lon="4.3202124" />
+      <trkpt lat="50.9058356" lon="4.3195045" />
+      <trkpt lat="50.9053349" lon="4.3191209" />
+      <trkpt lat="50.9051370" lon="4.3189493" />
+      <trkpt lat="50.9039586" lon="4.3213817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006715833</name>
+    <desc>gemeente=Wemmel, osm_way_id=1006715833, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9087624" lon="4.2948483" />
+      <trkpt lat="50.9087960" lon="4.2948280" />
+      <trkpt lat="50.9091320" lon="4.2945841" />
+      <trkpt lat="50.9093332" lon="4.2944151" />
+      <trkpt lat="50.9096055" lon="4.2940128" />
+      <trkpt lat="50.9097205" lon="4.2936721" />
+      <trkpt lat="50.9097057" lon="4.2933647" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006715834</name>
+    <desc>gemeente=Wemmel, osm_way_id=1006715834, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9150205" lon="4.2997493" />
+      <trkpt lat="50.9150510" lon="4.2998332" />
+      <trkpt lat="50.9150860" lon="4.2999132" />
+      <trkpt lat="50.9151356" lon="4.3000263" />
+      <trkpt lat="50.9164022" lon="4.3034059" />
+      <trkpt lat="50.9164258" lon="4.3034126" />
+      <trkpt lat="50.9164994" lon="4.3033670" />
+      <trkpt lat="50.9166677" lon="4.3032302" />
+      <trkpt lat="50.9167444" lon="4.3032602" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1065798041</name>
+    <desc>gemeente=Wemmel, osm_way_id=1065798041, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9011823" lon="4.3023866" />
+      <trkpt lat="50.9011971" lon="4.3023524" />
+      <trkpt lat="50.9012415" lon="4.3023846" />
+      <trkpt lat="50.9013481" lon="4.3020587" />
+      <trkpt lat="50.9014965" lon="4.3015927" />
+      <trkpt lat="50.9015236" lon="4.3014711" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Adrienne Marivoetweg - Chemin Adrienne Marivoet</name>
+    <desc>gemeente=Wemmel, osm_way_id=1065798042, highway=residential</desc>
+    <trkseg>
+      <trkpt lat="50.9009019" lon="4.3021603" />
+      <trkpt lat="50.9010521" lon="4.3022901" />
+      <trkpt lat="50.9011823" lon="4.3023866" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087965517</name>
+    <desc>gemeente=Wemmel, osm_way_id=1087965517, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8969626" lon="4.2945874" />
+      <trkpt lat="50.8968865" lon="4.2945207" />
+      <trkpt lat="50.8968305" lon="4.2944586" />
+      <trkpt lat="50.8967869" lon="4.2944586" />
+      <trkpt lat="50.8967499" lon="4.2944781" />
+      <trkpt lat="50.8967063" lon="4.2944834" />
+      <trkpt lat="50.8966783" lon="4.2945207" />
+      <trkpt lat="50.8966557" lon="4.2946092" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1087965522</name>
+    <desc>gemeente=Wemmel, osm_way_id=1087965522, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8993807" lon="4.2935691" />
+      <trkpt lat="50.8992877" lon="4.2935729" />
+      <trkpt lat="50.8991507" lon="4.2932886" />
+      <trkpt lat="50.8991405" lon="4.2930821" />
+      <trkpt lat="50.8991576" lon="4.2928739" />
+      <trkpt lat="50.8991676" lon="4.2927521" />
+      <trkpt lat="50.8991659" lon="4.2925483" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1137315760</name>
+    <desc>gemeente=Wemmel, osm_way_id=1137315760, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9150860" lon="4.2999132" />
+      <trkpt lat="50.9146672" lon="4.3002570" />
+      <trkpt lat="50.9141108" lon="4.3004984" />
+      <trkpt lat="50.9142731" lon="4.3012038" />
+      <trkpt lat="50.9145099" lon="4.3022096" />
+      <trkpt lat="50.9145463" lon="4.3024926" />
+      <trkpt lat="50.9145665" lon="4.3026428" />
+      <trkpt lat="50.9146401" lon="4.3032825" />
+      <trkpt lat="50.9146629" lon="4.3035507" />
+      <trkpt lat="50.9146739" lon="4.3037090" />
+      <trkpt lat="50.9146841" lon="4.3038082" />
+      <trkpt lat="50.9147458" lon="4.3043755" />
+      <trkpt lat="50.9147771" lon="4.3046223" />
+      <trkpt lat="50.9147775" lon="4.3046361" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1216070610</name>
+    <desc>gemeente=Wemmel, osm_way_id=1216070610, highway=footway, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8940494" lon="4.3136480" />
+      <trkpt lat="50.8940801" lon="4.3136354" />
+      <trkpt lat="50.8941180" lon="4.3136152" />
+      <trkpt lat="50.8946124" lon="4.3133289" />
+      <trkpt lat="50.8952510" lon="4.3129738" />
+      <trkpt lat="50.8955348" lon="4.3128119" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1217119788</name>
+    <desc>gemeente=Wemmel, osm_way_id=1217119788, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8941060" lon="4.3073622" />
+      <trkpt lat="50.8935020" lon="4.3063563" />
+      <trkpt lat="50.8931162" lon="4.3050420" />
+      <trkpt lat="50.8930701" lon="4.3050126" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1230695428</name>
+    <desc>gemeente=Wemmel, osm_way_id=1230695428, highway=service, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9057006" lon="4.2898146" />
+      <trkpt lat="50.9058602" lon="4.2902469" />
+      <trkpt lat="50.9060037" lon="4.2904704" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 33</name>
+    <desc>gemeente=Wemmel, osm_way_id=1258254604, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8947804" lon="4.2988776" />
+      <trkpt lat="50.8947306" lon="4.2988796" />
+      <trkpt lat="50.8946929" lon="4.2988978" />
+      <trkpt lat="50.8945641" lon="4.2989392" />
+      <trkpt lat="50.8942936" lon="4.2990409" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1279897174</name>
+    <desc>gemeente=Wemmel, osm_way_id=1279897174, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9139947" lon="4.3046979" />
+      <trkpt lat="50.9140235" lon="4.3046297" />
+      <trkpt lat="50.9140387" lon="4.3045562" />
+      <trkpt lat="50.9140482" lon="4.3044339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1284137491</name>
+    <desc>gemeente=Wemmel, osm_way_id=1284137491, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9126019" lon="4.3082289" />
+      <trkpt lat="50.9126292" lon="4.3081964" />
+      <trkpt lat="50.9126685" lon="4.3081497" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1284137492</name>
+    <desc>gemeente=Wemmel, osm_way_id=1284137492, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9123717" lon="4.3075340" />
+      <trkpt lat="50.9123402" lon="4.3075644" />
+      <trkpt lat="50.9123039" lon="4.3075994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1300110369</name>
+    <desc>gemeente=Wemmel, osm_way_id=1300110369, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9250090" lon="4.3241606" />
+      <trkpt lat="50.9250977" lon="4.3242656" />
+      <trkpt lat="50.9252351" lon="4.3244259" />
+      <trkpt lat="50.9254080" lon="4.3246249" />
+      <trkpt lat="50.9256472" lon="4.3249196" />
+      <trkpt lat="50.9258323" lon="4.3249705" />
+      <trkpt lat="50.9259154" lon="4.3250302" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1370244747</name>
+    <desc>gemeente=Wemmel, osm_way_id=1370244747, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9086477" lon="4.3029900" />
+      <trkpt lat="50.9085996" lon="4.3026204" />
+      <trkpt lat="50.9086205" lon="4.3024486" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1370244748</name>
+    <desc>gemeente=Wemmel, osm_way_id=1370244748, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9086700" lon="4.3031515" />
+      <trkpt lat="50.9086477" lon="4.3029900" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1408293849</name>
+    <desc>gemeente=Wemmel, osm_way_id=1408293849, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9138536" lon="4.2961198" />
+      <trkpt lat="50.9139687" lon="4.2965589" />
+      <trkpt lat="50.9139516" lon="4.2965941" />
+      <trkpt lat="50.9141214" lon="4.2968788" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1454615627</name>
+    <desc>gemeente=Wemmel, osm_way_id=1454615627, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.9279301" lon="4.3274431" />
+      <trkpt lat="50.9278665" lon="4.3272516" />
+      <trkpt lat="50.9278484" lon="4.3271655" />
+      <trkpt lat="50.9278360" lon="4.3270538" />
+      <trkpt lat="50.9278373" lon="4.3269662" />
+      <trkpt lat="50.9278476" lon="4.3269207" />
+      <trkpt lat="50.9278688" lon="4.3269031" />
+      <trkpt lat="50.9278924" lon="4.3269102" />
+      <trkpt lat="50.9279051" lon="4.3269248" />
+      <trkpt lat="50.9279276" lon="4.3269306" />
+      <trkpt lat="50.9279590" lon="4.3269324" />
+      <trkpt lat="50.9279738" lon="4.3269245" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1454615630</name>
+    <desc>gemeente=Wemmel, osm_way_id=1454615630, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.9281167" lon="4.3263571" />
+      <trkpt lat="50.9280642" lon="4.3263232" />
+      <trkpt lat="50.9280129" lon="4.3263487" />
+      <trkpt lat="50.9279918" lon="4.3263989" />
+      <trkpt lat="50.9279669" lon="4.3264308" />
+      <trkpt lat="50.9279471" lon="4.3264332" />
+      <trkpt lat="50.9279286" lon="4.3264349" />
+      <trkpt lat="50.9278817" lon="4.3264161" />
+      <trkpt lat="50.9278663" lon="4.3263771" />
+      <trkpt lat="50.9278640" lon="4.3263245" />
+      <trkpt lat="50.9278881" lon="4.3261953" />
+      <trkpt lat="50.9279445" lon="4.3260353" />
+      <trkpt lat="50.9279869" lon="4.3259732" />
+      <trkpt lat="50.9280318" lon="4.3258795" />
+      <trkpt lat="50.9280370" lon="4.3258504" />
+      <trkpt lat="50.9280363" lon="4.3258295" />
+      <trkpt lat="50.9280330" lon="4.3258107" />
+      <trkpt lat="50.9280198" lon="4.3257786" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1565290776</name>
+    <desc>gemeente=Wemmel, osm_way_id=1565290776, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9279738" lon="4.3269245" />
+      <trkpt lat="50.9280742" lon="4.3268660" />
+      <trkpt lat="50.9281019" lon="4.3268348" />
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,2620 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Zwarte Molenstraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=24592029, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7848998" lon="4.1833677" />
+      <trkpt lat="50.7851277" lon="4.1840458" />
+      <trkpt lat="50.7852960" lon="4.1848354" />
+      <trkpt lat="50.7854642" lon="4.1855135" />
+      <trkpt lat="50.7856541" lon="4.1859941" />
+      <trkpt lat="50.7857571" lon="4.1862305" />
+      <trkpt lat="50.7858115" lon="4.1864920" />
+      <trkpt lat="50.7858709" lon="4.1868225" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rue Jean Duc</name>
+    <desc>gemeente=Pepingen, osm_way_id=27195346, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7270917" lon="4.1611992" />
+      <trkpt lat="50.7269884" lon="4.1610500" />
+      <trkpt lat="50.7268014" lon="4.1609413" />
+      <trkpt lat="50.7267117" lon="4.1609008" />
+      <trkpt lat="50.7266171" lon="4.1608861" />
+      <trkpt lat="50.7259910" lon="4.1607873" />
+      <trkpt lat="50.7251219" lon="4.1606924" />
+      <trkpt lat="50.7249955" lon="4.1606479" />
+      <trkpt lat="50.7249699" lon="4.1606226" />
+      <trkpt lat="50.7249378" lon="4.1605908" />
+      <trkpt lat="50.7249025" lon="4.1604787" />
+      <trkpt lat="50.7248644" lon="4.1603247" />
+      <trkpt lat="50.7248075" lon="4.1598717" />
+      <trkpt lat="50.7247618" lon="4.1595996" />
+      <trkpt lat="50.7246997" lon="4.1594314" />
+      <trkpt lat="50.7245488" lon="4.1591323" />
+      <trkpt lat="50.7244539" lon="4.1589651" />
+      <trkpt lat="50.7243772" lon="4.1587902" />
+      <trkpt lat="50.7242817" lon="4.1585245" />
+      <trkpt lat="50.7241724" lon="4.1583314" />
+      <trkpt lat="50.7239680" lon="4.1580645" />
+      <trkpt lat="50.7238939" lon="4.1579754" />
+      <trkpt lat="50.7238028" lon="4.1578613" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 27614332</name>
+    <desc>gemeente=Pepingen, osm_way_id=27614332, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7230189" lon="4.1735038" />
+      <trkpt lat="50.7228584" lon="4.1733133" />
+      <trkpt lat="50.7225593" lon="4.1729799" />
+      <trkpt lat="50.7217449" lon="4.1721006" />
+      <trkpt lat="50.7216920" lon="4.1719984" />
+      <trkpt lat="50.7216870" lon="4.1718666" />
+      <trkpt lat="50.7217255" lon="4.1716427" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Terheugen</name>
+    <desc>gemeente=Pepingen, osm_way_id=28845792, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7282103" lon="4.1484616" />
+      <trkpt lat="50.7285315" lon="4.1484598" />
+      <trkpt lat="50.7288455" lon="4.1484663" />
+      <trkpt lat="50.7292593" lon="4.1485407" />
+      <trkpt lat="50.7296899" lon="4.1486460" />
+      <trkpt lat="50.7297444" lon="4.1486170" />
+      <trkpt lat="50.7297752" lon="4.1485723" />
+      <trkpt lat="50.7297992" lon="4.1484522" />
+      <trkpt lat="50.7298379" lon="4.1481869" />
+      <trkpt lat="50.7298792" lon="4.1478836" />
+      <trkpt lat="50.7299006" lon="4.1477635" />
+      <trkpt lat="50.7299320" lon="4.1476797" />
+      <trkpt lat="50.7299979" lon="4.1475972" />
+      <trkpt lat="50.7300755" lon="4.1475316" />
+      <trkpt lat="50.7311213" lon="4.1473503" />
+      <trkpt lat="50.7315979" lon="4.1472571" />
+      <trkpt lat="50.7319957" lon="4.1471826" />
+      <trkpt lat="50.7320930" lon="4.1471872" />
+      <trkpt lat="50.7322621" lon="4.1472356" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43345956</name>
+    <desc>gemeente=Pepingen, osm_way_id=43345956, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7556160" lon="4.1591473" />
+      <trkpt lat="50.7555567" lon="4.1590916" />
+      <trkpt lat="50.7547696" lon="4.1581465" />
+      <trkpt lat="50.7539172" lon="4.1571042" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Manebroek</name>
+    <desc>gemeente=Pepingen, osm_way_id=43876078, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7560362" lon="4.1900111" />
+      <trkpt lat="50.7558301" lon="4.1903617" />
+      <trkpt lat="50.7556194" lon="4.1907199" />
+      <trkpt lat="50.7554477" lon="4.1910489" />
+      <trkpt lat="50.7553607" lon="4.1913270" />
+      <trkpt lat="50.7553477" lon="4.1914865" />
+      <trkpt lat="50.7553465" lon="4.1916428" />
+      <trkpt lat="50.7553812" lon="4.1918589" />
+      <trkpt lat="50.7555304" lon="4.1922120" />
+      <trkpt lat="50.7555977" lon="4.1923279" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43876247</name>
+    <desc>gemeente=Pepingen, osm_way_id=43876247, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7688415" lon="4.1574138" />
+      <trkpt lat="50.7684735" lon="4.1575364" />
+      <trkpt lat="50.7681050" lon="4.1576419" />
+      <trkpt lat="50.7677561" lon="4.1577808" />
+      <trkpt lat="50.7676144" lon="4.1578100" />
+      <trkpt lat="50.7674625" lon="4.1578268" />
+      <trkpt lat="50.7673501" lon="4.1578388" />
+      <trkpt lat="50.7672704" lon="4.1578649" />
+      <trkpt lat="50.7671605" lon="4.1579505" />
+      <trkpt lat="50.7670676" lon="4.1580813" />
+      <trkpt lat="50.7668231" lon="4.1585376" />
+      <trkpt lat="50.7665819" lon="4.1590020" />
+      <trkpt lat="50.7664965" lon="4.1592149" />
+      <trkpt lat="50.7664158" lon="4.1594641" />
+      <trkpt lat="50.7662641" lon="4.1600512" />
+      <trkpt lat="50.7661212" lon="4.1605524" />
+      <trkpt lat="50.7660144" lon="4.1610039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43877400</name>
+    <desc>gemeente=Pepingen, osm_way_id=43877400, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7754096" lon="4.1786868" />
+      <trkpt lat="50.7753183" lon="4.1784958" />
+      <trkpt lat="50.7749933" lon="4.1776735" />
+      <trkpt lat="50.7747742" lon="4.1771309" />
+      <trkpt lat="50.7745574" lon="4.1766259" />
+      <trkpt lat="50.7744034" lon="4.1761685" />
+      <trkpt lat="50.7742931" lon="4.1757020" />
+      <trkpt lat="50.7741575" lon="4.1746465" />
+      <trkpt lat="50.7741016" lon="4.1741180" />
+      <trkpt lat="50.7740780" lon="4.1738946" />
+      <trkpt lat="50.7740713" lon="4.1735068" />
+      <trkpt lat="50.7740846" lon="4.1731471" />
+      <trkpt lat="50.7741391" lon="4.1727788" />
+      <trkpt lat="50.7742314" lon="4.1723153" />
+      <trkpt lat="50.7743710" lon="4.1718718" />
+      <trkpt lat="50.7744690" lon="4.1715624" />
+      <trkpt lat="50.7744796" lon="4.1713914" />
+      <trkpt lat="50.7743946" lon="4.1706832" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 43877402</name>
+    <desc>gemeente=Pepingen, osm_way_id=43877402, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7749933" lon="4.1776735" />
+      <trkpt lat="50.7744172" lon="4.1776894" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 74533425</name>
+    <desc>gemeente=Pepingen, osm_way_id=74533425, highway=track, surface=compacted, tracktype=grade1, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7535438" lon="4.1949284" />
+      <trkpt lat="50.7545682" lon="4.1936715" />
+      <trkpt lat="50.7545796" lon="4.1936575" />
+      <trkpt lat="50.7550974" lon="4.1930022" />
+      <trkpt lat="50.7555977" lon="4.1923279" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadestraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=87918626, highway=track, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7851964" lon="4.1755048" />
+      <trkpt lat="50.7851954" lon="4.1753139" />
+      <trkpt lat="50.7851804" lon="4.1748759" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 87918627</name>
+    <desc>gemeente=Pepingen, osm_way_id=87918627, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7816859" lon="4.1666335" />
+      <trkpt lat="50.7825377" lon="4.1650260" />
+      <trkpt lat="50.7828916" lon="4.1645515" />
+      <trkpt lat="50.7832373" lon="4.1641149" />
+      <trkpt lat="50.7838233" lon="4.1634578" />
+      <trkpt lat="50.7847845" lon="4.1623319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hondzochtstraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=89932521, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7273500" lon="4.1625962" />
+      <trkpt lat="50.7270180" lon="4.1627560" />
+      <trkpt lat="50.7267779" lon="4.1628738" />
+      <trkpt lat="50.7267423" lon="4.1629236" />
+      <trkpt lat="50.7266151" lon="4.1632279" />
+      <trkpt lat="50.7264385" lon="4.1635498" />
+      <trkpt lat="50.7261973" lon="4.1638104" />
+      <trkpt lat="50.7257850" lon="4.1641856" />
+      <trkpt lat="50.7254618" lon="4.1645555" />
+      <trkpt lat="50.7247743" lon="4.1652986" />
+      <trkpt lat="50.7247435" lon="4.1653319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 92398494</name>
+    <desc>gemeente=Pepingen, osm_way_id=92398494, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7543262" lon="4.1778720" />
+      <trkpt lat="50.7540561" lon="4.1785107" />
+      <trkpt lat="50.7537698" lon="4.1791993" />
+      <trkpt lat="50.7537179" lon="4.1793050" />
+      <trkpt lat="50.7536515" lon="4.1794049" />
+      <trkpt lat="50.7531964" lon="4.1797496" />
+      <trkpt lat="50.7530684" lon="4.1798720" />
+      <trkpt lat="50.7527270" lon="4.1802192" />
+      <trkpt lat="50.7523746" lon="4.1805506" />
+      <trkpt lat="50.7521783" lon="4.1806074" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 92398785</name>
+    <desc>gemeente=Pepingen, osm_way_id=92398785, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7543262" lon="4.1778720" />
+      <trkpt lat="50.7543548" lon="4.1779936" />
+      <trkpt lat="50.7544575" lon="4.1782034" />
+      <trkpt lat="50.7554150" lon="4.1796844" />
+      <trkpt lat="50.7554578" lon="4.1798096" />
+      <trkpt lat="50.7555289" lon="4.1803441" />
+      <trkpt lat="50.7555700" lon="4.1806239" />
+      <trkpt lat="50.7556306" lon="4.1808385" />
+      <trkpt lat="50.7558529" lon="4.1812059" />
+      <trkpt lat="50.7560109" lon="4.1813883" />
+      <trkpt lat="50.7561351" lon="4.1815720" />
+      <trkpt lat="50.7564597" lon="4.1822051" />
+      <trkpt lat="50.7568227" lon="4.1827877" />
+      <trkpt lat="50.7570623" lon="4.1831091" />
+      <trkpt lat="50.7572214" lon="4.1833841" />
+      <trkpt lat="50.7573604" lon="4.1836864" />
+      <trkpt lat="50.7575236" lon="4.1840807" />
+      <trkpt lat="50.7583072" lon="4.1849238" />
+      <trkpt lat="50.7580787" lon="4.1854313" />
+      <trkpt lat="50.7581899" lon="4.1855777" />
+      <trkpt lat="50.7582030" lon="4.1856458" />
+      <trkpt lat="50.7577284" lon="4.1865648" />
+      <trkpt lat="50.7576421" lon="4.1867498" />
+      <trkpt lat="50.7577897" lon="4.1870072" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Eikstraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=92401068, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7423928" lon="4.1806551" />
+      <trkpt lat="50.7421857" lon="4.1800721" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 92401383</name>
+    <desc>gemeente=Pepingen, osm_way_id=92401383, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7371095" lon="4.1744316" />
+      <trkpt lat="50.7372969" lon="4.1743891" />
+      <trkpt lat="50.7374231" lon="4.1743806" />
+      <trkpt lat="50.7377301" lon="4.1743594" />
+      <trkpt lat="50.7383405" lon="4.1742910" />
+      <trkpt lat="50.7384963" lon="4.1742251" />
+      <trkpt lat="50.7389586" lon="4.1739228" />
+      <trkpt lat="50.7392548" lon="4.1737795" />
+      <trkpt lat="50.7395412" lon="4.1736694" />
+      <trkpt lat="50.7398342" lon="4.1738619" />
+      <trkpt lat="50.7401058" lon="4.1738833" />
+      <trkpt lat="50.7405360" lon="4.1736493" />
+      <trkpt lat="50.7406511" lon="4.1735390" />
+      <trkpt lat="50.7407115" lon="4.1734643" />
+      <trkpt lat="50.7408400" lon="4.1732979" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 92402020</name>
+    <desc>gemeente=Pepingen, osm_way_id=92402020, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7432571" lon="4.1548160" />
+      <trkpt lat="50.7429599" lon="4.1562103" />
+      <trkpt lat="50.7424805" lon="4.1560600" />
+      <trkpt lat="50.7417761" lon="4.1563953" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 92402392</name>
+    <desc>gemeente=Pepingen, osm_way_id=92402392, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7543581" lon="4.1505043" />
+      <trkpt lat="50.7540225" lon="4.1513543" />
+      <trkpt lat="50.7549863" lon="4.1525115" />
+      <trkpt lat="50.7552524" lon="4.1528067" />
+      <trkpt lat="50.7554479" lon="4.1530694" />
+      <trkpt lat="50.7558108" lon="4.1535579" />
+      <trkpt lat="50.7561453" lon="4.1536051" />
+      <trkpt lat="50.7564612" lon="4.1540256" />
+      <trkpt lat="50.7566103" lon="4.1539513" />
+      <trkpt lat="50.7567668" lon="4.1541656" />
+      <trkpt lat="50.7569647" lon="4.1546204" />
+      <trkpt lat="50.7570664" lon="4.1549081" />
+      <trkpt lat="50.7571663" lon="4.1551930" />
+      <trkpt lat="50.7572622" lon="4.1555026" />
+      <trkpt lat="50.7575566" lon="4.1567640" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 98597129</name>
+    <desc>gemeente=Pepingen, osm_way_id=98597129, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7654479" lon="4.1610868" />
+      <trkpt lat="50.7653889" lon="4.1608139" />
+      <trkpt lat="50.7653486" lon="4.1607310" />
+      <trkpt lat="50.7653029" lon="4.1606980" />
+      <trkpt lat="50.7649449" lon="4.1604464" />
+      <trkpt lat="50.7644411" lon="4.1601173" />
+      <trkpt lat="50.7643098" lon="4.1600883" />
+      <trkpt lat="50.7641675" lon="4.1601394" />
+      <trkpt lat="50.7640252" lon="4.1602417" />
+      <trkpt lat="50.7638506" lon="4.1603133" />
+      <trkpt lat="50.7637001" lon="4.1603383" />
+      <trkpt lat="50.7634215" lon="4.1603692" />
+      <trkpt lat="50.7631132" lon="4.1603427" />
+      <trkpt lat="50.7628610" lon="4.1602622" />
+      <trkpt lat="50.7625440" lon="4.1600576" />
+      <trkpt lat="50.7621947" lon="4.1598633" />
+      <trkpt lat="50.7619986" lon="4.1597434" />
+      <trkpt lat="50.7617316" lon="4.1595975" />
+      <trkpt lat="50.7615203" lon="4.1594877" />
+      <trkpt lat="50.7613950" lon="4.1594253" />
+      <trkpt lat="50.7612632" lon="4.1593827" />
+      <trkpt lat="50.7611662" lon="4.1593520" />
+      <trkpt lat="50.7608829" lon="4.1592879" />
+      <trkpt lat="50.7605840" lon="4.1591577" />
+      <trkpt lat="50.7605129" lon="4.1591742" />
+      <trkpt lat="50.7604369" lon="4.1592697" />
+      <trkpt lat="50.7603389" lon="4.1595021" />
+      <trkpt lat="50.7602558" lon="4.1596379" />
+      <trkpt lat="50.7600601" lon="4.1598224" />
+      <trkpt lat="50.7598983" lon="4.1599349" />
+      <trkpt lat="50.7598385" lon="4.1599677" />
+      <trkpt lat="50.7598274" lon="4.1599760" />
+      <trkpt lat="50.7598012" lon="4.1599956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 98597132</name>
+    <desc>gemeente=Pepingen, osm_way_id=98597132, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7851964" lon="4.1755048" />
+      <trkpt lat="50.7852765" lon="4.1756475" />
+      <trkpt lat="50.7854777" lon="4.1759281" />
+      <trkpt lat="50.7856565" lon="4.1761899" />
+      <trkpt lat="50.7858518" lon="4.1764831" />
+      <trkpt lat="50.7859842" lon="4.1766088" />
+      <trkpt lat="50.7860901" lon="4.1766663" />
+      <trkpt lat="50.7861615" lon="4.1767669" />
+      <trkpt lat="50.7862198" lon="4.1768958" />
+      <trkpt lat="50.7863699" lon="4.1772800" />
+      <trkpt lat="50.7864878" lon="4.1775425" />
+      <trkpt lat="50.7865767" lon="4.1776230" />
+      <trkpt lat="50.7866197" lon="4.1776873" />
+      <trkpt lat="50.7868183" lon="4.1780434" />
+      <trkpt lat="50.7869996" lon="4.1784056" />
+      <trkpt lat="50.7870210" lon="4.1784429" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 118430344</name>
+    <desc>gemeente=Pepingen, osm_way_id=118430344, highway=track, surface=grass, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7364859" lon="4.1565460" />
+      <trkpt lat="50.7365360" lon="4.1560133" />
+      <trkpt lat="50.7366124" lon="4.1555662" />
+      <trkpt lat="50.7367932" lon="4.1550951" />
+      <trkpt lat="50.7369718" lon="4.1545812" />
+      <trkpt lat="50.7371651" lon="4.1541347" />
+      <trkpt lat="50.7373916" lon="4.1537441" />
+      <trkpt lat="50.7375850" lon="4.1534692" />
+      <trkpt lat="50.7378715" lon="4.1532207" />
+      <trkpt lat="50.7379357" lon="4.1531504" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwaantje</name>
+    <desc>gemeente=Pepingen, osm_way_id=122120836, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7630488" lon="4.1420476" />
+      <trkpt lat="50.7630119" lon="4.1420868" />
+      <trkpt lat="50.7629259" lon="4.1421783" />
+      <trkpt lat="50.7625561" lon="4.1425591" />
+      <trkpt lat="50.7621251" lon="4.1430312" />
+      <trkpt lat="50.7620843" lon="4.1432197" />
+      <trkpt lat="50.7620193" lon="4.1437699" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565025</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565025, highway=path, surface=grass, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7232097" lon="4.1062255" />
+      <trkpt lat="50.7232594" lon="4.1063325" />
+      <trkpt lat="50.7243587" lon="4.1060587" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565031</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565031, highway=track, surface=ground, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7258301" lon="4.1087503" />
+      <trkpt lat="50.7258986" lon="4.1088268" />
+      <trkpt lat="50.7264845" lon="4.1094557" />
+      <trkpt lat="50.7267817" lon="4.1097974" />
+      <trkpt lat="50.7268488" lon="4.1098477" />
+      <trkpt lat="50.7269247" lon="4.1098839" />
+      <trkpt lat="50.7271242" lon="4.1099362" />
+      <trkpt lat="50.7273307" lon="4.1099902" />
+      <trkpt lat="50.7275097" lon="4.1100905" />
+      <trkpt lat="50.7280911" lon="4.1104750" />
+      <trkpt lat="50.7286145" lon="4.1108128" />
+      <trkpt lat="50.7293820" lon="4.1113384" />
+      <trkpt lat="50.7295825" lon="4.1115137" />
+      <trkpt lat="50.7300181" lon="4.1119642" />
+      <trkpt lat="50.7303549" lon="4.1122549" />
+      <trkpt lat="50.7307104" lon="4.1124943" />
+      <trkpt lat="50.7313465" lon="4.1128051" />
+      <trkpt lat="50.7317624" lon="4.1129393" />
+      <trkpt lat="50.7319055" lon="4.1129534" />
+      <trkpt lat="50.7324153" lon="4.1127434" />
+      <trkpt lat="50.7324579" lon="4.1127395" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Eeckhoudtstraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565032, highway=track, surface=gravel, tracktype=grade2, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7243587" lon="4.1060587" />
+      <trkpt lat="50.7248235" lon="4.1071274" />
+      <trkpt lat="50.7248892" lon="4.1072626" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565033</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565033, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7324579" lon="4.1127395" />
+      <trkpt lat="50.7325009" lon="4.1127390" />
+      <trkpt lat="50.7325630" lon="4.1127061" />
+      <trkpt lat="50.7331265" lon="4.1125012" />
+      <trkpt lat="50.7336201" lon="4.1122768" />
+      <trkpt lat="50.7339112" lon="4.1120673" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Terrest</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565034, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7263601" lon="4.0879367" />
+      <trkpt lat="50.7261283" lon="4.0881880" />
+      <trkpt lat="50.7248227" lon="4.0896468" />
+      <trkpt lat="50.7244964" lon="4.0900098" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565341</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565341, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7233647" lon="4.0868598" />
+      <trkpt lat="50.7235269" lon="4.0866831" />
+      <trkpt lat="50.7236611" lon="4.0865506" />
+      <trkpt lat="50.7237170" lon="4.0862768" />
+      <trkpt lat="50.7237338" lon="4.0860825" />
+      <trkpt lat="50.7237458" lon="4.0858793" />
+      <trkpt lat="50.7237196" lon="4.0857720" />
+      <trkpt lat="50.7236779" lon="4.0856850" />
+      <trkpt lat="50.7236331" lon="4.0855172" />
+      <trkpt lat="50.7236219" lon="4.0853052" />
+      <trkpt lat="50.7236439" lon="4.0851362" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565342</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565342, highway=footway, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7227458" lon="4.0826958" />
+      <trkpt lat="50.7227307" lon="4.0827054" />
+      <trkpt lat="50.7226490" lon="4.0828321" />
+      <trkpt lat="50.7225595" lon="4.0831324" />
+      <trkpt lat="50.7224589" lon="4.0834327" />
+      <trkpt lat="50.7222855" lon="4.0836447" />
+      <trkpt lat="50.7219961" lon="4.0839475" />
+      <trkpt lat="50.7218459" lon="4.0841476" />
+      <trkpt lat="50.7217845" lon="4.0842384" />
+      <trkpt lat="50.7217663" lon="4.0843230" />
+      <trkpt lat="50.7217715" lon="4.0844179" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565343</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565343, highway=service, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7245893" lon="4.0869890" />
+      <trkpt lat="50.7247366" lon="4.0868397" />
+      <trkpt lat="50.7248052" lon="4.0867091" />
+      <trkpt lat="50.7248465" lon="4.0864976" />
+      <trkpt lat="50.7249086" lon="4.0862717" />
+      <trkpt lat="50.7249926" lon="4.0860830" />
+      <trkpt lat="50.7253119" lon="4.0857653" />
+      <trkpt lat="50.7253450" lon="4.0856672" />
+      <trkpt lat="50.7253575" lon="4.0855800" />
+      <trkpt lat="50.7253665" lon="4.0854200" />
+      <trkpt lat="50.7253160" lon="4.0852503" />
+      <trkpt lat="50.7252595" lon="4.0851065" />
+      <trkpt lat="50.7251713" lon="4.0849334" />
+      <trkpt lat="50.7251198" lon="4.0848452" />
+      <trkpt lat="50.7250437" lon="4.0847702" />
+      <trkpt lat="50.7249398" lon="4.0847121" />
+      <trkpt lat="50.7246174" lon="4.0846562" />
+      <trkpt lat="50.7244647" lon="4.0845839" />
+      <trkpt lat="50.7243377" lon="4.0845014" />
+      <trkpt lat="50.7241923" lon="4.0843866" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565344</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565344, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7237590" lon="4.0871131" />
+      <trkpt lat="50.7238404" lon="4.0871331" />
+      <trkpt lat="50.7239138" lon="4.0871423" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565345</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565345, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7230343" lon="4.0869886" />
+      <trkpt lat="50.7230267" lon="4.0871038" />
+      <trkpt lat="50.7229966" lon="4.0871889" />
+      <trkpt lat="50.7229560" lon="4.0872350" />
+      <trkpt lat="50.7229183" lon="4.0872563" />
+      <trkpt lat="50.7228507" lon="4.0872935" />
+      <trkpt lat="50.7227457" lon="4.0873159" />
+      <trkpt lat="50.7226770" lon="4.0873367" />
+      <trkpt lat="50.7226229" lon="4.0873662" />
+      <trkpt lat="50.7225654" lon="4.0874050" />
+      <trkpt lat="50.7224439" lon="4.0875069" />
+      <trkpt lat="50.7223888" lon="4.0875755" />
+      <trkpt lat="50.7223582" lon="4.0876370" />
+      <trkpt lat="50.7223438" lon="4.0877608" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565346</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565346, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7233567" lon="4.0895188" />
+      <trkpt lat="50.7233871" lon="4.0898364" />
+      <trkpt lat="50.7234048" lon="4.0899338" />
+      <trkpt lat="50.7234268" lon="4.0900245" />
+      <trkpt lat="50.7234840" lon="4.0901576" />
+      <trkpt lat="50.7235681" lon="4.0903087" />
+      <trkpt lat="50.7235991" lon="4.0903734" />
+      <trkpt lat="50.7236275" lon="4.0904547" />
+      <trkpt lat="50.7236362" lon="4.0905604" />
+      <trkpt lat="50.7236275" lon="4.0907285" />
+      <trkpt lat="50.7236300" lon="4.0907878" />
+      <trkpt lat="50.7236468" lon="4.0908255" />
+      <trkpt lat="50.7236726" lon="4.0908391" />
+      <trkpt lat="50.7237184" lon="4.0908060" />
+      <trkpt lat="50.7237599" lon="4.0907564" />
+      <trkpt lat="50.7238309" lon="4.0906393" />
+      <trkpt lat="50.7238868" lon="4.0905121" />
+      <trkpt lat="50.7239371" lon="4.0904311" />
+      <trkpt lat="50.7239788" lon="4.0903843" />
+      <trkpt lat="50.7240204" lon="4.0903311" />
+      <trkpt lat="50.7240530" lon="4.0902838" />
+      <trkpt lat="50.7240892" lon="4.0902067" />
+      <trkpt lat="50.7241329" lon="4.0900980" />
+      <trkpt lat="50.7241603" lon="4.0900351" />
+      <trkpt lat="50.7241876" lon="4.0899874" />
+      <trkpt lat="50.7242394" lon="4.0899311" />
+      <trkpt lat="50.7243797" lon="4.0898521" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565347</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565347, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7259947" lon="4.0878058" />
+      <trkpt lat="50.7259854" lon="4.0876619" />
+      <trkpt lat="50.7259736" lon="4.0875908" />
+      <trkpt lat="50.7259521" lon="4.0875248" />
+      <trkpt lat="50.7259049" lon="4.0874351" />
+      <trkpt lat="50.7258588" lon="4.0873145" />
+      <trkpt lat="50.7258503" lon="4.0872692" />
+      <trkpt lat="50.7258474" lon="4.0872131" />
+      <trkpt lat="50.7258655" lon="4.0870686" />
+      <trkpt lat="50.7258771" lon="4.0869475" />
+      <trkpt lat="50.7258733" lon="4.0867951" />
+      <trkpt lat="50.7258219" lon="4.0865680" />
+      <trkpt lat="50.7257855" lon="4.0864821" />
+      <trkpt lat="50.7257662" lon="4.0863798" />
+      <trkpt lat="50.7257358" lon="4.0862488" />
+      <trkpt lat="50.7257036" lon="4.0861603" />
+      <trkpt lat="50.7256577" lon="4.0860858" />
+      <trkpt lat="50.7255944" lon="4.0860373" />
+      <trkpt lat="50.7255462" lon="4.0860135" />
+      <trkpt lat="50.7254491" lon="4.0859762" />
+      <trkpt lat="50.7253824" lon="4.0859141" />
+      <trkpt lat="50.7253119" lon="4.0857653" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123565348</name>
+    <desc>gemeente=Pepingen, osm_way_id=123565348, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7246174" lon="4.0846562" />
+      <trkpt lat="50.7246746" lon="4.0841703" />
+      <trkpt lat="50.7246676" lon="4.0838390" />
+      <trkpt lat="50.7247439" lon="4.0834481" />
+      <trkpt lat="50.7247349" lon="4.0833307" />
+      <trkpt lat="50.7247202" lon="4.0832176" />
+      <trkpt lat="50.7247187" lon="4.0831363" />
+      <trkpt lat="50.7247435" lon="4.0830563" />
+      <trkpt lat="50.7247937" lon="4.0830030" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Weverkeits</name>
+    <desc>gemeente=Pepingen, osm_way_id=123568577, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7215524" lon="4.0984072" />
+      <trkpt lat="50.7217199" lon="4.0986652" />
+      <trkpt lat="50.7219062" lon="4.0989770" />
+      <trkpt lat="50.7222216" lon="4.0994250" />
+      <trkpt lat="50.7223713" lon="4.0996323" />
+      <trkpt lat="50.7225563" lon="4.0998051" />
+      <trkpt lat="50.7230073" lon="4.1000916" />
+      <trkpt lat="50.7231809" lon="4.1002484" />
+      <trkpt lat="50.7233601" lon="4.1003847" />
+      <trkpt lat="50.7234888" lon="4.1004465" />
+      <trkpt lat="50.7236441" lon="4.1004832" />
+      <trkpt lat="50.7239004" lon="4.1005014" />
+      <trkpt lat="50.7242991" lon="4.1005654" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Terrest</name>
+    <desc>gemeente=Pepingen, osm_way_id=123568583, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7220099" lon="4.0928248" />
+      <trkpt lat="50.7220991" lon="4.0929640" />
+      <trkpt lat="50.7225184" lon="4.0935363" />
+      <trkpt lat="50.7229718" lon="4.0941543" />
+      <trkpt lat="50.7238972" lon="4.0953216" />
+      <trkpt lat="50.7239535" lon="4.0954085" />
+      <trkpt lat="50.7239756" lon="4.0954757" />
+      <trkpt lat="50.7239623" lon="4.0955899" />
+      <trkpt lat="50.7239174" lon="4.0956382" />
+      <trkpt lat="50.7238793" lon="4.0956635" />
+      <trkpt lat="50.7237401" lon="4.0957557" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124539299</name>
+    <desc>gemeente=Pepingen, osm_way_id=124539299, highway=path, surface=earth, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7287495" lon="4.1005351" />
+      <trkpt lat="50.7288256" lon="4.0986900" />
+      <trkpt lat="50.7289927" lon="4.0981968" />
+      <trkpt lat="50.7291982" lon="4.0975789" />
+      <trkpt lat="50.7292659" lon="4.0973296" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125088911</name>
+    <desc>gemeente=Pepingen, osm_way_id=125088911, highway=path, surface=earth, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7577897" lon="4.1870072" />
+      <trkpt lat="50.7592844" lon="4.1890358" />
+      <trkpt lat="50.7593177" lon="4.1890491" />
+      <trkpt lat="50.7593638" lon="4.1890334" />
+      <trkpt lat="50.7598815" lon="4.1880951" />
+      <trkpt lat="50.7599748" lon="4.1880061" />
+      <trkpt lat="50.7601020" lon="4.1883326" />
+      <trkpt lat="50.7603678" lon="4.1882524" />
+      <trkpt lat="50.7604835" lon="4.1882181" />
+      <trkpt lat="50.7609457" lon="4.1882478" />
+      <trkpt lat="50.7611449" lon="4.1881333" />
+      <trkpt lat="50.7611686" lon="4.1880332" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125088926</name>
+    <desc>gemeente=Pepingen, osm_way_id=125088926, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7614298" lon="4.1870757" />
+      <trkpt lat="50.7614761" lon="4.1870594" />
+      <trkpt lat="50.7615011" lon="4.1870429" />
+      <trkpt lat="50.7615475" lon="4.1870191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125088935</name>
+    <desc>gemeente=Pepingen, osm_way_id=125088935, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7681716" lon="4.1800749" />
+      <trkpt lat="50.7682540" lon="4.1800290" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125088990</name>
+    <desc>gemeente=Pepingen, osm_way_id=125088990, highway=path, surface=earth, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7667467" lon="4.1793497" />
+      <trkpt lat="50.7669704" lon="4.1797345" />
+      <trkpt lat="50.7671357" lon="4.1799179" />
+      <trkpt lat="50.7673441" lon="4.1800568" />
+      <trkpt lat="50.7678400" lon="4.1801888" />
+      <trkpt lat="50.7680220" lon="4.1801582" />
+      <trkpt lat="50.7681716" lon="4.1800749" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136612248</name>
+    <desc>gemeente=Pepingen, osm_way_id=136612248, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7386751" lon="4.1794860" />
+      <trkpt lat="50.7388243" lon="4.1791701" />
+      <trkpt lat="50.7388880" lon="4.1790122" />
+      <trkpt lat="50.7390061" lon="4.1789882" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Manebroek</name>
+    <desc>gemeente=Pepingen, osm_way_id=140714066, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7555977" lon="4.1923279" />
+      <trkpt lat="50.7556404" lon="4.1923984" />
+      <trkpt lat="50.7556492" lon="4.1924129" />
+      <trkpt lat="50.7565023" lon="4.1934222" />
+      <trkpt lat="50.7565881" lon="4.1935075" />
+      <trkpt lat="50.7567023" lon="4.1936210" />
+      <trkpt lat="50.7569098" lon="4.1939305" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Weverkeits</name>
+    <desc>gemeente=Pepingen, osm_way_id=143266627, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7242991" lon="4.1005654" />
+      <trkpt lat="50.7247319" lon="4.1014221" />
+      <trkpt lat="50.7248825" lon="4.1016476" />
+      <trkpt lat="50.7250381" lon="4.1018607" />
+      <trkpt lat="50.7253508" lon="4.1022846" />
+      <trkpt lat="50.7255428" lon="4.1025029" />
+      <trkpt lat="50.7257225" lon="4.1026426" />
+      <trkpt lat="50.7260738" lon="4.1029058" />
+      <trkpt lat="50.7264305" lon="4.1033160" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143266640</name>
+    <desc>gemeente=Pepingen, osm_way_id=143266640, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7355437" lon="4.1024988" />
+      <trkpt lat="50.7343993" lon="4.1004094" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143266642</name>
+    <desc>gemeente=Pepingen, osm_way_id=143266642, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7343482" lon="4.1064337" />
+      <trkpt lat="50.7349020" lon="4.1048296" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143267280</name>
+    <desc>gemeente=Pepingen, osm_way_id=143267280, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7798370" lon="4.1571441" />
+      <trkpt lat="50.7797829" lon="4.1572287" />
+      <trkpt lat="50.7797625" lon="4.1572751" />
+      <trkpt lat="50.7797545" lon="4.1573370" />
+      <trkpt lat="50.7792084" lon="4.1588807" />
+      <trkpt lat="50.7785349" lon="4.1604060" />
+      <trkpt lat="50.7783582" lon="4.1607576" />
+      <trkpt lat="50.7782622" lon="4.1609019" />
+      <trkpt lat="50.7780497" lon="4.1610770" />
+      <trkpt lat="50.7778378" lon="4.1612150" />
+      <trkpt lat="50.7776188" lon="4.1612841" />
+      <trkpt lat="50.7775026" lon="4.1612983" />
+      <trkpt lat="50.7773880" lon="4.1612901" />
+      <trkpt lat="50.7771520" lon="4.1612305" />
+      <trkpt lat="50.7769102" lon="4.1611387" />
+      <trkpt lat="50.7764251" lon="4.1609101" />
+      <trkpt lat="50.7762128" lon="4.1607861" />
+      <trkpt lat="50.7760477" lon="4.1605075" />
+      <trkpt lat="50.7758334" lon="4.1600926" />
+      <trkpt lat="50.7757952" lon="4.1599574" />
+      <trkpt lat="50.7757775" lon="4.1597968" />
+      <trkpt lat="50.7757677" lon="4.1595109" />
+      <trkpt lat="50.7757595" lon="4.1592331" />
+      <trkpt lat="50.7757419" lon="4.1590749" />
+      <trkpt lat="50.7757145" lon="4.1589572" />
+      <trkpt lat="50.7755775" lon="4.1584938" />
+      <trkpt lat="50.7738786" lon="4.1539516" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144782830</name>
+    <desc>gemeente=Pepingen, osm_way_id=144782830, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7560362" lon="4.1900111" />
+      <trkpt lat="50.7561521" lon="4.1898609" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144782836</name>
+    <desc>gemeente=Pepingen, osm_way_id=144782836, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7575785" lon="4.1568394" />
+      <trkpt lat="50.7575566" lon="4.1567640" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144829556</name>
+    <desc>gemeente=Pepingen, osm_way_id=144829556, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7645187" lon="4.1451004" />
+      <trkpt lat="50.7644605" lon="4.1451074" />
+      <trkpt lat="50.7643764" lon="4.1451174" />
+      <trkpt lat="50.7637843" lon="4.1447907" />
+      <trkpt lat="50.7632981" lon="4.1445040" />
+      <trkpt lat="50.7628071" lon="4.1442288" />
+      <trkpt lat="50.7624089" lon="4.1439922" />
+      <trkpt lat="50.7620193" lon="4.1437699" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147010187</name>
+    <desc>gemeente=Pepingen, osm_way_id=147010187, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7421857" lon="4.1800721" />
+      <trkpt lat="50.7420627" lon="4.1801748" />
+      <trkpt lat="50.7416884" lon="4.1794906" />
+      <trkpt lat="50.7412556" lon="4.1797821" />
+      <trkpt lat="50.7411324" lon="4.1794760" />
+      <trkpt lat="50.7410156" lon="4.1793121" />
+      <trkpt lat="50.7409284" lon="4.1788901" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147701731</name>
+    <desc>gemeente=Pepingen, osm_way_id=147701731, highway=track, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7716586" lon="4.1439519" />
+      <trkpt lat="50.7716940" lon="4.1442983" />
+      <trkpt lat="50.7717062" lon="4.1444002" />
+      <trkpt lat="50.7717906" lon="4.1448587" />
+      <trkpt lat="50.7719269" lon="4.1454253" />
+      <trkpt lat="50.7720771" lon="4.1459643" />
+      <trkpt lat="50.7722524" lon="4.1465922" />
+      <trkpt lat="50.7723351" lon="4.1469093" />
+      <trkpt lat="50.7724126" lon="4.1472420" />
+      <trkpt lat="50.7725797" lon="4.1478967" />
+      <trkpt lat="50.7726130" lon="4.1480303" />
+      <trkpt lat="50.7726252" lon="4.1481005" />
+      <trkpt lat="50.7726192" lon="4.1482209" />
+      <trkpt lat="50.7726012" lon="4.1483093" />
+      <trkpt lat="50.7725743" lon="4.1484142" />
+      <trkpt lat="50.7725238" lon="4.1485593" />
+      <trkpt lat="50.7724184" lon="4.1487363" />
+      <trkpt lat="50.7723151" lon="4.1489016" />
+      <trkpt lat="50.7723015" lon="4.1489541" />
+      <trkpt lat="50.7722920" lon="4.1490248" />
+      <trkpt lat="50.7722960" lon="4.1490833" />
+      <trkpt lat="50.7723210" lon="4.1491994" />
+      <trkpt lat="50.7726208" lon="4.1501170" />
+      <trkpt lat="50.7727177" lon="4.1504281" />
+      <trkpt lat="50.7727982" lon="4.1507296" />
+      <trkpt lat="50.7728663" lon="4.1509831" />
+      <trkpt lat="50.7729306" lon="4.1512620" />
+      <trkpt lat="50.7729884" lon="4.1515557" />
+      <trkpt lat="50.7730395" lon="4.1519125" />
+      <trkpt lat="50.7730759" lon="4.1522197" />
+      <trkpt lat="50.7731079" lon="4.1526126" />
+      <trkpt lat="50.7731528" lon="4.1534892" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169851483</name>
+    <desc>gemeente=Pepingen, osm_way_id=169851483, highway=footway, surface=grass, bicycle=no, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7217715" lon="4.0844179" />
+      <trkpt lat="50.7209533" lon="4.0853910" />
+      <trkpt lat="50.7202876" lon="4.0849296" />
+      <trkpt lat="50.7197782" lon="4.0840338" />
+      <trkpt lat="50.7196441" lon="4.0834821" />
+      <trkpt lat="50.7195806" lon="4.0833716" />
+      <trkpt lat="50.7187213" lon="4.0823283" />
+      <trkpt lat="50.7183277" lon="4.0819324" />
+      <trkpt lat="50.7182529" lon="4.0815605" />
+      <trkpt lat="50.7180548" lon="4.0814154" />
+      <trkpt lat="50.7178670" lon="4.0807987" />
+      <trkpt lat="50.7177297" lon="4.0798844" />
+      <trkpt lat="50.7175937" lon="4.0797814" />
+      <trkpt lat="50.7171997" lon="4.0796499" />
+      <trkpt lat="50.7167667" lon="4.0794184" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169851484</name>
+    <desc>gemeente=Pepingen, osm_way_id=169851484, highway=service, surface=unpaved, bicycle=no, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7241923" lon="4.0843866" />
+      <trkpt lat="50.7241020" lon="4.0842856" />
+      <trkpt lat="50.7240031" lon="4.0841332" />
+      <trkpt lat="50.7238746" lon="4.0838686" />
+      <trkpt lat="50.7237900" lon="4.0836826" />
+      <trkpt lat="50.7236734" lon="4.0834023" />
+      <trkpt lat="50.7236225" lon="4.0832187" />
+      <trkpt lat="50.7235920" lon="4.0830603" />
+      <trkpt lat="50.7235207" lon="4.0825807" />
+      <trkpt lat="50.7234865" lon="4.0824641" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169853892</name>
+    <desc>gemeente=Pepingen, osm_way_id=169853892, highway=bridleway, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7167667" lon="4.0794184" />
+      <trkpt lat="50.7166622" lon="4.0796796" />
+      <trkpt lat="50.7164293" lon="4.0802089" />
+      <trkpt lat="50.7158723" lon="4.0808580" />
+      <trkpt lat="50.7152643" lon="4.0814857" />
+      <trkpt lat="50.7142691" lon="4.0825532" />
+      <trkpt lat="50.7148499" lon="4.0833900" />
+      <trkpt lat="50.7173260" lon="4.0865711" />
+      <trkpt lat="50.7183669" lon="4.0879850" />
+      <trkpt lat="50.7193400" lon="4.0893070" />
+      <trkpt lat="50.7209906" lon="4.0914206" />
+      <trkpt lat="50.7215152" lon="4.0921976" />
+      <trkpt lat="50.7219394" lon="4.0927332" />
+      <trkpt lat="50.7220099" lon="4.0928248" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169853893</name>
+    <desc>gemeente=Pepingen, osm_way_id=169853893, highway=track, surface=grass, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7359226" lon="4.1104873" />
+      <trkpt lat="50.7366399" lon="4.1095261" />
+      <trkpt lat="50.7369787" lon="4.1088948" />
+      <trkpt lat="50.7373133" lon="4.1083399" />
+      <trkpt lat="50.7369063" lon="4.1077137" />
+      <trkpt lat="50.7371180" lon="4.1068855" />
+      <trkpt lat="50.7372057" lon="4.1067469" />
+      <trkpt lat="50.7373392" lon="4.1065612" />
+      <trkpt lat="50.7376129" lon="4.1062522" />
+      <trkpt lat="50.7377791" lon="4.1061132" />
+      <trkpt lat="50.7378606" lon="4.1060005" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169853894</name>
+    <desc>gemeente=Pepingen, osm_way_id=169853894, highway=track, surface=grass, tracktype=grade5, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7369725" lon="4.1050841" />
+      <trkpt lat="50.7365562" lon="4.1043327" />
+      <trkpt lat="50.7355437" lon="4.1024988" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadestraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=195414343, highway=track, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7851804" lon="4.1748759" />
+      <trkpt lat="50.7850981" lon="4.1738870" />
+      <trkpt lat="50.7850561" lon="4.1733896" />
+      <trkpt lat="50.7850108" lon="4.1729439" />
+      <trkpt lat="50.7849323" lon="4.1724805" />
+      <trkpt lat="50.7845100" lon="4.1708767" />
+      <trkpt lat="50.7839539" lon="4.1695121" />
+      <trkpt lat="50.7836357" lon="4.1691125" />
+      <trkpt lat="50.7830600" lon="4.1683251" />
+      <trkpt lat="50.7824606" lon="4.1676577" />
+      <trkpt lat="50.7817287" lon="4.1667018" />
+      <trkpt lat="50.7816859" lon="4.1666335" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199248805</name>
+    <desc>gemeente=Pepingen, osm_way_id=199248805, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7506871" lon="4.1985972" />
+      <trkpt lat="50.7514175" lon="4.1979400" />
+      <trkpt lat="50.7516763" lon="4.1984058" />
+      <trkpt lat="50.7521934" lon="4.1980404" />
+      <trkpt lat="50.7530508" lon="4.1980811" />
+      <trkpt lat="50.7532028" lon="4.1981191" />
+      <trkpt lat="50.7544902" lon="4.1967904" />
+      <trkpt lat="50.7545153" lon="4.1967645" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Termeren</name>
+    <desc>gemeente=Pepingen, osm_way_id=208532511, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7464766" lon="4.1919884" />
+      <trkpt lat="50.7464685" lon="4.1917923" />
+      <trkpt lat="50.7464206" lon="4.1915779" />
+      <trkpt lat="50.7463284" lon="4.1912228" />
+      <trkpt lat="50.7462689" lon="4.1910104" />
+      <trkpt lat="50.7462863" lon="4.1908621" />
+      <trkpt lat="50.7463700" lon="4.1906457" />
+      <trkpt lat="50.7466487" lon="4.1901345" />
+      <trkpt lat="50.7468607" lon="4.1896977" />
+      <trkpt lat="50.7471327" lon="4.1889164" />
+      <trkpt lat="50.7474557" lon="4.1882815" />
+      <trkpt lat="50.7478023" lon="4.1877068" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 208533886</name>
+    <desc>gemeente=Pepingen, osm_way_id=208533886, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7217255" lon="4.1716427" />
+      <trkpt lat="50.7217061" lon="4.1715311" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geynsberg</name>
+    <desc>gemeente=Pepingen, osm_way_id=257637027, highway=footway, surface=unpaved, tracktype=grade3, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7689339" lon="4.1659886" />
+      <trkpt lat="50.7688668" lon="4.1657645" />
+      <trkpt lat="50.7687806" lon="4.1647749" />
+      <trkpt lat="50.7685368" lon="4.1648599" />
+      <trkpt lat="50.7682329" lon="4.1649691" />
+      <trkpt lat="50.7679265" lon="4.1651017" />
+      <trkpt lat="50.7678901" lon="4.1649440" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 258918749</name>
+    <desc>gemeente=Pepingen, osm_way_id=258918749, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7466357" lon="4.1725791" />
+      <trkpt lat="50.7450437" lon="4.1748227" />
+      <trkpt lat="50.7449370" lon="4.1749455" />
+      <trkpt lat="50.7444661" lon="4.1754082" />
+      <trkpt lat="50.7438517" lon="4.1760262" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 260936574</name>
+    <desc>gemeente=Pepingen, osm_way_id=260936574, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7274824" lon="4.1536882" />
+      <trkpt lat="50.7271928" lon="4.1536971" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 264573133</name>
+    <desc>gemeente=Pepingen, osm_way_id=264573133, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7307351" lon="4.1810277" />
+      <trkpt lat="50.7301626" lon="4.1815921" />
+      <trkpt lat="50.7298451" lon="4.1819095" />
+      <trkpt lat="50.7295401" lon="4.1821563" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 281250650</name>
+    <desc>gemeente=Pepingen, osm_way_id=281250650, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7803260" lon="4.1805698" />
+      <trkpt lat="50.7801254" lon="4.1804131" />
+      <trkpt lat="50.7798950" lon="4.1801389" />
+      <trkpt lat="50.7795952" lon="4.1797236" />
+      <trkpt lat="50.7793450" lon="4.1793984" />
+      <trkpt lat="50.7791666" lon="4.1792495" />
+      <trkpt lat="50.7789941" lon="4.1791730" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 283447161</name>
+    <desc>gemeente=Pepingen, osm_way_id=283447161, highway=footway, surface=unpaved, tracktype=grade3, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7660144" lon="4.1610039" />
+      <trkpt lat="50.7672358" lon="4.1633900" />
+      <trkpt lat="50.7673715" lon="4.1637419" />
+      <trkpt lat="50.7677199" lon="4.1641329" />
+      <trkpt lat="50.7678901" lon="4.1649440" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 284397274</name>
+    <desc>gemeente=Pepingen, osm_way_id=284397274, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7243797" lon="4.0898521" />
+      <trkpt lat="50.7245191" lon="4.0898215" />
+      <trkpt lat="50.7245544" lon="4.0898015" />
+      <trkpt lat="50.7245883" lon="4.0897658" />
+      <trkpt lat="50.7246209" lon="4.0897184" />
+      <trkpt lat="50.7246598" lon="4.0896342" />
+      <trkpt lat="50.7246920" lon="4.0895452" />
+      <trkpt lat="50.7247227" lon="4.0894359" />
+      <trkpt lat="50.7247802" lon="4.0892228" />
+      <trkpt lat="50.7248134" lon="4.0890947" />
+      <trkpt lat="50.7248486" lon="4.0889834" />
+      <trkpt lat="50.7248810" lon="4.0889114" />
+      <trkpt lat="50.7249263" lon="4.0888412" />
+      <trkpt lat="50.7249738" lon="4.0887900" />
+      <trkpt lat="50.7250053" lon="4.0887669" />
+      <trkpt lat="50.7250405" lon="4.0887504" />
+      <trkpt lat="50.7250856" lon="4.0887405" />
+      <trkpt lat="50.7251423" lon="4.0887463" />
+      <trkpt lat="50.7251958" lon="4.0887649" />
+      <trkpt lat="50.7252603" lon="4.0888030" />
+      <trkpt lat="50.7253550" lon="4.0888494" />
+      <trkpt lat="50.7253952" lon="4.0888501" />
+      <trkpt lat="50.7254288" lon="4.0888350" />
+      <trkpt lat="50.7254549" lon="4.0888154" />
+      <trkpt lat="50.7254784" lon="4.0887803" />
+      <trkpt lat="50.7254951" lon="4.0887323" />
+      <trkpt lat="50.7254979" lon="4.0886762" />
+      <trkpt lat="50.7254966" lon="4.0886216" />
+      <trkpt lat="50.7254868" lon="4.0885391" />
+      <trkpt lat="50.7254662" lon="4.0884039" />
+      <trkpt lat="50.7254646" lon="4.0883381" />
+      <trkpt lat="50.7254686" lon="4.0882505" />
+      <trkpt lat="50.7254849" lon="4.0881529" />
+      <trkpt lat="50.7255032" lon="4.0880670" />
+      <trkpt lat="50.7255260" lon="4.0880021" />
+      <trkpt lat="50.7255559" lon="4.0879565" />
+      <trkpt lat="50.7256030" lon="4.0879258" />
+      <trkpt lat="50.7256474" lon="4.0879103" />
+      <trkpt lat="50.7256770" lon="4.0879133" />
+      <trkpt lat="50.7257211" lon="4.0879289" />
+      <trkpt lat="50.7257661" lon="4.0879619" />
+      <trkpt lat="50.7258165" lon="4.0880152" />
+      <trkpt lat="50.7258562" lon="4.0880557" />
+      <trkpt lat="50.7258921" lon="4.0880794" />
+      <trkpt lat="50.7259256" lon="4.0880787" />
+      <trkpt lat="50.7259612" lon="4.0880588" />
+      <trkpt lat="50.7259782" lon="4.0880155" />
+      <trkpt lat="50.7259871" lon="4.0879550" />
+      <trkpt lat="50.7259947" lon="4.0878058" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 284397284</name>
+    <desc>gemeente=Pepingen, osm_way_id=284397284, highway=footway, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7227458" lon="4.0826958" />
+      <trkpt lat="50.7228028" lon="4.0826318" />
+      <trkpt lat="50.7228788" lon="4.0826045" />
+      <trkpt lat="50.7230404" lon="4.0826024" />
+      <trkpt lat="50.7231495" lon="4.0826106" />
+      <trkpt lat="50.7231840" lon="4.0826025" />
+      <trkpt lat="50.7232203" lon="4.0825808" />
+      <trkpt lat="50.7234865" lon="4.0824641" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 292674751</name>
+    <desc>gemeente=Pepingen, osm_way_id=292674751, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7278172" lon="4.1301793" />
+      <trkpt lat="50.7271080" lon="4.1299549" />
+      <trkpt lat="50.7265393" lon="4.1297795" />
+      <trkpt lat="50.7259550" lon="4.1296072" />
+      <trkpt lat="50.7255557" lon="4.1294841" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 314221852</name>
+    <desc>gemeente=Pepingen, osm_way_id=314221852, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7399038" lon="4.1824131" />
+      <trkpt lat="50.7400974" lon="4.1832069" />
+      <trkpt lat="50.7402768" lon="4.1831276" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 325388059</name>
+    <desc>gemeente=Pepingen, osm_way_id=325388059, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7654479" lon="4.1610868" />
+      <trkpt lat="50.7651387" lon="4.1612061" />
+      <trkpt lat="50.7649291" lon="4.1613402" />
+      <trkpt lat="50.7648256" lon="4.1614689" />
+      <trkpt lat="50.7646831" lon="4.1618069" />
+      <trkpt lat="50.7643286" lon="4.1625713" />
+      <trkpt lat="50.7642674" lon="4.1627020" />
+      <trkpt lat="50.7638196" lon="4.1636576" />
+      <trkpt lat="50.7635193" lon="4.1641860" />
+      <trkpt lat="50.7633259" lon="4.1645213" />
+      <trkpt lat="50.7631953" lon="4.1644649" />
+      <trkpt lat="50.7630403" lon="4.1644118" />
+      <trkpt lat="50.7630073" lon="4.1644685" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Termeeren</name>
+    <desc>gemeente=Pepingen, osm_way_id=328537105, highway=track, surface=fine_gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7565754" lon="4.1997035" />
+      <trkpt lat="50.7562656" lon="4.1993297" />
+      <trkpt lat="50.7559653" lon="4.1989582" />
+      <trkpt lat="50.7557651" lon="4.1986967" />
+      <trkpt lat="50.7554720" lon="4.1983137" />
+      <trkpt lat="50.7552123" lon="4.1979720" />
+      <trkpt lat="50.7550803" lon="4.1977725" />
+      <trkpt lat="50.7549218" lon="4.1975107" />
+      <trkpt lat="50.7547189" lon="4.1971502" />
+      <trkpt lat="50.7546194" lon="4.1969617" />
+      <trkpt lat="50.7545153" lon="4.1967645" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332930546</name>
+    <desc>gemeente=Pepingen, osm_way_id=332930546, highway=path, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.7343993" lon="4.1004094" />
+      <trkpt lat="50.7338349" lon="4.1012057" />
+      <trkpt lat="50.7335233" lon="4.1016525" />
+      <trkpt lat="50.7330774" lon="4.1023358" />
+      <trkpt lat="50.7327609" lon="4.1028007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332930547</name>
+    <desc>gemeente=Pepingen, osm_way_id=332930547, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7343993" lon="4.1004094" />
+      <trkpt lat="50.7341291" lon="4.0999160" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 332930548</name>
+    <desc>gemeente=Pepingen, osm_way_id=332930548, highway=track, surface=grass, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7378606" lon="4.1060005" />
+      <trkpt lat="50.7372658" lon="4.1053627" />
+      <trkpt lat="50.7369725" lon="4.1050841" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 340889437</name>
+    <desc>gemeente=Pepingen, osm_way_id=340889437, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7577897" lon="4.1870072" />
+      <trkpt lat="50.7561521" lon="4.1898609" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 340889443</name>
+    <desc>gemeente=Pepingen, osm_way_id=340889443, highway=track, surface=fine_gravel, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7545153" lon="4.1967645" />
+      <trkpt lat="50.7544604" lon="4.1966698" />
+      <trkpt lat="50.7543421" lon="4.1964657" />
+      <trkpt lat="50.7539562" lon="4.1957399" />
+      <trkpt lat="50.7535438" lon="4.1949284" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 360765389</name>
+    <desc>gemeente=Pepingen, osm_way_id=360765389, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7085976" lon="4.0891950" />
+      <trkpt lat="50.7100897" lon="4.0927079" />
+      <trkpt lat="50.7124492" lon="4.0977824" />
+      <trkpt lat="50.7125721" lon="4.0977888" />
+      <trkpt lat="50.7131523" lon="4.0974712" />
+      <trkpt lat="50.7136652" lon="4.0972084" />
+      <trkpt lat="50.7138665" lon="4.0973560" />
+      <trkpt lat="50.7141235" lon="4.0973792" />
+      <trkpt lat="50.7143283" lon="4.0974323" />
+      <trkpt lat="50.7144872" lon="4.0974226" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 360765506</name>
+    <desc>gemeente=Pepingen, osm_way_id=360765506, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7085029" lon="4.0888486" />
+      <trkpt lat="50.7085299" lon="4.0889554" />
+      <trkpt lat="50.7085976" lon="4.0891950" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Terrest</name>
+    <desc>gemeente=Pepingen, osm_way_id=363509010, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7244964" lon="4.0900098" />
+      <trkpt lat="50.7233523" lon="4.0912825" />
+      <trkpt lat="50.7226723" lon="4.0920381" />
+      <trkpt lat="50.7224695" lon="4.0922642" />
+      <trkpt lat="50.7223249" lon="4.0924249" />
+      <trkpt lat="50.7221777" lon="4.0925883" />
+      <trkpt lat="50.7221010" lon="4.0926744" />
+      <trkpt lat="50.7220681" lon="4.0927100" />
+      <trkpt lat="50.7220099" lon="4.0928248" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 363509011</name>
+    <desc>gemeente=Pepingen, osm_way_id=363509011, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7342924" lon="4.1117975" />
+      <trkpt lat="50.7337672" lon="4.1112957" />
+      <trkpt lat="50.7336072" lon="4.1110866" />
+      <trkpt lat="50.7335285" lon="4.1109809" />
+      <trkpt lat="50.7334513" lon="4.1108852" />
+      <trkpt lat="50.7331176" lon="4.1105411" />
+      <trkpt lat="50.7330103" lon="4.1103710" />
+      <trkpt lat="50.7328485" lon="4.1099082" />
+      <trkpt lat="50.7326893" lon="4.1094108" />
+      <trkpt lat="50.7325239" lon="4.1087576" />
+      <trkpt lat="50.7325006" lon="4.1086908" />
+      <trkpt lat="50.7322141" lon="4.1082133" />
+      <trkpt lat="50.7320567" lon="4.1079397" />
+      <trkpt lat="50.7319370" lon="4.1077482" />
+      <trkpt lat="50.7318983" lon="4.1077247" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 363509013</name>
+    <desc>gemeente=Pepingen, osm_way_id=363509013, highway=track, surface=earth, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7167667" lon="4.0794184" />
+      <trkpt lat="50.7169917" lon="4.0786306" />
+      <trkpt lat="50.7173439" lon="4.0774021" />
+      <trkpt lat="50.7175972" lon="4.0765576" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 363509014</name>
+    <desc>gemeente=Pepingen, osm_way_id=363509014, highway=track, surface=dirt, tracktype=grade2, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7232097" lon="4.1062255" />
+      <trkpt lat="50.7232161" lon="4.1063013" />
+      <trkpt lat="50.7231913" lon="4.1063422" />
+      <trkpt lat="50.7229007" lon="4.1064275" />
+      <trkpt lat="50.7223899" lon="4.1065695" />
+      <trkpt lat="50.7226221" lon="4.1071390" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 363913342</name>
+    <desc>gemeente=Pepingen, osm_way_id=363913342, highway=path, surface=earth, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7611686" lon="4.1880332" />
+      <trkpt lat="50.7611837" lon="4.1879694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 363913343</name>
+    <desc>gemeente=Pepingen, osm_way_id=363913343, highway=track, surface=earth, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7615475" lon="4.1870191" />
+      <trkpt lat="50.7618817" lon="4.1868472" />
+      <trkpt lat="50.7620682" lon="4.1867174" />
+      <trkpt lat="50.7622440" lon="4.1865661" />
+      <trkpt lat="50.7625331" lon="4.1863126" />
+      <trkpt lat="50.7633326" lon="4.1857464" />
+      <trkpt lat="50.7643543" lon="4.1845805" />
+      <trkpt lat="50.7645185" lon="4.1843586" />
+      <trkpt lat="50.7646695" lon="4.1841024" />
+      <trkpt lat="50.7648824" lon="4.1837693" />
+      <trkpt lat="50.7649721" lon="4.1836554" />
+      <trkpt lat="50.7650482" lon="4.1836063" />
+      <trkpt lat="50.7652102" lon="4.1835656" />
+      <trkpt lat="50.7652743" lon="4.1835206" />
+      <trkpt lat="50.7653289" lon="4.1834247" />
+      <trkpt lat="50.7653645" lon="4.1833272" />
+      <trkpt lat="50.7653817" lon="4.1831971" />
+      <trkpt lat="50.7653918" lon="4.1830366" />
+      <trkpt lat="50.7654089" lon="4.1826727" />
+      <trkpt lat="50.7654367" lon="4.1818748" />
+      <trkpt lat="50.7654820" lon="4.1817909" />
+      <trkpt lat="50.7655923" lon="4.1818036" />
+      <trkpt lat="50.7659823" lon="4.1819732" />
+      <trkpt lat="50.7660417" lon="4.1819647" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 363913345</name>
+    <desc>gemeente=Pepingen, osm_way_id=363913345, highway=path, surface=earth, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7611837" lon="4.1879694" />
+      <trkpt lat="50.7613187" lon="4.1873999" />
+      <trkpt lat="50.7613846" lon="4.1874031" />
+      <trkpt lat="50.7614191" lon="4.1874088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 363913346</name>
+    <desc>gemeente=Pepingen, osm_way_id=363913346, highway=path, surface=earth, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7660417" lon="4.1819647" />
+      <trkpt lat="50.7660925" lon="4.1818969" />
+      <trkpt lat="50.7666776" lon="4.1793446" />
+      <trkpt lat="50.7667106" lon="4.1793260" />
+      <trkpt lat="50.7667467" lon="4.1793497" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364027218</name>
+    <desc>gemeente=Pepingen, osm_way_id=364027218, highway=footway, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7230479" lon="4.0869713" />
+      <trkpt lat="50.7231910" lon="4.0869007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364027219</name>
+    <desc>gemeente=Pepingen, osm_way_id=364027219, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7223438" lon="4.0877608" />
+      <trkpt lat="50.7223578" lon="4.0879205" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364027220</name>
+    <desc>gemeente=Pepingen, osm_way_id=364027220, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7223578" lon="4.0879205" />
+      <trkpt lat="50.7223623" lon="4.0879509" />
+      <trkpt lat="50.7223862" lon="4.0880433" />
+      <trkpt lat="50.7224197" lon="4.0881086" />
+      <trkpt lat="50.7224589" lon="4.0881493" />
+      <trkpt lat="50.7225099" lon="4.0881797" />
+      <trkpt lat="50.7225987" lon="4.0882023" />
+      <trkpt lat="50.7228000" lon="4.0882316" />
+      <trkpt lat="50.7228411" lon="4.0882523" />
+      <trkpt lat="50.7228791" lon="4.0882858" />
+      <trkpt lat="50.7229201" lon="4.0883515" />
+      <trkpt lat="50.7229524" lon="4.0884588" />
+      <trkpt lat="50.7229595" lon="4.0885770" />
+      <trkpt lat="50.7229542" lon="4.0887086" />
+      <trkpt lat="50.7229159" lon="4.0888983" />
+      <trkpt lat="50.7228862" lon="4.0890630" />
+      <trkpt lat="50.7228836" lon="4.0891470" />
+      <trkpt lat="50.7228880" lon="4.0892179" />
+      <trkpt lat="50.7229215" lon="4.0892902" />
+      <trkpt lat="50.7229763" lon="4.0893603" />
+      <trkpt lat="50.7230348" lon="4.0894124" />
+      <trkpt lat="50.7231097" lon="4.0894552" />
+      <trkpt lat="50.7231876" lon="4.0894766" />
+      <trkpt lat="50.7233567" lon="4.0895188" />
+      <trkpt lat="50.7234989" lon="4.0894301" />
+      <trkpt lat="50.7236164" lon="4.0892711" />
+      <trkpt lat="50.7237433" lon="4.0891428" />
+      <trkpt lat="50.7238871" lon="4.0889970" />
+      <trkpt lat="50.7239742" lon="4.0889007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364027222</name>
+    <desc>gemeente=Pepingen, osm_way_id=364027222, highway=footway, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7231910" lon="4.0869007" />
+      <trkpt lat="50.7233647" lon="4.0868598" />
+      <trkpt lat="50.7235269" lon="4.0868951" />
+      <trkpt lat="50.7236946" lon="4.0870276" />
+      <trkpt lat="50.7237590" lon="4.0871131" />
+      <trkpt lat="50.7238012" lon="4.0872651" />
+      <trkpt lat="50.7238066" lon="4.0873093" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364160032</name>
+    <desc>gemeente=Pepingen, osm_way_id=364160032, highway=track, surface=dirt, tracktype=grade2, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7209347" lon="4.1012073" />
+      <trkpt lat="50.7209869" lon="4.1012433" />
+      <trkpt lat="50.7210651" lon="4.1012954" />
+      <trkpt lat="50.7211390" lon="4.1013932" />
+      <trkpt lat="50.7213224" lon="4.1018313" />
+      <trkpt lat="50.7217071" lon="4.1027994" />
+      <trkpt lat="50.7218815" lon="4.1032424" />
+      <trkpt lat="50.7220292" lon="4.1037251" />
+      <trkpt lat="50.7222752" lon="4.1044458" />
+      <trkpt lat="50.7225062" lon="4.1049012" />
+      <trkpt lat="50.7228268" lon="4.1055067" />
+      <trkpt lat="50.7231298" lon="4.1060749" />
+      <trkpt lat="50.7232097" lon="4.1062255" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Plaats</name>
+    <desc>gemeente=Pepingen, osm_way_id=364177782, highway=residential, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7340677" lon="4.1119531" />
+      <trkpt lat="50.7341708" lon="4.1118767" />
+      <trkpt lat="50.7342924" lon="4.1117975" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364177822</name>
+    <desc>gemeente=Pepingen, osm_way_id=364177822, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7339112" lon="4.1120673" />
+      <trkpt lat="50.7339941" lon="4.1120076" />
+      <trkpt lat="50.7340677" lon="4.1119531" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364764888</name>
+    <desc>gemeente=Pepingen, osm_way_id=364764888, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7227856" lon="4.1177534" />
+      <trkpt lat="50.7225392" lon="4.1166753" />
+      <trkpt lat="50.7223764" lon="4.1158960" />
+      <trkpt lat="50.7222371" lon="4.1154641" />
+      <trkpt lat="50.7218587" lon="4.1147535" />
+      <trkpt lat="50.7216382" lon="4.1141695" />
+      <trkpt lat="50.7213403" lon="4.1133225" />
+      <trkpt lat="50.7209660" lon="4.1117274" />
+      <trkpt lat="50.7208742" lon="4.1114151" />
+      <trkpt lat="50.7205635" lon="4.1108685" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364764889</name>
+    <desc>gemeente=Pepingen, osm_way_id=364764889, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7228350" lon="4.1176486" />
+      <trkpt lat="50.7233520" lon="4.1177399" />
+      <trkpt lat="50.7236166" lon="4.1179449" />
+      <trkpt lat="50.7238713" lon="4.1182131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 371607130</name>
+    <desc>gemeente=Pepingen, osm_way_id=371607130, highway=path, bicycle=yes, foot=yes, access=private</desc>
+    <trkseg>
+      <trkpt lat="50.7293927" lon="4.1635177" />
+      <trkpt lat="50.7294763" lon="4.1634241" />
+      <trkpt lat="50.7295598" lon="4.1633304" />
+      <trkpt lat="50.7297281" lon="4.1633304" />
+      <trkpt lat="50.7299322" lon="4.1632682" />
+      <trkpt lat="50.7300575" lon="4.1630731" />
+      <trkpt lat="50.7301434" lon="4.1629317" />
+      <trkpt lat="50.7301399" lon="4.1627365" />
+      <trkpt lat="50.7301864" lon="4.1624678" />
+      <trkpt lat="50.7301360" lon="4.1623290" />
+      <trkpt lat="50.7300879" lon="4.1621963" />
+      <trkpt lat="50.7301023" lon="4.1621171" />
+      <trkpt lat="50.7300747" lon="4.1619893" />
+      <trkpt lat="50.7300217" lon="4.1617438" />
+      <trkpt lat="50.7298874" lon="4.1614723" />
+      <trkpt lat="50.7297102" lon="4.1611866" />
+      <trkpt lat="50.7293506" lon="4.1606422" />
+      <trkpt lat="50.7296960" lon="4.1603939" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geilinkstraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=372517369, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7527763" lon="4.1319368" />
+      <trkpt lat="50.7529341" lon="4.1326445" />
+      <trkpt lat="50.7530477" lon="4.1331435" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 386790532</name>
+    <desc>gemeente=Pepingen, osm_way_id=386790532, highway=track, surface=earth, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7327609" lon="4.1028007" />
+      <trkpt lat="50.7323150" lon="4.1033854" />
+      <trkpt lat="50.7317056" lon="4.1041817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470205442</name>
+    <desc>gemeente=Pepingen, osm_way_id=470205442, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7466970" lon="4.1946248" />
+      <trkpt lat="50.7467424" lon="4.1946512" />
+      <trkpt lat="50.7467992" lon="4.1947035" />
+      <trkpt lat="50.7468849" lon="4.1947960" />
+      <trkpt lat="50.7469324" lon="4.1948336" />
+      <trkpt lat="50.7469791" lon="4.1948322" />
+      <trkpt lat="50.7470283" lon="4.1947987" />
+      <trkpt lat="50.7471616" lon="4.1946753" />
+      <trkpt lat="50.7471811" lon="4.1946646" />
+      <trkpt lat="50.7472057" lon="4.1946820" />
+      <trkpt lat="50.7473669" lon="4.1949784" />
+      <trkpt lat="50.7476520" lon="4.1955537" />
+      <trkpt lat="50.7477886" lon="4.1958166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470205453</name>
+    <desc>gemeente=Pepingen, osm_way_id=470205453, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7484186" lon="4.1902930" />
+      <trkpt lat="50.7484817" lon="4.1903563" />
+      <trkpt lat="50.7486709" lon="4.1906701" />
+      <trkpt lat="50.7490273" lon="4.1913433" />
+      <trkpt lat="50.7493328" lon="4.1919656" />
+      <trkpt lat="50.7493998" lon="4.1920380" />
+      <trkpt lat="50.7495297" lon="4.1921923" />
+      <trkpt lat="50.7496306" lon="4.1923076" />
+      <trkpt lat="50.7498776" lon="4.1925825" />
+      <trkpt lat="50.7500374" lon="4.1927757" />
+      <trkpt lat="50.7500540" lon="4.1927958" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kithomstraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507051, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7384971" lon="4.1797544" />
+      <trkpt lat="50.7383595" lon="4.1797577" />
+      <trkpt lat="50.7381041" lon="4.1798530" />
+      <trkpt lat="50.7379985" lon="4.1798561" />
+      <trkpt lat="50.7378457" lon="4.1798735" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507053</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507053, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7371705" lon="4.1758472" />
+      <trkpt lat="50.7371257" lon="4.1758338" />
+      <trkpt lat="50.7370222" lon="4.1758553" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507055</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507055, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7371475" lon="4.1749942" />
+      <trkpt lat="50.7367107" lon="4.1749178" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507058</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507058, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7413620" lon="4.1779685" />
+      <trkpt lat="50.7413246" lon="4.1779028" />
+      <trkpt lat="50.7413093" lon="4.1778129" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507059</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507059, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7413912" lon="4.1781167" />
+      <trkpt lat="50.7413729" lon="4.1781643" />
+      <trkpt lat="50.7414060" lon="4.1783286" />
+      <trkpt lat="50.7414459" lon="4.1784822" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507060</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507060, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7414522" lon="4.1780823" />
+      <trkpt lat="50.7415172" lon="4.1784070" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507061</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507061, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7415074" lon="4.1779394" />
+      <trkpt lat="50.7415885" lon="4.1783252" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507062</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507062, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7415689" lon="4.1778799" />
+      <trkpt lat="50.7416437" lon="4.1782327" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507063</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507063, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7420571" lon="4.1773799" />
+      <trkpt lat="50.7420005" lon="4.1774622" />
+      <trkpt lat="50.7419555" lon="4.1775057" />
+      <trkpt lat="50.7416373" lon="4.1778137" />
+      <trkpt lat="50.7415689" lon="4.1778799" />
+      <trkpt lat="50.7415074" lon="4.1779394" />
+      <trkpt lat="50.7414794" lon="4.1779665" />
+      <trkpt lat="50.7414251" lon="4.1779343" />
+      <trkpt lat="50.7413776" lon="4.1779423" />
+      <trkpt lat="50.7413620" lon="4.1779685" />
+      <trkpt lat="50.7413504" lon="4.1779879" />
+      <trkpt lat="50.7413538" lon="4.1780684" />
+      <trkpt lat="50.7413912" lon="4.1781167" />
+      <trkpt lat="50.7414421" lon="4.1781006" />
+      <trkpt lat="50.7414522" lon="4.1780823" />
+      <trkpt lat="50.7414777" lon="4.1780362" />
+      <trkpt lat="50.7414794" lon="4.1779665" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 470507067</name>
+    <desc>gemeente=Pepingen, osm_way_id=470507067, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7400998" lon="4.1815206" />
+      <trkpt lat="50.7398153" lon="4.1816718" />
+      <trkpt lat="50.7397075" lon="4.1817288" />
+      <trkpt lat="50.7395237" lon="4.1818260" />
+      <trkpt lat="50.7394176" lon="4.1818883" />
+      <trkpt lat="50.7394091" lon="4.1819072" />
+      <trkpt lat="50.7394567" lon="4.1822880" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471714460</name>
+    <desc>gemeente=Pepingen, osm_way_id=471714460, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7328017" lon="4.1858196" />
+      <trkpt lat="50.7327442" lon="4.1853802" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471714461</name>
+    <desc>gemeente=Pepingen, osm_way_id=471714461, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7349889" lon="4.1820747" />
+      <trkpt lat="50.7350733" lon="4.1820140" />
+      <trkpt lat="50.7354671" lon="4.1817833" />
+      <trkpt lat="50.7361142" lon="4.1813796" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471714462</name>
+    <desc>gemeente=Pepingen, osm_way_id=471714462, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7330572" lon="4.1856236" />
+      <trkpt lat="50.7337161" lon="4.1869224" />
+      <trkpt lat="50.7342763" lon="4.1899104" />
+      <trkpt lat="50.7343340" lon="4.1902162" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 471737523</name>
+    <desc>gemeente=Pepingen, osm_way_id=471737523, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7271022" lon="4.1935769" />
+      <trkpt lat="50.7270986" lon="4.1937204" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472073975</name>
+    <desc>gemeente=Pepingen, osm_way_id=472073975, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7217255" lon="4.1716427" />
+      <trkpt lat="50.7218062" lon="4.1713686" />
+      <trkpt lat="50.7221615" lon="4.1700154" />
+      <trkpt lat="50.7222363" lon="4.1696976" />
+      <trkpt lat="50.7222388" lon="4.1696372" />
+      <trkpt lat="50.7222320" lon="4.1696171" />
+      <trkpt lat="50.7221936" lon="4.1695586" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 475313213</name>
+    <desc>gemeente=Pepingen, osm_way_id=475313213, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7414459" lon="4.1784822" />
+      <trkpt lat="50.7415172" lon="4.1784070" />
+      <trkpt lat="50.7415736" lon="4.1783567" />
+      <trkpt lat="50.7415885" lon="4.1783252" />
+      <trkpt lat="50.7416437" lon="4.1782327" />
+      <trkpt lat="50.7416987" lon="4.1781486" />
+      <trkpt lat="50.7417069" lon="4.1781383" />
+      <trkpt lat="50.7417587" lon="4.1780364" />
+      <trkpt lat="50.7419555" lon="4.1775057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 475313215</name>
+    <desc>gemeente=Pepingen, osm_way_id=475313215, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7416373" lon="4.1778137" />
+      <trkpt lat="50.7416987" lon="4.1781486" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 475313219</name>
+    <desc>gemeente=Pepingen, osm_way_id=475313219, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7390061" lon="4.1789882" />
+      <trkpt lat="50.7390328" lon="4.1789840" />
+      <trkpt lat="50.7390693" lon="4.1789599" />
+      <trkpt lat="50.7392230" lon="4.1788687" />
+      <trkpt lat="50.7393222" lon="4.1788151" />
+      <trkpt lat="50.7393978" lon="4.1787521" />
+      <trkpt lat="50.7394750" lon="4.1787011" />
+      <trkpt lat="50.7395556" lon="4.1786662" />
+      <trkpt lat="50.7398198" lon="4.1785904" />
+      <trkpt lat="50.7400331" lon="4.1785059" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trop / Rue de Platain Bois</name>
+    <desc>gemeente=Pepingen, osm_way_id=483063905, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7232082" lon="4.1413983" />
+      <trkpt lat="50.7232261" lon="4.1412973" />
+      <trkpt lat="50.7232535" lon="4.1411872" />
+      <trkpt lat="50.7233161" lon="4.1410474" />
+      <trkpt lat="50.7233882" lon="4.1409441" />
+      <trkpt lat="50.7235021" lon="4.1408076" />
+      <trkpt lat="50.7236204" lon="4.1406776" />
+      <trkpt lat="50.7239178" lon="4.1403312" />
+      <trkpt lat="50.7241453" lon="4.1400268" />
+      <trkpt lat="50.7243032" lon="4.1398182" />
+      <trkpt lat="50.7244086" lon="4.1397262" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 541333194</name>
+    <desc>gemeente=Pepingen, osm_way_id=541333194, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7631500" lon="4.1519231" />
+      <trkpt lat="50.7632077" lon="4.1520303" />
+      <trkpt lat="50.7634435" lon="4.1523576" />
+      <trkpt lat="50.7634927" lon="4.1524380" />
+      <trkpt lat="50.7635249" lon="4.1525212" />
+      <trkpt lat="50.7636539" lon="4.1529101" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 541333196</name>
+    <desc>gemeente=Pepingen, osm_way_id=541333196, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7627123" lon="4.1549057" />
+      <trkpt lat="50.7628073" lon="4.1533071" />
+      <trkpt lat="50.7628684" lon="4.1519016" />
+      <trkpt lat="50.7628938" lon="4.1513973" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 547476974</name>
+    <desc>gemeente=Pepingen, osm_way_id=547476974, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7660144" lon="4.1610039" />
+      <trkpt lat="50.7659574" lon="4.1610647" />
+      <trkpt lat="50.7657652" lon="4.1611448" />
+      <trkpt lat="50.7655776" lon="4.1611621" />
+      <trkpt lat="50.7654970" lon="4.1611274" />
+      <trkpt lat="50.7654479" lon="4.1610868" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552832099</name>
+    <desc>gemeente=Pepingen, osm_way_id=552832099, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7296960" lon="4.1603939" />
+      <trkpt lat="50.7295728" lon="4.1603744" />
+      <trkpt lat="50.7286662" lon="4.1608840" />
+      <trkpt lat="50.7285304" lon="4.1608787" />
+      <trkpt lat="50.7284081" lon="4.1607070" />
+      <trkpt lat="50.7282927" lon="4.1603637" />
+      <trkpt lat="50.7282010" lon="4.1603047" />
+      <trkpt lat="50.7276555" lon="4.1600870" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552835361</name>
+    <desc>gemeente=Pepingen, osm_way_id=552835361, highway=path, surface=earth</desc>
+    <trkseg>
+      <trkpt lat="50.7357862" lon="4.1527249" />
+      <trkpt lat="50.7357897" lon="4.1527864" />
+      <trkpt lat="50.7346236" lon="4.1552583" />
+      <trkpt lat="50.7346167" lon="4.1552728" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558004558</name>
+    <desc>gemeente=Pepingen, osm_way_id=558004558, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7337628" lon="4.1320932" />
+      <trkpt lat="50.7326746" lon="4.1317043" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558004560</name>
+    <desc>gemeente=Pepingen, osm_way_id=558004560, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7331194" lon="4.1296953" />
+      <trkpt lat="50.7326321" lon="4.1316828" />
+      <trkpt lat="50.7326355" lon="4.1317230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558004920</name>
+    <desc>gemeente=Pepingen, osm_way_id=558004920, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7321211" lon="4.1275334" />
+      <trkpt lat="50.7330531" lon="4.1270909" />
+      <trkpt lat="50.7330937" lon="4.1270238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558004921</name>
+    <desc>gemeente=Pepingen, osm_way_id=558004921, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7281529" lon="4.1277452" />
+      <trkpt lat="50.7272383" lon="4.1268012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558004922</name>
+    <desc>gemeente=Pepingen, osm_way_id=558004922, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7280329" lon="4.1286331" />
+      <trkpt lat="50.7287918" lon="4.1293091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558004923</name>
+    <desc>gemeente=Pepingen, osm_way_id=558004923, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7299192" lon="4.1303551" />
+      <trkpt lat="50.7287918" lon="4.1293091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558005057</name>
+    <desc>gemeente=Pepingen, osm_way_id=558005057, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7311434" lon="4.1192209" />
+      <trkpt lat="50.7306645" lon="4.1182905" />
+      <trkpt lat="50.7306068" lon="4.1181913" />
+      <trkpt lat="50.7304913" lon="4.1180706" />
+      <trkpt lat="50.7303793" lon="4.1179740" />
+      <trkpt lat="50.7301738" lon="4.1178587" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenhofstraat</name>
+    <desc>gemeente=Pepingen, osm_way_id=558005371, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7333732" lon="4.1170112" />
+      <trkpt lat="50.7334411" lon="4.1169306" />
+      <trkpt lat="50.7334844" lon="4.1168569" />
+      <trkpt lat="50.7335760" lon="4.1167254" />
+      <trkpt lat="50.7336303" lon="4.1166544" />
+      <trkpt lat="50.7337339" lon="4.1165525" />
+      <trkpt lat="50.7337730" lon="4.1165230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558005531</name>
+    <desc>gemeente=Pepingen, osm_way_id=558005531, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7348051" lon="4.1219866" />
+      <trkpt lat="50.7348255" lon="4.1218311" />
+      <trkpt lat="50.7347745" lon="4.1214877" />
+      <trkpt lat="50.7335658" lon="4.1174751" />
+      <trkpt lat="50.7334300" lon="4.1171801" />
+      <trkpt lat="50.7333723" lon="4.1170889" />
+      <trkpt lat="50.7333732" lon="4.1170112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558005532</name>
+    <desc>gemeente=Pepingen, osm_way_id=558005532, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7340649" lon="4.1163862" />
+      <trkpt lat="50.7339631" lon="4.1163862" />
+      <trkpt lat="50.7337730" lon="4.1165230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558005681</name>
+    <desc>gemeente=Pepingen, osm_way_id=558005681, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7367301" lon="4.1141385" />
+      <trkpt lat="50.7373530" lon="4.1148919" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558006690</name>
+    <desc>gemeente=Pepingen, osm_way_id=558006690, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7386568" lon="4.1237301" />
+      <trkpt lat="50.7392764" lon="4.1230032" />
+      <trkpt lat="50.7394359" lon="4.1228396" />
+      <trkpt lat="50.7403522" lon="4.1218474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558320125</name>
+    <desc>gemeente=Pepingen, osm_way_id=558320125, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7388316" lon="4.1275012" />
+      <trkpt lat="50.7387060" lon="4.1274154" />
+      <trkpt lat="50.7368761" lon="4.1262621" />
+      <trkpt lat="50.7368218" lon="4.1263640" />
+      <trkpt lat="50.7360060" lon="4.1282545" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 569031827</name>
+    <desc>gemeente=Pepingen, osm_way_id=569031827, highway=footway, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7244964" lon="4.0900098" />
+      <trkpt lat="50.7244646" lon="4.0899675" />
+      <trkpt lat="50.7244331" lon="4.0899256" />
+      <trkpt lat="50.7243797" lon="4.0898521" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 622467159</name>
+    <desc>gemeente=Pepingen, osm_way_id=622467159, highway=track, surface=earth, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7271080" lon="4.1612253" />
+      <trkpt lat="50.7269777" lon="4.1614473" />
+      <trkpt lat="50.7268469" lon="4.1617718" />
+      <trkpt lat="50.7268198" lon="4.1618577" />
+      <trkpt lat="50.7268164" lon="4.1619328" />
+      <trkpt lat="50.7268435" lon="4.1621084" />
+      <trkpt lat="50.7268979" lon="4.1623619" />
+      <trkpt lat="50.7269879" lon="4.1626999" />
+      <trkpt lat="50.7270180" lon="4.1627560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 622467644</name>
+    <desc>gemeente=Pepingen, osm_way_id=622467644, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7342619" lon="4.1576520" />
+      <trkpt lat="50.7333781" lon="4.1591715" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geynsberg</name>
+    <desc>gemeente=Pepingen, osm_way_id=723074450, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7689108" lon="4.1709293" />
+      <trkpt lat="50.7689747" lon="4.1708630" />
+      <trkpt lat="50.7690045" lon="4.1707794" />
+      <trkpt lat="50.7692002" lon="4.1688394" />
+      <trkpt lat="50.7692425" lon="4.1686532" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Stationsplein</name>
+    <desc>gemeente=Pepingen, osm_way_id=737105406, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7236244" lon="4.1741730" />
+      <trkpt lat="50.7232116" lon="4.1737421" />
+      <trkpt lat="50.7230189" lon="4.1735038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 744202868</name>
+    <desc>gemeente=Pepingen, osm_way_id=744202868, highway=service, surface=unpaved, bicycle=no, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7234865" lon="4.0824641" />
+      <trkpt lat="50.7234315" lon="4.0823102" />
+      <trkpt lat="50.7233748" lon="4.0821698" />
+      <trkpt lat="50.7232682" lon="4.0819504" />
+      <trkpt lat="50.7231644" lon="4.0817652" />
+      <trkpt lat="50.7229992" lon="4.0815270" />
+      <trkpt lat="50.7228490" lon="4.0813263" />
+      <trkpt lat="50.7227459" lon="4.0811759" />
+      <trkpt lat="50.7225617" lon="4.0808691" />
+      <trkpt lat="50.7225262" lon="4.0807179" />
+      <trkpt lat="50.7225240" lon="4.0806664" />
+      <trkpt lat="50.7225133" lon="4.0804161" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 744202869</name>
+    <desc>gemeente=Pepingen, osm_way_id=744202869, highway=footway, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7241923" lon="4.0843866" />
+      <trkpt lat="50.7241308" lon="4.0846428" />
+      <trkpt lat="50.7240357" lon="4.0849607" />
+      <trkpt lat="50.7238736" lon="4.0851639" />
+      <trkpt lat="50.7237170" lon="4.0852522" />
+      <trkpt lat="50.7236439" lon="4.0851362" />
+      <trkpt lat="50.7236126" lon="4.0850615" />
+      <trkpt lat="50.7235840" lon="4.0849853" />
+      <trkpt lat="50.7235695" lon="4.0849083" />
+      <trkpt lat="50.7235699" lon="4.0848386" />
+      <trkpt lat="50.7235884" lon="4.0847888" />
+      <trkpt lat="50.7236048" lon="4.0847647" />
+      <trkpt lat="50.7236334" lon="4.0847527" />
+      <trkpt lat="50.7236861" lon="4.0847493" />
+      <trkpt lat="50.7237211" lon="4.0847275" />
+      <trkpt lat="50.7237469" lon="4.0846975" />
+      <trkpt lat="50.7237568" lon="4.0846507" />
+      <trkpt lat="50.7237570" lon="4.0846097" />
+      <trkpt lat="50.7237428" lon="4.0845532" />
+      <trkpt lat="50.7236577" lon="4.0844072" />
+      <trkpt lat="50.7235508" lon="4.0841770" />
+      <trkpt lat="50.7234930" lon="4.0840072" />
+      <trkpt lat="50.7234531" lon="4.0838979" />
+      <trkpt lat="50.7234123" lon="4.0838449" />
+      <trkpt lat="50.7233394" lon="4.0837907" />
+      <trkpt lat="50.7232914" lon="4.0837707" />
+      <trkpt lat="50.7232314" lon="4.0837649" />
+      <trkpt lat="50.7231571" lon="4.0837497" />
+      <trkpt lat="50.7231210" lon="4.0837299" />
+      <trkpt lat="50.7230761" lon="4.0836571" />
+      <trkpt lat="50.7230329" lon="4.0835663" />
+      <trkpt lat="50.7229693" lon="4.0834436" />
+      <trkpt lat="50.7228559" lon="4.0833179" />
+      <trkpt lat="50.7227944" lon="4.0830794" />
+      <trkpt lat="50.7228228" lon="4.0828306" />
+      <trkpt lat="50.7227944" lon="4.0827791" />
+      <trkpt lat="50.7227458" lon="4.0826958" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 744202870</name>
+    <desc>gemeente=Pepingen, osm_way_id=744202870, highway=footway, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7217715" lon="4.0844179" />
+      <trkpt lat="50.7218112" lon="4.0845224" />
+      <trkpt lat="50.7218966" lon="4.0847016" />
+      <trkpt lat="50.7220430" lon="4.0849927" />
+      <trkpt lat="50.7221905" lon="4.0853229" />
+      <trkpt lat="50.7223479" lon="4.0856538" />
+      <trkpt lat="50.7225558" lon="4.0860001" />
+      <trkpt lat="50.7228418" lon="4.0864669" />
+      <trkpt lat="50.7229003" lon="4.0865819" />
+      <trkpt lat="50.7229565" lon="4.0867008" />
+      <trkpt lat="50.7230343" lon="4.0869886" />
+      <trkpt lat="50.7230479" lon="4.0869713" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 751968344</name>
+    <desc>gemeente=Pepingen, osm_way_id=751968344, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7666913" lon="4.1886502" />
+      <trkpt lat="50.7666896" lon="4.1887307" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 751968345</name>
+    <desc>gemeente=Pepingen, osm_way_id=751968345, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7666965" lon="4.1884942" />
+      <trkpt lat="50.7666913" lon="4.1886502" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 812768008</name>
+    <desc>gemeente=Pepingen, osm_way_id=812768008, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7498230" lon="4.1424626" />
+      <trkpt lat="50.7499758" lon="4.1425189" />
+      <trkpt lat="50.7500810" lon="4.1425189" />
+      <trkpt lat="50.7502049" lon="4.1426101" />
+      <trkpt lat="50.7504433" lon="4.1428633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 848428300</name>
+    <desc>gemeente=Pepingen, osm_way_id=848428300, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7644477" lon="4.1629171" />
+      <trkpt lat="50.7642674" lon="4.1627020" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 862810924</name>
+    <desc>gemeente=Pepingen, osm_way_id=862810924, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7523787" lon="4.1670692" />
+      <trkpt lat="50.7527181" lon="4.1675466" />
+      <trkpt lat="50.7529964" lon="4.1679758" />
+      <trkpt lat="50.7530355" lon="4.1679919" />
+      <trkpt lat="50.7530881" lon="4.1679758" />
+      <trkpt lat="50.7532934" lon="4.1678631" />
+      <trkpt lat="50.7536803" lon="4.1676298" />
+      <trkpt lat="50.7542335" lon="4.1672811" />
+      <trkpt lat="50.7543784" lon="4.1671993" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866697172</name>
+    <desc>gemeente=Pepingen, osm_way_id=866697172, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7481905" lon="4.1516948" />
+      <trkpt lat="50.7479664" lon="4.1517940" />
+      <trkpt lat="50.7476898" lon="4.1519710" />
+      <trkpt lat="50.7470754" lon="4.1523653" />
+      <trkpt lat="50.7470092" lon="4.1524404" />
+      <trkpt lat="50.7469685" lon="4.1525531" />
+      <trkpt lat="50.7469278" lon="4.1527033" />
+      <trkpt lat="50.7468726" lon="4.1528991" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866732329</name>
+    <desc>gemeente=Pepingen, osm_way_id=866732329, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7132933" lon="4.1044718" />
+      <trkpt lat="50.7135718" lon="4.1048299" />
+      <trkpt lat="50.7137824" lon="4.1051048" />
+      <trkpt lat="50.7143140" lon="4.1057526" />
+      <trkpt lat="50.7155759" lon="4.1073391" />
+      <trkpt lat="50.7161356" lon="4.1080283" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866732332</name>
+    <desc>gemeente=Pepingen, osm_way_id=866732332, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7177276" lon="4.1043874" />
+      <trkpt lat="50.7178940" lon="4.1046207" />
+      <trkpt lat="50.7181198" lon="4.1049197" />
+      <trkpt lat="50.7184858" lon="4.1054052" />
+      <trkpt lat="50.7188008" lon="4.1058102" />
+      <trkpt lat="50.7192992" lon="4.1064352" />
+      <trkpt lat="50.7193858" lon="4.1066350" />
+      <trkpt lat="50.7194937" lon="4.1068925" />
+      <trkpt lat="50.7195404" lon="4.1071191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 867239971</name>
+    <desc>gemeente=Pepingen, osm_way_id=867239971, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7278167" lon="4.1908857" />
+      <trkpt lat="50.7278869" lon="4.1910347" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 917339141</name>
+    <desc>gemeente=Pepingen, osm_way_id=917339141, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7448851" lon="4.1324576" />
+      <trkpt lat="50.7449163" lon="4.1325360" />
+      <trkpt lat="50.7453930" lon="4.1334002" />
+      <trkpt lat="50.7457956" lon="4.1340734" />
+      <trkpt lat="50.7463288" lon="4.1350224" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 917339147</name>
+    <desc>gemeente=Pepingen, osm_way_id=917339147, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7470922" lon="4.1273548" />
+      <trkpt lat="50.7471692" lon="4.1273531" />
+      <trkpt lat="50.7472688" lon="4.1274115" />
+      <trkpt lat="50.7473136" lon="4.1274061" />
+      <trkpt lat="50.7473539" lon="4.1273831" />
+      <trkpt lat="50.7473965" lon="4.1273354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 920217605</name>
+    <desc>gemeente=Pepingen, osm_way_id=920217605, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7528710" lon="4.1444405" />
+      <trkpt lat="50.7528327" lon="4.1445451" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 923317172</name>
+    <desc>gemeente=Pepingen, osm_way_id=923317172, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7473328" lon="4.1399250" />
+      <trkpt lat="50.7472871" lon="4.1400726" />
+      <trkpt lat="50.7472266" lon="4.1400868" />
+      <trkpt lat="50.7470501" lon="4.1401793" />
+      <trkpt lat="50.7467372" lon="4.1403610" />
+      <trkpt lat="50.7465813" lon="4.1404150" />
+      <trkpt lat="50.7463629" lon="4.1404658" />
+      <trkpt lat="50.7461280" lon="4.1404658" />
+      <trkpt lat="50.7459145" lon="4.1404103" />
+      <trkpt lat="50.7457732" lon="4.1403872" />
+      <trkpt lat="50.7457249" lon="4.1403341" />
+      <trkpt lat="50.7456806" lon="4.1402471" />
+      <trkpt lat="50.7455285" lon="4.1399220" />
+      <trkpt lat="50.7454330" lon="4.1396201" />
+      <trkpt lat="50.7453901" lon="4.1395322" />
+      <trkpt lat="50.7453559" lon="4.1394690" />
+      <trkpt lat="50.7453567" lon="4.1393154" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 944224829</name>
+    <desc>gemeente=Pepingen, osm_way_id=944224829, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7599458" lon="4.1773154" />
+      <trkpt lat="50.7599836" lon="4.1772821" />
+      <trkpt lat="50.7606276" lon="4.1768761" />
+      <trkpt lat="50.7624812" lon="4.1756657" />
+      <trkpt lat="50.7625126" lon="4.1756463" />
+      <trkpt lat="50.7625462" lon="4.1756586" />
+      <trkpt lat="50.7625809" lon="4.1756852" />
+      <trkpt lat="50.7626133" lon="4.1757754" />
+      <trkpt lat="50.7626357" lon="4.1759595" />
+      <trkpt lat="50.7627655" lon="4.1768372" />
+      <trkpt lat="50.7628786" lon="4.1777733" />
+      <trkpt lat="50.7629816" lon="4.1786386" />
+      <trkpt lat="50.7630118" lon="4.1788121" />
+      <trkpt lat="50.7630319" lon="4.1788510" />
+      <trkpt lat="50.7630991" lon="4.1788864" />
+      <trkpt lat="50.7633073" lon="4.1788935" />
+      <trkpt lat="50.7633980" lon="4.1789218" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 946556707</name>
+    <desc>gemeente=Pepingen, osm_way_id=946556707, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7098404" lon="4.0752518" />
+      <trkpt lat="50.7105673" lon="4.0760457" />
+      <trkpt lat="50.7107745" lon="4.0762925" />
+      <trkpt lat="50.7107881" lon="4.0765339" />
+      <trkpt lat="50.7107745" lon="4.0767538" />
+      <trkpt lat="50.7107575" lon="4.0770811" />
+      <trkpt lat="50.7108391" lon="4.0776282" />
+      <trkpt lat="50.7109070" lon="4.0779340" />
+      <trkpt lat="50.7109648" lon="4.0781540" />
+      <trkpt lat="50.7111550" lon="4.0784436" />
+      <trkpt lat="50.7125986" lon="4.0803963" />
+      <trkpt lat="50.7139166" lon="4.0821558" />
+      <trkpt lat="50.7142691" lon="4.0825532" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 976085083</name>
+    <desc>gemeente=Pepingen, osm_way_id=976085083, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7222388" lon="4.1696372" />
+      <trkpt lat="50.7223057" lon="4.1698104" />
+      <trkpt lat="50.7223634" lon="4.1698158" />
+      <trkpt lat="50.7225129" lon="4.1696978" />
+      <trkpt lat="50.7227370" lon="4.1694027" />
+      <trkpt lat="50.7228932" lon="4.1693008" />
+      <trkpt lat="50.7230155" lon="4.1693169" />
+      <trkpt lat="50.7231785" lon="4.1696387" />
+      <trkpt lat="50.7232838" lon="4.1697675" />
+      <trkpt lat="50.7233992" lon="4.1699284" />
+      <trkpt lat="50.7234875" lon="4.1700894" />
+      <trkpt lat="50.7235826" lon="4.1700947" />
+      <trkpt lat="50.7239324" lon="4.1699070" />
+      <trkpt lat="50.7240377" lon="4.1696870" />
+      <trkpt lat="50.7241667" lon="4.1696495" />
+      <trkpt lat="50.7243026" lon="4.1697192" />
+      <trkpt lat="50.7244282" lon="4.1696924" />
+      <trkpt lat="50.7245709" lon="4.1695636" />
+      <trkpt lat="50.7247203" lon="4.1695636" />
+      <trkpt lat="50.7248188" lon="4.1693866" />
+      <trkpt lat="50.7248697" lon="4.1690916" />
+      <trkpt lat="50.7248663" lon="4.1687322" />
+      <trkpt lat="50.7247508" lon="4.1683835" />
+      <trkpt lat="50.7245946" lon="4.1681260" />
+      <trkpt lat="50.7244146" lon="4.1678953" />
+      <trkpt lat="50.7244350" lon="4.1676915" />
+      <trkpt lat="50.7244045" lon="4.1674715" />
+      <trkpt lat="50.7242992" lon="4.1673160" />
+      <trkpt lat="50.7241667" lon="4.1671818" />
+      <trkpt lat="50.7240649" lon="4.1670263" />
+      <trkpt lat="50.7239528" lon="4.1668493" />
+      <trkpt lat="50.7238475" lon="4.1665542" />
+      <trkpt lat="50.7238543" lon="4.1664308" />
+      <trkpt lat="50.7239562" lon="4.1663933" />
+      <trkpt lat="50.7240513" lon="4.1663074" />
+      <trkpt lat="50.7240852" lon="4.1661572" />
+      <trkpt lat="50.7241667" lon="4.1659856" />
+      <trkpt lat="50.7247435" lon="4.1653319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1028660390</name>
+    <desc>gemeente=Pepingen, osm_way_id=1028660390, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7587121" lon="4.1588672" />
+      <trkpt lat="50.7587453" lon="4.1588563" />
+      <trkpt lat="50.7589884" lon="4.1584908" />
+      <trkpt lat="50.7592021" lon="4.1581824" />
+      <trkpt lat="50.7592571" lon="4.1581206" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1063020956</name>
+    <desc>gemeente=Pepingen, osm_way_id=1063020956, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7384970" lon="4.1796582" />
+      <trkpt lat="50.7386136" lon="4.1795479" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1066111982</name>
+    <desc>gemeente=Pepingen, osm_way_id=1066111982, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7610877" lon="4.1564525" />
+      <trkpt lat="50.7604579" lon="4.1552609" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1080564183</name>
+    <desc>gemeente=Pepingen, osm_way_id=1080564183, highway=footway, surface=gravel, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7243797" lon="4.0898521" />
+      <trkpt lat="50.7242944" lon="4.0896170" />
+      <trkpt lat="50.7242035" lon="4.0893448" />
+      <trkpt lat="50.7241273" lon="4.0890851" />
+      <trkpt lat="50.7240651" lon="4.0889862" />
+      <trkpt lat="50.7239742" lon="4.0889007" />
+      <trkpt lat="50.7239469" lon="4.0888820" />
+      <trkpt lat="50.7238959" lon="4.0888219" />
+      <trkpt lat="50.7238252" lon="4.0886050" />
+      <trkpt lat="50.7237706" lon="4.0883618" />
+      <trkpt lat="50.7237365" lon="4.0880357" />
+      <trkpt lat="50.7237338" lon="4.0877695" />
+      <trkpt lat="50.7237531" lon="4.0875371" />
+      <trkpt lat="50.7237730" lon="4.0874250" />
+      <trkpt lat="50.7238066" lon="4.0873093" />
+      <trkpt lat="50.7238528" lon="4.0872251" />
+      <trkpt lat="50.7239138" lon="4.0871423" />
+      <trkpt lat="50.7240909" lon="4.0869948" />
+      <trkpt lat="50.7242165" lon="4.0869924" />
+      <trkpt lat="50.7244215" lon="4.0870188" />
+      <trkpt lat="50.7244970" lon="4.0870356" />
+      <trkpt lat="50.7245202" lon="4.0870239" />
+      <trkpt lat="50.7245893" lon="4.0869890" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1105247481</name>
+    <desc>gemeente=Pepingen, osm_way_id=1105247481, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7569107" lon="4.1672590" />
+      <trkpt lat="50.7569467" lon="4.1673394" />
+      <trkpt lat="50.7572153" lon="4.1676392" />
+      <trkpt lat="50.7573524" lon="4.1677871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1105458997</name>
+    <desc>gemeente=Pepingen, osm_way_id=1105458997, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7627342" lon="4.1630445" />
+      <trkpt lat="50.7625747" lon="4.1634428" />
+      <trkpt lat="50.7624347" lon="4.1637513" />
+      <trkpt lat="50.7623244" lon="4.1639852" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1112508785</name>
+    <desc>gemeente=Pepingen, osm_way_id=1112508785, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7263601" lon="4.0879367" />
+      <trkpt lat="50.7259947" lon="4.0878058" />
+      <trkpt lat="50.7259453" lon="4.0877791" />
+      <trkpt lat="50.7258689" lon="4.0876932" />
+      <trkpt lat="50.7258019" lon="4.0876450" />
+      <trkpt lat="50.7255260" lon="4.0875417" />
+      <trkpt lat="50.7254037" lon="4.0875015" />
+      <trkpt lat="50.7253273" lon="4.0875001" />
+      <trkpt lat="50.7252636" lon="4.0875256" />
+      <trkpt lat="50.7252144" lon="4.0875658" />
+      <trkpt lat="50.7251176" lon="4.0876503" />
+      <trkpt lat="50.7249741" lon="4.0877268" />
+      <trkpt lat="50.7248459" lon="4.0878260" />
+      <trkpt lat="50.7247746" lon="4.0878005" />
+      <trkpt lat="50.7247075" lon="4.0877053" />
+      <trkpt lat="50.7245157" lon="4.0872453" />
+      <trkpt lat="50.7245202" lon="4.0870239" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1117764211</name>
+    <desc>gemeente=Pepingen, osm_way_id=1117764211, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7730033" lon="4.1755892" />
+      <trkpt lat="50.7740575" lon="4.1741422" />
+      <trkpt lat="50.7741016" lon="4.1741180" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1307531922</name>
+    <desc>gemeente=Pepingen, osm_way_id=1307531922, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7858709" lon="4.1868225" />
+      <trkpt lat="50.7852593" lon="4.1871662" />
+      <trkpt lat="50.7845471" lon="4.1875827" />
+      <trkpt lat="50.7842528" lon="4.1877433" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1384145069</name>
+    <desc>gemeente=Pepingen, osm_way_id=1384145069, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7298899" lon="4.1602171" />
+      <trkpt lat="50.7305803" lon="4.1595604" />
+      <trkpt lat="50.7310171" lon="4.1591503" />
+      <trkpt lat="50.7317327" lon="4.1590082" />
+      <trkpt lat="50.7317756" lon="4.1588993" />
+      <trkpt lat="50.7318481" lon="4.1587027" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1384145303</name>
+    <desc>gemeente=Pepingen, osm_way_id=1384145303, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7296960" lon="4.1603939" />
+      <trkpt lat="50.7297478" lon="4.1603523" />
+      <trkpt lat="50.7298899" lon="4.1602171" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1550628407</name>
+    <desc>gemeente=Pepingen, osm_way_id=1550628407, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7234934" lon="4.1327232" />
+      <trkpt lat="50.7234400" lon="4.1325393" />
+      <trkpt lat="50.7233969" lon="4.1322700" />
+      <trkpt lat="50.7233233" lon="4.1320857" />
+      <trkpt lat="50.7231797" lon="4.1318050" />
+      <trkpt lat="50.7230002" lon="4.1315158" />
+      <trkpt lat="50.7228818" lon="4.1314336" />
+      <trkpt lat="50.7227454" lon="4.1313939" />
+      <trkpt lat="50.7225049" lon="4.1314988" />
+      <trkpt lat="50.7222266" lon="4.1316859" />
+      <trkpt lat="50.7221885" lon="4.1317130" />
+      <trkpt lat="50.7220705" lon="4.1317965" />
+      <trkpt lat="50.7219897" lon="4.1318362" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1550628408</name>
+    <desc>gemeente=Pepingen, osm_way_id=1550628408, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7221885" lon="4.1317130" />
+      <trkpt lat="50.7222485" lon="4.1320041" />
+      <trkpt lat="50.7222391" lon="4.1323595" />
+      <trkpt lat="50.7222454" lon="4.1325939" />
+      <trkpt lat="50.7222508" lon="4.1328136" />
+      <trkpt lat="50.7222665" lon="4.1331271" />
+      <trkpt lat="50.7222516" lon="4.1331949" />
+      <trkpt lat="50.7221360" lon="4.1333800" />
+      <trkpt lat="50.7219922" lon="4.1336219" />
+      <trkpt lat="50.7218227" lon="4.1336824" />
+      <trkpt lat="50.7216649" lon="4.1337688" />
+      <trkpt lat="50.7213329" lon="4.1338490" />
+      <trkpt lat="50.7205297" lon="4.1340304" />
+      <trkpt lat="50.7203992" lon="4.1340847" />
+      <trkpt lat="50.7200508" lon="4.1342723" />
+      <trkpt lat="50.7196812" lon="4.1343957" />
+      <trkpt lat="50.7194234" lon="4.1344808" />
+      <trkpt lat="50.7190851" lon="4.1345771" />
+      <trkpt lat="50.7189452" lon="4.1345894" />
+      <trkpt lat="50.7184983" lon="4.1347770" />
+      <trkpt lat="50.7181311" lon="4.1349103" />
+      <trkpt lat="50.7180060" lon="4.1348918" />
+      <trkpt lat="50.7178193" lon="4.1347869" />
+      <trkpt lat="50.7176951" lon="4.1347338" />
+      <trkpt lat="50.7175419" lon="4.1347289" />
+      <trkpt lat="50.7173497" lon="4.1347264" />
+      <trkpt lat="50.7171529" lon="4.1346852" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1550628409</name>
+    <desc>gemeente=Pepingen, osm_way_id=1550628409, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7252584" lon="4.1234898" />
+      <trkpt lat="50.7252111" lon="4.1236506" />
+      <trkpt lat="50.7251094" lon="4.1240327" />
+      <trkpt lat="50.7246771" lon="4.1257443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1550628410</name>
+    <desc>gemeente=Pepingen, osm_way_id=1550628410, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7197874" lon="4.1189162" />
+      <trkpt lat="50.7196111" lon="4.1190658" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1550628415</name>
+    <desc>gemeente=Pepingen, osm_way_id=1550628415, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7138639" lon="4.1207104" />
+      <trkpt lat="50.7137772" lon="4.1201637" />
+      <trkpt lat="50.7135381" lon="4.1188396" />
+      <trkpt lat="50.7134013" lon="4.1181473" />
+      <trkpt lat="50.7132255" lon="4.1178338" />
+      <trkpt lat="50.7129067" lon="4.1174301" />
+    </trkseg>
+  </trk>
+</gpx>

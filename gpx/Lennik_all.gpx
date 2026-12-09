@@ -1,0 +1,4735 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Brandwacht</name>
+    <desc>gemeente=Lennik, osm_way_id=24591998, highway=residential, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7786454" lon="4.1533661" />
+      <trkpt lat="50.7789756" lon="4.1535800" />
+      <trkpt lat="50.7793503" lon="4.1538226" />
+      <trkpt lat="50.7801513" lon="4.1542558" />
+      <trkpt lat="50.7807358" lon="4.1546704" />
+      <trkpt lat="50.7813138" lon="4.1551096" />
+      <trkpt lat="50.7815787" lon="4.1552714" />
+      <trkpt lat="50.7819272" lon="4.1554341" />
+      <trkpt lat="50.7820556" lon="4.1554625" />
+      <trkpt lat="50.7825934" lon="4.1555803" />
+      <trkpt lat="50.7828214" lon="4.1556638" />
+      <trkpt lat="50.7830786" lon="4.1558136" />
+      <trkpt lat="50.7832978" lon="4.1560009" />
+      <trkpt lat="50.7834238" lon="4.1561445" />
+      <trkpt lat="50.7835415" lon="4.1562998" />
+      <trkpt lat="50.7836126" lon="4.1563963" />
+      <trkpt lat="50.7836814" lon="4.1565166" />
+      <trkpt lat="50.7837776" lon="4.1567017" />
+      <trkpt lat="50.7838579" lon="4.1569155" />
+      <trkpt lat="50.7840947" lon="4.1575926" />
+      <trkpt lat="50.7843126" lon="4.1581047" />
+      <trkpt lat="50.7846362" lon="4.1587423" />
+      <trkpt lat="50.7848059" lon="4.1590875" />
+      <trkpt lat="50.7848881" lon="4.1592659" />
+      <trkpt lat="50.7849363" lon="4.1593774" />
+      <trkpt lat="50.7852020" lon="4.1602450" />
+      <trkpt lat="50.7852248" lon="4.1603195" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dorp</name>
+    <desc>gemeente=Lennik, osm_way_id=33835424, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8125767" lon="4.1653792" />
+      <trkpt lat="50.8125342" lon="4.1653747" />
+      <trkpt lat="50.8124909" lon="4.1653800" />
+      <trkpt lat="50.8124262" lon="4.1654141" />
+      <trkpt lat="50.8123600" lon="4.1654686" />
+      <trkpt lat="50.8123222" lon="4.1655495" />
+      <trkpt lat="50.8122408" lon="4.1657555" />
+      <trkpt lat="50.8122183" lon="4.1658153" />
+      <trkpt lat="50.8120658" lon="4.1661704" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39448947</name>
+    <desc>gemeente=Lennik, osm_way_id=39448947, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7915994" lon="4.1977489" />
+      <trkpt lat="50.7929208" lon="4.1970338" />
+      <trkpt lat="50.7947846" lon="4.1960180" />
+      <trkpt lat="50.7951465" lon="4.1957974" />
+      <trkpt lat="50.7953402" lon="4.1955948" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Renaat van Renesse van Warfusdreef</name>
+    <desc>gemeente=Lennik, osm_way_id=39448948, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7953402" lon="4.1955948" />
+      <trkpt lat="50.7953369" lon="4.1957041" />
+      <trkpt lat="50.7953337" lon="4.1958119" />
+      <trkpt lat="50.7953298" lon="4.1959423" />
+      <trkpt lat="50.7953254" lon="4.1972226" />
+      <trkpt lat="50.7953171" lon="4.1981473" />
+      <trkpt lat="50.7952541" lon="4.1983239" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39448950</name>
+    <desc>gemeente=Lennik, osm_way_id=39448950, highway=track, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7968750" lon="4.1951928" />
+      <trkpt lat="50.7967113" lon="4.1951061" />
+      <trkpt lat="50.7964046" lon="4.1949438" />
+      <trkpt lat="50.7962083" lon="4.1948844" />
+      <trkpt lat="50.7960407" lon="4.1949223" />
+      <trkpt lat="50.7957344" lon="4.1952309" />
+      <trkpt lat="50.7955491" lon="4.1954172" />
+      <trkpt lat="50.7953402" lon="4.1955948" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 40418094</name>
+    <desc>gemeente=Lennik, osm_way_id=40418094, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8169720" lon="4.2045284" />
+      <trkpt lat="50.8177668" lon="4.2055726" />
+      <trkpt lat="50.8178200" lon="4.2056511" />
+      <trkpt lat="50.8183200" lon="4.2063880" />
+      <trkpt lat="50.8186128" lon="4.2069802" />
+      <trkpt lat="50.8187700" lon="4.2074265" />
+      <trkpt lat="50.8188202" lon="4.2076197" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 40418126</name>
+    <desc>gemeente=Lennik, osm_way_id=40418126, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8114749" lon="4.1788923" />
+      <trkpt lat="50.8115653" lon="4.1788388" />
+      <trkpt lat="50.8116128" lon="4.1787972" />
+      <trkpt lat="50.8116642" lon="4.1787407" />
+      <trkpt lat="50.8117135" lon="4.1786664" />
+      <trkpt lat="50.8118685" lon="4.1784158" />
+      <trkpt lat="50.8119939" lon="4.1782084" />
+      <trkpt lat="50.8120804" lon="4.1780992" />
+      <trkpt lat="50.8121569" lon="4.1780137" />
+      <trkpt lat="50.8122762" lon="4.1779170" />
+      <trkpt lat="50.8123471" lon="4.1778680" />
+      <trkpt lat="50.8130236" lon="4.1774574" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 40418130</name>
+    <desc>gemeente=Lennik, osm_way_id=40418130, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8121768" lon="4.1819665" />
+      <trkpt lat="50.8121616" lon="4.1818280" />
+      <trkpt lat="50.8121233" lon="4.1816465" />
+      <trkpt lat="50.8120634" lon="4.1814243" />
+      <trkpt lat="50.8118395" lon="4.1807074" />
+      <trkpt lat="50.8115947" lon="4.1795428" />
+      <trkpt lat="50.8114749" lon="4.1788923" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 40418140</name>
+    <desc>gemeente=Lennik, osm_way_id=40418140, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8164252" lon="4.1662868" />
+      <trkpt lat="50.8166860" lon="4.1659379" />
+      <trkpt lat="50.8168510" lon="4.1657172" />
+      <trkpt lat="50.8177769" lon="4.1647335" />
+      <trkpt lat="50.8182666" lon="4.1644917" />
+      <trkpt lat="50.8187435" lon="4.1641741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 40418148</name>
+    <desc>gemeente=Lennik, osm_way_id=40418148, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8084327" lon="4.1893927" />
+      <trkpt lat="50.8084311" lon="4.1891759" />
+      <trkpt lat="50.8084036" lon="4.1889434" />
+      <trkpt lat="50.8083309" lon="4.1885286" />
+      <trkpt lat="50.8082442" lon="4.1880952" />
+      <trkpt lat="50.8080321" lon="4.1872134" />
+      <trkpt lat="50.8078070" lon="4.1862596" />
+      <trkpt lat="50.8076098" lon="4.1855981" />
+      <trkpt lat="50.8074234" lon="4.1849203" />
+      <trkpt lat="50.8074341" lon="4.1848123" />
+      <trkpt lat="50.8075143" lon="4.1847166" />
+      <trkpt lat="50.8076661" lon="4.1846286" />
+      <trkpt lat="50.8079588" lon="4.1844549" />
+      <trkpt lat="50.8085393" lon="4.1842061" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 40426465</name>
+    <desc>gemeente=Lennik, osm_way_id=40426465, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8115625" lon="4.1991050" />
+      <trkpt lat="50.8115225" lon="4.1991342" />
+      <trkpt lat="50.8111200" lon="4.1994855" />
+      <trkpt lat="50.8109371" lon="4.1996775" />
+      <trkpt lat="50.8095762" lon="4.2016442" />
+      <trkpt lat="50.8093816" lon="4.2018342" />
+      <trkpt lat="50.8086471" lon="4.2024165" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 44674187</name>
+    <desc>gemeente=Lennik, osm_way_id=44674187, highway=track, surface=gravel, tracktype=grade2, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8231376" lon="4.1943603" />
+      <trkpt lat="50.8224952" lon="4.1926677" />
+      <trkpt lat="50.8222240" lon="4.1919467" />
+      <trkpt lat="50.8218770" lon="4.1911828" />
+      <trkpt lat="50.8209420" lon="4.1893664" />
+      <trkpt lat="50.8209227" lon="4.1893289" />
+      <trkpt lat="50.8204727" lon="4.1884448" />
+      <trkpt lat="50.8203317" lon="4.1880071" />
+      <trkpt lat="50.8203028" lon="4.1878186" />
+      <trkpt lat="50.8202612" lon="4.1874492" />
+      <trkpt lat="50.8202844" lon="4.1871410" />
+      <trkpt lat="50.8203636" lon="4.1868644" />
+      <trkpt lat="50.8204094" lon="4.1866616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 44674255</name>
+    <desc>gemeente=Lennik, osm_way_id=44674255, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8188848" lon="4.1961781" />
+      <trkpt lat="50.8188080" lon="4.1957318" />
+      <trkpt lat="50.8187592" lon="4.1955001" />
+      <trkpt lat="50.8185965" lon="4.1951053" />
+      <trkpt lat="50.8184230" lon="4.1946418" />
+      <trkpt lat="50.8182765" lon="4.1944101" />
+      <trkpt lat="50.8177777" lon="4.1940152" />
+      <trkpt lat="50.8175065" lon="4.1936805" />
+      <trkpt lat="50.8173438" lon="4.1933286" />
+      <trkpt lat="50.8171378" lon="4.1927964" />
+      <trkpt lat="50.8168666" lon="4.1923759" />
+      <trkpt lat="50.8165087" lon="4.1919131" />
+      <trkpt lat="50.8163599" lon="4.1917034" />
+      <trkpt lat="50.8162044" lon="4.1914433" />
+      <trkpt lat="50.8159176" lon="4.1909511" />
+      <trkpt lat="50.8155558" lon="4.1903255" />
+      <trkpt lat="50.8152343" lon="4.1896894" />
+      <trkpt lat="50.8146866" lon="4.1885392" />
+      <trkpt lat="50.8145022" lon="4.1880500" />
+      <trkpt lat="50.8143504" lon="4.1877496" />
+      <trkpt lat="50.8138406" lon="4.1864793" />
+      <trkpt lat="50.8136722" lon="4.1858832" />
+      <trkpt lat="50.8135124" lon="4.1852349" />
+      <trkpt lat="50.8132749" lon="4.1840560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 44674360</name>
+    <desc>gemeente=Lennik, osm_way_id=44674360, highway=path, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8000783" lon="4.1955234" />
+      <trkpt lat="50.8000060" lon="4.1956682" />
+      <trkpt lat="50.7997196" lon="4.1960358" />
+      <trkpt lat="50.7996060" lon="4.1961809" />
+      <trkpt lat="50.7995500" lon="4.1962717" />
+      <trkpt lat="50.7994254" lon="4.1964515" />
+      <trkpt lat="50.7994224" lon="4.1966404" />
+      <trkpt lat="50.7994261" lon="4.1967426" />
+      <trkpt lat="50.7994438" lon="4.1969872" />
+      <trkpt lat="50.7994550" lon="4.1970978" />
+      <trkpt lat="50.7994791" lon="4.1973764" />
+      <trkpt lat="50.7994872" lon="4.1975816" />
+      <trkpt lat="50.7994727" lon="4.1978284" />
+      <trkpt lat="50.7994629" lon="4.1981127" />
+      <trkpt lat="50.7994407" lon="4.1985919" />
+      <trkpt lat="50.7994394" lon="4.1986193" />
+      <trkpt lat="50.7994220" lon="4.1986437" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pieter Frans Vennekensdreef</name>
+    <desc>gemeente=Lennik, osm_way_id=59710860, highway=footway, surface=compacted, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7953299" lon="4.1999237" />
+      <trkpt lat="50.7952126" lon="4.1997575" />
+      <trkpt lat="50.7951120" lon="4.1995700" />
+      <trkpt lat="50.7949874" lon="4.1993505" />
+      <trkpt lat="50.7949230" lon="4.1992059" />
+      <trkpt lat="50.7948948" lon="4.1990421" />
+      <trkpt lat="50.7949531" lon="4.1987545" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Woeringendreef</name>
+    <desc>gemeente=Lennik, osm_way_id=59710861, highway=footway, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7980548" lon="4.1999508" />
+      <trkpt lat="50.7965129" lon="4.2022009" />
+      <trkpt lat="50.7958164" lon="4.2032174" />
+      <trkpt lat="50.7947757" lon="4.2047177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Louis-Alexander Scockaertdreef</name>
+    <desc>gemeente=Lennik, osm_way_id=59710864, highway=footway, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7943493" lon="4.2014648" />
+      <trkpt lat="50.7956728" lon="4.2030211" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lamoraal Van Egmontdreef</name>
+    <desc>gemeente=Lennik, osm_way_id=59710866, highway=footway, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7946296" lon="4.2045082" />
+      <trkpt lat="50.7956728" lon="4.2030211" />
+      <trkpt lat="50.7959409" lon="4.2026291" />
+      <trkpt lat="50.7967925" lon="4.2013836" />
+      <trkpt lat="50.7970816" lon="4.2009480" />
+      <trkpt lat="50.7980192" lon="4.1996298" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 59710881</name>
+    <desc>gemeente=Lennik, osm_way_id=59710881, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7953254" lon="4.1972226" />
+      <trkpt lat="50.7957840" lon="4.1971134" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Markiezindreef</name>
+    <desc>gemeente=Lennik, osm_way_id=59710882, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7955622" lon="4.1999686" />
+      <trkpt lat="50.7956088" lon="4.2000442" />
+      <trkpt lat="50.7956723" lon="4.2001664" />
+      <trkpt lat="50.7957109" lon="4.2002362" />
+      <trkpt lat="50.7957826" lon="4.2001577" />
+      <trkpt lat="50.7959123" lon="4.1999220" />
+      <trkpt lat="50.7960034" lon="4.1998914" />
+      <trkpt lat="50.7960653" lon="4.1999422" />
+      <trkpt lat="50.7961733" lon="4.2000468" />
+      <trkpt lat="50.7962387" lon="4.1997819" />
+      <trkpt lat="50.7963149" lon="4.1996549" />
+      <trkpt lat="50.7964529" lon="4.1995748" />
+      <trkpt lat="50.7968391" lon="4.1995969" />
+      <trkpt lat="50.7969142" lon="4.1995526" />
+      <trkpt lat="50.7970575" lon="4.1994504" />
+      <trkpt lat="50.7973608" lon="4.1995117" />
+      <trkpt lat="50.7975152" lon="4.1994504" />
+      <trkpt lat="50.7975974" lon="4.1993260" />
+      <trkpt lat="50.7976513" lon="4.1990449" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 81285326</name>
+    <desc>gemeente=Lennik, osm_way_id=81285326, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8179785" lon="4.1814097" />
+      <trkpt lat="50.8181983" lon="4.1809410" />
+      <trkpt lat="50.8182514" lon="4.1808194" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ilingenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=86115759, highway=track, surface=ground, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7898124" lon="4.1662020" />
+      <trkpt lat="50.7899859" lon="4.1660196" />
+      <trkpt lat="50.7901426" lon="4.1658710" />
+      <trkpt lat="50.7903958" lon="4.1656367" />
+      <trkpt lat="50.7904961" lon="4.1655255" />
+      <trkpt lat="50.7909271" lon="4.1649867" />
+      <trkpt lat="50.7911514" lon="4.1647768" />
+      <trkpt lat="50.7912543" lon="4.1647247" />
+      <trkpt lat="50.7916596" lon="4.1647453" />
+      <trkpt lat="50.7919086" lon="4.1646457" />
+      <trkpt lat="50.7922671" lon="4.1645361" />
+      <trkpt lat="50.7925260" lon="4.1647353" />
+      <trkpt lat="50.7926473" lon="4.1649735" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 86115889</name>
+    <desc>gemeente=Lennik, osm_way_id=86115889, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7924051" lon="4.1587028" />
+      <trkpt lat="50.7914996" lon="4.1600219" />
+      <trkpt lat="50.7913367" lon="4.1600892" />
+      <trkpt lat="50.7911787" lon="4.1600162" />
+      <trkpt lat="50.7900737" lon="4.1593186" />
+      <trkpt lat="50.7899254" lon="4.1592618" />
+      <trkpt lat="50.7898547" lon="4.1592948" />
+      <trkpt lat="50.7891357" lon="4.1601772" />
+      <trkpt lat="50.7890275" lon="4.1602981" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487144</name>
+    <desc>gemeente=Lennik, osm_way_id=90487144, highway=track, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8061085" lon="4.1332843" />
+      <trkpt lat="50.8062561" lon="4.1334122" />
+      <trkpt lat="50.8066271" lon="4.1337227" />
+      <trkpt lat="50.8070333" lon="4.1338705" />
+      <trkpt lat="50.8073815" lon="4.1339393" />
+      <trkpt lat="50.8078009" lon="4.1339201" />
+      <trkpt lat="50.8084733" lon="4.1337029" />
+      <trkpt lat="50.8090327" lon="4.1336186" />
+      <trkpt lat="50.8100813" lon="4.1335864" />
+      <trkpt lat="50.8103146" lon="4.1335315" />
+      <trkpt lat="50.8103418" lon="4.1334633" />
+      <trkpt lat="50.8103857" lon="4.1333534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487147</name>
+    <desc>gemeente=Lennik, osm_way_id=90487147, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7906449" lon="4.1473964" />
+      <trkpt lat="50.7907634" lon="4.1474856" />
+      <trkpt lat="50.7910093" lon="4.1478268" />
+      <trkpt lat="50.7914285" lon="4.1480468" />
+      <trkpt lat="50.7917058" lon="4.1483007" />
+      <trkpt lat="50.7919889" lon="4.1485954" />
+      <trkpt lat="50.7921875" lon="4.1488380" />
+      <trkpt lat="50.7923806" lon="4.1490453" />
+      <trkpt lat="50.7924112" lon="4.1490555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487156</name>
+    <desc>gemeente=Lennik, osm_way_id=90487156, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8013832" lon="4.1428707" />
+      <trkpt lat="50.8014345" lon="4.1429317" />
+      <trkpt lat="50.8020746" lon="4.1430851" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487159</name>
+    <desc>gemeente=Lennik, osm_way_id=90487159, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8026079" lon="4.1388624" />
+      <trkpt lat="50.8033108" lon="4.1401521" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487166</name>
+    <desc>gemeente=Lennik, osm_way_id=90487166, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8319793" lon="4.1412535" />
+      <trkpt lat="50.8317509" lon="4.1415120" />
+      <trkpt lat="50.8316901" lon="4.1417140" />
+      <trkpt lat="50.8318309" lon="4.1418322" />
+      <trkpt lat="50.8316377" lon="4.1426101" />
+      <trkpt lat="50.8315649" lon="4.1429979" />
+      <trkpt lat="50.8315500" lon="4.1430632" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487168</name>
+    <desc>gemeente=Lennik, osm_way_id=90487168, highway=track, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8278907" lon="4.1635117" />
+      <trkpt lat="50.8279245" lon="4.1635595" />
+      <trkpt lat="50.8279940" lon="4.1636521" />
+      <trkpt lat="50.8286896" lon="4.1647243" />
+      <trkpt lat="50.8299618" lon="4.1664308" />
+      <trkpt lat="50.8305978" lon="4.1672811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487174</name>
+    <desc>gemeente=Lennik, osm_way_id=90487174, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8323692" lon="4.1479781" />
+      <trkpt lat="50.8322662" lon="4.1483898" />
+      <trkpt lat="50.8321521" lon="4.1487035" />
+      <trkpt lat="50.8320765" lon="4.1491765" />
+      <trkpt lat="50.8320677" lon="4.1494151" />
+      <trkpt lat="50.8320856" lon="4.1496177" />
+      <trkpt lat="50.8321400" lon="4.1497991" />
+      <trkpt lat="50.8325494" lon="4.1507684" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487176</name>
+    <desc>gemeente=Lennik, osm_way_id=90487176, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8170396" lon="4.1843505" />
+      <trkpt lat="50.8174878" lon="4.1846137" />
+      <trkpt lat="50.8179351" lon="4.1848366" />
+      <trkpt lat="50.8179768" lon="4.1848765" />
+      <trkpt lat="50.8180125" lon="4.1849446" />
+      <trkpt lat="50.8180252" lon="4.1850056" />
+      <trkpt lat="50.8180374" lon="4.1851071" />
+      <trkpt lat="50.8180876" lon="4.1859566" />
+      <trkpt lat="50.8180806" lon="4.1860560" />
+      <trkpt lat="50.8181504" lon="4.1861498" />
+      <trkpt lat="50.8182201" lon="4.1862363" />
+      <trkpt lat="50.8184590" lon="4.1863927" />
+      <trkpt lat="50.8187198" lon="4.1865373" />
+      <trkpt lat="50.8193425" lon="4.1867425" />
+      <trkpt lat="50.8201051" lon="4.1866771" />
+      <trkpt lat="50.8204094" lon="4.1866616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487184</name>
+    <desc>gemeente=Lennik, osm_way_id=90487184, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8192120" lon="4.1636120" />
+      <trkpt lat="50.8196081" lon="4.1644788" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487189</name>
+    <desc>gemeente=Lennik, osm_way_id=90487189, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8337477" lon="4.1440576" />
+      <trkpt lat="50.8337355" lon="4.1441586" />
+      <trkpt lat="50.8336069" lon="4.1447587" />
+      <trkpt lat="50.8336427" lon="4.1449223" />
+      <trkpt lat="50.8344128" lon="4.1454770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487195</name>
+    <desc>gemeente=Lennik, osm_way_id=90487195, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7941276" lon="4.1442946" />
+      <trkpt lat="50.7943290" lon="4.1443090" />
+      <trkpt lat="50.7946988" lon="4.1442454" />
+      <trkpt lat="50.7949571" lon="4.1441709" />
+      <trkpt lat="50.7955777" lon="4.1439798" />
+      <trkpt lat="50.7957389" lon="4.1439440" />
+      <trkpt lat="50.7958846" lon="4.1439166" />
+      <trkpt lat="50.7960210" lon="4.1439340" />
+      <trkpt lat="50.7961239" lon="4.1439629" />
+      <trkpt lat="50.7962333" lon="4.1440244" />
+      <trkpt lat="50.7966690" lon="4.1444034" />
+      <trkpt lat="50.7967996" lon="4.1445438" />
+      <trkpt lat="50.7969740" lon="4.1447526" />
+      <trkpt lat="50.7971403" lon="4.1449678" />
+      <trkpt lat="50.7975618" lon="4.1454994" />
+      <trkpt lat="50.7976728" lon="4.1456254" />
+      <trkpt lat="50.7977344" lon="4.1456907" />
+      <trkpt lat="50.7978170" lon="4.1457615" />
+      <trkpt lat="50.7979042" lon="4.1458250" />
+      <trkpt lat="50.7980617" lon="4.1459381" />
+      <trkpt lat="50.7981925" lon="4.1460200" />
+      <trkpt lat="50.7985250" lon="4.1461791" />
+      <trkpt lat="50.7985937" lon="4.1462184" />
+      <trkpt lat="50.7986646" lon="4.1462715" />
+      <trkpt lat="50.7987665" lon="4.1463555" />
+      <trkpt lat="50.7987945" lon="4.1464152" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ter Heidestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=90487198, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8125197" lon="4.1323197" />
+      <trkpt lat="50.8125594" lon="4.1323857" />
+      <trkpt lat="50.8126084" lon="4.1324744" />
+      <trkpt lat="50.8127427" lon="4.1326705" />
+      <trkpt lat="50.8129152" lon="4.1327834" />
+      <trkpt lat="50.8135139" lon="4.1330613" />
+      <trkpt lat="50.8138700" lon="4.1332072" />
+      <trkpt lat="50.8140475" lon="4.1332872" />
+      <trkpt lat="50.8142862" lon="4.1333284" />
+      <trkpt lat="50.8144236" lon="4.1333316" />
+      <trkpt lat="50.8148045" lon="4.1331901" />
+      <trkpt lat="50.8150030" lon="4.1331504" />
+      <trkpt lat="50.8152462" lon="4.1331609" />
+      <trkpt lat="50.8154110" lon="4.1331699" />
+      <trkpt lat="50.8157296" lon="4.1332193" />
+      <trkpt lat="50.8162838" lon="4.1333513" />
+      <trkpt lat="50.8167998" lon="4.1334770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487205</name>
+    <desc>gemeente=Lennik, osm_way_id=90487205, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8190874" lon="4.1741655" />
+      <trkpt lat="50.8166544" lon="4.1753331" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487218</name>
+    <desc>gemeente=Lennik, osm_way_id=90487218, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8325494" lon="4.1507684" />
+      <trkpt lat="50.8324283" lon="4.1508532" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Slagvijver</name>
+    <desc>gemeente=Lennik, osm_way_id=90487236, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8057934" lon="4.1698956" />
+      <trkpt lat="50.8057656" lon="4.1697875" />
+      <trkpt lat="50.8056988" lon="4.1696052" />
+      <trkpt lat="50.8056671" lon="4.1695157" />
+      <trkpt lat="50.8056446" lon="4.1693978" />
+      <trkpt lat="50.8055885" lon="4.1685797" />
+      <trkpt lat="50.8055759" lon="4.1684728" />
+      <trkpt lat="50.8055519" lon="4.1683040" />
+      <trkpt lat="50.8054533" lon="4.1679473" />
+      <trkpt lat="50.8052976" lon="4.1672993" />
+      <trkpt lat="50.8053026" lon="4.1672282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Baasbergstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=90487242, highway=unclassified, surface=cobblestone, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8316365" lon="4.1782398" />
+      <trkpt lat="50.8312505" lon="4.1778776" />
+      <trkpt lat="50.8308671" lon="4.1775859" />
+      <trkpt lat="50.8302212" lon="4.1771207" />
+      <trkpt lat="50.8297811" lon="4.1767069" />
+      <trkpt lat="50.8295667" lon="4.1764992" />
+      <trkpt lat="50.8292781" lon="4.1761732" />
+      <trkpt lat="50.8289783" lon="4.1757754" />
+      <trkpt lat="50.8286614" lon="4.1753758" />
+      <trkpt lat="50.8282996" lon="4.1749162" />
+      <trkpt lat="50.8280458" lon="4.1745770" />
+      <trkpt lat="50.8278042" lon="4.1743009" />
+      <trkpt lat="50.8276888" lon="4.1741995" />
+      <trkpt lat="50.8275700" lon="4.1741143" />
+      <trkpt lat="50.8274783" lon="4.1740664" />
+      <trkpt lat="50.8273583" lon="4.1740250" />
+      <trkpt lat="50.8272018" lon="4.1739832" />
+      <trkpt lat="50.8271160" lon="4.1739602" />
+      <trkpt lat="50.8270167" lon="4.1739199" />
+      <trkpt lat="50.8269173" lon="4.1738616" />
+      <trkpt lat="50.8268713" lon="4.1738240" />
+      <trkpt lat="50.8268267" lon="4.1737804" />
+      <trkpt lat="50.8267367" lon="4.1736642" />
+      <trkpt lat="50.8262126" lon="4.1729018" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 90487248</name>
+    <desc>gemeente=Lennik, osm_way_id=90487248, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8341425" lon="4.1464076" />
+      <trkpt lat="50.8335850" lon="4.1464005" />
+      <trkpt lat="50.8331409" lon="4.1461224" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Scheerweidestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=90493330, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8120347" lon="4.1949941" />
+      <trkpt lat="50.8124274" lon="4.1948803" />
+      <trkpt lat="50.8127974" lon="4.1947881" />
+      <trkpt lat="50.8128385" lon="4.1947597" />
+      <trkpt lat="50.8128757" lon="4.1947248" />
+      <trkpt lat="50.8128986" lon="4.1946755" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groeneweg</name>
+    <desc>gemeente=Lennik, osm_way_id=110308672, highway=track, surface=compacted, tracktype=grade2, mtb:scale=0, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8030938" lon="4.1979834" />
+      <trkpt lat="50.8031205" lon="4.1980944" />
+      <trkpt lat="50.8031394" lon="4.1981723" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 110439671</name>
+    <desc>gemeente=Lennik, osm_way_id=110439671, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8322441" lon="4.1640735" />
+      <trkpt lat="50.8323431" lon="4.1640484" />
+      <trkpt lat="50.8324362" lon="4.1639543" />
+      <trkpt lat="50.8326225" lon="4.1639856" />
+      <trkpt lat="50.8328483" lon="4.1639951" />
+      <trkpt lat="50.8332901" lon="4.1639668" />
+      <trkpt lat="50.8336100" lon="4.1639723" />
+      <trkpt lat="50.8337146" lon="4.1640303" />
+      <trkpt lat="50.8338112" lon="4.1641939" />
+      <trkpt lat="50.8344715" lon="4.1653658" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nellekensstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=111240958, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8203184" lon="4.1328506" />
+      <trkpt lat="50.8203320" lon="4.1329522" />
+      <trkpt lat="50.8208277" lon="4.1336200" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Teilweg</name>
+    <desc>gemeente=Lennik, osm_way_id=111354243, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8287798" lon="4.1855090" />
+      <trkpt lat="50.8288812" lon="4.1854555" />
+      <trkpt lat="50.8289369" lon="4.1854307" />
+      <trkpt lat="50.8290287" lon="4.1853847" />
+      <trkpt lat="50.8291411" lon="4.1853229" />
+      <trkpt lat="50.8292804" lon="4.1853055" />
+      <trkpt lat="50.8294374" lon="4.1854648" />
+      <trkpt lat="50.8297467" lon="4.1859334" />
+      <trkpt lat="50.8301488" lon="4.1863007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111354258</name>
+    <desc>gemeente=Lennik, osm_way_id=111354258, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8270402" lon="4.1909718" />
+      <trkpt lat="50.8271822" lon="4.1903949" />
+      <trkpt lat="50.8272248" lon="4.1895522" />
+      <trkpt lat="50.8275178" lon="4.1879808" />
+      <trkpt lat="50.8275547" lon="4.1875589" />
+      <trkpt lat="50.8275560" lon="4.1874860" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111354260</name>
+    <desc>gemeente=Lennik, osm_way_id=111354260, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8262500" lon="4.1870014" />
+      <trkpt lat="50.8256821" lon="4.1866980" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 111354264</name>
+    <desc>gemeente=Lennik, osm_way_id=111354264, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8256821" lon="4.1866980" />
+      <trkpt lat="50.8255420" lon="4.1870154" />
+      <trkpt lat="50.8250172" lon="4.1879827" />
+      <trkpt lat="50.8248722" lon="4.1883729" />
+      <trkpt lat="50.8248279" lon="4.1884921" />
+      <trkpt lat="50.8247475" lon="4.1887543" />
+      <trkpt lat="50.8246694" lon="4.1893237" />
+      <trkpt lat="50.8246079" lon="4.1896158" />
+      <trkpt lat="50.8245062" lon="4.1899642" />
+      <trkpt lat="50.8244312" lon="4.1903331" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 112343622</name>
+    <desc>gemeente=Lennik, osm_way_id=112343622, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8261748" lon="4.2023282" />
+      <trkpt lat="50.8260088" lon="4.2015211" />
+      <trkpt lat="50.8258386" lon="4.2006463" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 112348435</name>
+    <desc>gemeente=Lennik, osm_way_id=112348435, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8048800" lon="4.2031862" />
+      <trkpt lat="50.8049498" lon="4.2031439" />
+      <trkpt lat="50.8057512" lon="4.2027010" />
+      <trkpt lat="50.8066625" lon="4.2022155" />
+      <trkpt lat="50.8066983" lon="4.2021485" />
+      <trkpt lat="50.8067102" lon="4.2020465" />
+      <trkpt lat="50.8067009" lon="4.2019459" />
+      <trkpt lat="50.8066415" lon="4.2017207" />
+      <trkpt lat="50.8065899" lon="4.2015021" />
+      <trkpt lat="50.8065924" lon="4.2013022" />
+      <trkpt lat="50.8066118" lon="4.2009884" />
+      <trkpt lat="50.8066602" lon="4.2007336" />
+      <trkpt lat="50.8066907" lon="4.2006317" />
+      <trkpt lat="50.8067430" lon="4.2005820" />
+      <trkpt lat="50.8068924" lon="4.2006156" />
+      <trkpt lat="50.8070738" lon="4.2004386" />
+      <trkpt lat="50.8074134" lon="4.2002454" />
+      <trkpt lat="50.8075009" lon="4.2001435" />
+      <trkpt lat="50.8075422" lon="4.1998793" />
+      <trkpt lat="50.8075416" lon="4.1988668" />
+      <trkpt lat="50.8075801" lon="4.1982661" />
+      <trkpt lat="50.8075795" lon="4.1981935" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 112348698</name>
+    <desc>gemeente=Lennik, osm_way_id=112348698, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8124713" lon="4.2000940" />
+      <trkpt lat="50.8129889" lon="4.2005700" />
+      <trkpt lat="50.8131984" lon="4.2008663" />
+      <trkpt lat="50.8133878" lon="4.2012070" />
+      <trkpt lat="50.8138546" lon="4.2020807" />
+      <trkpt lat="50.8142577" lon="4.2026419" />
+      <trkpt lat="50.8147062" lon="4.2031661" />
+      <trkpt lat="50.8150759" lon="4.2034869" />
+      <trkpt lat="50.8160817" lon="4.2041273" />
+      <trkpt lat="50.8161637" lon="4.2041655" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 116452037</name>
+    <desc>gemeente=Lennik, osm_way_id=116452037, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8243535" lon="4.1973659" />
+      <trkpt lat="50.8243668" lon="4.1974896" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 116452038</name>
+    <desc>gemeente=Lennik, osm_way_id=116452038, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8235914" lon="4.1935530" />
+      <trkpt lat="50.8236193" lon="4.1935954" />
+      <trkpt lat="50.8241120" lon="4.1938768" />
+      <trkpt lat="50.8241732" lon="4.1938752" />
+      <trkpt lat="50.8242233" lon="4.1938545" />
+      <trkpt lat="50.8243355" lon="4.1937464" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 116452040</name>
+    <desc>gemeente=Lennik, osm_way_id=116452040, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8240976" lon="4.1957133" />
+      <trkpt lat="50.8241116" lon="4.1949275" />
+      <trkpt lat="50.8241148" lon="4.1947469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 116452267</name>
+    <desc>gemeente=Lennik, osm_way_id=116452267, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8245191" lon="4.1868907" />
+      <trkpt lat="50.8248527" lon="4.1863411" />
+      <trkpt lat="50.8249768" lon="4.1860873" />
+      <trkpt lat="50.8250364" lon="4.1859655" />
+      <trkpt lat="50.8250005" lon="4.1858556" />
+      <trkpt lat="50.8249893" lon="4.1857421" />
+      <trkpt lat="50.8258308" lon="4.1837265" />
+      <trkpt lat="50.8258232" lon="4.1836499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lombeeksestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=122627525, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8279507" lon="4.1188083" />
+      <trkpt lat="50.8278628" lon="4.1188263" />
+      <trkpt lat="50.8277018" lon="4.1197923" />
+      <trkpt lat="50.8275969" lon="4.1201568" />
+      <trkpt lat="50.8273257" lon="4.1214515" />
+      <trkpt lat="50.8272238" lon="4.1217015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122860562</name>
+    <desc>gemeente=Lennik, osm_way_id=122860562, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8378617" lon="4.1345692" />
+      <trkpt lat="50.8377913" lon="4.1358729" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 122860564</name>
+    <desc>gemeente=Lennik, osm_way_id=122860564, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8400335" lon="4.1311026" />
+      <trkpt lat="50.8396339" lon="4.1316021" />
+      <trkpt lat="50.8395441" lon="4.1317370" />
+      <trkpt lat="50.8394264" lon="4.1319433" />
+      <trkpt lat="50.8389184" lon="4.1329727" />
+      <trkpt lat="50.8379060" lon="4.1342130" />
+      <trkpt lat="50.8378761" lon="4.1343923" />
+      <trkpt lat="50.8378650" lon="4.1345291" />
+      <trkpt lat="50.8378617" lon="4.1345692" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123290390</name>
+    <desc>gemeente=Lennik, osm_way_id=123290390, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8220279" lon="4.1256402" />
+      <trkpt lat="50.8220847" lon="4.1255851" />
+      <trkpt lat="50.8224421" lon="4.1249151" />
+      <trkpt lat="50.8225313" lon="4.1249775" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123290397</name>
+    <desc>gemeente=Lennik, osm_way_id=123290397, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8288366" lon="4.1375065" />
+      <trkpt lat="50.8288836" lon="4.1379836" />
+      <trkpt lat="50.8289689" lon="4.1388450" />
+      <trkpt lat="50.8294905" lon="4.1400772" />
+      <trkpt lat="50.8298615" lon="4.1408883" />
+      <trkpt lat="50.8300032" lon="4.1411783" />
+      <trkpt lat="50.8301079" lon="4.1414181" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nellekensstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=123407512, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8210788" lon="4.1336020" />
+      <trkpt lat="50.8211530" lon="4.1335670" />
+      <trkpt lat="50.8212710" lon="4.1334845" />
+      <trkpt lat="50.8212989" lon="4.1334511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123407513</name>
+    <desc>gemeente=Lennik, osm_way_id=123407513, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8167998" lon="4.1334770" />
+      <trkpt lat="50.8167854" lon="4.1335619" />
+      <trkpt lat="50.8166793" lon="4.1341982" />
+      <trkpt lat="50.8165583" lon="4.1350912" />
+      <trkpt lat="50.8164503" lon="4.1357300" />
+      <trkpt lat="50.8164002" lon="4.1360820" />
+      <trkpt lat="50.8163869" lon="4.1361693" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 123412216</name>
+    <desc>gemeente=Lennik, osm_way_id=123412216, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8272605" lon="4.1252221" />
+      <trkpt lat="50.8269818" lon="4.1251979" />
+      <trkpt lat="50.8266548" lon="4.1251947" />
+      <trkpt lat="50.8262667" lon="4.1252124" />
+      <trkpt lat="50.8258520" lon="4.1252497" />
+      <trkpt lat="50.8256139" lon="4.1252776" />
+      <trkpt lat="50.8254971" lon="4.1252487" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124553648</name>
+    <desc>gemeente=Lennik, osm_way_id=124553648, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8398180" lon="4.1582049" />
+      <trkpt lat="50.8394069" lon="4.1583469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124553649</name>
+    <desc>gemeente=Lennik, osm_way_id=124553649, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8373709" lon="4.1587892" />
+      <trkpt lat="50.8378244" lon="4.1584731" />
+      <trkpt lat="50.8379767" lon="4.1584084" />
+      <trkpt lat="50.8381296" lon="4.1583545" />
+      <trkpt lat="50.8383393" lon="4.1583823" />
+      <trkpt lat="50.8385235" lon="4.1584304" />
+      <trkpt lat="50.8387095" lon="4.1584960" />
+      <trkpt lat="50.8387981" lon="4.1584878" />
+      <trkpt lat="50.8389128" lon="4.1584683" />
+      <trkpt lat="50.8391286" lon="4.1584111" />
+      <trkpt lat="50.8394069" lon="4.1583469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124553650</name>
+    <desc>gemeente=Lennik, osm_way_id=124553650, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8432811" lon="4.1526382" />
+      <trkpt lat="50.8428165" lon="4.1522658" />
+      <trkpt lat="50.8423988" lon="4.1519038" />
+      <trkpt lat="50.8419905" lon="4.1515108" />
+      <trkpt lat="50.8416520" lon="4.1510992" />
+      <trkpt lat="50.8413716" lon="4.1507430" />
+      <trkpt lat="50.8410983" lon="4.1504418" />
+      <trkpt lat="50.8409909" lon="4.1503405" />
+      <trkpt lat="50.8409126" lon="4.1503030" />
+      <trkpt lat="50.8396437" lon="4.1496846" />
+      <trkpt lat="50.8392276" lon="4.1494924" />
+      <trkpt lat="50.8389870" lon="4.1494083" />
+      <trkpt lat="50.8388611" lon="4.1494328" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124553651</name>
+    <desc>gemeente=Lennik, osm_way_id=124553651, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8387862" lon="4.1599494" />
+      <trkpt lat="50.8388726" lon="4.1600458" />
+      <trkpt lat="50.8392764" lon="4.1603776" />
+      <trkpt lat="50.8393721" lon="4.1604563" />
+      <trkpt lat="50.8395792" lon="4.1606302" />
+      <trkpt lat="50.8398551" lon="4.1608309" />
+      <trkpt lat="50.8400211" lon="4.1609543" />
+      <trkpt lat="50.8405382" lon="4.1612264" />
+      <trkpt lat="50.8406648" lon="4.1610160" />
+      <trkpt lat="50.8407339" lon="4.1607487" />
+      <trkpt lat="50.8412933" lon="4.1609003" />
+      <trkpt lat="50.8414489" lon="4.1608999" />
+      <trkpt lat="50.8416828" lon="4.1609192" />
+      <trkpt lat="50.8419335" lon="4.1609568" />
+      <trkpt lat="50.8422180" lon="4.1609782" />
+      <trkpt lat="50.8426171" lon="4.1610627" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124553652</name>
+    <desc>gemeente=Lennik, osm_way_id=124553652, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8370113" lon="4.1562973" />
+      <trkpt lat="50.8373208" lon="4.1562149" />
+      <trkpt lat="50.8376683" lon="4.1560611" />
+      <trkpt lat="50.8383435" lon="4.1558388" />
+      <trkpt lat="50.8384528" lon="4.1564157" />
+      <trkpt lat="50.8384675" lon="4.1568552" />
+      <trkpt lat="50.8384706" lon="4.1572531" />
+      <trkpt lat="50.8384978" lon="4.1578060" />
+      <trkpt lat="50.8385235" lon="4.1584304" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124583047</name>
+    <desc>gemeente=Lennik, osm_way_id=124583047, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8307531" lon="4.1151338" />
+      <trkpt lat="50.8307460" lon="4.1150772" />
+      <trkpt lat="50.8306293" lon="4.1145418" />
+      <trkpt lat="50.8309569" lon="4.1136922" />
+      <trkpt lat="50.8307983" lon="4.1135108" />
+      <trkpt lat="50.8302926" lon="4.1131434" />
+      <trkpt lat="50.8301522" lon="4.1130204" />
+      <trkpt lat="50.8297582" lon="4.1119761" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124583050</name>
+    <desc>gemeente=Lennik, osm_way_id=124583050, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8291302" lon="4.1207343" />
+      <trkpt lat="50.8294289" lon="4.1198091" />
+      <trkpt lat="50.8294909" lon="4.1195729" />
+      <trkpt lat="50.8298964" lon="4.1180280" />
+      <trkpt lat="50.8301607" lon="4.1167835" />
+      <trkpt lat="50.8302372" lon="4.1157571" />
+      <trkpt lat="50.8303245" lon="4.1155662" />
+      <trkpt lat="50.8304508" lon="4.1155074" />
+      <trkpt lat="50.8307531" lon="4.1151338" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124583051</name>
+    <desc>gemeente=Lennik, osm_way_id=124583051, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8298517" lon="4.1227209" />
+      <trkpt lat="50.8299686" lon="4.1228148" />
+      <trkpt lat="50.8301532" lon="4.1229677" />
+      <trkpt lat="50.8303200" lon="4.1231173" />
+      <trkpt lat="50.8306560" lon="4.1234168" />
+      <trkpt lat="50.8308241" lon="4.1235689" />
+      <trkpt lat="50.8309983" lon="4.1238211" />
+      <trkpt lat="50.8310709" lon="4.1239133" />
+      <trkpt lat="50.8312133" lon="4.1240203" />
+      <trkpt lat="50.8314006" lon="4.1240689" />
+      <trkpt lat="50.8315247" lon="4.1241289" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124583052</name>
+    <desc>gemeente=Lennik, osm_way_id=124583052, highway=footway, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8284065" lon="4.1245292" />
+      <trkpt lat="50.8287978" lon="4.1250316" />
+      <trkpt lat="50.8287153" lon="4.1252181" />
+      <trkpt lat="50.8291013" lon="4.1256835" />
+      <trkpt lat="50.8297418" lon="4.1258088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124583053</name>
+    <desc>gemeente=Lennik, osm_way_id=124583053, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8286688" lon="4.1229147" />
+      <trkpt lat="50.8287997" lon="4.1221813" />
+      <trkpt lat="50.8288249" lon="4.1219920" />
+      <trkpt lat="50.8291202" lon="4.1208386" />
+      <trkpt lat="50.8291302" lon="4.1207343" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124583055</name>
+    <desc>gemeente=Lennik, osm_way_id=124583055, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8268839" lon="4.1213638" />
+      <trkpt lat="50.8268534" lon="4.1215233" />
+      <trkpt lat="50.8266889" lon="4.1224062" />
+      <trkpt lat="50.8265182" lon="4.1228591" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124583060</name>
+    <desc>gemeente=Lennik, osm_way_id=124583060, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8283128" lon="4.1227140" />
+      <trkpt lat="50.8281141" lon="4.1234783" />
+      <trkpt lat="50.8279989" lon="4.1238109" />
+      <trkpt lat="50.8277414" lon="4.1236178" />
+      <trkpt lat="50.8275110" lon="4.1244948" />
+      <trkpt lat="50.8272605" lon="4.1252221" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124584413</name>
+    <desc>gemeente=Lennik, osm_way_id=124584413, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8213458" lon="4.1249799" />
+      <trkpt lat="50.8213499" lon="4.1249103" />
+      <trkpt lat="50.8215094" lon="4.1245991" />
+      <trkpt lat="50.8215116" lon="4.1244827" />
+      <trkpt lat="50.8211809" lon="4.1240684" />
+      <trkpt lat="50.8218045" lon="4.1232932" />
+      <trkpt lat="50.8222520" lon="4.1228583" />
+      <trkpt lat="50.8221778" lon="4.1221177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124584414</name>
+    <desc>gemeente=Lennik, osm_way_id=124584414, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8220279" lon="4.1256402" />
+      <trkpt lat="50.8216314" lon="4.1273349" />
+      <trkpt lat="50.8212792" lon="4.1288400" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124584419</name>
+    <desc>gemeente=Lennik, osm_way_id=124584419, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8377164" lon="4.1364169" />
+      <trkpt lat="50.8376522" lon="4.1384970" />
+      <trkpt lat="50.8376399" lon="4.1385338" />
+      <trkpt lat="50.8375999" lon="4.1385578" />
+      <trkpt lat="50.8370790" lon="4.1385358" />
+      <trkpt lat="50.8365079" lon="4.1384515" />
+      <trkpt lat="50.8362570" lon="4.1384473" />
+      <trkpt lat="50.8360717" lon="4.1385678" />
+      <trkpt lat="50.8359645" lon="4.1385763" />
+      <trkpt lat="50.8354586" lon="4.1386097" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 124602820</name>
+    <desc>gemeente=Lennik, osm_way_id=124602820, highway=path, surface=grass, tracktype=grade5, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8042882" lon="4.1599052" />
+      <trkpt lat="50.8035782" lon="4.1599305" />
+      <trkpt lat="50.8035441" lon="4.1599317" />
+      <trkpt lat="50.8033870" lon="4.1599312" />
+      <trkpt lat="50.8032824" lon="4.1599949" />
+      <trkpt lat="50.8031032" lon="4.1600129" />
+      <trkpt lat="50.8029167" lon="4.1600229" />
+      <trkpt lat="50.8020700" lon="4.1600696" />
+      <trkpt lat="50.8020243" lon="4.1600736" />
+      <trkpt lat="50.8014576" lon="4.1601126" />
+      <trkpt lat="50.8012090" lon="4.1601263" />
+      <trkpt lat="50.8011102" lon="4.1601369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ilingenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=124602825, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7926473" lon="4.1649735" />
+      <trkpt lat="50.7926841" lon="4.1649152" />
+      <trkpt lat="50.7928645" lon="4.1648307" />
+      <trkpt lat="50.7929373" lon="4.1647790" />
+      <trkpt lat="50.7930027" lon="4.1647237" />
+      <trkpt lat="50.7930689" lon="4.1646485" />
+      <trkpt lat="50.7932926" lon="4.1643687" />
+      <trkpt lat="50.7938781" lon="4.1636040" />
+      <trkpt lat="50.7943329" lon="4.1630307" />
+      <trkpt lat="50.7944266" lon="4.1629268" />
+      <trkpt lat="50.7945351" lon="4.1628340" />
+      <trkpt lat="50.7948494" lon="4.1626012" />
+      <trkpt lat="50.7953818" lon="4.1622583" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125088934</name>
+    <desc>gemeente=Lennik, osm_way_id=125088934, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8157167" lon="4.1952899" />
+      <trkpt lat="50.8164385" lon="4.1941085" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125088995</name>
+    <desc>gemeente=Lennik, osm_way_id=125088995, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8209420" lon="4.1893664" />
+      <trkpt lat="50.8216866" lon="4.1883730" />
+      <trkpt lat="50.8220598" lon="4.1878666" />
+      <trkpt lat="50.8224302" lon="4.1873547" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125088998</name>
+    <desc>gemeente=Lennik, osm_way_id=125088998, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8212901" lon="4.1782216" />
+      <trkpt lat="50.8222065" lon="4.1773162" />
+      <trkpt lat="50.8229447" lon="4.1765217" />
+      <trkpt lat="50.8236841" lon="4.1758447" />
+      <trkpt lat="50.8244511" lon="4.1751613" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125089000</name>
+    <desc>gemeente=Lennik, osm_way_id=125089000, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8128986" lon="4.1946755" />
+      <trkpt lat="50.8131100" lon="4.1945873" />
+      <trkpt lat="50.8133486" lon="4.1945122" />
+      <trkpt lat="50.8134638" lon="4.1944921" />
+      <trkpt lat="50.8135587" lon="4.1944881" />
+      <trkpt lat="50.8137168" lon="4.1945109" />
+      <trkpt lat="50.8138845" lon="4.1945739" />
+      <trkpt lat="50.8143285" lon="4.1947826" />
+      <trkpt lat="50.8147548" lon="4.1949005" />
+      <trkpt lat="50.8148437" lon="4.1949447" />
+      <trkpt lat="50.8149103" lon="4.1949917" />
+      <trkpt lat="50.8152326" lon="4.1952935" />
+      <trkpt lat="50.8152746" lon="4.1953196" />
+      <trkpt lat="50.8153022" lon="4.1953182" />
+      <trkpt lat="50.8153795" lon="4.1953106" />
+      <trkpt lat="50.8154852" lon="4.1953062" />
+      <trkpt lat="50.8156135" lon="4.1953213" />
+      <trkpt lat="50.8156767" lon="4.1953056" />
+      <trkpt lat="50.8157167" lon="4.1952899" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125089003</name>
+    <desc>gemeente=Lennik, osm_way_id=125089003, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8258232" lon="4.1836499" />
+      <trkpt lat="50.8262981" lon="4.1841594" />
+      <trkpt lat="50.8265245" lon="4.1843949" />
+      <trkpt lat="50.8266492" lon="4.1845237" />
+      <trkpt lat="50.8267516" lon="4.1845841" />
+      <trkpt lat="50.8273103" lon="4.1849929" />
+      <trkpt lat="50.8275549" lon="4.1851233" />
+      <trkpt lat="50.8277560" lon="4.1852443" />
+      <trkpt lat="50.8278223" lon="4.1852906" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125094377</name>
+    <desc>gemeente=Lennik, osm_way_id=125094377, highway=track, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8131099" lon="4.1495377" />
+      <trkpt lat="50.8131012" lon="4.1497075" />
+      <trkpt lat="50.8130739" lon="4.1499828" />
+      <trkpt lat="50.8130699" lon="4.1501235" />
+      <trkpt lat="50.8130477" lon="4.1503337" />
+      <trkpt lat="50.8129912" lon="4.1505073" />
+      <trkpt lat="50.8129117" lon="4.1507133" />
+      <trkpt lat="50.8128866" lon="4.1508337" />
+      <trkpt lat="50.8128967" lon="4.1509700" />
+      <trkpt lat="50.8129677" lon="4.1513205" />
+      <trkpt lat="50.8129847" lon="4.1514280" />
+      <trkpt lat="50.8130269" lon="4.1514846" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125094378</name>
+    <desc>gemeente=Lennik, osm_way_id=125094378, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8161977" lon="4.1405546" />
+      <trkpt lat="50.8162112" lon="4.1405926" />
+      <trkpt lat="50.8162063" lon="4.1408401" />
+      <trkpt lat="50.8160977" lon="4.1420857" />
+      <trkpt lat="50.8159908" lon="4.1435443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125094379</name>
+    <desc>gemeente=Lennik, osm_way_id=125094379, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8168951" lon="4.1364164" />
+      <trkpt lat="50.8168741" lon="4.1365164" />
+      <trkpt lat="50.8168299" lon="4.1367525" />
+      <trkpt lat="50.8166971" lon="4.1373826" />
+      <trkpt lat="50.8162726" lon="4.1392289" />
+      <trkpt lat="50.8162456" lon="4.1393911" />
+      <trkpt lat="50.8162284" lon="4.1396064" />
+      <trkpt lat="50.8162282" lon="4.1401722" />
+      <trkpt lat="50.8162139" lon="4.1404723" />
+      <trkpt lat="50.8161977" lon="4.1405546" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bospad</name>
+    <desc>gemeente=Lennik, osm_way_id=125095174, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8169329" lon="4.1473552" />
+      <trkpt lat="50.8169549" lon="4.1473914" />
+      <trkpt lat="50.8170336" lon="4.1477883" />
+      <trkpt lat="50.8172612" lon="4.1486852" />
+      <trkpt lat="50.8172287" lon="4.1489676" />
+      <trkpt lat="50.8176020" lon="4.1499562" />
+      <trkpt lat="50.8180030" lon="4.1510904" />
+      <trkpt lat="50.8180407" lon="4.1514555" />
+      <trkpt lat="50.8180510" lon="4.1516294" />
+      <trkpt lat="50.8180388" lon="4.1517670" />
+      <trkpt lat="50.8178863" lon="4.1521509" />
+      <trkpt lat="50.8177098" lon="4.1525069" />
+      <trkpt lat="50.8176166" lon="4.1529037" />
+      <trkpt lat="50.8177483" lon="4.1537483" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125096657</name>
+    <desc>gemeente=Lennik, osm_way_id=125096657, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8225313" lon="4.1249775" />
+      <trkpt lat="50.8222582" lon="4.1263960" />
+      <trkpt lat="50.8222954" lon="4.1267769" />
+      <trkpt lat="50.8225869" lon="4.1275440" />
+      <trkpt lat="50.8229258" lon="4.1288354" />
+      <trkpt lat="50.8226580" lon="4.1294376" />
+      <trkpt lat="50.8226275" lon="4.1297434" />
+      <trkpt lat="50.8227529" lon="4.1299459" />
+      <trkpt lat="50.8228083" lon="4.1316198" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125096661</name>
+    <desc>gemeente=Lennik, osm_way_id=125096661, highway=track, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8124929" lon="4.1441247" />
+      <trkpt lat="50.8122095" lon="4.1435995" />
+      <trkpt lat="50.8119847" lon="4.1431522" />
+      <trkpt lat="50.8119632" lon="4.1430706" />
+      <trkpt lat="50.8119781" lon="4.1430188" />
+      <trkpt lat="50.8121896" lon="4.1427102" />
+      <trkpt lat="50.8122099" lon="4.1426360" />
+      <trkpt lat="50.8122045" lon="4.1425585" />
+      <trkpt lat="50.8119996" lon="4.1422472" />
+      <trkpt lat="50.8119500" lon="4.1421688" />
+      <trkpt lat="50.8119476" lon="4.1420730" />
+      <trkpt lat="50.8119698" lon="4.1420014" />
+      <trkpt lat="50.8123296" lon="4.1414828" />
+      <trkpt lat="50.8118186" lon="4.1405807" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125096662</name>
+    <desc>gemeente=Lennik, osm_way_id=125096662, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8189714" lon="4.1455449" />
+      <trkpt lat="50.8189342" lon="4.1458320" />
+      <trkpt lat="50.8187336" lon="4.1487546" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 125096665</name>
+    <desc>gemeente=Lennik, osm_way_id=125096665, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8074258" lon="4.1400113" />
+      <trkpt lat="50.8074429" lon="4.1400156" />
+      <trkpt lat="50.8081875" lon="4.1408898" />
+      <trkpt lat="50.8083420" lon="4.1410880" />
+      <trkpt lat="50.8087523" lon="4.1416081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 127433396</name>
+    <desc>gemeente=Lennik, osm_way_id=127433396, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8254454" lon="4.1490340" />
+      <trkpt lat="50.8253946" lon="4.1487658" />
+      <trkpt lat="50.8253438" lon="4.1485190" />
+      <trkpt lat="50.8253704" lon="4.1484309" />
+      <trkpt lat="50.8254302" lon="4.1483476" />
+      <trkpt lat="50.8263011" lon="4.1473687" />
+      <trkpt lat="50.8264908" lon="4.1471541" />
+      <trkpt lat="50.8273904" lon="4.1460383" />
+      <trkpt lat="50.8276657" lon="4.1456320" />
+      <trkpt lat="50.8278688" lon="4.1453913" />
+      <trkpt lat="50.8280617" lon="4.1452041" />
+      <trkpt lat="50.8280963" lon="4.1451793" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 127433397</name>
+    <desc>gemeente=Lennik, osm_way_id=127433397, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8130269" lon="4.1514846" />
+      <trkpt lat="50.8130464" lon="4.1515216" />
+      <trkpt lat="50.8130602" lon="4.1515571" />
+      <trkpt lat="50.8130557" lon="4.1517633" />
+      <trkpt lat="50.8130414" lon="4.1521953" />
+      <trkpt lat="50.8131348" lon="4.1529710" />
+      <trkpt lat="50.8132469" lon="4.1536488" />
+      <trkpt lat="50.8133724" lon="4.1541357" />
+      <trkpt lat="50.8134710" lon="4.1545482" />
+      <trkpt lat="50.8134905" lon="4.1546191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135588290</name>
+    <desc>gemeente=Lennik, osm_way_id=135588290, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8162551" lon="4.1247657" />
+      <trkpt lat="50.8162929" lon="4.1246995" />
+      <trkpt lat="50.8163640" lon="4.1245689" />
+      <trkpt lat="50.8166595" lon="4.1242074" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groenenberg</name>
+    <desc>gemeente=Lennik, osm_way_id=137746694, highway=track, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8129669" lon="4.2047041" />
+      <trkpt lat="50.8129072" lon="4.2047160" />
+      <trkpt lat="50.8124612" lon="4.2048050" />
+      <trkpt lat="50.8122573" lon="4.2048609" />
+      <trkpt lat="50.8114701" lon="4.2052141" />
+      <trkpt lat="50.8109140" lon="4.2054564" />
+      <trkpt lat="50.8107011" lon="4.2055003" />
+      <trkpt lat="50.8106091" lon="4.2055047" />
+      <trkpt lat="50.8105054" lon="4.2054899" />
+      <trkpt lat="50.8102371" lon="4.2053859" />
+      <trkpt lat="50.8095715" lon="4.2051175" />
+      <trkpt lat="50.8090299" lon="4.2049347" />
+      <trkpt lat="50.8087167" lon="4.2049131" />
+      <trkpt lat="50.8081165" lon="4.2049227" />
+      <trkpt lat="50.8078054" lon="4.2048475" />
+      <trkpt lat="50.8075936" lon="4.2047708" />
+      <trkpt lat="50.8074914" lon="4.2047143" />
+      <trkpt lat="50.8071779" lon="4.2045451" />
+      <trkpt lat="50.8070238" lon="4.2044821" />
+      <trkpt lat="50.8067192" lon="4.2043099" />
+      <trkpt lat="50.8065603" lon="4.2042068" />
+      <trkpt lat="50.8065138" lon="4.2041847" />
+      <trkpt lat="50.8064722" lon="4.2041806" />
+      <trkpt lat="50.8064007" lon="4.2042034" />
+      <trkpt lat="50.8063587" lon="4.2042274" />
+      <trkpt lat="50.8063376" lon="4.2042393" />
+      <trkpt lat="50.8063161" lon="4.2042379" />
+      <trkpt lat="50.8062979" lon="4.2042263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lichtensteindreef</name>
+    <desc>gemeente=Lennik, osm_way_id=138629545, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7949531" lon="4.1987545" />
+      <trkpt lat="50.7938965" lon="4.1986438" />
+      <trkpt lat="50.7938559" lon="4.1986386" />
+      <trkpt lat="50.7931511" lon="4.1985623" />
+      <trkpt lat="50.7921309" lon="4.1984346" />
+      <trkpt lat="50.7921189" lon="4.1984371" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Markiezindreef</name>
+    <desc>gemeente=Lennik, osm_way_id=138629550, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7976513" lon="4.1990449" />
+      <trkpt lat="50.7976582" lon="4.1988398" />
+      <trkpt lat="50.7976381" lon="4.1986952" />
+      <trkpt lat="50.7975512" lon="4.1985850" />
+      <trkpt lat="50.7973097" lon="4.1984711" />
+      <trkpt lat="50.7966990" lon="4.1982538" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Renaat van Renesse van Warfusdreef</name>
+    <desc>gemeente=Lennik, osm_way_id=138629551, highway=footway, surface=compacted, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7949531" lon="4.1987545" />
+      <trkpt lat="50.7950080" lon="4.1986072" />
+      <trkpt lat="50.7951021" lon="4.1984888" />
+      <trkpt lat="50.7952065" lon="4.1983542" />
+      <trkpt lat="50.7952541" lon="4.1983239" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 138633491</name>
+    <desc>gemeente=Lennik, osm_way_id=138633491, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8178710" lon="4.2086356" />
+      <trkpt lat="50.8180609" lon="4.2084660" />
+      <trkpt lat="50.8183475" lon="4.2081690" />
+      <trkpt lat="50.8188202" lon="4.2076197" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 138633497</name>
+    <desc>gemeente=Lennik, osm_way_id=138633497, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8188202" lon="4.2076197" />
+      <trkpt lat="50.8189164" lon="4.2077784" />
+      <trkpt lat="50.8192877" lon="4.2083558" />
+      <trkpt lat="50.8197953" lon="4.2090262" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groeneweg</name>
+    <desc>gemeente=Lennik, osm_way_id=138633499, highway=track, surface=asphalt, tracktype=grade1, mtb:scale=0, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8051334" lon="4.2036268" />
+      <trkpt lat="50.8051590" lon="4.2036613" />
+      <trkpt lat="50.8053243" lon="4.2038133" />
+      <trkpt lat="50.8054610" lon="4.2039140" />
+      <trkpt lat="50.8056082" lon="4.2039811" />
+      <trkpt lat="50.8057309" lon="4.2040381" />
+      <trkpt lat="50.8057707" lon="4.2040481" />
+      <trkpt lat="50.8059385" lon="4.2040723" />
+      <trkpt lat="50.8061237" lon="4.2040978" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 138709599</name>
+    <desc>gemeente=Lennik, osm_way_id=138709599, highway=footway, surface=compacted, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7955622" lon="4.1999686" />
+      <trkpt lat="50.7954392" lon="4.1999465" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Donkerstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=138709601, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7996400" lon="4.1886107" />
+      <trkpt lat="50.7997414" lon="4.1885063" />
+      <trkpt lat="50.7998025" lon="4.1884095" />
+      <trkpt lat="50.8000432" lon="4.1881033" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=140714024, highway=track, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7955656" lon="4.1623532" />
+      <trkpt lat="50.7956252" lon="4.1624895" />
+      <trkpt lat="50.7959499" lon="4.1631114" />
+      <trkpt lat="50.7963745" lon="4.1639894" />
+      <trkpt lat="50.7965429" lon="4.1642835" />
+      <trkpt lat="50.7966699" lon="4.1644916" />
+      <trkpt lat="50.7967390" lon="4.1646162" />
+      <trkpt lat="50.7968037" lon="4.1647408" />
+      <trkpt lat="50.7968661" lon="4.1649042" />
+      <trkpt lat="50.7969311" lon="4.1651343" />
+      <trkpt lat="50.7970162" lon="4.1655414" />
+      <trkpt lat="50.7970571" lon="4.1656672" />
+      <trkpt lat="50.7970987" lon="4.1657671" />
+      <trkpt lat="50.7971346" lon="4.1658420" />
+      <trkpt lat="50.7973187" lon="4.1660641" />
+      <trkpt lat="50.7981585" lon="4.1670223" />
+      <trkpt lat="50.7988976" lon="4.1677217" />
+      <trkpt lat="50.7994476" lon="4.1682609" />
+      <trkpt lat="50.7999981" lon="4.1687143" />
+      <trkpt lat="50.8006680" lon="4.1691988" />
+      <trkpt lat="50.8009977" lon="4.1694354" />
+      <trkpt lat="50.8011906" lon="4.1695774" />
+      <trkpt lat="50.8012864" lon="4.1696711" />
+      <trkpt lat="50.8014881" lon="4.1698789" />
+      <trkpt lat="50.8015720" lon="4.1700076" />
+      <trkpt lat="50.8017550" lon="4.1703541" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 140714062</name>
+    <desc>gemeente=Lennik, osm_way_id=140714062, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7985524" lon="4.1573466" />
+      <trkpt lat="50.7991487" lon="4.1562895" />
+      <trkpt lat="50.7995559" lon="4.1552739" />
+      <trkpt lat="50.7996228" lon="4.1550686" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=140737960, highway=unclassified, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8054262" lon="4.1974948" />
+      <trkpt lat="50.8056107" lon="4.1976649" />
+      <trkpt lat="50.8057685" lon="4.1977792" />
+      <trkpt lat="50.8058653" lon="4.1978383" />
+      <trkpt lat="50.8059739" lon="4.1978765" />
+      <trkpt lat="50.8062142" lon="4.1979156" />
+      <trkpt lat="50.8065907" lon="4.1981148" />
+      <trkpt lat="50.8067764" lon="4.1982167" />
+      <trkpt lat="50.8068764" lon="4.1982658" />
+      <trkpt lat="50.8070828" lon="4.1982541" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 140737987</name>
+    <desc>gemeente=Lennik, osm_way_id=140737987, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8262126" lon="4.1729018" />
+      <trkpt lat="50.8255664" lon="4.1737741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 140737994</name>
+    <desc>gemeente=Lennik, osm_way_id=140737994, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8255664" lon="4.1737741" />
+      <trkpt lat="50.8244511" lon="4.1751613" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142509076</name>
+    <desc>gemeente=Lennik, osm_way_id=142509076, highway=footway, surface=unpaved, tracktype=grade4, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8057764" lon="4.2077353" />
+      <trkpt lat="50.8060917" lon="4.2081430" />
+      <trkpt lat="50.8062951" lon="4.2082985" />
+      <trkpt lat="50.8064173" lon="4.2083711" />
+      <trkpt lat="50.8065668" lon="4.2084846" />
+      <trkpt lat="50.8066357" lon="4.2084982" />
+      <trkpt lat="50.8067347" lon="4.2085198" />
+      <trkpt lat="50.8068139" lon="4.2087251" />
+      <trkpt lat="50.8067597" lon="4.2089343" />
+      <trkpt lat="50.8066512" lon="4.2091167" />
+      <trkpt lat="50.8064580" lon="4.2092884" />
+      <trkpt lat="50.8063020" lon="4.2094118" />
+      <trkpt lat="50.8061224" lon="4.2095137" />
+      <trkpt lat="50.8060043" lon="4.2095825" />
+      <trkpt lat="50.8058263" lon="4.2097631" />
+      <trkpt lat="50.8057295" lon="4.2099300" />
+      <trkpt lat="50.8054625" lon="4.2105193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142509079</name>
+    <desc>gemeente=Lennik, osm_way_id=142509079, highway=footway, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8056161" lon="4.2046766" />
+      <trkpt lat="50.8055827" lon="4.2048276" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142509080</name>
+    <desc>gemeente=Lennik, osm_way_id=142509080, highway=footway, surface=unpaved, tracktype=grade4, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8067347" lon="4.2085198" />
+      <trkpt lat="50.8069342" lon="4.2084857" />
+      <trkpt lat="50.8070318" lon="4.2084664" />
+      <trkpt lat="50.8070755" lon="4.2084346" />
+      <trkpt lat="50.8071093" lon="4.2083937" />
+      <trkpt lat="50.8071437" lon="4.2082382" />
+      <trkpt lat="50.8071667" lon="4.2080792" />
+      <trkpt lat="50.8072448" lon="4.2077838" />
+      <trkpt lat="50.8072864" lon="4.2075622" />
+      <trkpt lat="50.8072610" lon="4.2073647" />
+      <trkpt lat="50.8071697" lon="4.2071656" />
+      <trkpt lat="50.8070104" lon="4.2070226" />
+      <trkpt lat="50.8068876" lon="4.2069231" />
+      <trkpt lat="50.8066116" lon="4.2067657" />
+      <trkpt lat="50.8064066" lon="4.2066662" />
+      <trkpt lat="50.8062950" lon="4.2065650" />
+      <trkpt lat="50.8061235" lon="4.2063498" />
+      <trkpt lat="50.8060119" lon="4.2061266" />
+      <trkpt lat="50.8059774" lon="4.2060030" />
+      <trkpt lat="50.8058445" lon="4.2055309" />
+      <trkpt lat="50.8056719" lon="4.2050636" />
+      <trkpt lat="50.8055827" lon="4.2048276" />
+      <trkpt lat="50.8055370" lon="4.2047666" />
+      <trkpt lat="50.8054903" lon="4.2047055" />
+      <trkpt lat="50.8054507" lon="4.2045771" />
+      <trkpt lat="50.8053655" lon="4.2044711" />
+      <trkpt lat="50.8052701" lon="4.2042913" />
+      <trkpt lat="50.8051767" lon="4.2041612" />
+      <trkpt lat="50.8050824" lon="4.2040745" />
+      <trkpt lat="50.8050223" lon="4.2040192" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142509081</name>
+    <desc>gemeente=Lennik, osm_way_id=142509081, highway=footway, surface=unpaved, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8054507" lon="4.2045771" />
+      <trkpt lat="50.8055461" lon="4.2046317" />
+      <trkpt lat="50.8056161" lon="4.2046766" />
+      <trkpt lat="50.8057846" lon="4.2046301" />
+      <trkpt lat="50.8059530" lon="4.2045498" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802961</name>
+    <desc>gemeente=Lennik, osm_way_id=142802961, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8204094" lon="4.1866616" />
+      <trkpt lat="50.8204414" lon="4.1864649" />
+      <trkpt lat="50.8204414" lon="4.1861207" />
+      <trkpt lat="50.8204478" lon="4.1855481" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802963</name>
+    <desc>gemeente=Lennik, osm_way_id=142802963, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8204478" lon="4.1855481" />
+      <trkpt lat="50.8204695" lon="4.1849852" />
+      <trkpt lat="50.8204635" lon="4.1847724" />
+      <trkpt lat="50.8202663" lon="4.1833035" />
+      <trkpt lat="50.8202521" lon="4.1831100" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802967</name>
+    <desc>gemeente=Lennik, osm_way_id=142802967, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8247164" lon="4.1962656" />
+      <trkpt lat="50.8247252" lon="4.1961747" />
+      <trkpt lat="50.8247768" lon="4.1956399" />
+      <trkpt lat="50.8247993" lon="4.1951687" />
+      <trkpt lat="50.8248456" lon="4.1947415" />
+      <trkpt lat="50.8249250" lon="4.1942368" />
+      <trkpt lat="50.8249590" lon="4.1940614" />
+      <trkpt lat="50.8250362" lon="4.1937318" />
+      <trkpt lat="50.8251313" lon="4.1933794" />
+      <trkpt lat="50.8251913" lon="4.1931378" />
+      <trkpt lat="50.8251948" lon="4.1930263" />
+      <trkpt lat="50.8252386" lon="4.1924672" />
+      <trkpt lat="50.8252720" lon="4.1919337" />
+      <trkpt lat="50.8253099" lon="4.1914117" />
+      <trkpt lat="50.8253652" lon="4.1906753" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802968</name>
+    <desc>gemeente=Lennik, osm_way_id=142802968, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8168039" lon="4.1971866" />
+      <trkpt lat="50.8171725" lon="4.1977016" />
+      <trkpt lat="50.8175046" lon="4.1981088" />
+      <trkpt lat="50.8176553" lon="4.1983146" />
+      <trkpt lat="50.8176730" lon="4.1983561" />
+      <trkpt lat="50.8176730" lon="4.1984376" />
+      <trkpt lat="50.8176422" lon="4.1984879" />
+      <trkpt lat="50.8175832" lon="4.1985708" />
+      <trkpt lat="50.8175402" lon="4.1986626" />
+      <trkpt lat="50.8175159" lon="4.1987278" />
+      <trkpt lat="50.8175056" lon="4.1988537" />
+      <trkpt lat="50.8175056" lon="4.1989588" />
+      <trkpt lat="50.8175028" lon="4.1990728" />
+      <trkpt lat="50.8174840" lon="4.1991809" />
+      <trkpt lat="50.8174513" lon="4.1992757" />
+      <trkpt lat="50.8174017" lon="4.1993497" />
+      <trkpt lat="50.8168656" lon="4.1999184" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802970</name>
+    <desc>gemeente=Lennik, osm_way_id=142802970, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8244312" lon="4.1903331" />
+      <trkpt lat="50.8224302" lon="4.1873547" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802971</name>
+    <desc>gemeente=Lennik, osm_way_id=142802971, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8180393" lon="4.1864173" />
+      <trkpt lat="50.8180342" lon="4.1864868" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802972</name>
+    <desc>gemeente=Lennik, osm_way_id=142802972, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8180342" lon="4.1864868" />
+      <trkpt lat="50.8180072" lon="4.1868561" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802974</name>
+    <desc>gemeente=Lennik, osm_way_id=142802974, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8180806" lon="4.1860560" />
+      <trkpt lat="50.8180596" lon="4.1861394" />
+      <trkpt lat="50.8180393" lon="4.1864173" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802975</name>
+    <desc>gemeente=Lennik, osm_way_id=142802975, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8114749" lon="4.1788923" />
+      <trkpt lat="50.8113980" lon="4.1786347" />
+      <trkpt lat="50.8113028" lon="4.1783720" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802976</name>
+    <desc>gemeente=Lennik, osm_way_id=142802976, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8114749" lon="4.1788923" />
+      <trkpt lat="50.8113905" lon="4.1789353" />
+      <trkpt lat="50.8112997" lon="4.1789723" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802977</name>
+    <desc>gemeente=Lennik, osm_way_id=142802977, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8125859" lon="4.1929858" />
+      <trkpt lat="50.8125100" lon="4.1927688" />
+      <trkpt lat="50.8123990" lon="4.1925658" />
+      <trkpt lat="50.8121054" lon="4.1919620" />
+      <trkpt lat="50.8117040" lon="4.1910587" />
+      <trkpt lat="50.8114368" lon="4.1904428" />
+      <trkpt lat="50.8113908" lon="4.1903486" />
+      <trkpt lat="50.8113250" lon="4.1902534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802978</name>
+    <desc>gemeente=Lennik, osm_way_id=142802978, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8168656" lon="4.1999184" />
+      <trkpt lat="50.8170611" lon="4.2003225" />
+      <trkpt lat="50.8173575" lon="4.2009843" />
+      <trkpt lat="50.8178468" lon="4.2018216" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802979</name>
+    <desc>gemeente=Lennik, osm_way_id=142802979, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8164385" lon="4.1941085" />
+      <trkpt lat="50.8161320" lon="4.1932298" />
+      <trkpt lat="50.8158338" lon="4.1921140" />
+      <trkpt lat="50.8155897" lon="4.1916248" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802980</name>
+    <desc>gemeente=Lennik, osm_way_id=142802980, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8165853" lon="4.1952863" />
+      <trkpt lat="50.8166129" lon="4.1946744" />
+      <trkpt lat="50.8166104" lon="4.1945479" />
+      <trkpt lat="50.8165762" lon="4.1944245" />
+      <trkpt lat="50.8164385" lon="4.1941085" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802982</name>
+    <desc>gemeente=Lennik, osm_way_id=142802982, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8224302" lon="4.1873547" />
+      <trkpt lat="50.8220874" lon="4.1868202" />
+      <trkpt lat="50.8218410" lon="4.1865139" />
+      <trkpt lat="50.8214480" lon="4.1860800" />
+      <trkpt lat="50.8210609" lon="4.1856253" />
+      <trkpt lat="50.8209252" lon="4.1855744" />
+      <trkpt lat="50.8204478" lon="4.1855481" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802984</name>
+    <desc>gemeente=Lennik, osm_way_id=142802984, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8182201" lon="4.1862363" />
+      <trkpt lat="50.8183524" lon="4.1864282" />
+      <trkpt lat="50.8184394" lon="4.1865215" />
+      <trkpt lat="50.8185685" lon="4.1865955" />
+      <trkpt lat="50.8186658" lon="4.1866651" />
+      <trkpt lat="50.8188024" lon="4.1868576" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Scheerweidestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=142802985, highway=path, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8128986" lon="4.1946755" />
+      <trkpt lat="50.8129158" lon="4.1946135" />
+      <trkpt lat="50.8129289" lon="4.1945332" />
+      <trkpt lat="50.8129346" lon="4.1944413" />
+      <trkpt lat="50.8129323" lon="4.1943066" />
+      <trkpt lat="50.8129178" lon="4.1941661" />
+      <trkpt lat="50.8128879" lon="4.1939963" />
+      <trkpt lat="50.8127094" lon="4.1934161" />
+      <trkpt lat="50.8125859" lon="4.1929858" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802987</name>
+    <desc>gemeente=Lennik, osm_way_id=142802987, highway=path, surface=ground, smoothness=very_bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8123544" lon="4.1739205" />
+      <trkpt lat="50.8116450" lon="4.1715144" />
+      <trkpt lat="50.8114780" lon="4.1708436" />
+      <trkpt lat="50.8113198" lon="4.1701648" />
+      <trkpt lat="50.8111992" lon="4.1695797" />
+      <trkpt lat="50.8111807" lon="4.1694901" />
+      <trkpt lat="50.8110539" lon="4.1687873" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802989</name>
+    <desc>gemeente=Lennik, osm_way_id=142802989, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8244312" lon="4.1903331" />
+      <trkpt lat="50.8245675" lon="4.1904391" />
+      <trkpt lat="50.8247072" lon="4.1905351" />
+      <trkpt lat="50.8247455" lon="4.1905624" />
+      <trkpt lat="50.8248935" lon="4.1906032" />
+      <trkpt lat="50.8249924" lon="4.1905941" />
+      <trkpt lat="50.8253652" lon="4.1906753" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142802990</name>
+    <desc>gemeente=Lennik, osm_way_id=142802990, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8253652" lon="4.1906753" />
+      <trkpt lat="50.8261388" lon="4.1908051" />
+      <trkpt lat="50.8270402" lon="4.1909718" />
+      <trkpt lat="50.8273197" lon="4.1910343" />
+      <trkpt lat="50.8277077" lon="4.1911029" />
+      <trkpt lat="50.8278011" lon="4.1911312" />
+      <trkpt lat="50.8279271" lon="4.1912458" />
+      <trkpt lat="50.8282424" lon="4.1913904" />
+      <trkpt lat="50.8283885" lon="4.1914450" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143477492</name>
+    <desc>gemeente=Lennik, osm_way_id=143477492, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8309280" lon="4.1324367" />
+      <trkpt lat="50.8306297" lon="4.1325020" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lostraat</name>
+    <desc>gemeente=Lennik, osm_way_id=143477516, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8199099" lon="4.1743074" />
+      <trkpt lat="50.8199557" lon="4.1742174" />
+      <trkpt lat="50.8199839" lon="4.1740988" />
+      <trkpt lat="50.8200569" lon="4.1737383" />
+      <trkpt lat="50.8201427" lon="4.1731362" />
+      <trkpt lat="50.8201494" lon="4.1727816" />
+      <trkpt lat="50.8204770" lon="4.1717989" />
+      <trkpt lat="50.8206825" lon="4.1714021" />
+      <trkpt lat="50.8209889" lon="4.1708578" />
+      <trkpt lat="50.8210239" lon="4.1707693" />
+      <trkpt lat="50.8210256" lon="4.1706589" />
+      <trkpt lat="50.8209705" lon="4.1703321" />
+      <trkpt lat="50.8209790" lon="4.1701081" />
+      <trkpt lat="50.8210094" lon="4.1699173" />
+      <trkpt lat="50.8210665" lon="4.1694357" />
+      <trkpt lat="50.8209824" lon="4.1690217" />
+      <trkpt lat="50.8207824" lon="4.1684852" />
+      <trkpt lat="50.8206774" lon="4.1684130" />
+      <trkpt lat="50.8205789" lon="4.1684004" />
+      <trkpt lat="50.8204581" lon="4.1681909" />
+      <trkpt lat="50.8203200" lon="4.1666086" />
+      <trkpt lat="50.8203167" lon="4.1665706" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143477519</name>
+    <desc>gemeente=Lennik, osm_way_id=143477519, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8394333" lon="4.1585664" />
+      <trkpt lat="50.8397868" lon="4.1583092" />
+      <trkpt lat="50.8398180" lon="4.1582049" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143477537</name>
+    <desc>gemeente=Lennik, osm_way_id=143477537, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8194521" lon="4.1577736" />
+      <trkpt lat="50.8197214" lon="4.1574629" />
+      <trkpt lat="50.8198160" lon="4.1576149" />
+      <trkpt lat="50.8198723" lon="4.1576739" />
+      <trkpt lat="50.8205101" lon="4.1578369" />
+      <trkpt lat="50.8207270" lon="4.1582876" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143477541</name>
+    <desc>gemeente=Lennik, osm_way_id=143477541, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8394069" lon="4.1583469" />
+      <trkpt lat="50.8394333" lon="4.1585664" />
+      <trkpt lat="50.8392911" lon="4.1587863" />
+      <trkpt lat="50.8391923" lon="4.1590005" />
+      <trkpt lat="50.8391021" lon="4.1592516" />
+      <trkpt lat="50.8389632" lon="4.1596264" />
+      <trkpt lat="50.8387862" lon="4.1599494" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trontingenweg</name>
+    <desc>gemeente=Lennik, osm_way_id=143737032, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8018935" lon="4.1795367" />
+      <trkpt lat="50.8021127" lon="4.1791853" />
+      <trkpt lat="50.8023148" lon="4.1788470" />
+      <trkpt lat="50.8024459" lon="4.1786528" />
+      <trkpt lat="50.8025606" lon="4.1785648" />
+      <trkpt lat="50.8027226" lon="4.1784628" />
+      <trkpt lat="50.8028528" lon="4.1784122" />
+      <trkpt lat="50.8029154" lon="4.1783901" />
+      <trkpt lat="50.8030029" lon="4.1783838" />
+      <trkpt lat="50.8033055" lon="4.1783948" />
+      <trkpt lat="50.8037816" lon="4.1784241" />
+      <trkpt lat="50.8042536" lon="4.1785630" />
+      <trkpt lat="50.8044346" lon="4.1786189" />
+      <trkpt lat="50.8044766" lon="4.1785923" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143737034</name>
+    <desc>gemeente=Lennik, osm_way_id=143737034, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8023372" lon="4.1563149" />
+      <trkpt lat="50.8023736" lon="4.1566065" />
+      <trkpt lat="50.8025277" lon="4.1566131" />
+      <trkpt lat="50.8030193" lon="4.1564863" />
+      <trkpt lat="50.8030926" lon="4.1564674" />
+      <trkpt lat="50.8032351" lon="4.1565055" />
+      <trkpt lat="50.8034322" lon="4.1564988" />
+      <trkpt lat="50.8035134" lon="4.1565784" />
+      <trkpt lat="50.8040502" lon="4.1564458" />
+      <trkpt lat="50.8045146" lon="4.1562032" />
+      <trkpt lat="50.8050054" lon="4.1559917" />
+      <trkpt lat="50.8051956" lon="4.1559236" />
+      <trkpt lat="50.8051132" lon="4.1557092" />
+      <trkpt lat="50.8052555" lon="4.1556322" />
+      <trkpt lat="50.8056901" lon="4.1554136" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kattenbos</name>
+    <desc>gemeente=Lennik, osm_way_id=143737036, highway=track, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8291767" lon="4.1526536" />
+      <trkpt lat="50.8290145" lon="4.1526417" />
+      <trkpt lat="50.8288914" lon="4.1526651" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143737039</name>
+    <desc>gemeente=Lennik, osm_way_id=143737039, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8112997" lon="4.1789723" />
+      <trkpt lat="50.8107908" lon="4.1792157" />
+      <trkpt lat="50.8095116" lon="4.1796140" />
+      <trkpt lat="50.8100894" lon="4.1819927" />
+      <trkpt lat="50.8101287" lon="4.1821620" />
+      <trkpt lat="50.8101579" lon="4.1823649" />
+      <trkpt lat="50.8101623" lon="4.1824946" />
+      <trkpt lat="50.8101583" lon="4.1826220" />
+      <trkpt lat="50.8101452" lon="4.1827356" />
+      <trkpt lat="50.8101212" lon="4.1828540" />
+      <trkpt lat="50.8100793" lon="4.1829693" />
+      <trkpt lat="50.8100289" lon="4.1830511" />
+      <trkpt lat="50.8099594" lon="4.1831215" />
+      <trkpt lat="50.8090453" lon="4.1839859" />
+      <trkpt lat="50.8088063" lon="4.1841264" />
+      <trkpt lat="50.8085393" lon="4.1842061" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143737047</name>
+    <desc>gemeente=Lennik, osm_way_id=143737047, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7998185" lon="4.1523068" />
+      <trkpt lat="50.8000017" lon="4.1525063" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143737061</name>
+    <desc>gemeente=Lennik, osm_way_id=143737061, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8019827" lon="4.1550728" />
+      <trkpt lat="50.8019875" lon="4.1553209" />
+      <trkpt lat="50.8020042" lon="4.1557252" />
+      <trkpt lat="50.8021002" lon="4.1563017" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Looiweide</name>
+    <desc>gemeente=Lennik, osm_way_id=143737062, highway=track, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7976510" lon="4.1499783" />
+      <trkpt lat="50.7977999" lon="4.1501210" />
+      <trkpt lat="50.7979083" lon="4.1502429" />
+      <trkpt lat="50.7981343" lon="4.1505633" />
+      <trkpt lat="50.7982257" lon="4.1507203" />
+      <trkpt lat="50.7982924" lon="4.1509001" />
+      <trkpt lat="50.7983446" lon="4.1510758" />
+      <trkpt lat="50.7983930" lon="4.1512556" />
+      <trkpt lat="50.7984243" lon="4.1513879" />
+      <trkpt lat="50.7984805" lon="4.1515553" />
+      <trkpt lat="50.7985510" lon="4.1517186" />
+      <trkpt lat="50.7986098" lon="4.1518364" />
+      <trkpt lat="50.7986686" lon="4.1519191" />
+      <trkpt lat="50.7987274" lon="4.1520307" />
+      <trkpt lat="50.7988355" lon="4.1522713" />
+      <trkpt lat="50.7989853" lon="4.1525300" />
+      <trkpt lat="50.7990135" lon="4.1525771" />
+      <trkpt lat="50.7990531" lon="4.1525703" />
+      <trkpt lat="50.7991084" lon="4.1525637" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143737063</name>
+    <desc>gemeente=Lennik, osm_way_id=143737063, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8249768" lon="4.1860873" />
+      <trkpt lat="50.8251288" lon="4.1861700" />
+      <trkpt lat="50.8255740" lon="4.1867042" />
+      <trkpt lat="50.8256821" lon="4.1866980" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamerveldweg</name>
+    <desc>gemeente=Lennik, osm_way_id=143737066, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8028498" lon="4.1477515" />
+      <trkpt lat="50.8027771" lon="4.1475910" />
+      <trkpt lat="50.8024310" lon="4.1464456" />
+      <trkpt lat="50.8023076" lon="4.1460590" />
+      <trkpt lat="50.8021835" lon="4.1457050" />
+      <trkpt lat="50.8020079" lon="4.1453379" />
+      <trkpt lat="50.8018483" lon="4.1450000" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143737068</name>
+    <desc>gemeente=Lennik, osm_way_id=143737068, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8045098" lon="4.1777952" />
+      <trkpt lat="50.8041620" lon="4.1772160" />
+      <trkpt lat="50.8037843" lon="4.1764291" />
+      <trkpt lat="50.8037137" lon="4.1760948" />
+      <trkpt lat="50.8035284" lon="4.1748528" />
+      <trkpt lat="50.8034340" lon="4.1742722" />
+      <trkpt lat="50.8033534" lon="4.1739968" />
+      <trkpt lat="50.8032985" lon="4.1737616" />
+      <trkpt lat="50.8032082" lon="4.1733651" />
+      <trkpt lat="50.8031850" lon="4.1733178" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groeneweg</name>
+    <desc>gemeente=Lennik, osm_way_id=143964778, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8075795" lon="4.1981935" />
+      <trkpt lat="50.8078585" lon="4.1981614" />
+      <trkpt lat="50.8081376" lon="4.1980910" />
+      <trkpt lat="50.8084963" lon="4.1978450" />
+      <trkpt lat="50.8087127" lon="4.1976339" />
+      <trkpt lat="50.8088141" lon="4.1974624" />
+      <trkpt lat="50.8090591" lon="4.1970332" />
+      <trkpt lat="50.8092479" lon="4.1966915" />
+      <trkpt lat="50.8093676" lon="4.1964316" />
+      <trkpt lat="50.8098820" lon="4.1952946" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143964790</name>
+    <desc>gemeente=Lennik, osm_way_id=143964790, highway=footway, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8030614" lon="4.1862241" />
+      <trkpt lat="50.8023732" lon="4.1867731" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Winkelstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=143964792, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8008016" lon="4.1889858" />
+      <trkpt lat="50.8004024" lon="4.1884064" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143964794</name>
+    <desc>gemeente=Lennik, osm_way_id=143964794, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8004024" lon="4.1884064" />
+      <trkpt lat="50.8005147" lon="4.1880320" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groenenberg</name>
+    <desc>gemeente=Lennik, osm_way_id=143964795, highway=track, surface=gravel, tracktype=grade1, mtb:scale=0, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8048800" lon="4.2031862" />
+      <trkpt lat="50.8050368" lon="4.2034943" />
+      <trkpt lat="50.8051334" lon="4.2036268" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143964801</name>
+    <desc>gemeente=Lennik, osm_way_id=143964801, highway=path, surface=ground, tracktype=grade5, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8005147" lon="4.1880320" />
+      <trkpt lat="50.8005415" lon="4.1880157" />
+      <trkpt lat="50.8016556" lon="4.1872769" />
+      <trkpt lat="50.8023732" lon="4.1867731" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143964802</name>
+    <desc>gemeente=Lennik, osm_way_id=143964802, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8085393" lon="4.1842061" />
+      <trkpt lat="50.8084762" lon="4.1838740" />
+      <trkpt lat="50.8083996" lon="4.1836680" />
+      <trkpt lat="50.8082983" lon="4.1834089" />
+      <trkpt lat="50.8081038" lon="4.1829099" />
+      <trkpt lat="50.8078254" lon="4.1822682" />
+      <trkpt lat="50.8077216" lon="4.1819710" />
+      <trkpt lat="50.8076611" lon="4.1818661" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Winkelstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=143964804, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8004024" lon="4.1884064" />
+      <trkpt lat="50.8002502" lon="4.1881938" />
+      <trkpt lat="50.8001955" lon="4.1881262" />
+      <trkpt lat="50.8001408" lon="4.1880902" />
+      <trkpt lat="50.8000793" lon="4.1880902" />
+      <trkpt lat="50.8000432" lon="4.1881033" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144015601</name>
+    <desc>gemeente=Lennik, osm_way_id=144015601, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8099323" lon="4.1719806" />
+      <trkpt lat="50.8099531" lon="4.1721326" />
+      <trkpt lat="50.8099583" lon="4.1723380" />
+      <trkpt lat="50.8099596" lon="4.1729808" />
+      <trkpt lat="50.8099661" lon="4.1732334" />
+      <trkpt lat="50.8100037" lon="4.1740467" />
+      <trkpt lat="50.8100310" lon="4.1743979" />
+      <trkpt lat="50.8100725" lon="4.1746464" />
+      <trkpt lat="50.8102088" lon="4.1754002" />
+      <trkpt lat="50.8102412" lon="4.1755481" />
+      <trkpt lat="50.8102996" lon="4.1756959" />
+      <trkpt lat="50.8106734" lon="4.1767721" />
+      <trkpt lat="50.8110510" lon="4.1777312" />
+      <trkpt lat="50.8112028" lon="4.1781050" />
+      <trkpt lat="50.8113028" lon="4.1783720" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144015603</name>
+    <desc>gemeente=Lennik, osm_way_id=144015603, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8094517" lon="4.1694566" />
+      <trkpt lat="50.8094751" lon="4.1696104" />
+      <trkpt lat="50.8096568" lon="4.1705650" />
+      <trkpt lat="50.8097614" lon="4.1710520" />
+      <trkpt lat="50.8098521" lon="4.1715377" />
+      <trkpt lat="50.8099323" lon="4.1719806" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Driekruisenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=144716519, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8207270" lon="4.1582876" />
+      <trkpt lat="50.8207937" lon="4.1580600" />
+      <trkpt lat="50.8208831" lon="4.1576985" />
+      <trkpt lat="50.8210980" lon="4.1568527" />
+      <trkpt lat="50.8212677" lon="4.1562117" />
+      <trkpt lat="50.8214429" lon="4.1555759" />
+      <trkpt lat="50.8215593" lon="4.1552668" />
+      <trkpt lat="50.8216843" lon="4.1549762" />
+      <trkpt lat="50.8220238" lon="4.1542694" />
+      <trkpt lat="50.8223008" lon="4.1537589" />
+      <trkpt lat="50.8223672" lon="4.1536696" />
+      <trkpt lat="50.8224336" lon="4.1536083" />
+      <trkpt lat="50.8225089" lon="4.1535780" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Driekruisenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=144716520, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8192120" lon="4.1636120" />
+      <trkpt lat="50.8193144" lon="4.1633797" />
+      <trkpt lat="50.8197363" lon="4.1622525" />
+      <trkpt lat="50.8198389" lon="4.1619520" />
+      <trkpt lat="50.8199376" lon="4.1616373" />
+      <trkpt lat="50.8199845" lon="4.1614753" />
+      <trkpt lat="50.8201300" lon="4.1610251" />
+      <trkpt lat="50.8201767" lon="4.1608146" />
+      <trkpt lat="50.8202158" lon="4.1605701" />
+      <trkpt lat="50.8202470" lon="4.1603428" />
+      <trkpt lat="50.8202769" lon="4.1600471" />
+      <trkpt lat="50.8202983" lon="4.1598605" />
+      <trkpt lat="50.8203449" lon="4.1595768" />
+      <trkpt lat="50.8203968" lon="4.1593208" />
+      <trkpt lat="50.8204555" lon="4.1590891" />
+      <trkpt lat="50.8205140" lon="4.1588822" />
+      <trkpt lat="50.8205857" lon="4.1586742" />
+      <trkpt lat="50.8207270" lon="4.1582876" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Driekruisenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=144716521, highway=track, surface=compacted, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8187435" lon="4.1641741" />
+      <trkpt lat="50.8190397" lon="4.1638916" />
+      <trkpt lat="50.8191092" lon="4.1638030" />
+      <trkpt lat="50.8192120" lon="4.1636120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Schapenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=144716527, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8212845" lon="4.1666279" />
+      <trkpt lat="50.8218878" lon="4.1668407" />
+      <trkpt lat="50.8225488" lon="4.1669846" />
+      <trkpt lat="50.8226568" lon="4.1669873" />
+      <trkpt lat="50.8236526" lon="4.1665690" />
+      <trkpt lat="50.8240995" lon="4.1662667" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144716528</name>
+    <desc>gemeente=Lennik, osm_way_id=144716528, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8244511" lon="4.1751613" />
+      <trkpt lat="50.8248763" lon="4.1762284" />
+      <trkpt lat="50.8249764" lon="4.1764323" />
+      <trkpt lat="50.8250861" lon="4.1769575" />
+      <trkpt lat="50.8251411" lon="4.1772207" />
+      <trkpt lat="50.8252370" lon="4.1775307" />
+      <trkpt lat="50.8254192" lon="4.1778278" />
+      <trkpt lat="50.8267490" lon="4.1792802" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144716529</name>
+    <desc>gemeente=Lennik, osm_way_id=144716529, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8244536" lon="4.1656522" />
+      <trkpt lat="50.8244333" lon="4.1656192" />
+      <trkpt lat="50.8237060" lon="4.1644366" />
+      <trkpt lat="50.8235748" lon="4.1640472" />
+      <trkpt lat="50.8234457" lon="4.1635846" />
+      <trkpt lat="50.8234064" lon="4.1633843" />
+      <trkpt lat="50.8234355" lon="4.1631659" />
+      <trkpt lat="50.8235431" lon="4.1629829" />
+      <trkpt lat="50.8235991" lon="4.1627578" />
+      <trkpt lat="50.8236196" lon="4.1625760" />
+      <trkpt lat="50.8236184" lon="4.1623941" />
+      <trkpt lat="50.8235965" lon="4.1621153" />
+      <trkpt lat="50.8235889" lon="4.1618626" />
+      <trkpt lat="50.8235964" lon="4.1615489" />
+      <trkpt lat="50.8236360" lon="4.1611152" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Baasbergstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=144782764, highway=track, surface=dirt, tracktype=grade5, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8227386" lon="4.1721146" />
+      <trkpt lat="50.8225381" lon="4.1725719" />
+      <trkpt lat="50.8223545" lon="4.1731041" />
+      <trkpt lat="50.8220271" lon="4.1740877" />
+      <trkpt lat="50.8216611" lon="4.1750955" />
+      <trkpt lat="50.8213210" lon="4.1760760" />
+      <trkpt lat="50.8209872" lon="4.1771075" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rosweg</name>
+    <desc>gemeente=Lennik, osm_way_id=146614933, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8219813" lon="4.2025993" />
+      <trkpt lat="50.8221333" lon="4.2027383" />
+      <trkpt lat="50.8222612" lon="4.2027813" />
+      <trkpt lat="50.8223692" lon="4.2027804" />
+      <trkpt lat="50.8224978" lon="4.2027794" />
+      <trkpt lat="50.8227458" lon="4.2027400" />
+      <trkpt lat="50.8229212" lon="4.2026667" />
+      <trkpt lat="50.8231894" lon="4.2025161" />
+      <trkpt lat="50.8233587" lon="4.2024245" />
+      <trkpt lat="50.8234501" lon="4.2023552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dorp</name>
+    <desc>gemeente=Lennik, osm_way_id=146790853, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8120658" lon="4.1661704" />
+      <trkpt lat="50.8120490" lon="4.1662140" />
+      <trkpt lat="50.8120243" lon="4.1662809" />
+      <trkpt lat="50.8120041" lon="4.1663332" />
+      <trkpt lat="50.8119949" lon="4.1663603" />
+      <trkpt lat="50.8119853" lon="4.1663840" />
+      <trkpt lat="50.8119739" lon="4.1664443" />
+      <trkpt lat="50.8119477" lon="4.1666139" />
+      <trkpt lat="50.8119354" lon="4.1667386" />
+      <trkpt lat="50.8119245" lon="4.1669761" />
+      <trkpt lat="50.8119096" lon="4.1671887" />
+      <trkpt lat="50.8119407" lon="4.1675279" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146794588</name>
+    <desc>gemeente=Lennik, osm_way_id=146794588, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8019683" lon="4.1631339" />
+      <trkpt lat="50.8020961" lon="4.1635232" />
+      <trkpt lat="50.8020792" lon="4.1637694" />
+      <trkpt lat="50.8019864" lon="4.1640919" />
+      <trkpt lat="50.8019273" lon="4.1643228" />
+      <trkpt lat="50.8018609" lon="4.1645957" />
+      <trkpt lat="50.8018195" lon="4.1647377" />
+      <trkpt lat="50.8017707" lon="4.1648713" />
+      <trkpt lat="50.8016699" lon="4.1651020" />
+      <trkpt lat="50.8016322" lon="4.1651954" />
+      <trkpt lat="50.8016031" lon="4.1653167" />
+      <trkpt lat="50.8016304" lon="4.1654733" />
+      <trkpt lat="50.8017295" lon="4.1660526" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146794596</name>
+    <desc>gemeente=Lennik, osm_way_id=146794596, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8013277" lon="4.1612552" />
+      <trkpt lat="50.8013858" lon="4.1615389" />
+      <trkpt lat="50.8016101" lon="4.1619854" />
+      <trkpt lat="50.8016861" lon="4.1622583" />
+      <trkpt lat="50.8018103" lon="4.1626686" />
+      <trkpt lat="50.8019683" lon="4.1631339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146794597</name>
+    <desc>gemeente=Lennik, osm_way_id=146794597, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8017295" lon="4.1660526" />
+      <trkpt lat="50.8017423" lon="4.1663474" />
+      <trkpt lat="50.8017903" lon="4.1665383" />
+      <trkpt lat="50.8019204" lon="4.1669089" />
+      <trkpt lat="50.8020200" lon="4.1671377" />
+      <trkpt lat="50.8020845" lon="4.1673209" />
+      <trkpt lat="50.8020988" lon="4.1675402" />
+      <trkpt lat="50.8021163" lon="4.1676822" />
+      <trkpt lat="50.8021490" lon="4.1677585" />
+      <trkpt lat="50.8021927" lon="4.1677924" />
+      <trkpt lat="50.8022608" lon="4.1678136" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Slagvijver</name>
+    <desc>gemeente=Lennik, osm_way_id=146807783, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8053026" lon="4.1672282" />
+      <trkpt lat="50.8053143" lon="4.1672018" />
+      <trkpt lat="50.8053498" lon="4.1671603" />
+      <trkpt lat="50.8055433" lon="4.1669727" />
+      <trkpt lat="50.8055794" lon="4.1668947" />
+      <trkpt lat="50.8055826" lon="4.1667568" />
+      <trkpt lat="50.8051392" lon="4.1646079" />
+      <trkpt lat="50.8051261" lon="4.1644273" />
+      <trkpt lat="50.8051190" lon="4.1643287" />
+      <trkpt lat="50.8051346" lon="4.1640901" />
+      <trkpt lat="50.8052806" lon="4.1633344" />
+      <trkpt lat="50.8052985" lon="4.1631794" />
+      <trkpt lat="50.8053016" lon="4.1629536" />
+      <trkpt lat="50.8053011" lon="4.1626969" />
+      <trkpt lat="50.8052940" lon="4.1622017" />
+      <trkpt lat="50.8052715" lon="4.1611909" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146807784</name>
+    <desc>gemeente=Lennik, osm_way_id=146807784, highway=footway, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8023255" lon="4.1678791" />
+      <trkpt lat="50.8024204" lon="4.1679408" />
+      <trkpt lat="50.8025167" lon="4.1679425" />
+      <trkpt lat="50.8026264" lon="4.1679835" />
+      <trkpt lat="50.8027332" lon="4.1680248" />
+      <trkpt lat="50.8027674" lon="4.1680270" />
+      <trkpt lat="50.8028174" lon="4.1680314" />
+      <trkpt lat="50.8028538" lon="4.1680208" />
+      <trkpt lat="50.8028919" lon="4.1680170" />
+      <trkpt lat="50.8030660" lon="4.1679363" />
+      <trkpt lat="50.8031746" lon="4.1679516" />
+      <trkpt lat="50.8032892" lon="4.1679917" />
+      <trkpt lat="50.8034701" lon="4.1680279" />
+      <trkpt lat="50.8036582" lon="4.1680222" />
+      <trkpt lat="50.8038741" lon="4.1680317" />
+      <trkpt lat="50.8039825" lon="4.1680154" />
+      <trkpt lat="50.8040908" lon="4.1679518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146807786</name>
+    <desc>gemeente=Lennik, osm_way_id=146807786, highway=footway, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8040908" lon="4.1679518" />
+      <trkpt lat="50.8044611" lon="4.1677719" />
+      <trkpt lat="50.8045421" lon="4.1676741" />
+      <trkpt lat="50.8046420" lon="4.1676111" />
+      <trkpt lat="50.8047287" lon="4.1675750" />
+      <trkpt lat="50.8048531" lon="4.1675366" />
+      <trkpt lat="50.8049750" lon="4.1674740" />
+      <trkpt lat="50.8050665" lon="4.1674034" />
+      <trkpt lat="50.8051887" lon="4.1672667" />
+      <trkpt lat="50.8052547" lon="4.1672294" />
+      <trkpt lat="50.8053026" lon="4.1672282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Driekruisenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=147215721, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8178891" lon="4.1668213" />
+      <trkpt lat="50.8179009" lon="4.1667073" />
+      <trkpt lat="50.8179499" lon="4.1664680" />
+      <trkpt lat="50.8181952" lon="4.1657816" />
+      <trkpt lat="50.8184828" lon="4.1649920" />
+      <trkpt lat="50.8187435" lon="4.1641741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dorp</name>
+    <desc>gemeente=Lennik, osm_way_id=147976516, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8124131" lon="4.1669890" />
+      <trkpt lat="50.8124126" lon="4.1668895" />
+      <trkpt lat="50.8122142" lon="4.1662878" />
+      <trkpt lat="50.8121806" lon="4.1662309" />
+      <trkpt lat="50.8121400" lon="4.1661949" />
+      <trkpt lat="50.8120658" lon="4.1661704" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147976636</name>
+    <desc>gemeente=Lennik, osm_way_id=147976636, highway=path, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8120658" lon="4.1661704" />
+      <trkpt lat="50.8120026" lon="4.1660904" />
+      <trkpt lat="50.8117307" lon="4.1658742" />
+      <trkpt lat="50.8114774" lon="4.1656455" />
+      <trkpt lat="50.8112342" lon="4.1654469" />
+      <trkpt lat="50.8111844" lon="4.1654351" />
+      <trkpt lat="50.8111203" lon="4.1654617" />
+      <trkpt lat="50.8106880" lon="4.1657029" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147988335</name>
+    <desc>gemeente=Lennik, osm_way_id=147988335, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8073088" lon="4.1545112" />
+      <trkpt lat="50.8073683" lon="4.1544105" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 149998874</name>
+    <desc>gemeente=Lennik, osm_way_id=149998874, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8212792" lon="4.1288400" />
+      <trkpt lat="50.8210086" lon="4.1286283" />
+      <trkpt lat="50.8207187" lon="4.1284411" />
+      <trkpt lat="50.8200977" lon="4.1280903" />
+      <trkpt lat="50.8199542" lon="4.1280125" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 149998876</name>
+    <desc>gemeente=Lennik, osm_way_id=149998876, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8225313" lon="4.1249775" />
+      <trkpt lat="50.8227920" lon="4.1251250" />
+      <trkpt lat="50.8229701" lon="4.1246292" />
+      <trkpt lat="50.8232255" lon="4.1244082" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 149998879</name>
+    <desc>gemeente=Lennik, osm_way_id=149998879, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8254971" lon="4.1252487" />
+      <trkpt lat="50.8243732" lon="4.1243580" />
+      <trkpt lat="50.8241734" lon="4.1243001" />
+      <trkpt lat="50.8239609" lon="4.1243394" />
+      <trkpt lat="50.8238340" lon="4.1244112" />
+      <trkpt lat="50.8238179" lon="4.1244111" />
+      <trkpt lat="50.8232255" lon="4.1244082" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 149998882</name>
+    <desc>gemeente=Lennik, osm_way_id=149998882, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8232255" lon="4.1244082" />
+      <trkpt lat="50.8229939" lon="4.1237414" />
+      <trkpt lat="50.8226759" lon="4.1230588" />
+      <trkpt lat="50.8224622" lon="4.1226334" />
+      <trkpt lat="50.8221778" lon="4.1221177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 149998884</name>
+    <desc>gemeente=Lennik, osm_way_id=149998884, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8221778" lon="4.1221177" />
+      <trkpt lat="50.8220161" lon="4.1218098" />
+      <trkpt lat="50.8219808" lon="4.1216577" />
+      <trkpt lat="50.8220310" lon="4.1209105" />
+      <trkpt lat="50.8220910" lon="4.1204753" />
+      <trkpt lat="50.8222677" lon="4.1200082" />
+      <trkpt lat="50.8223056" lon="4.1197648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 150205138</name>
+    <desc>gemeente=Lennik, osm_way_id=150205138, highway=track, surface=dirt, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8020746" lon="4.1430851" />
+      <trkpt lat="50.8019992" lon="4.1433389" />
+      <trkpt lat="50.8018729" lon="4.1436736" />
+      <trkpt lat="50.8017483" lon="4.1439452" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 150205139</name>
+    <desc>gemeente=Lennik, osm_way_id=150205139, highway=path, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8058096" lon="4.1330179" />
+      <trkpt lat="50.8058665" lon="4.1338460" />
+      <trkpt lat="50.8058784" lon="4.1340060" />
+      <trkpt lat="50.8056835" lon="4.1341571" />
+      <trkpt lat="50.8053445" lon="4.1348652" />
+      <trkpt lat="50.8052631" lon="4.1349188" />
+      <trkpt lat="50.8052730" lon="4.1351362" />
+      <trkpt lat="50.8048696" lon="4.1352649" />
+      <trkpt lat="50.8045396" lon="4.1355421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 150206263</name>
+    <desc>gemeente=Lennik, osm_way_id=150206263, highway=path, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8055794" lon="4.1668947" />
+      <trkpt lat="50.8059682" lon="4.1664616" />
+      <trkpt lat="50.8062801" lon="4.1664616" />
+      <trkpt lat="50.8065242" lon="4.1662256" />
+      <trkpt lat="50.8083003" lon="4.1654860" />
+      <trkpt lat="50.8083375" lon="4.1653808" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 153240648</name>
+    <desc>gemeente=Lennik, osm_way_id=153240648, highway=track, surface=dirt, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8017483" lon="4.1439452" />
+      <trkpt lat="50.8016966" lon="4.1440384" />
+      <trkpt lat="50.8015792" lon="4.1442131" />
+      <trkpt lat="50.8013601" lon="4.1443940" />
+      <trkpt lat="50.8013101" lon="4.1444353" />
+      <trkpt lat="50.8012471" lon="4.1445545" />
+      <trkpt lat="50.8011948" lon="4.1446928" />
+      <trkpt lat="50.8011543" lon="4.1449615" />
+      <trkpt lat="50.8011270" lon="4.1452293" />
+      <trkpt lat="50.8010294" lon="4.1455947" />
+      <trkpt lat="50.8008370" lon="4.1452845" />
+      <trkpt lat="50.8007396" lon="4.1451437" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 153240652</name>
+    <desc>gemeente=Lennik, osm_way_id=153240652, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7979436" lon="4.1381541" />
+      <trkpt lat="50.7980748" lon="4.1380221" />
+      <trkpt lat="50.7982270" lon="4.1378455" />
+      <trkpt lat="50.7984955" lon="4.1374676" />
+      <trkpt lat="50.7987882" lon="4.1369958" />
+      <trkpt lat="50.7991044" lon="4.1364450" />
+      <trkpt lat="50.7993690" lon="4.1359411" />
+      <trkpt lat="50.7995664" lon="4.1355509" />
+      <trkpt lat="50.7997202" lon="4.1352631" />
+      <trkpt lat="50.7997881" lon="4.1351211" />
+      <trkpt lat="50.7998084" lon="4.1350433" />
+      <trkpt lat="50.7998279" lon="4.1349346" />
+      <trkpt lat="50.7998318" lon="4.1348618" />
+      <trkpt lat="50.7998254" lon="4.1347881" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 153240668</name>
+    <desc>gemeente=Lennik, osm_way_id=153240668, highway=track, surface=dirt, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8017483" lon="4.1439452" />
+      <trkpt lat="50.8021179" lon="4.1444449" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 153240675</name>
+    <desc>gemeente=Lennik, osm_way_id=153240675, highway=track, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7987945" lon="4.1464152" />
+      <trkpt lat="50.7988659" lon="4.1463351" />
+      <trkpt lat="50.7989368" lon="4.1462194" />
+      <trkpt lat="50.7997764" lon="4.1445215" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 153240703</name>
+    <desc>gemeente=Lennik, osm_way_id=153240703, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7997881" lon="4.1351211" />
+      <trkpt lat="50.7998681" lon="4.1350797" />
+      <trkpt lat="50.7998893" lon="4.1350644" />
+      <trkpt lat="50.7999817" lon="4.1350334" />
+      <trkpt lat="50.8000340" lon="4.1350643" />
+      <trkpt lat="50.8001050" lon="4.1352854" />
+      <trkpt lat="50.8005747" lon="4.1369614" />
+      <trkpt lat="50.8008080" lon="4.1377730" />
+      <trkpt lat="50.8010822" lon="4.1386029" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 153240709</name>
+    <desc>gemeente=Lennik, osm_way_id=153240709, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8020746" lon="4.1430851" />
+      <trkpt lat="50.8021556" lon="4.1429126" />
+      <trkpt lat="50.8021557" lon="4.1425069" />
+      <trkpt lat="50.8020137" lon="4.1420905" />
+      <trkpt lat="50.8020142" lon="4.1417395" />
+      <trkpt lat="50.8020602" lon="4.1415811" />
+      <trkpt lat="50.8019890" lon="4.1404849" />
+      <trkpt lat="50.8019433" lon="4.1400623" />
+      <trkpt lat="50.8019114" lon="4.1399337" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ter Heidestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=158245391, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8181991" lon="4.1338086" />
+      <trkpt lat="50.8182027" lon="4.1338765" />
+      <trkpt lat="50.8182136" lon="4.1339231" />
+      <trkpt lat="50.8182466" lon="4.1339533" />
+      <trkpt lat="50.8184254" lon="4.1340499" />
+      <trkpt lat="50.8184985" lon="4.1341046" />
+      <trkpt lat="50.8185232" lon="4.1341517" />
+      <trkpt lat="50.8187226" lon="4.1341652" />
+      <trkpt lat="50.8191779" lon="4.1342772" />
+      <trkpt lat="50.8194452" lon="4.1343430" />
+      <trkpt lat="50.8197439" lon="4.1342611" />
+      <trkpt lat="50.8198468" lon="4.1342286" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hondenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=158245398, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8161977" lon="4.1405546" />
+      <trkpt lat="50.8161662" lon="4.1406254" />
+      <trkpt lat="50.8161406" lon="4.1406597" />
+      <trkpt lat="50.8160912" lon="4.1407036" />
+      <trkpt lat="50.8160424" lon="4.1407294" />
+      <trkpt lat="50.8156532" lon="4.1407557" />
+      <trkpt lat="50.8155733" lon="4.1407756" />
+      <trkpt lat="50.8155266" lon="4.1408188" />
+      <trkpt lat="50.8154336" lon="4.1410477" />
+      <trkpt lat="50.8153973" lon="4.1412728" />
+      <trkpt lat="50.8153682" lon="4.1415711" />
+      <trkpt lat="50.8153582" lon="4.1417795" />
+      <trkpt lat="50.8153622" lon="4.1421862" />
+      <trkpt lat="50.8153491" lon="4.1424882" />
+      <trkpt lat="50.8153026" lon="4.1428878" />
+      <trkpt lat="50.8152792" lon="4.1429762" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bree-Eikweg</name>
+    <desc>gemeente=Lennik, osm_way_id=160496883, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7880356" lon="4.1565736" />
+      <trkpt lat="50.7877161" lon="4.1554470" />
+      <trkpt lat="50.7875671" lon="4.1549456" />
+      <trkpt lat="50.7874448" lon="4.1543655" />
+      <trkpt lat="50.7872282" lon="4.1532863" />
+      <trkpt lat="50.7871118" lon="4.1524817" />
+      <trkpt lat="50.7870798" lon="4.1518036" />
+      <trkpt lat="50.7870887" lon="4.1510638" />
+      <trkpt lat="50.7871138" lon="4.1505547" />
+      <trkpt lat="50.7871093" lon="4.1502575" />
+      <trkpt lat="50.7870837" lon="4.1500726" />
+      <trkpt lat="50.7870487" lon="4.1498852" />
+      <trkpt lat="50.7869817" lon="4.1496983" />
+      <trkpt lat="50.7868696" lon="4.1495075" />
+      <trkpt lat="50.7865332" lon="4.1490183" />
+      <trkpt lat="50.7860665" lon="4.1484346" />
+      <trkpt lat="50.7858847" lon="4.1482346" />
+      <trkpt lat="50.7857020" lon="4.1480546" />
+      <trkpt lat="50.7855312" lon="4.1478362" />
+      <trkpt lat="50.7854080" lon="4.1476331" />
+      <trkpt lat="50.7853416" lon="4.1475020" />
+      <trkpt lat="50.7853059" lon="4.1473972" />
+      <trkpt lat="50.7852907" lon="4.1472822" />
+      <trkpt lat="50.7852835" lon="4.1471115" />
+      <trkpt lat="50.7852930" lon="4.1469349" />
+      <trkpt lat="50.7853072" lon="4.1467829" />
+      <trkpt lat="50.7853319" lon="4.1466011" />
+      <trkpt lat="50.7853579" lon="4.1465169" />
+      <trkpt lat="50.7853892" lon="4.1464518" />
+      <trkpt lat="50.7855818" lon="4.1462280" />
+      <trkpt lat="50.7856851" lon="4.1460904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bree-Eik</name>
+    <desc>gemeente=Lennik, osm_way_id=160499436, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7836960" lon="4.1460122" />
+      <trkpt lat="50.7833310" lon="4.1463541" />
+      <trkpt lat="50.7823845" lon="4.1471283" />
+      <trkpt lat="50.7822909" lon="4.1471892" />
+      <trkpt lat="50.7821858" lon="4.1472240" />
+      <trkpt lat="50.7820491" lon="4.1472194" />
+      <trkpt lat="50.7818688" lon="4.1471964" />
+      <trkpt lat="50.7814525" lon="4.1471611" />
+      <trkpt lat="50.7811944" lon="4.1471435" />
+      <trkpt lat="50.7810846" lon="4.1471436" />
+      <trkpt lat="50.7810231" lon="4.1471634" />
+      <trkpt lat="50.7809663" lon="4.1472089" />
+      <trkpt lat="50.7807552" lon="4.1475093" />
+      <trkpt lat="50.7805538" lon="4.1478123" />
+      <trkpt lat="50.7803393" lon="4.1481910" />
+      <trkpt lat="50.7801353" lon="4.1485810" />
+      <trkpt lat="50.7795074" lon="4.1498313" />
+      <trkpt lat="50.7793660" lon="4.1501754" />
+      <trkpt lat="50.7788563" lon="4.1513816" />
+      <trkpt lat="50.7787564" lon="4.1516473" />
+      <trkpt lat="50.7786329" lon="4.1520043" />
+      <trkpt lat="50.7785178" lon="4.1523743" />
+      <trkpt lat="50.7784649" lon="4.1525440" />
+      <trkpt lat="50.7784207" lon="4.1527239" />
+      <trkpt lat="50.7783820" lon="4.1529149" />
+      <trkpt lat="50.7783395" lon="4.1530759" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=160499444, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7832570" lon="4.1385560" />
+      <trkpt lat="50.7835158" lon="4.1388126" />
+      <trkpt lat="50.7836417" lon="4.1389902" />
+      <trkpt lat="50.7837359" lon="4.1392283" />
+      <trkpt lat="50.7838336" lon="4.1394514" />
+      <trkpt lat="50.7841049" lon="4.1399321" />
+      <trkpt lat="50.7846259" lon="4.1406445" />
+      <trkpt lat="50.7852825" lon="4.1415028" />
+      <trkpt lat="50.7855383" lon="4.1419307" />
+      <trkpt lat="50.7858510" lon="4.1425334" />
+      <trkpt lat="50.7862271" lon="4.1432181" />
+      <trkpt lat="50.7863681" lon="4.1434952" />
+      <trkpt lat="50.7865001" lon="4.1438136" />
+      <trkpt lat="50.7867453" lon="4.1443468" />
+      <trkpt lat="50.7868175" lon="4.1445149" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Winnepenninckxstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=160499445, highway=track, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7832176" lon="4.1385125" />
+      <trkpt lat="50.7832333" lon="4.1385319" />
+      <trkpt lat="50.7832570" lon="4.1385560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 170436877</name>
+    <desc>gemeente=Lennik, osm_way_id=170436877, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8081875" lon="4.1408898" />
+      <trkpt lat="50.8080852" lon="4.1410933" />
+      <trkpt lat="50.8080546" lon="4.1411403" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 170565058</name>
+    <desc>gemeente=Lennik, osm_way_id=170565058, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8151555" lon="4.1500393" />
+      <trkpt lat="50.8151922" lon="4.1503589" />
+      <trkpt lat="50.8152281" lon="4.1506994" />
+      <trkpt lat="50.8153750" lon="4.1521754" />
+      <trkpt lat="50.8154604" lon="4.1531594" />
+      <trkpt lat="50.8155082" lon="4.1540514" />
+      <trkpt lat="50.8155316" lon="4.1547747" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 171650663</name>
+    <desc>gemeente=Lennik, osm_way_id=171650663, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8278223" lon="4.1852906" />
+      <trkpt lat="50.8276932" lon="4.1860762" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 177145578</name>
+    <desc>gemeente=Lennik, osm_way_id=177145578, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7848487" lon="4.1622542" />
+      <trkpt lat="50.7849987" lon="4.1621332" />
+      <trkpt lat="50.7852403" lon="4.1620408" />
+      <trkpt lat="50.7862283" lon="4.1617619" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 214140565</name>
+    <desc>gemeente=Lennik, osm_way_id=214140565, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7961794" lon="4.1985945" />
+      <trkpt lat="50.7952541" lon="4.1983239" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 217849545</name>
+    <desc>gemeente=Lennik, osm_way_id=217849545, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8328194" lon="4.1796124" />
+      <trkpt lat="50.8326842" lon="4.1795026" />
+      <trkpt lat="50.8323128" lon="4.1790513" />
+      <trkpt lat="50.8318757" lon="4.1785343" />
+      <trkpt lat="50.8317108" lon="4.1783496" />
+      <trkpt lat="50.8316777" lon="4.1783127" />
+      <trkpt lat="50.8316365" lon="4.1782398" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 225408685</name>
+    <desc>gemeente=Lennik, osm_way_id=225408685, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8026048" lon="4.1894215" />
+      <trkpt lat="50.8023183" lon="4.1892820" />
+      <trkpt lat="50.8018504" lon="4.1889736" />
+      <trkpt lat="50.8017962" lon="4.1889280" />
+      <trkpt lat="50.8017526" lon="4.1888895" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 225408689</name>
+    <desc>gemeente=Lennik, osm_way_id=225408689, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8055000" lon="4.1893115" />
+      <trkpt lat="50.8054440" lon="4.1892257" />
+      <trkpt lat="50.8046041" lon="4.1873869" />
+      <trkpt lat="50.8045889" lon="4.1873279" />
+      <trkpt lat="50.8045863" lon="4.1872372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236310692</name>
+    <desc>gemeente=Lennik, osm_way_id=236310692, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8340280" lon="4.1563565" />
+      <trkpt lat="50.8341627" lon="4.1565926" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236316155</name>
+    <desc>gemeente=Lennik, osm_way_id=236316155, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8258927" lon="4.1590923" />
+      <trkpt lat="50.8253076" lon="4.1598399" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236316156</name>
+    <desc>gemeente=Lennik, osm_way_id=236316156, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8265535" lon="4.1497529" />
+      <trkpt lat="50.8263298" lon="4.1498601" />
+      <trkpt lat="50.8262214" lon="4.1498601" />
+      <trkpt lat="50.8260587" lon="4.1497904" />
+      <trkpt lat="50.8259469" lon="4.1497421" />
+      <trkpt lat="50.8256894" lon="4.1497636" />
+      <trkpt lat="50.8256487" lon="4.1496670" />
+      <trkpt lat="50.8255381" lon="4.1496128" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236610154</name>
+    <desc>gemeente=Lennik, osm_way_id=236610154, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8352954" lon="4.1514487" />
+      <trkpt lat="50.8357526" lon="4.1516981" />
+      <trkpt lat="50.8362134" lon="4.1522191" />
+      <trkpt lat="50.8366799" lon="4.1527650" />
+      <trkpt lat="50.8368150" lon="4.1529014" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236619553</name>
+    <desc>gemeente=Lennik, osm_way_id=236619553, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8385474" lon="4.1447479" />
+      <trkpt lat="50.8385110" lon="4.1448517" />
+      <trkpt lat="50.8384266" lon="4.1453635" />
+      <trkpt lat="50.8383098" lon="4.1460877" />
+      <trkpt lat="50.8383001" lon="4.1461475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 236619574</name>
+    <desc>gemeente=Lennik, osm_way_id=236619574, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8363081" lon="4.1423446" />
+      <trkpt lat="50.8366841" lon="4.1421568" />
+      <trkpt lat="50.8371415" lon="4.1419101" />
+      <trkpt lat="50.8374362" lon="4.1417384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 246346758</name>
+    <desc>gemeente=Lennik, osm_way_id=246346758, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8334979" lon="4.1350918" />
+      <trkpt lat="50.8335814" lon="4.1357348" />
+      <trkpt lat="50.8336287" lon="4.1366608" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 259186860</name>
+    <desc>gemeente=Lennik, osm_way_id=259186860, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8235774" lon="4.1960307" />
+      <trkpt lat="50.8247252" lon="4.1961747" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 262378492</name>
+    <desc>gemeente=Lennik, osm_way_id=262378492, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8063309" lon="4.1548229" />
+      <trkpt lat="50.8063306" lon="4.1547854" />
+      <trkpt lat="50.8063245" lon="4.1546373" />
+      <trkpt lat="50.8063333" lon="4.1545563" />
+      <trkpt lat="50.8063441" lon="4.1544608" />
+      <trkpt lat="50.8063604" lon="4.1543960" />
+      <trkpt lat="50.8064411" lon="4.1540955" />
+      <trkpt lat="50.8064521" lon="4.1540699" />
+      <trkpt lat="50.8064670" lon="4.1540652" />
+      <trkpt lat="50.8065158" lon="4.1540681" />
+      <trkpt lat="50.8066096" lon="4.1540756" />
+      <trkpt lat="50.8066019" lon="4.1541060" />
+      <trkpt lat="50.8065255" lon="4.1547211" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 262982792</name>
+    <desc>gemeente=Lennik, osm_way_id=262982792, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8152833" lon="4.1676145" />
+      <trkpt lat="50.8160662" lon="4.1692013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 262982793</name>
+    <desc>gemeente=Lennik, osm_way_id=262982793, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8178581" lon="4.1774500" />
+      <trkpt lat="50.8178862" lon="4.1775520" />
+      <trkpt lat="50.8179068" lon="4.1776143" />
+      <trkpt lat="50.8179785" lon="4.1779301" />
+      <trkpt lat="50.8180263" lon="4.1782098" />
+      <trkpt lat="50.8180308" lon="4.1783842" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 263933798</name>
+    <desc>gemeente=Lennik, osm_way_id=263933798, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7930975" lon="4.1669563" />
+      <trkpt lat="50.7929917" lon="4.1672143" />
+      <trkpt lat="50.7929183" lon="4.1674215" />
+      <trkpt lat="50.7928072" lon="4.1677228" />
+      <trkpt lat="50.7926644" lon="4.1681120" />
+      <trkpt lat="50.7924521" lon="4.1683536" />
+      <trkpt lat="50.7923172" lon="4.1685043" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 265247512</name>
+    <desc>gemeente=Lennik, osm_way_id=265247512, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8186289" lon="4.2029902" />
+      <trkpt lat="50.8181925" lon="4.2022694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 267699044</name>
+    <desc>gemeente=Lennik, osm_way_id=267699044, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8203275" lon="4.1448535" />
+      <trkpt lat="50.8202951" lon="4.1449773" />
+      <trkpt lat="50.8202450" lon="4.1452967" />
+      <trkpt lat="50.8201905" lon="4.1456211" />
+      <trkpt lat="50.8201244" lon="4.1459911" />
+      <trkpt lat="50.8200859" lon="4.1462057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 270078679</name>
+    <desc>gemeente=Lennik, osm_way_id=270078679, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7944449" lon="4.1799992" />
+      <trkpt lat="50.7922248" lon="4.1808804" />
+      <trkpt lat="50.7927799" lon="4.1842574" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 273432341</name>
+    <desc>gemeente=Lennik, osm_way_id=273432341, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7978972" lon="4.1814521" />
+      <trkpt lat="50.7978415" lon="4.1814703" />
+      <trkpt lat="50.7977495" lon="4.1814648" />
+      <trkpt lat="50.7976161" lon="4.1814175" />
+      <trkpt lat="50.7975057" lon="4.1813702" />
+      <trkpt lat="50.7973711" lon="4.1813738" />
+      <trkpt lat="50.7970262" lon="4.1814775" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 289023926</name>
+    <desc>gemeente=Lennik, osm_way_id=289023926, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8093985" lon="4.2097028" />
+      <trkpt lat="50.8092817" lon="4.2092106" />
+      <trkpt lat="50.8091813" lon="4.2086974" />
+      <trkpt lat="50.8091247" lon="4.2084188" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwarte Molenstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=293394700, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7858709" lon="4.1868225" />
+      <trkpt lat="50.7859753" lon="4.1874792" />
+      <trkpt lat="50.7859960" lon="4.1878395" />
+      <trkpt lat="50.7859979" lon="4.1883137" />
+      <trkpt lat="50.7860434" lon="4.1887934" />
+      <trkpt lat="50.7861417" lon="4.1892287" />
+      <trkpt lat="50.7862673" lon="4.1897449" />
+      <trkpt lat="50.7865712" lon="4.1908865" />
+      <trkpt lat="50.7870649" lon="4.1924486" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Donkerstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=327147902, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8000650" lon="4.1889741" />
+      <trkpt lat="50.7999527" lon="4.1887051" />
+      <trkpt lat="50.7998559" lon="4.1885060" />
+      <trkpt lat="50.7998025" lon="4.1884095" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groeneweg</name>
+    <desc>gemeente=Lennik, osm_way_id=327147907, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8070828" lon="4.1982541" />
+      <trkpt lat="50.8071051" lon="4.1982512" />
+      <trkpt lat="50.8075795" lon="4.1981935" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 329335879</name>
+    <desc>gemeente=Lennik, osm_way_id=329335879, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8121434" lon="4.1667029" />
+      <trkpt lat="50.8121305" lon="4.1666322" />
+      <trkpt lat="50.8121090" lon="4.1665160" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 329335880</name>
+    <desc>gemeente=Lennik, osm_way_id=329335880, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8120658" lon="4.1661704" />
+      <trkpt lat="50.8120903" lon="4.1664146" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kattenbos</name>
+    <desc>gemeente=Lennik, osm_way_id=347650106, highway=track, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8288914" lon="4.1526651" />
+      <trkpt lat="50.8286619" lon="4.1526683" />
+      <trkpt lat="50.8283964" lon="4.1526294" />
+      <trkpt lat="50.8281943" lon="4.1526081" />
+      <trkpt lat="50.8280108" lon="4.1525719" />
+      <trkpt lat="50.8278107" lon="4.1525030" />
+      <trkpt lat="50.8277058" lon="4.1524284" />
+      <trkpt lat="50.8273495" lon="4.1522130" />
+      <trkpt lat="50.8269096" lon="4.1519502" />
+      <trkpt lat="50.8267336" lon="4.1517018" />
+      <trkpt lat="50.8265923" lon="4.1515463" />
+      <trkpt lat="50.8262877" lon="4.1512770" />
+      <trkpt lat="50.8262103" lon="4.1510832" />
+      <trkpt lat="50.8260932" lon="4.1508880" />
+      <trkpt lat="50.8258509" lon="4.1505950" />
+      <trkpt lat="50.8257458" lon="4.1502518" />
+      <trkpt lat="50.8255381" lon="4.1496128" />
+      <trkpt lat="50.8253700" lon="4.1490958" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 347650110</name>
+    <desc>gemeente=Lennik, osm_way_id=347650110, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8325494" lon="4.1507684" />
+      <trkpt lat="50.8327872" lon="4.1513488" />
+      <trkpt lat="50.8328610" lon="4.1516710" />
+      <trkpt lat="50.8329337" lon="4.1520535" />
+      <trkpt lat="50.8329611" lon="4.1524291" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groenenberg</name>
+    <desc>gemeente=Lennik, osm_way_id=364499695, highway=track, surface=compacted, tracktype=grade2, mtb:scale=0, bicycle=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8031394" lon="4.1981723" />
+      <trkpt lat="50.8031911" lon="4.1983834" />
+      <trkpt lat="50.8033022" lon="4.1988344" />
+      <trkpt lat="50.8035401" lon="4.1997434" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groeneweg</name>
+    <desc>gemeente=Lennik, osm_way_id=364499697, highway=track, surface=compacted, tracktype=grade2, mtb:scale=0, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8035401" lon="4.1997434" />
+      <trkpt lat="50.8038372" lon="4.2008813" />
+      <trkpt lat="50.8038716" lon="4.2010170" />
+      <trkpt lat="50.8040061" lon="4.2013313" />
+      <trkpt lat="50.8042327" lon="4.2018132" />
+      <trkpt lat="50.8046226" lon="4.2026354" />
+      <trkpt lat="50.8048800" lon="4.2031862" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 364570053</name>
+    <desc>gemeente=Lennik, osm_way_id=364570053, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8240423" lon="4.1265820" />
+      <trkpt lat="50.8245199" lon="4.1271630" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 366029691</name>
+    <desc>gemeente=Lennik, osm_way_id=366029691, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8275912" lon="4.1316392" />
+      <trkpt lat="50.8274044" lon="4.1310572" />
+      <trkpt lat="50.8264775" lon="4.1283130" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404703407</name>
+    <desc>gemeente=Lennik, osm_way_id=404703407, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7999999" lon="4.1900732" />
+      <trkpt lat="50.8002918" lon="4.1900871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 406480094</name>
+    <desc>gemeente=Lennik, osm_way_id=406480094, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8254971" lon="4.1252487" />
+      <trkpt lat="50.8249967" lon="4.1257287" />
+      <trkpt lat="50.8245290" lon="4.1271368" />
+      <trkpt lat="50.8245199" lon="4.1271630" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 411963251</name>
+    <desc>gemeente=Lennik, osm_way_id=411963251, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8212792" lon="4.1288400" />
+      <trkpt lat="50.8212127" lon="4.1290265" />
+      <trkpt lat="50.8211229" lon="4.1293376" />
+      <trkpt lat="50.8210382" lon="4.1296327" />
+      <trkpt lat="50.8210162" lon="4.1297507" />
+      <trkpt lat="50.8209721" lon="4.1300243" />
+      <trkpt lat="50.8209264" lon="4.1302925" />
+      <trkpt lat="50.8208993" lon="4.1304212" />
+      <trkpt lat="50.8208891" lon="4.1306304" />
+      <trkpt lat="50.8209213" lon="4.1307458" />
+      <trkpt lat="50.8210382" lon="4.1307270" />
+      <trkpt lat="50.8211229" lon="4.1307324" />
+      <trkpt lat="50.8211636" lon="4.1307404" />
+      <trkpt lat="50.8211687" lon="4.1307914" />
+      <trkpt lat="50.8211738" lon="4.1309684" />
+      <trkpt lat="50.8211656" lon="4.1310663" />
+      <trkpt lat="50.8211687" lon="4.1311937" />
+      <trkpt lat="50.8211546" lon="4.1313174" />
+      <trkpt lat="50.8211270" lon="4.1313624" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 412027439</name>
+    <desc>gemeente=Lennik, osm_way_id=412027439, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8162300" lon="4.1260875" />
+      <trkpt lat="50.8155142" lon="4.1255481" />
+      <trkpt lat="50.8149987" lon="4.1247048" />
+      <trkpt lat="50.8144974" lon="4.1242178" />
+      <trkpt lat="50.8140700" lon="4.1238036" />
+      <trkpt lat="50.8136497" lon="4.1231706" />
+      <trkpt lat="50.8130531" lon="4.1226449" />
+      <trkpt lat="50.8122332" lon="4.1214932" />
+      <trkpt lat="50.8118061" lon="4.1210211" />
+      <trkpt lat="50.8112770" lon="4.1207888" />
+      <trkpt lat="50.8111349" lon="4.1205490" />
+      <trkpt lat="50.8109858" lon="4.1198195" />
+      <trkpt lat="50.8107011" lon="4.1192079" />
+      <trkpt lat="50.8105162" lon="4.1189210" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 412044497</name>
+    <desc>gemeente=Lennik, osm_way_id=412044497, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8283127" lon="4.1248032" />
+      <trkpt lat="50.8279701" lon="4.1249835" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 412123766</name>
+    <desc>gemeente=Lennik, osm_way_id=412123766, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8265182" lon="4.1228591" />
+      <trkpt lat="50.8262784" lon="4.1234166" />
+      <trkpt lat="50.8261516" lon="4.1237954" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 412123767</name>
+    <desc>gemeente=Lennik, osm_way_id=412123767, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8261516" lon="4.1237954" />
+      <trkpt lat="50.8258032" lon="4.1245404" />
+      <trkpt lat="50.8254971" lon="4.1252487" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414817692</name>
+    <desc>gemeente=Lennik, osm_way_id=414817692, highway=track, surface=ground, tracktype=grade5, smoothness=very_bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8307331" lon="4.1261978" />
+      <trkpt lat="50.8307297" lon="4.1266632" />
+      <trkpt lat="50.8307602" lon="4.1272975" />
+      <trkpt lat="50.8307500" lon="4.1279734" />
+      <trkpt lat="50.8307466" lon="4.1283272" />
+      <trkpt lat="50.8307195" lon="4.1287295" />
+      <trkpt lat="50.8306856" lon="4.1289173" />
+      <trkpt lat="50.8305569" lon="4.1294591" />
+      <trkpt lat="50.8305202" lon="4.1296060" />
+      <trkpt lat="50.8305162" lon="4.1297863" />
+      <trkpt lat="50.8305298" lon="4.1303442" />
+      <trkpt lat="50.8306133" lon="4.1322349" />
+      <trkpt lat="50.8306125" lon="4.1324339" />
+      <trkpt lat="50.8306297" lon="4.1325020" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414818409</name>
+    <desc>gemeente=Lennik, osm_way_id=414818409, highway=track, tracktype=grade5, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.8306297" lon="4.1325020" />
+      <trkpt lat="50.8303821" lon="4.1325505" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414821388</name>
+    <desc>gemeente=Lennik, osm_way_id=414821388, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8279701" lon="4.1249835" />
+      <trkpt lat="50.8275928" lon="4.1252293" />
+      <trkpt lat="50.8272605" lon="4.1252221" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414822682</name>
+    <desc>gemeente=Lennik, osm_way_id=414822682, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8245199" lon="4.1271630" />
+      <trkpt lat="50.8238987" lon="4.1289500" />
+      <trkpt lat="50.8243144" lon="4.1297945" />
+      <trkpt lat="50.8246687" lon="4.1304377" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ter Heidestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=414824373, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8208277" lon="4.1336200" />
+      <trkpt lat="50.8208632" lon="4.1336301" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ter Heidestraat</name>
+    <desc>gemeente=Lennik, osm_way_id=414824374, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8198468" lon="4.1342286" />
+      <trkpt lat="50.8206017" lon="4.1338344" />
+      <trkpt lat="50.8206956" lon="4.1337453" />
+      <trkpt lat="50.8208277" lon="4.1336200" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414826692</name>
+    <desc>gemeente=Lennik, osm_way_id=414826692, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8061085" lon="4.1332843" />
+      <trkpt lat="50.8061323" lon="4.1329718" />
+      <trkpt lat="50.8062069" lon="4.1322073" />
+      <trkpt lat="50.8062626" lon="4.1316584" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414827938</name>
+    <desc>gemeente=Lennik, osm_way_id=414827938, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8118186" lon="4.1405807" />
+      <trkpt lat="50.8113583" lon="4.1397681" />
+      <trkpt lat="50.8111741" lon="4.1393583" />
+      <trkpt lat="50.8108291" lon="4.1385977" />
+      <trkpt lat="50.8106022" lon="4.1380886" />
+      <trkpt lat="50.8105615" lon="4.1380148" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414828122</name>
+    <desc>gemeente=Lennik, osm_way_id=414828122, highway=path, surface=grass, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8119781" lon="4.1430188" />
+      <trkpt lat="50.8119303" lon="4.1430579" />
+      <trkpt lat="50.8118045" lon="4.1432168" />
+      <trkpt lat="50.8116198" lon="4.1434656" />
+      <trkpt lat="50.8113694" lon="4.1438189" />
+      <trkpt lat="50.8111681" lon="4.1441066" />
+      <trkpt lat="50.8109685" lon="4.1444177" />
+      <trkpt lat="50.8106935" lon="4.1447959" />
+      <trkpt lat="50.8104905" lon="4.1450958" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414829587</name>
+    <desc>gemeente=Lennik, osm_way_id=414829587, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8118379" lon="4.1450294" />
+      <trkpt lat="50.8121006" lon="4.1456216" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414829588</name>
+    <desc>gemeente=Lennik, osm_way_id=414829588, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8121006" lon="4.1456216" />
+      <trkpt lat="50.8125398" lon="4.1466115" />
+      <trkpt lat="50.8126885" lon="4.1469651" />
+      <trkpt lat="50.8127595" lon="4.1473782" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414830393</name>
+    <desc>gemeente=Lennik, osm_way_id=414830393, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8127595" lon="4.1473782" />
+      <trkpt lat="50.8129058" lon="4.1475917" />
+      <trkpt lat="50.8129193" lon="4.1482087" />
+      <trkpt lat="50.8129958" lon="4.1487238" />
+      <trkpt lat="50.8130831" lon="4.1489582" />
+      <trkpt lat="50.8131177" lon="4.1492022" />
+      <trkpt lat="50.8131188" lon="4.1493807" />
+      <trkpt lat="50.8131099" lon="4.1495377" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414837005</name>
+    <desc>gemeente=Lennik, osm_way_id=414837005, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8280963" lon="4.1451793" />
+      <trkpt lat="50.8283817" lon="4.1449623" />
+      <trkpt lat="50.8285816" lon="4.1448174" />
+      <trkpt lat="50.8289611" lon="4.1443172" />
+      <trkpt lat="50.8290675" lon="4.1441175" />
+      <trkpt lat="50.8293217" lon="4.1435297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414840914</name>
+    <desc>gemeente=Lennik, osm_way_id=414840914, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8324283" lon="4.1508532" />
+      <trkpt lat="50.8317789" lon="4.1512913" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 414841070</name>
+    <desc>gemeente=Lennik, osm_way_id=414841070, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8328775" lon="4.1459684" />
+      <trkpt lat="50.8325345" lon="4.1473244" />
+      <trkpt lat="50.8323692" lon="4.1479781" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 441693357</name>
+    <desc>gemeente=Lennik, osm_way_id=441693357, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8030193" lon="4.1564863" />
+      <trkpt lat="50.8031467" lon="4.1576454" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 441695879</name>
+    <desc>gemeente=Lennik, osm_way_id=441695879, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7937542" lon="4.2023320" />
+      <trkpt lat="50.7936483" lon="4.2024747" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472359268</name>
+    <desc>gemeente=Lennik, osm_way_id=472359268, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8111992" lon="4.1695797" />
+      <trkpt lat="50.8113935" lon="4.1694911" />
+      <trkpt lat="50.8118036" lon="4.1692953" />
+      <trkpt lat="50.8117947" lon="4.1692067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472359443</name>
+    <desc>gemeente=Lennik, osm_way_id=472359443, highway=path, surface=ground, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8151837" lon="4.1716760" />
+      <trkpt lat="50.8151723" lon="4.1716568" />
+      <trkpt lat="50.8151551" lon="4.1715844" />
+      <trkpt lat="50.8151407" lon="4.1715215" />
+      <trkpt lat="50.8150586" lon="4.1711513" />
+      <trkpt lat="50.8149049" lon="4.1705190" />
+      <trkpt lat="50.8148720" lon="4.1703800" />
+      <trkpt lat="50.8147654" lon="4.1699175" />
+      <trkpt lat="50.8146154" lon="4.1692657" />
+      <trkpt lat="50.8145964" lon="4.1691531" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472360392</name>
+    <desc>gemeente=Lennik, osm_way_id=472360392, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8287997" lon="4.1221813" />
+      <trkpt lat="50.8290266" lon="4.1231662" />
+      <trkpt lat="50.8290242" lon="4.1236051" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472360395</name>
+    <desc>gemeente=Lennik, osm_way_id=472360395, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8281417" lon="4.1259551" />
+      <trkpt lat="50.8282177" lon="4.1260345" />
+      <trkpt lat="50.8285146" lon="4.1263590" />
+      <trkpt lat="50.8286713" lon="4.1265332" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 472361331</name>
+    <desc>gemeente=Lennik, osm_way_id=472361331, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8352180" lon="4.1328781" />
+      <trkpt lat="50.8352874" lon="4.1328463" />
+      <trkpt lat="50.8365405" lon="4.1321409" />
+      <trkpt lat="50.8366388" lon="4.1321194" />
+      <trkpt lat="50.8368285" lon="4.1324681" />
+      <trkpt lat="50.8369640" lon="4.1332138" />
+      <trkpt lat="50.8370224" lon="4.1332004" />
+      <trkpt lat="50.8372037" lon="4.1331306" />
+      <trkpt lat="50.8373036" lon="4.1330877" />
+      <trkpt lat="50.8373769" lon="4.1331178" />
+      <trkpt lat="50.8373922" lon="4.1333592" />
+      <trkpt lat="50.8373324" lon="4.1341981" />
+      <trkpt lat="50.8372833" lon="4.1343993" />
+      <trkpt lat="50.8372748" lon="4.1345093" />
+      <trkpt lat="50.8373256" lon="4.1345736" />
+      <trkpt lat="50.8374882" lon="4.1345602" />
+      <trkpt lat="50.8375327" lon="4.1345629" />
+      <trkpt lat="50.8376267" lon="4.1345978" />
+      <trkpt lat="50.8376614" lon="4.1346085" />
+      <trkpt lat="50.8378020" lon="4.1345991" />
+      <trkpt lat="50.8378650" lon="4.1345291" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 474128793</name>
+    <desc>gemeente=Lennik, osm_way_id=474128793, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8190719" lon="4.1914646" />
+      <trkpt lat="50.8184856" lon="4.1919421" />
+      <trkpt lat="50.8184100" lon="4.1920335" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 493725413</name>
+    <desc>gemeente=Lennik, osm_way_id=493725413, highway=track, surface=grass, tracktype=grade5, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.8194530" lon="4.1605080" />
+      <trkpt lat="50.8195266" lon="4.1606215" />
+      <trkpt lat="50.8196308" lon="4.1608822" />
+      <trkpt lat="50.8198868" lon="4.1614774" />
+      <trkpt lat="50.8199376" lon="4.1616373" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 527822767</name>
+    <desc>gemeente=Lennik, osm_way_id=527822767, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8125197" lon="4.1323197" />
+      <trkpt lat="50.8124720" lon="4.1321924" />
+      <trkpt lat="50.8098975" lon="4.1310954" />
+      <trkpt lat="50.8098162" lon="4.1310471" />
+      <trkpt lat="50.8099314" lon="4.1306609" />
+      <trkpt lat="50.8093026" lon="4.1296390" />
+      <trkpt lat="50.8093248" lon="4.1296036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dorp</name>
+    <desc>gemeente=Lennik, osm_way_id=528105923, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8119407" lon="4.1675279" />
+      <trkpt lat="50.8119563" lon="4.1677229" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 529923876</name>
+    <desc>gemeente=Lennik, osm_way_id=529923876, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7967411" lon="4.1566863" />
+      <trkpt lat="50.7967357" lon="4.1566217" />
+      <trkpt lat="50.7970985" lon="4.1557485" />
+      <trkpt lat="50.7972722" lon="4.1553027" />
+      <trkpt lat="50.7975482" lon="4.1554768" />
+      <trkpt lat="50.7980952" lon="4.1558341" />
+      <trkpt lat="50.7984678" lon="4.1545686" />
+      <trkpt lat="50.7984808" lon="4.1545126" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Slagvijver</name>
+    <desc>gemeente=Lennik, osm_way_id=531218648, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8052715" lon="4.1611909" />
+      <trkpt lat="50.8052585" lon="4.1606075" />
+      <trkpt lat="50.8052541" lon="4.1604777" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Slagvijver</name>
+    <desc>gemeente=Lennik, osm_way_id=531218663, highway=unclassified, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8058497" lon="4.1706387" />
+      <trkpt lat="50.8058297" lon="4.1705398" />
+      <trkpt lat="50.8057963" lon="4.1702739" />
+      <trkpt lat="50.8057884" lon="4.1701616" />
+      <trkpt lat="50.8057934" lon="4.1698956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Slagvijver</name>
+    <desc>gemeente=Lennik, osm_way_id=531218664, highway=unclassified, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8059478" lon="4.1709468" />
+      <trkpt lat="50.8058676" lon="4.1707276" />
+      <trkpt lat="50.8058497" lon="4.1706387" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Slagvijver</name>
+    <desc>gemeente=Lennik, osm_way_id=531218665, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8060489" lon="4.1713860" />
+      <trkpt lat="50.8060045" lon="4.1711878" />
+      <trkpt lat="50.8059478" lon="4.1709468" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 531660278</name>
+    <desc>gemeente=Lennik, osm_way_id=531660278, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.8072857" lon="4.1546577" />
+      <trkpt lat="50.8073438" lon="4.1545673" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 536039403</name>
+    <desc>gemeente=Lennik, osm_way_id=536039403, highway=track, surface=grass, tracktype=grade5, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8140926" lon="4.1406246" />
+      <trkpt lat="50.8140748" lon="4.1411275" />
+      <trkpt lat="50.8140803" lon="4.1413274" />
+      <trkpt lat="50.8140930" lon="4.1414628" />
+      <trkpt lat="50.8141735" lon="4.1418692" />
+      <trkpt lat="50.8142061" lon="4.1420542" />
+      <trkpt lat="50.8142133" lon="4.1421347" />
+      <trkpt lat="50.8142125" lon="4.1422179" />
+      <trkpt lat="50.8142082" lon="4.1424257" />
+      <trkpt lat="50.8141965" lon="4.1429159" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 540004313</name>
+    <desc>gemeente=Lennik, osm_way_id=540004313, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8397220" lon="4.1387652" />
+      <trkpt lat="50.8397805" lon="4.1386619" />
+      <trkpt lat="50.8398118" lon="4.1384849" />
+      <trkpt lat="50.8398592" lon="4.1380906" />
+      <trkpt lat="50.8399947" lon="4.1371074" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 542757454</name>
+    <desc>gemeente=Lennik, osm_way_id=542757454, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8273604" lon="4.1999125" />
+      <trkpt lat="50.8273052" lon="4.1992970" />
+      <trkpt lat="50.8272513" lon="4.1986081" />
+      <trkpt lat="50.8271476" lon="4.1977616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 542757455</name>
+    <desc>gemeente=Lennik, osm_way_id=542757455, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8273907" lon="4.1971072" />
+      <trkpt lat="50.8273807" lon="4.1977154" />
+      <trkpt lat="50.8271476" lon="4.1977616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 548839072</name>
+    <desc>gemeente=Lennik, osm_way_id=548839072, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8260982" lon="4.1132875" />
+      <trkpt lat="50.8261486" lon="4.1122957" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552649174</name>
+    <desc>gemeente=Lennik, osm_way_id=552649174, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8278907" lon="4.1635117" />
+      <trkpt lat="50.8282969" lon="4.1630942" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552649175</name>
+    <desc>gemeente=Lennik, osm_way_id=552649175, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8282969" lon="4.1630942" />
+      <trkpt lat="50.8283951" lon="4.1630083" />
+      <trkpt lat="50.8287814" lon="4.1636199" />
+      <trkpt lat="50.8308923" lon="4.1629171" />
+      <trkpt lat="50.8311329" lon="4.1628259" />
+      <trkpt lat="50.8314310" lon="4.1637486" />
+      <trkpt lat="50.8318512" lon="4.1638184" />
+      <trkpt lat="50.8320951" lon="4.1639578" />
+      <trkpt lat="50.8322441" lon="4.1640735" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552649176</name>
+    <desc>gemeente=Lennik, osm_way_id=552649176, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8278011" lon="4.1911312" />
+      <trkpt lat="50.8277442" lon="4.1919488" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552649459</name>
+    <desc>gemeente=Lennik, osm_way_id=552649459, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8326270" lon="4.1657925" />
+      <trkpt lat="50.8314954" lon="4.1667366" />
+      <trkpt lat="50.8312803" lon="4.1671336" />
+      <trkpt lat="50.8310922" lon="4.1675895" />
+      <trkpt lat="50.8309859" lon="4.1678125" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565449404</name>
+    <desc>gemeente=Lennik, osm_way_id=565449404, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7861041" lon="4.1815886" />
+      <trkpt lat="50.7870077" lon="4.1808021" />
+      <trkpt lat="50.7872417" lon="4.1805500" />
+      <trkpt lat="50.7874520" lon="4.1803622" />
+      <trkpt lat="50.7876724" lon="4.1802764" />
+      <trkpt lat="50.7875741" lon="4.1794664" />
+      <trkpt lat="50.7870210" lon="4.1784429" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 569244913</name>
+    <desc>gemeente=Lennik, osm_way_id=569244913, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8287798" lon="4.1855090" />
+      <trkpt lat="50.8288833" lon="4.1856042" />
+      <trkpt lat="50.8288473" lon="4.1858809" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 569244918</name>
+    <desc>gemeente=Lennik, osm_way_id=569244918, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8236733" lon="4.1808070" />
+      <trkpt lat="50.8237644" lon="4.1810204" />
+      <trkpt lat="50.8243668" lon="4.1818570" />
+      <trkpt lat="50.8250274" lon="4.1827467" />
+      <trkpt lat="50.8254231" lon="4.1832118" />
+      <trkpt lat="50.8258232" lon="4.1836499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 580590304</name>
+    <desc>gemeente=Lennik, osm_way_id=580590304, highway=track, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8276290" lon="4.1631638" />
+      <trkpt lat="50.8277487" lon="4.1633109" />
+      <trkpt lat="50.8278907" lon="4.1635117" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 580590308</name>
+    <desc>gemeente=Lennik, osm_way_id=580590308, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8387862" lon="4.1599494" />
+      <trkpt lat="50.8386473" lon="4.1602886" />
+      <trkpt lat="50.8384166" lon="4.1609504" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 580590309</name>
+    <desc>gemeente=Lennik, osm_way_id=580590309, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8384220" lon="4.1597064" />
+      <trkpt lat="50.8387862" lon="4.1599494" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 583481239</name>
+    <desc>gemeente=Lennik, osm_way_id=583481239, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7946296" lon="4.2045082" />
+      <trkpt lat="50.7947757" lon="4.2047177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598496832</name>
+    <desc>gemeente=Lennik, osm_way_id=598496832, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8084060" lon="4.1319859" />
+      <trkpt lat="50.8082958" lon="4.1322112" />
+      <trkpt lat="50.8082684" lon="4.1323365" />
+      <trkpt lat="50.8082613" lon="4.1324440" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598496866</name>
+    <desc>gemeente=Lennik, osm_way_id=598496866, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8093958" lon="4.1322595" />
+      <trkpt lat="50.8093246" lon="4.1326296" />
+      <trkpt lat="50.8092995" lon="4.1327956" />
+      <trkpt lat="50.8092848" lon="4.1328916" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598496923</name>
+    <desc>gemeente=Lennik, osm_way_id=598496923, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8199911" lon="4.1487980" />
+      <trkpt lat="50.8200487" lon="4.1464055" />
+      <trkpt lat="50.8200859" lon="4.1462057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598497195</name>
+    <desc>gemeente=Lennik, osm_way_id=598497195, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8248355" lon="4.1569492" />
+      <trkpt lat="50.8250591" lon="4.1572845" />
+      <trkpt lat="50.8251133" lon="4.1573650" />
+      <trkpt lat="50.8251337" lon="4.1573650" />
+      <trkpt lat="50.8253319" lon="4.1569948" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598497196</name>
+    <desc>gemeente=Lennik, osm_way_id=598497196, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8243666" lon="4.1584670" />
+      <trkpt lat="50.8245118" lon="4.1582125" />
+      <trkpt lat="50.8250591" lon="4.1572845" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598497197</name>
+    <desc>gemeente=Lennik, osm_way_id=598497197, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8238002" lon="4.1552219" />
+      <trkpt lat="50.8232411" lon="4.1560212" />
+      <trkpt lat="50.8231770" lon="4.1561114" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598497217</name>
+    <desc>gemeente=Lennik, osm_way_id=598497217, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8352155" lon="4.1673481" />
+      <trkpt lat="50.8353205" lon="4.1671121" />
+      <trkpt lat="50.8353747" lon="4.1666830" />
+      <trkpt lat="50.8354058" lon="4.1665741" />
+      <trkpt lat="50.8355418" lon="4.1659977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598498341</name>
+    <desc>gemeente=Lennik, osm_way_id=598498341, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8400226" lon="4.1573960" />
+      <trkpt lat="50.8405884" lon="4.1577351" />
+      <trkpt lat="50.8408831" lon="4.1578209" />
+      <trkpt lat="50.8413641" lon="4.1581321" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598498344</name>
+    <desc>gemeente=Lennik, osm_way_id=598498344, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8403750" lon="4.1557771" />
+      <trkpt lat="50.8402463" lon="4.1565120" />
+      <trkpt lat="50.8400226" lon="4.1573960" />
+      <trkpt lat="50.8398180" lon="4.1582049" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598498347</name>
+    <desc>gemeente=Lennik, osm_way_id=598498347, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8384220" lon="4.1597064" />
+      <trkpt lat="50.8381222" lon="4.1595215" />
+      <trkpt lat="50.8373481" lon="4.1590413" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598499101</name>
+    <desc>gemeente=Lennik, osm_way_id=598499101, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8396162" lon="4.1636682" />
+      <trkpt lat="50.8393926" lon="4.1633141" />
+      <trkpt lat="50.8392029" lon="4.1630995" />
+      <trkpt lat="50.8391385" lon="4.1631103" />
+      <trkpt lat="50.8388675" lon="4.1637593" />
+      <trkpt lat="50.8387625" lon="4.1653204" />
+      <trkpt lat="50.8386173" lon="4.1664397" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598499103</name>
+    <desc>gemeente=Lennik, osm_way_id=598499103, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8394366" lon="4.1598701" />
+      <trkpt lat="50.8392764" lon="4.1603776" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598499802</name>
+    <desc>gemeente=Lennik, osm_way_id=598499802, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8303129" lon="4.1919386" />
+      <trkpt lat="50.8299910" lon="4.1921532" />
+      <trkpt lat="50.8299097" lon="4.1922712" />
+      <trkpt lat="50.8298065" lon="4.1923092" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598499803</name>
+    <desc>gemeente=Lennik, osm_way_id=598499803, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8302583" lon="4.1914669" />
+      <trkpt lat="50.8304756" lon="4.1917241" />
+      <trkpt lat="50.8304518" lon="4.1918206" />
+      <trkpt lat="50.8303536" lon="4.1918796" />
+      <trkpt lat="50.8303129" lon="4.1919386" />
+      <trkpt lat="50.8303231" lon="4.1920298" />
+      <trkpt lat="50.8303671" lon="4.1920888" />
+      <trkpt lat="50.8304925" lon="4.1921586" />
+      <trkpt lat="50.8305989" lon="4.1921811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598500128</name>
+    <desc>gemeente=Lennik, osm_way_id=598500128, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8128385" lon="4.1947597" />
+      <trkpt lat="50.8129177" lon="4.1947818" />
+      <trkpt lat="50.8141345" lon="4.1958305" />
+      <trkpt lat="50.8148192" lon="4.1964474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 628129844</name>
+    <desc>gemeente=Lennik, osm_way_id=628129844, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8278223" lon="4.1852906" />
+      <trkpt lat="50.8280332" lon="4.1854153" />
+      <trkpt lat="50.8284409" lon="4.1856263" />
+      <trkpt lat="50.8285920" lon="4.1856881" />
+      <trkpt lat="50.8287798" lon="4.1855090" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 628140971</name>
+    <desc>gemeente=Lennik, osm_way_id=628140971, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8114167" lon="4.1623788" />
+      <trkpt lat="50.8113661" lon="4.1624129" />
+      <trkpt lat="50.8113034" lon="4.1624035" />
+      <trkpt lat="50.8112339" lon="4.1623190" />
+      <trkpt lat="50.8111941" lon="4.1622680" />
+      <trkpt lat="50.8110458" lon="4.1623136" />
+      <trkpt lat="50.8109610" lon="4.1624531" />
+      <trkpt lat="50.8107043" lon="4.1631317" />
+      <trkpt lat="50.8104814" lon="4.1634496" />
+      <trkpt lat="50.8101297" lon="4.1639136" />
+      <trkpt lat="50.8098550" lon="4.1642794" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 628141423</name>
+    <desc>gemeente=Lennik, osm_way_id=628141423, highway=path, surface=gravel, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8098550" lon="4.1642794" />
+      <trkpt lat="50.8097653" lon="4.1643548" />
+      <trkpt lat="50.8097102" lon="4.1643561" />
+      <trkpt lat="50.8096416" lon="4.1643280" />
+      <trkpt lat="50.8095941" lon="4.1643347" />
+      <trkpt lat="50.8095424" lon="4.1644058" />
+      <trkpt lat="50.8094153" lon="4.1646083" />
+      <trkpt lat="50.8093043" lon="4.1646954" />
+      <trkpt lat="50.8092611" lon="4.1647303" />
+      <trkpt lat="50.8092340" lon="4.1648363" />
+      <trkpt lat="50.8091797" lon="4.1648993" />
+      <trkpt lat="50.8090924" lon="4.1649556" />
+      <trkpt lat="50.8089772" lon="4.1650857" />
+      <trkpt lat="50.8087043" lon="4.1653244" />
+      <trkpt lat="50.8085874" lon="4.1654679" />
+      <trkpt lat="50.8085602" lon="4.1654827" />
+      <trkpt lat="50.8084831" lon="4.1655162" />
+      <trkpt lat="50.8084128" lon="4.1655216" />
+      <trkpt lat="50.8083702" lon="4.1655651" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 682158047</name>
+    <desc>gemeente=Lennik, osm_way_id=682158047, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8294909" lon="4.1195729" />
+      <trkpt lat="50.8295590" lon="4.1196853" />
+      <trkpt lat="50.8296183" lon="4.1197202" />
+      <trkpt lat="50.8302231" lon="4.1199535" />
+      <trkpt lat="50.8302451" lon="4.1199964" />
+      <trkpt lat="50.8302502" lon="4.1200608" />
+      <trkpt lat="50.8301963" lon="4.1201229" />
+      <trkpt lat="50.8299708" lon="4.1203668" />
+      <trkpt lat="50.8293784" lon="4.1212171" />
+      <trkpt lat="50.8293428" lon="4.1212566" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 682832590</name>
+    <desc>gemeente=Lennik, osm_way_id=682832590, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7847845" lon="4.1623319" />
+      <trkpt lat="50.7848487" lon="4.1622542" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 682834321</name>
+    <desc>gemeente=Lennik, osm_way_id=682834321, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7995726" lon="4.1426173" />
+      <trkpt lat="50.7996642" lon="4.1427651" />
+      <trkpt lat="50.7998897" lon="4.1430494" />
+      <trkpt lat="50.7999836" lon="4.1430129" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 682834322</name>
+    <desc>gemeente=Lennik, osm_way_id=682834322, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8009724" lon="4.1415414" />
+      <trkpt lat="50.8010793" lon="4.1415759" />
+      <trkpt lat="50.8012260" lon="4.1417969" />
+      <trkpt lat="50.8014995" lon="4.1418744" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 682834323</name>
+    <desc>gemeente=Lennik, osm_way_id=682834323, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8014345" lon="4.1429317" />
+      <trkpt lat="50.8014130" lon="4.1431641" />
+      <trkpt lat="50.8014401" lon="4.1432768" />
+      <trkpt lat="50.8015248" lon="4.1434109" />
+      <trkpt lat="50.8015757" lon="4.1434726" />
+      <trkpt lat="50.8013444" lon="4.1438949" />
+      <trkpt lat="50.8013444" lon="4.1440558" />
+      <trkpt lat="50.8013601" lon="4.1443940" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 693658618</name>
+    <desc>gemeente=Lennik, osm_way_id=693658618, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8263094" lon="4.2022807" />
+      <trkpt lat="50.8261748" lon="4.2023282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 763285587</name>
+    <desc>gemeente=Lennik, osm_way_id=763285587, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8035782" lon="4.1599305" />
+      <trkpt lat="50.8035794" lon="4.1598722" />
+      <trkpt lat="50.8036128" lon="4.1597478" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 766218954</name>
+    <desc>gemeente=Lennik, osm_way_id=766218954, highway=track, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8147463" lon="4.1587321" />
+      <trkpt lat="50.8147895" lon="4.1585162" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 766816212</name>
+    <desc>gemeente=Lennik, osm_way_id=766816212, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8211757" lon="4.1333069" />
+      <trkpt lat="50.8211691" lon="4.1333377" />
+      <trkpt lat="50.8211634" lon="4.1334138" />
+      <trkpt lat="50.8211467" lon="4.1335013" />
+      <trkpt lat="50.8211530" lon="4.1335670" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 786590833</name>
+    <desc>gemeente=Lennik, osm_way_id=786590833, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7890883" lon="4.1410927" />
+      <trkpt lat="50.7890166" lon="4.1410907" />
+      <trkpt lat="50.7889776" lon="4.1411094" />
+      <trkpt lat="50.7882950" lon="4.1420204" />
+      <trkpt lat="50.7882422" lon="4.1420187" />
+      <trkpt lat="50.7881845" lon="4.1419141" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 807774428</name>
+    <desc>gemeente=Lennik, osm_way_id=807774428, highway=path, bicycle=no, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.7936418" lon="4.2024858" />
+      <trkpt lat="50.7936478" lon="4.2024841" />
+      <trkpt lat="50.7936483" lon="4.2024747" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 844565081</name>
+    <desc>gemeente=Lennik, osm_way_id=844565081, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8381222" lon="4.1595215" />
+      <trkpt lat="50.8377818" lon="4.1603610" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 897961644</name>
+    <desc>gemeente=Lennik, osm_way_id=897961644, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8066096" lon="4.1540756" />
+      <trkpt lat="50.8066475" lon="4.1540444" />
+      <trkpt lat="50.8067633" lon="4.1540702" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 897961645</name>
+    <desc>gemeente=Lennik, osm_way_id=897961645, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8065255" lon="4.1547211" />
+      <trkpt lat="50.8065212" lon="4.1547646" />
+      <trkpt lat="50.8067283" lon="4.1548208" />
+      <trkpt lat="50.8068287" lon="4.1547431" />
+      <trkpt lat="50.8068515" lon="4.1545032" />
+      <trkpt lat="50.8069920" lon="4.1543325" />
+      <trkpt lat="50.8068872" lon="4.1540906" />
+      <trkpt lat="50.8068465" lon="4.1540770" />
+      <trkpt lat="50.8068447" lon="4.1540926" />
+      <trkpt lat="50.8067633" lon="4.1540702" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 897986114</name>
+    <desc>gemeente=Lennik, osm_way_id=897986114, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8034854" lon="4.1498172" />
+      <trkpt lat="50.8034277" lon="4.1496053" />
+      <trkpt lat="50.8033904" lon="4.1494390" />
+      <trkpt lat="50.8033582" lon="4.1493130" />
+      <trkpt lat="50.8033125" lon="4.1492218" />
+      <trkpt lat="50.8032353" lon="4.1491494" />
+      <trkpt lat="50.8031514" lon="4.1491118" />
+      <trkpt lat="50.8027615" lon="4.1490528" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 901614313</name>
+    <desc>gemeente=Lennik, osm_way_id=901614313, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8357139" lon="4.1707165" />
+      <trkpt lat="50.8357632" lon="4.1706672" />
+      <trkpt lat="50.8358131" lon="4.1706097" />
+      <trkpt lat="50.8358423" lon="4.1705902" />
+      <trkpt lat="50.8358883" lon="4.1705984" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groeneweg</name>
+    <desc>gemeente=Lennik, osm_way_id=916573741, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8107035" lon="4.1943932" />
+      <trkpt lat="50.8106683" lon="4.1944153" />
+      <trkpt lat="50.8098820" lon="4.1952946" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 920022952</name>
+    <desc>gemeente=Lennik, osm_way_id=920022952, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8005147" lon="4.1880320" />
+      <trkpt lat="50.8005199" lon="4.1879809" />
+      <trkpt lat="50.8004712" lon="4.1874895" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 920022955</name>
+    <desc>gemeente=Lennik, osm_way_id=920022955, highway=service, surface=unpaved, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7991603" lon="4.1881102" />
+      <trkpt lat="50.7993360" lon="4.1879407" />
+      <trkpt lat="50.7993562" lon="4.1879192" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 920717240</name>
+    <desc>gemeente=Lennik, osm_way_id=920717240, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8296691" lon="4.1914431" />
+      <trkpt lat="50.8295444" lon="4.1913175" />
+      <trkpt lat="50.8292678" lon="4.1912454" />
+      <trkpt lat="50.8287229" lon="4.1911910" />
+      <trkpt lat="50.8282511" lon="4.1911462" />
+      <trkpt lat="50.8278011" lon="4.1911312" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 923499836</name>
+    <desc>gemeente=Lennik, osm_way_id=923499836, highway=footway, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7998475" lon="4.2029156" />
+      <trkpt lat="50.7998255" lon="4.2032348" />
+      <trkpt lat="50.7998136" lon="4.2035553" />
+      <trkpt lat="50.7998204" lon="4.2038316" />
+      <trkpt lat="50.7998311" lon="4.2039380" />
+      <trkpt lat="50.7998424" lon="4.2040502" />
+      <trkpt lat="50.7998484" lon="4.2041516" />
+      <trkpt lat="50.7998771" lon="4.2044617" />
+      <trkpt lat="50.7999026" lon="4.2047367" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Winkelstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=924867157, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7998510" lon="4.1890937" />
+      <trkpt lat="50.7999772" lon="4.1889926" />
+      <trkpt lat="50.8000650" lon="4.1889741" />
+      <trkpt lat="50.8001555" lon="4.1889718" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lichtensteindreef</name>
+    <desc>gemeente=Lennik, osm_way_id=940045202, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7921189" lon="4.1984371" />
+      <trkpt lat="50.7920846" lon="4.1984361" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 945230393</name>
+    <desc>gemeente=Lennik, osm_way_id=945230393, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7966990" lon="4.1982538" />
+      <trkpt lat="50.7966891" lon="4.1982869" />
+      <trkpt lat="50.7966711" lon="4.1983326" />
+      <trkpt lat="50.7966422" lon="4.1983702" />
+      <trkpt lat="50.7966191" lon="4.1984099" />
+      <trkpt lat="50.7965754" lon="4.1984434" />
+      <trkpt lat="50.7965439" lon="4.1984434" />
+      <trkpt lat="50.7965092" lon="4.1984373" />
+      <trkpt lat="50.7964720" lon="4.1984536" />
+      <trkpt lat="50.7964431" lon="4.1984607" />
+      <trkpt lat="50.7964187" lon="4.1984647" />
+      <trkpt lat="50.7963872" lon="4.1984739" />
+      <trkpt lat="50.7963653" lon="4.1985176" />
+      <trkpt lat="50.7963595" lon="4.1985440" />
+      <trkpt lat="50.7963788" lon="4.1986497" />
+      <trkpt lat="50.7963917" lon="4.1986660" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1037713560</name>
+    <desc>gemeente=Lennik, osm_way_id=1037713560, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7999885" lon="4.2048105" />
+      <trkpt lat="50.7999505" lon="4.2048067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groeneweg</name>
+    <desc>gemeente=Lennik, osm_way_id=1080889999, highway=track, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8062979" lon="4.2042263" />
+      <trkpt lat="50.8062683" lon="4.2041952" />
+      <trkpt lat="50.8062517" lon="4.2041502" />
+      <trkpt lat="50.8062207" lon="4.2041199" />
+      <trkpt lat="50.8061884" lon="4.2041070" />
+      <trkpt lat="50.8061352" lon="4.2041014" />
+      <trkpt lat="50.8061237" lon="4.2040978" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Onderstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=1081009694, highway=residential, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7971917" lon="4.1953182" />
+      <trkpt lat="50.7971643" lon="4.1953227" />
+      <trkpt lat="50.7971390" lon="4.1953289" />
+      <trkpt lat="50.7970936" lon="4.1953128" />
+      <trkpt lat="50.7968750" lon="4.1951928" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1093121220</name>
+    <desc>gemeente=Lennik, osm_way_id=1093121220, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7930196" lon="4.1737114" />
+      <trkpt lat="50.7925904" lon="4.1737937" />
+      <trkpt lat="50.7921190" lon="4.1739336" />
+      <trkpt lat="50.7917755" lon="4.1741557" />
+      <trkpt lat="50.7915331" lon="4.1744114" />
+      <trkpt lat="50.7912939" lon="4.1748755" />
+      <trkpt lat="50.7911397" lon="4.1753910" />
+      <trkpt lat="50.7909559" lon="4.1762022" />
+      <trkpt lat="50.7908060" lon="4.1763871" />
+      <trkpt lat="50.7905719" lon="4.1766372" />
+      <trkpt lat="50.7903008" lon="4.1769360" />
+      <trkpt lat="50.7902237" lon="4.1770132" />
+      <trkpt lat="50.7900081" lon="4.1765014" />
+      <trkpt lat="50.7899536" lon="4.1763025" />
+      <trkpt lat="50.7899021" lon="4.1758971" />
+      <trkpt lat="50.7897741" lon="4.1748691" />
+      <trkpt lat="50.7896727" lon="4.1738854" />
+      <trkpt lat="50.7894742" lon="4.1733021" />
+      <trkpt lat="50.7893902" lon="4.1730840" />
+      <trkpt lat="50.7892659" lon="4.1725257" />
+      <trkpt lat="50.7891857" lon="4.1721185" />
+      <trkpt lat="50.7891296" lon="4.1718406" />
+      <trkpt lat="50.7883922" lon="4.1724211" />
+      <trkpt lat="50.7880122" lon="4.1727618" />
+      <trkpt lat="50.7876473" lon="4.1730624" />
+      <trkpt lat="50.7869201" lon="4.1737663" />
+      <trkpt lat="50.7866800" lon="4.1740315" />
+      <trkpt lat="50.7864390" lon="4.1742731" />
+      <trkpt lat="50.7859573" lon="4.1747253" />
+      <trkpt lat="50.7853609" lon="4.1753106" />
+      <trkpt lat="50.7851964" lon="4.1755048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1104738572</name>
+    <desc>gemeente=Lennik, osm_way_id=1104738572, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8234596" lon="4.1976609" />
+      <trkpt lat="50.8232341" lon="4.1980363" />
+      <trkpt lat="50.8231219" lon="4.1980743" />
+      <trkpt lat="50.8229616" lon="4.1980515" />
+      <trkpt lat="50.8226843" lon="4.1980160" />
+      <trkpt lat="50.8225192" lon="4.1980414" />
+      <trkpt lat="50.8223124" lon="4.1981023" />
+      <trkpt lat="50.8220927" lon="4.1976176" />
+      <trkpt lat="50.8218600" lon="4.1966920" />
+      <trkpt lat="50.8217335" lon="4.1961733" />
+      <trkpt lat="50.8217190" lon="4.1960822" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132472409</name>
+    <desc>gemeente=Lennik, osm_way_id=1132472409, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8248722" lon="4.1883729" />
+      <trkpt lat="50.8242331" lon="4.1874486" />
+      <trkpt lat="50.8245191" lon="4.1868907" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Looiweide</name>
+    <desc>gemeente=Lennik, osm_way_id=1138254738, highway=track, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7991610" lon="4.1525583" />
+      <trkpt lat="50.7992135" lon="4.1525476" />
+      <trkpt lat="50.7998185" lon="4.1523068" />
+      <trkpt lat="50.8000311" lon="4.1521593" />
+      <trkpt lat="50.8001048" lon="4.1519753" />
+      <trkpt lat="50.8002069" lon="4.1515188" />
+      <trkpt lat="50.8003158" lon="4.1509715" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Looiweide</name>
+    <desc>gemeente=Lennik, osm_way_id=1138254739, highway=track, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7991084" lon="4.1525637" />
+      <trkpt lat="50.7991610" lon="4.1525583" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1150260545</name>
+    <desc>gemeente=Lennik, osm_way_id=1150260545, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8338376" lon="4.1266773" />
+      <trkpt lat="50.8334503" lon="4.1264310" />
+      <trkpt lat="50.8330455" lon="4.1262017" />
+      <trkpt lat="50.8323967" lon="4.1258557" />
+      <trkpt lat="50.8319617" lon="4.1256465" />
+      <trkpt lat="50.8315191" lon="4.1255540" />
+      <trkpt lat="50.8312548" lon="4.1254896" />
+      <trkpt lat="50.8311244" lon="4.1254789" />
+      <trkpt lat="50.8309685" lon="4.1253635" />
+      <trkpt lat="50.8307822" lon="4.1251969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1150271632</name>
+    <desc>gemeente=Lennik, osm_way_id=1150271632, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8312310" lon="4.1363053" />
+      <trkpt lat="50.8313717" lon="4.1362506" />
+      <trkpt lat="50.8314785" lon="4.1362211" />
+      <trkpt lat="50.8315987" lon="4.1361782" />
+      <trkpt lat="50.8317360" lon="4.1361648" />
+      <trkpt lat="50.8317885" lon="4.1361433" />
+      <trkpt lat="50.8317919" lon="4.1360199" />
+      <trkpt lat="50.8317698" lon="4.1357276" />
+      <trkpt lat="50.8316919" lon="4.1350651" />
+      <trkpt lat="50.8316580" lon="4.1350248" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1150271633</name>
+    <desc>gemeente=Lennik, osm_way_id=1150271633, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8334673" lon="4.1350114" />
+      <trkpt lat="50.8333182" lon="4.1350704" />
+      <trkpt lat="50.8332640" lon="4.1350704" />
+      <trkpt lat="50.8332166" lon="4.1350570" />
+      <trkpt lat="50.8331319" lon="4.1349202" />
+      <trkpt lat="50.8330743" lon="4.1348961" />
+      <trkpt lat="50.8329540" lon="4.1349095" />
+      <trkpt lat="50.8328727" lon="4.1349497" />
+      <trkpt lat="50.8327948" lon="4.1350383" />
+      <trkpt lat="50.8327287" lon="4.1350973" />
+      <trkpt lat="50.8326643" lon="4.1351160" />
+      <trkpt lat="50.8325999" lon="4.1350999" />
+      <trkpt lat="50.8325474" lon="4.1350973" />
+      <trkpt lat="50.8324644" lon="4.1350946" />
+      <trkpt lat="50.8323967" lon="4.1349873" />
+      <trkpt lat="50.8324068" lon="4.1348478" />
+      <trkpt lat="50.8324187" lon="4.1347218" />
+      <trkpt lat="50.8324170" lon="4.1346467" />
+      <trkpt lat="50.8324153" lon="4.1344884" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1150271634</name>
+    <desc>gemeente=Lennik, osm_way_id=1150271634, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8310237" lon="4.1352591" />
+      <trkpt lat="50.8311261" lon="4.1352206" />
+      <trkpt lat="50.8312938" lon="4.1351563" />
+      <trkpt lat="50.8313802" lon="4.1351697" />
+      <trkpt lat="50.8314615" lon="4.1351053" />
+      <trkpt lat="50.8315564" lon="4.1350651" />
+      <trkpt lat="50.8316580" lon="4.1350248" />
+      <trkpt lat="50.8317241" lon="4.1348317" />
+      <trkpt lat="50.8317648" lon="4.1347674" />
+      <trkpt lat="50.8319037" lon="4.1346896" />
+      <trkpt lat="50.8324153" lon="4.1344884" />
+      <trkpt lat="50.8329591" lon="4.1343436" />
+      <trkpt lat="50.8330235" lon="4.1344079" />
+      <trkpt lat="50.8331962" lon="4.1347325" />
+      <trkpt lat="50.8333538" lon="4.1349497" />
+      <trkpt lat="50.8334673" lon="4.1350114" />
+      <trkpt lat="50.8334979" lon="4.1350918" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1160005918</name>
+    <desc>gemeente=Lennik, osm_way_id=1160005918, highway=pedestrian, surface=gravel, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7963205" lon="4.1969896" />
+      <trkpt lat="50.7962025" lon="4.1968865" />
+      <trkpt lat="50.7961849" lon="4.1966990" />
+      <trkpt lat="50.7962610" lon="4.1966027" />
+      <trkpt lat="50.7963290" lon="4.1965584" />
+      <trkpt lat="50.7963883" lon="4.1965584" />
+      <trkpt lat="50.7964999" lon="4.1967159" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1160005919</name>
+    <desc>gemeente=Lennik, osm_way_id=1160005919, highway=pedestrian, surface=gravel, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7965892" lon="4.1972514" />
+      <trkpt lat="50.7963947" lon="4.1970784" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1160005922</name>
+    <desc>gemeente=Lennik, osm_way_id=1160005922, highway=pedestrian, surface=gravel, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7963784" lon="4.1969664" />
+      <trkpt lat="50.7964999" lon="4.1967159" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1160005923</name>
+    <desc>gemeente=Lennik, osm_way_id=1160005923, highway=pedestrian, surface=gravel, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7964999" lon="4.1967159" />
+      <trkpt lat="50.7966838" lon="4.1969752" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1221148492</name>
+    <desc>gemeente=Lennik, osm_way_id=1221148492, highway=path, surface=grass, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8187162" lon="4.1562319" />
+      <trkpt lat="50.8194521" lon="4.1577736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nellekensstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=1240691200, highway=path, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8208632" lon="4.1336301" />
+      <trkpt lat="50.8209126" lon="4.1336145" />
+      <trkpt lat="50.8210788" lon="4.1336020" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1315995639</name>
+    <desc>gemeente=Lennik, osm_way_id=1315995639, highway=track, surface=unpaved, tracktype=grade5, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8288076" lon="4.1530889" />
+      <trkpt lat="50.8288000" lon="4.1531498" />
+      <trkpt lat="50.8287695" lon="4.1533283" />
+      <trkpt lat="50.8284781" lon="4.1540337" />
+      <trkpt lat="50.8281892" lon="4.1546338" />
+      <trkpt lat="50.8279089" lon="4.1556376" />
+      <trkpt lat="50.8278874" lon="4.1562118" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkhofstraat</name>
+    <desc>gemeente=Lennik, osm_way_id=1378882549, highway=path, surface=gravel, smoothness=very_bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8126854" lon="4.1753297" />
+      <trkpt lat="50.8124826" lon="4.1744909" />
+      <trkpt lat="50.8124447" lon="4.1743050" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1378882550</name>
+    <desc>gemeente=Lennik, osm_way_id=1378882550, highway=path, surface=ground, smoothness=very_bad, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8129868" lon="4.1766400" />
+      <trkpt lat="50.8127421" lon="4.1755641" />
+      <trkpt lat="50.8126854" lon="4.1753297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1415071141</name>
+    <desc>gemeente=Lennik, osm_way_id=1415071141, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8132652" lon="4.1840518" />
+      <trkpt lat="50.8132177" lon="4.1840732" />
+      <trkpt lat="50.8131295" lon="4.1841153" />
+      <trkpt lat="50.8130250" lon="4.1841629" />
+      <trkpt lat="50.8129333" lon="4.1842034" />
+      <trkpt lat="50.8128591" lon="4.1842306" />
+      <trkpt lat="50.8128085" lon="4.1842245" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Lennik, osm_way_id=1416297903, highway=track, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8305978" lon="4.1672811" />
+      <trkpt lat="50.8309351" lon="4.1677416" />
+      <trkpt lat="50.8309859" lon="4.1678125" />
+      <trkpt lat="50.8312335" lon="4.1681580" />
+      <trkpt lat="50.8323724" lon="4.1698178" />
+      <trkpt lat="50.8324739" lon="4.1699656" />
+      <trkpt lat="50.8325503" lon="4.1700770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1418021093</name>
+    <desc>gemeente=Lennik, osm_way_id=1418021093, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8354586" lon="4.1386097" />
+      <trkpt lat="50.8345364" lon="4.1386837" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1418947921</name>
+    <desc>gemeente=Lennik, osm_way_id=1418947921, highway=footway, surface=unpaved, tracktype=grade5, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8288171" lon="4.1530272" />
+      <trkpt lat="50.8288076" lon="4.1530889" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1418947922</name>
+    <desc>gemeente=Lennik, osm_way_id=1418947922, highway=footway, surface=unpaved, tracktype=grade5, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8288914" lon="4.1526651" />
+      <trkpt lat="50.8288534" lon="4.1527998" />
+      <trkpt lat="50.8288171" lon="4.1530272" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1420230132</name>
+    <desc>gemeente=Lennik, osm_way_id=1420230132, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8299732" lon="4.1813003" />
+      <trkpt lat="50.8297455" lon="4.1814032" />
+      <trkpt lat="50.8294800" lon="4.1815713" />
+      <trkpt lat="50.8291850" lon="4.1818001" />
+      <trkpt lat="50.8290228" lon="4.1819472" />
+      <trkpt lat="50.8289019" lon="4.1820873" />
+      <trkpt lat="50.8281143" lon="4.1839857" />
+      <trkpt lat="50.8277560" lon="4.1852443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1505326168</name>
+    <desc>gemeente=Lennik, osm_way_id=1505326168, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8176773" lon="4.1547238" />
+      <trkpt lat="50.8172612" lon="4.1545325" />
+      <trkpt lat="50.8167793" lon="4.1541969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1531998866</name>
+    <desc>gemeente=Lennik, osm_way_id=1531998866, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8051261" lon="4.1644273" />
+      <trkpt lat="50.8052852" lon="4.1643805" />
+      <trkpt lat="50.8053794" lon="4.1642943" />
+      <trkpt lat="50.8055041" lon="4.1641217" />
+      <trkpt lat="50.8055819" lon="4.1640872" />
+      <trkpt lat="50.8056661" lon="4.1641415" />
+      <trkpt lat="50.8057252" lon="4.1642598" />
+      <trkpt lat="50.8057938" lon="4.1642696" />
+      <trkpt lat="50.8058748" lon="4.1642302" />
+      <trkpt lat="50.8059059" lon="4.1641217" />
+      <trkpt lat="50.8059309" lon="4.1640084" />
+      <trkpt lat="50.8059309" lon="4.1638605" />
+      <trkpt lat="50.8059122" lon="4.1637224" />
+      <trkpt lat="50.8059028" lon="4.1636238" />
+      <trkpt lat="50.8059620" lon="4.1635893" />
+      <trkpt lat="50.8060305" lon="4.1636929" />
+      <trkpt lat="50.8060742" lon="4.1638802" />
+      <trkpt lat="50.8061271" lon="4.1639689" />
+      <trkpt lat="50.8061925" lon="4.1640774" />
+      <trkpt lat="50.8062704" lon="4.1641415" />
+      <trkpt lat="50.8064239" lon="4.1643795" />
+      <trkpt lat="50.8066182" lon="4.1648963" />
+      <trkpt lat="50.8066658" lon="4.1648698" />
+      <trkpt lat="50.8066975" lon="4.1649940" />
+      <trkpt lat="50.8069565" lon="4.1649420" />
+      <trkpt lat="50.8072298" lon="4.1649973" />
+      <trkpt lat="50.8075196" lon="4.1650330" />
+      <trkpt lat="50.8078937" lon="4.1649907" />
+      <trkpt lat="50.8082321" lon="4.1648126" />
+    </trkseg>
+  </trk>
+</gpx>

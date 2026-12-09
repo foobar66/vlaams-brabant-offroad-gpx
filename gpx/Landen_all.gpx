@@ -1,0 +1,3572 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Sint-Gertrudisstraat</name>
+    <desc>gemeente=Landen, osm_way_id=27666676, highway=track, surface=ground, tracktype=grade4, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7482985" lon="5.0678388" />
+      <trkpt lat="50.7475839" lon="5.0668368" />
+      <trkpt lat="50.7475132" lon="5.0667130" />
+      <trkpt lat="50.7470126" lon="5.0655052" />
+      <trkpt lat="50.7466653" lon="5.0646879" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31105639</name>
+    <desc>gemeente=Landen, osm_way_id=31105639, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7751775" lon="5.0699088" />
+      <trkpt lat="50.7753636" lon="5.0701245" />
+      <trkpt lat="50.7754769" lon="5.0702288" />
+      <trkpt lat="50.7756182" lon="5.0702867" />
+      <trkpt lat="50.7756582" lon="5.0702969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31105648</name>
+    <desc>gemeente=Landen, osm_way_id=31105648, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7859344" lon="5.0821853" />
+      <trkpt lat="50.7858356" lon="5.0824603" />
+      <trkpt lat="50.7857627" lon="5.0826747" />
+      <trkpt lat="50.7855953" lon="5.0830832" />
+      <trkpt lat="50.7856019" lon="5.0831212" />
+      <trkpt lat="50.7856220" lon="5.0832380" />
+      <trkpt lat="50.7856759" lon="5.0833121" />
+      <trkpt lat="50.7859881" lon="5.0836275" />
+      <trkpt lat="50.7862636" lon="5.0838933" />
+      <trkpt lat="50.7864179" lon="5.0840523" />
+      <trkpt lat="50.7866085" lon="5.0842771" />
+      <trkpt lat="50.7868198" lon="5.0845511" />
+      <trkpt lat="50.7870036" lon="5.0847978" />
+      <trkpt lat="50.7872229" lon="5.0850840" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31457957</name>
+    <desc>gemeente=Landen, osm_way_id=31457957, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7703584" lon="5.0767856" />
+      <trkpt lat="50.7705089" lon="5.0769924" />
+      <trkpt lat="50.7705960" lon="5.0772201" />
+      <trkpt lat="50.7706246" lon="5.0773771" />
+      <trkpt lat="50.7706346" lon="5.0774415" />
+      <trkpt lat="50.7706575" lon="5.0776816" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31460656</name>
+    <desc>gemeente=Landen, osm_way_id=31460656, highway=path, surface=dirt, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7675189" lon="5.0791584" />
+      <trkpt lat="50.7675955" lon="5.0791302" />
+      <trkpt lat="50.7676984" lon="5.0791011" />
+      <trkpt lat="50.7678688" lon="5.0790453" />
+      <trkpt lat="50.7681528" lon="5.0789215" />
+      <trkpt lat="50.7682787" lon="5.0789093" />
+      <trkpt lat="50.7685804" lon="5.0790089" />
+      <trkpt lat="50.7691634" lon="5.0792107" />
+      <trkpt lat="50.7695729" lon="5.0793509" />
+      <trkpt lat="50.7699391" lon="5.0794135" />
+      <trkpt lat="50.7700935" lon="5.0793610" />
+      <trkpt lat="50.7702095" lon="5.0792584" />
+      <trkpt lat="50.7707160" lon="5.0785570" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Romeinse weg</name>
+    <desc>gemeente=Landen, osm_way_id=32341620, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7936187" lon="5.0808490" />
+      <trkpt lat="50.7936373" lon="5.0810396" />
+      <trkpt lat="50.7936332" lon="5.0819886" />
+      <trkpt lat="50.7936214" lon="5.0822522" />
+      <trkpt lat="50.7936017" lon="5.0824723" />
+      <trkpt lat="50.7935703" lon="5.0827030" />
+      <trkpt lat="50.7934721" lon="5.0830727" />
+      <trkpt lat="50.7933521" lon="5.0834878" />
+      <trkpt lat="50.7932284" lon="5.0838602" />
+      <trkpt lat="50.7930906" lon="5.0842312" />
+      <trkpt lat="50.7929687" lon="5.0846091" />
+      <trkpt lat="50.7928072" lon="5.0851652" />
+      <trkpt lat="50.7927002" lon="5.0855042" />
+      <trkpt lat="50.7926128" lon="5.0857312" />
+      <trkpt lat="50.7923397" lon="5.0862903" />
+      <trkpt lat="50.7922469" lon="5.0864522" />
+      <trkpt lat="50.7921916" lon="5.0866375" />
+      <trkpt lat="50.7921262" lon="5.0868461" />
+      <trkpt lat="50.7918038" lon="5.0875602" />
+      <trkpt lat="50.7917184" lon="5.0877747" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39496871</name>
+    <desc>gemeente=Landen, osm_way_id=39496871, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7699259" lon="4.9983487" />
+      <trkpt lat="50.7698700" lon="4.9983541" />
+      <trkpt lat="50.7698229" lon="4.9983843" />
+      <trkpt lat="50.7697035" lon="4.9986063" />
+      <trkpt lat="50.7696062" lon="4.9988211" />
+      <trkpt lat="50.7692052" lon="4.9997081" />
+      <trkpt lat="50.7686772" lon="5.0008457" />
+      <trkpt lat="50.7682756" lon="5.0017405" />
+      <trkpt lat="50.7682619" lon="5.0017732" />
+      <trkpt lat="50.7682614" lon="5.0017847" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39497086</name>
+    <desc>gemeente=Landen, osm_way_id=39497086, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7725273" lon="5.0033019" />
+      <trkpt lat="50.7721445" lon="5.0033161" />
+      <trkpt lat="50.7720254" lon="5.0033443" />
+      <trkpt lat="50.7718928" lon="5.0033654" />
+      <trkpt lat="50.7715395" lon="5.0034581" />
+      <trkpt lat="50.7712683" lon="5.0035003" />
+      <trkpt lat="50.7710805" lon="5.0035620" />
+      <trkpt lat="50.7709777" lon="5.0035620" />
+      <trkpt lat="50.7708465" lon="5.0035340" />
+      <trkpt lat="50.7704920" lon="5.0033994" />
+      <trkpt lat="50.7702652" lon="5.0033235" />
+      <trkpt lat="50.7700134" lon="5.0031696" />
+      <trkpt lat="50.7698362" lon="5.0030519" />
+      <trkpt lat="50.7697209" lon="5.0028926" />
+      <trkpt lat="50.7695880" lon="5.0026019" />
+      <trkpt lat="50.7695305" lon="5.0025403" />
+      <trkpt lat="50.7694551" lon="5.0024984" />
+      <trkpt lat="50.7693918" lon="5.0025063" />
+      <trkpt lat="50.7692112" lon="5.0024460" />
+      <trkpt lat="50.7682792" lon="5.0018092" />
+      <trkpt lat="50.7682661" lon="5.0017961" />
+      <trkpt lat="50.7682614" lon="5.0017847" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39497563</name>
+    <desc>gemeente=Landen, osm_way_id=39497563, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7750986" lon="5.0025720" />
+      <trkpt lat="50.7748453" lon="5.0024307" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Landen, osm_way_id=39497918, highway=track, surface=gravel, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7748433" lon="5.0033293" />
+      <trkpt lat="50.7750591" lon="5.0027258" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Konijnenbergstraat</name>
+    <desc>gemeente=Landen, osm_way_id=39524850, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7837163" lon="5.0148975" />
+      <trkpt lat="50.7839287" lon="5.0148572" />
+      <trkpt lat="50.7839880" lon="5.0148754" />
+      <trkpt lat="50.7840527" lon="5.0149362" />
+      <trkpt lat="50.7842115" lon="5.0151526" />
+      <trkpt lat="50.7844080" lon="5.0154204" />
+      <trkpt lat="50.7844757" lon="5.0154680" />
+      <trkpt lat="50.7845085" lon="5.0154680" />
+      <trkpt lat="50.7845429" lon="5.0154680" />
+      <trkpt lat="50.7846059" lon="5.0154415" />
+      <trkpt lat="50.7859194" lon="5.0140858" />
+      <trkpt lat="50.7859579" lon="5.0140421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wingbergstraat</name>
+    <desc>gemeente=Landen, osm_way_id=81809704, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7513841" lon="5.0528830" />
+      <trkpt lat="50.7510823" lon="5.0530251" />
+      <trkpt lat="50.7505341" lon="5.0532874" />
+      <trkpt lat="50.7504510" lon="5.0533274" />
+      <trkpt lat="50.7503446" lon="5.0533565" />
+      <trkpt lat="50.7500680" lon="5.0534142" />
+      <trkpt lat="50.7499520" lon="5.0534813" />
+      <trkpt lat="50.7498220" lon="5.0535840" />
+      <trkpt lat="50.7496998" lon="5.0537014" />
+      <trkpt lat="50.7495492" lon="5.0539047" />
+      <trkpt lat="50.7490848" lon="5.0545894" />
+      <trkpt lat="50.7490304" lon="5.0546705" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walsbetsestraat</name>
+    <desc>gemeente=Landen, osm_way_id=118928082, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7359996" lon="5.0797245" />
+      <trkpt lat="50.7363327" lon="5.0811844" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walsbetsestraat</name>
+    <desc>gemeente=Landen, osm_way_id=118928083, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7307918" lon="5.0677805" />
+      <trkpt lat="50.7308120" lon="5.0679237" />
+      <trkpt lat="50.7313406" lon="5.0691041" />
+      <trkpt lat="50.7314447" lon="5.0692759" />
+      <trkpt lat="50.7316621" lon="5.0695705" />
+      <trkpt lat="50.7319814" lon="5.0699212" />
+      <trkpt lat="50.7322709" lon="5.0703677" />
+      <trkpt lat="50.7324967" lon="5.0706947" />
+      <trkpt lat="50.7327148" lon="5.0710529" />
+      <trkpt lat="50.7331634" lon="5.0716743" />
+      <trkpt lat="50.7336568" lon="5.0723932" />
+      <trkpt lat="50.7336881" lon="5.0724458" />
+      <trkpt lat="50.7338842" lon="5.0727955" />
+      <trkpt lat="50.7341679" lon="5.0733649" />
+      <trkpt lat="50.7344539" lon="5.0739778" />
+      <trkpt lat="50.7345818" lon="5.0743109" />
+      <trkpt lat="50.7346967" lon="5.0746805" />
+      <trkpt lat="50.7349116" lon="5.0754054" />
+      <trkpt lat="50.7349395" lon="5.0754636" />
+      <trkpt lat="50.7349702" lon="5.0755105" />
+      <trkpt lat="50.7351532" lon="5.0756802" />
+      <trkpt lat="50.7353697" lon="5.0758831" />
+      <trkpt lat="50.7354090" lon="5.0759525" />
+      <trkpt lat="50.7354312" lon="5.0760078" />
+      <trkpt lat="50.7354510" lon="5.0761181" />
+      <trkpt lat="50.7354492" lon="5.0762232" />
+      <trkpt lat="50.7354131" lon="5.0764275" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kabinestraat</name>
+    <desc>gemeente=Landen, osm_way_id=118928091, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7244590" lon="5.0663183" />
+      <trkpt lat="50.7242523" lon="5.0667486" />
+      <trkpt lat="50.7241504" lon="5.0668898" />
+      <trkpt lat="50.7238375" lon="5.0672146" />
+      <trkpt lat="50.7216434" lon="5.0694319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lijsemstraat</name>
+    <desc>gemeente=Landen, osm_way_id=118928096, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7228610" lon="5.0596208" />
+      <trkpt lat="50.7232158" lon="5.0592846" />
+      <trkpt lat="50.7233405" lon="5.0592087" />
+      <trkpt lat="50.7234881" lon="5.0591725" />
+      <trkpt lat="50.7235992" lon="5.0591761" />
+      <trkpt lat="50.7238315" lon="5.0592503" />
+      <trkpt lat="50.7245387" lon="5.0595232" />
+      <trkpt lat="50.7252418" lon="5.0597608" />
+      <trkpt lat="50.7259429" lon="5.0600238" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Cl. Gregoirestraat</name>
+    <desc>gemeente=Landen, osm_way_id=118928098, highway=unclassified, surface=cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7355775" lon="5.0918424" />
+      <trkpt lat="50.7351047" lon="5.0917910" />
+      <trkpt lat="50.7346484" lon="5.0917574" />
+      <trkpt lat="50.7344374" lon="5.0917832" />
+      <trkpt lat="50.7342101" lon="5.0918608" />
+      <trkpt lat="50.7339337" lon="5.0921140" />
+      <trkpt lat="50.7336196" lon="5.0924655" />
+      <trkpt lat="50.7331029" lon="5.0930522" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 118928100</name>
+    <desc>gemeente=Landen, osm_way_id=118928100, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7257201" lon="5.0681063" />
+      <trkpt lat="50.7257413" lon="5.0679599" />
+      <trkpt lat="50.7257477" lon="5.0678728" />
+      <trkpt lat="50.7257577" lon="5.0676932" />
+      <trkpt lat="50.7257985" lon="5.0676290" />
+      <trkpt lat="50.7258947" lon="5.0675334" />
+      <trkpt lat="50.7260856" lon="5.0673459" />
+      <trkpt lat="50.7263940" lon="5.0670541" />
+      <trkpt lat="50.7265162" lon="5.0669493" />
+      <trkpt lat="50.7265956" lon="5.0669028" />
+      <trkpt lat="50.7266928" lon="5.0668544" />
+      <trkpt lat="50.7267400" lon="5.0668271" />
+      <trkpt lat="50.7267851" lon="5.0667855" />
+      <trkpt lat="50.7274471" lon="5.0660128" />
+      <trkpt lat="50.7276447" lon="5.0657504" />
+      <trkpt lat="50.7278381" lon="5.0654794" />
+      <trkpt lat="50.7279106" lon="5.0654376" />
+      <trkpt lat="50.7280011" lon="5.0654197" />
+      <trkpt lat="50.7281001" lon="5.0652946" />
+      <trkpt lat="50.7281921" lon="5.0651508" />
+      <trkpt lat="50.7282776" lon="5.0649960" />
+      <trkpt lat="50.7284515" lon="5.0646878" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 118928648</name>
+    <desc>gemeente=Landen, osm_way_id=118928648, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7473570" lon="5.0862108" />
+      <trkpt lat="50.7479544" lon="5.0858655" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 118928654</name>
+    <desc>gemeente=Landen, osm_way_id=118928654, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7439967" lon="5.0870482" />
+      <trkpt lat="50.7405734" lon="5.0842350" />
+      <trkpt lat="50.7404426" lon="5.0841833" />
+      <trkpt lat="50.7403598" lon="5.0841791" />
+      <trkpt lat="50.7399380" lon="5.0841434" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pitsaerlaan</name>
+    <desc>gemeente=Landen, osm_way_id=118932050, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7703584" lon="5.0767856" />
+      <trkpt lat="50.7703427" lon="5.0765638" />
+      <trkpt lat="50.7701930" lon="5.0748455" />
+      <trkpt lat="50.7701662" lon="5.0743515" />
+      <trkpt lat="50.7701451" lon="5.0735861" />
+      <trkpt lat="50.7701174" lon="5.0730116" />
+      <trkpt lat="50.7700943" lon="5.0728700" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schepstraat</name>
+    <desc>gemeente=Landen, osm_way_id=118933536, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7607612" lon="5.0726705" />
+      <trkpt lat="50.7609123" lon="5.0726991" />
+      <trkpt lat="50.7617210" lon="5.0727011" />
+      <trkpt lat="50.7621947" lon="5.0727347" />
+      <trkpt lat="50.7626184" lon="5.0728098" />
+      <trkpt lat="50.7631533" lon="5.0729244" />
+      <trkpt lat="50.7637657" lon="5.0731832" />
+      <trkpt lat="50.7644894" lon="5.0735606" />
+      <trkpt lat="50.7650905" lon="5.0738610" />
+      <trkpt lat="50.7654305" lon="5.0740013" />
+      <trkpt lat="50.7655375" lon="5.0740306" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 126441430</name>
+    <desc>gemeente=Landen, osm_way_id=126441430, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7580022" lon="5.0139704" />
+      <trkpt lat="50.7579699" lon="5.0137568" />
+      <trkpt lat="50.7579475" lon="5.0135105" />
+      <trkpt lat="50.7578048" lon="5.0112021" />
+      <trkpt lat="50.7577295" lon="5.0106244" />
+      <trkpt lat="50.7575543" lon="5.0094476" />
+      <trkpt lat="50.7575208" lon="5.0091962" />
+      <trkpt lat="50.7575060" lon="5.0089204" />
+      <trkpt lat="50.7575137" lon="5.0087316" />
+      <trkpt lat="50.7575827" lon="5.0081192" />
+      <trkpt lat="50.7576196" lon="5.0078215" />
+      <trkpt lat="50.7576459" lon="5.0075767" />
+      <trkpt lat="50.7576731" lon="5.0071476" />
+      <trkpt lat="50.7576769" lon="5.0066755" />
+      <trkpt lat="50.7576493" lon="5.0062517" />
+      <trkpt lat="50.7576086" lon="5.0057904" />
+      <trkpt lat="50.7575123" lon="5.0051594" />
+      <trkpt lat="50.7573345" lon="5.0040113" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Spoorwegstraat</name>
+    <desc>gemeente=Landen, osm_way_id=126442100, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7620811" lon="5.0193623" />
+      <trkpt lat="50.7629318" lon="5.0200743" />
+      <trkpt lat="50.7633538" lon="5.0204306" />
+      <trkpt lat="50.7637776" lon="5.0208107" />
+      <trkpt lat="50.7639200" lon="5.0208972" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pellenstraat</name>
+    <desc>gemeente=Landen, osm_way_id=126444496, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7494039" lon="5.0478046" />
+      <trkpt lat="50.7497959" lon="5.0481131" />
+      <trkpt lat="50.7499639" lon="5.0482311" />
+      <trkpt lat="50.7501290" lon="5.0483080" />
+      <trkpt lat="50.7509397" lon="5.0486094" />
+      <trkpt lat="50.7511432" lon="5.0487054" />
+      <trkpt lat="50.7513718" lon="5.0488608" />
+      <trkpt lat="50.7518088" lon="5.0492239" />
+      <trkpt lat="50.7519470" lon="5.0493211" />
+      <trkpt lat="50.7521022" lon="5.0493737" />
+      <trkpt lat="50.7527245" lon="5.0493025" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekhofstraat</name>
+    <desc>gemeente=Landen, osm_way_id=126444831, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7571757" lon="5.0475182" />
+      <trkpt lat="50.7572360" lon="5.0476290" />
+      <trkpt lat="50.7574674" lon="5.0481064" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Conijnepijp</name>
+    <desc>gemeente=Landen, osm_way_id=126445185, highway=track, surface=cobblestone, tracktype=grade1, smoothness=horrible, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7649146" lon="5.0637944" />
+      <trkpt lat="50.7651857" lon="5.0643753" />
+      <trkpt lat="50.7657150" lon="5.0653355" />
+      <trkpt lat="50.7659440" lon="5.0656949" />
+      <trkpt lat="50.7661747" lon="5.0660302" />
+      <trkpt lat="50.7668058" lon="5.0669770" />
+      <trkpt lat="50.7676761" lon="5.0682404" />
+      <trkpt lat="50.7683923" lon="5.0692383" />
+      <trkpt lat="50.7686515" lon="5.0696326" />
+      <trkpt lat="50.7688148" lon="5.0699131" />
+      <trkpt lat="50.7689806" lon="5.0702252" />
+      <trkpt lat="50.7691994" lon="5.0706431" />
+      <trkpt lat="50.7698730" lon="5.0719202" />
+      <trkpt lat="50.7699712" lon="5.0721483" />
+      <trkpt lat="50.7700484" lon="5.0723809" />
+      <trkpt lat="50.7701078" lon="5.0726288" />
+      <trkpt lat="50.7701391" lon="5.0727883" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Jacostraat</name>
+    <desc>gemeente=Landen, osm_way_id=136074632, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7201931" lon="5.0831389" />
+      <trkpt lat="50.7200235" lon="5.0833010" />
+      <trkpt lat="50.7199421" lon="5.0833839" />
+      <trkpt lat="50.7198800" lon="5.0834714" />
+      <trkpt lat="50.7198266" lon="5.0835743" />
+      <trkpt lat="50.7196640" lon="5.0839078" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 136663964</name>
+    <desc>gemeente=Landen, osm_way_id=136663964, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7867474" lon="5.0860611" />
+      <trkpt lat="50.7871213" lon="5.0853168" />
+      <trkpt lat="50.7871861" lon="5.0851661" />
+      <trkpt lat="50.7872229" lon="5.0850840" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144720345</name>
+    <desc>gemeente=Landen, osm_way_id=144720345, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7378123" lon="5.0875484" />
+      <trkpt lat="50.7374725" lon="5.0864086" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 148674144</name>
+    <desc>gemeente=Landen, osm_way_id=148674144, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7615645" lon="5.1009529" />
+      <trkpt lat="50.7622073" lon="5.1016511" />
+      <trkpt lat="50.7634023" lon="5.1028994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nonnensteegje</name>
+    <desc>gemeente=Landen, osm_way_id=148674145, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7540692" lon="5.0754146" />
+      <trkpt lat="50.7544485" lon="5.0758465" />
+      <trkpt lat="50.7548036" lon="5.0764077" />
+      <trkpt lat="50.7550652" lon="5.0767621" />
+      <trkpt lat="50.7552925" lon="5.0771090" />
+      <trkpt lat="50.7554232" lon="5.0773317" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sint-Blasiusstraat</name>
+    <desc>gemeente=Landen, osm_way_id=151710121, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7374725" lon="5.0864086" />
+      <trkpt lat="50.7373310" lon="5.0860099" />
+      <trkpt lat="50.7371735" lon="5.0856000" />
+      <trkpt lat="50.7371139" lon="5.0854676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 159022575</name>
+    <desc>gemeente=Landen, osm_way_id=159022575, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7160157" lon="5.0857767" />
+      <trkpt lat="50.7176223" lon="5.0866967" />
+      <trkpt lat="50.7186293" lon="5.0872010" />
+      <trkpt lat="50.7190199" lon="5.0874290" />
+      <trkpt lat="50.7192285" lon="5.0876664" />
+      <trkpt lat="50.7194524" lon="5.0879741" />
+      <trkpt lat="50.7196035" lon="5.0882134" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Theetweg</name>
+    <desc>gemeente=Landen, osm_way_id=159022581, highway=track, surface=gravel, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7106360" lon="5.0816203" />
+      <trkpt lat="50.7106340" lon="5.0815609" />
+      <trkpt lat="50.7106308" lon="5.0814963" />
+      <trkpt lat="50.7106070" lon="5.0812259" />
+      <trkpt lat="50.7105639" lon="5.0809756" />
+      <trkpt lat="50.7104348" lon="5.0804445" />
+      <trkpt lat="50.7101977" lon="5.0797877" />
+      <trkpt lat="50.7101172" lon="5.0794843" />
+      <trkpt lat="50.7098156" lon="5.0779129" />
+      <trkpt lat="50.7097851" lon="5.0778034" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162378071</name>
+    <desc>gemeente=Landen, osm_way_id=162378071, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7788504" lon="5.0790751" />
+      <trkpt lat="50.7789834" lon="5.0791638" />
+      <trkpt lat="50.7790190" lon="5.0791718" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162378073</name>
+    <desc>gemeente=Landen, osm_way_id=162378073, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7786744" lon="5.0790663" />
+      <trkpt lat="50.7787161" lon="5.0790782" />
+      <trkpt lat="50.7788108" lon="5.0791289" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162380401</name>
+    <desc>gemeente=Landen, osm_way_id=162380401, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7720757" lon="5.0788567" />
+      <trkpt lat="50.7721775" lon="5.0791142" />
+      <trkpt lat="50.7722929" lon="5.0792093" />
+      <trkpt lat="50.7726255" lon="5.0793657" />
+      <trkpt lat="50.7728579" lon="5.0792399" />
+      <trkpt lat="50.7731059" lon="5.0789932" />
+      <trkpt lat="50.7733804" lon="5.0787219" />
+      <trkpt lat="50.7735848" lon="5.0785246" />
+      <trkpt lat="50.7737143" lon="5.0784288" />
+      <trkpt lat="50.7738576" lon="5.0783567" />
+      <trkpt lat="50.7741806" lon="5.0782434" />
+      <trkpt lat="50.7743286" lon="5.0782108" />
+      <trkpt lat="50.7744895" lon="5.0782349" />
+      <trkpt lat="50.7746781" lon="5.0782834" />
+      <trkpt lat="50.7749283" lon="5.0782615" />
+      <trkpt lat="50.7750259" lon="5.0781744" />
+      <trkpt lat="50.7751351" lon="5.0779450" />
+      <trkpt lat="50.7751819" lon="5.0778674" />
+      <trkpt lat="50.7752475" lon="5.0778276" />
+      <trkpt lat="50.7754146" lon="5.0779126" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162383285</name>
+    <desc>gemeente=Landen, osm_way_id=162383285, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7636963" lon="5.0876025" />
+      <trkpt lat="50.7636919" lon="5.0875457" />
+      <trkpt lat="50.7636015" lon="5.0874618" />
+      <trkpt lat="50.7635561" lon="5.0873415" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vijverpad</name>
+    <desc>gemeente=Landen, osm_way_id=162445473, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7663548" lon="5.0857462" />
+      <trkpt lat="50.7663253" lon="5.0857048" />
+      <trkpt lat="50.7662884" lon="5.0857251" />
+      <trkpt lat="50.7660748" lon="5.0858779" />
+      <trkpt lat="50.7659579" lon="5.0859961" />
+      <trkpt lat="50.7657363" lon="5.0861940" />
+      <trkpt lat="50.7654325" lon="5.0863356" />
+      <trkpt lat="50.7653301" lon="5.0863325" />
+      <trkpt lat="50.7651873" lon="5.0864156" />
+      <trkpt lat="50.7649753" lon="5.0864304" />
+      <trkpt lat="50.7649023" lon="5.0864801" />
+      <trkpt lat="50.7647546" lon="5.0864661" />
+      <trkpt lat="50.7646815" lon="5.0865002" />
+      <trkpt lat="50.7646436" lon="5.0865385" />
+      <trkpt lat="50.7646097" lon="5.0866029" />
+      <trkpt lat="50.7645478" lon="5.0866935" />
+      <trkpt lat="50.7644875" lon="5.0867544" />
+      <trkpt lat="50.7644253" lon="5.0867880" />
+      <trkpt lat="50.7642930" lon="5.0867945" />
+      <trkpt lat="50.7641368" lon="5.0867111" />
+      <trkpt lat="50.7636253" lon="5.0864998" />
+      <trkpt lat="50.7634903" lon="5.0864003" />
+      <trkpt lat="50.7632575" lon="5.0863261" />
+      <trkpt lat="50.7630641" lon="5.0862005" />
+      <trkpt lat="50.7630132" lon="5.0861134" />
+      <trkpt lat="50.7629532" lon="5.0860520" />
+      <trkpt lat="50.7626653" lon="5.0854326" />
+      <trkpt lat="50.7626451" lon="5.0853892" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 162445478</name>
+    <desc>gemeente=Landen, osm_way_id=162445478, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7661228" lon="5.0903909" />
+      <trkpt lat="50.7662087" lon="5.0902274" />
+      <trkpt lat="50.7662231" lon="5.0901681" />
+      <trkpt lat="50.7662656" lon="5.0901007" />
+      <trkpt lat="50.7662125" lon="5.0899893" />
+      <trkpt lat="50.7666876" lon="5.0893733" />
+      <trkpt lat="50.7665177" lon="5.0889943" />
+      <trkpt lat="50.7664885" lon="5.0888911" />
+      <trkpt lat="50.7664407" lon="5.0887697" />
+      <trkpt lat="50.7665992" lon="5.0885824" />
+      <trkpt lat="50.7666394" lon="5.0885072" />
+      <trkpt lat="50.7667704" lon="5.0878844" />
+      <trkpt lat="50.7668453" lon="5.0877428" />
+      <trkpt lat="50.7671565" lon="5.0873311" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 167602859</name>
+    <desc>gemeente=Landen, osm_way_id=167602859, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7320657" lon="5.1060875" />
+      <trkpt lat="50.7321398" lon="5.1059925" />
+      <trkpt lat="50.7326236" lon="5.1057592" />
+      <trkpt lat="50.7329835" lon="5.1056197" />
+      <trkpt lat="50.7336236" lon="5.1054561" />
+      <trkpt lat="50.7342687" lon="5.1053542" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>RAVel L147</name>
+    <desc>gemeente=Landen, osm_way_id=177950732, highway=cycleway, surface=wood, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7409615" lon="5.0492286" />
+      <trkpt lat="50.7412096" lon="5.0493941" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mignoletstraat</name>
+    <desc>gemeente=Landen, osm_way_id=181196890, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7853778" lon="5.0276809" />
+      <trkpt lat="50.7846899" lon="5.0283941" />
+      <trkpt lat="50.7846338" lon="5.0284878" />
+      <trkpt lat="50.7846101" lon="5.0286163" />
+      <trkpt lat="50.7846253" lon="5.0287189" />
+      <trkpt lat="50.7846594" lon="5.0288039" />
+      <trkpt lat="50.7853267" lon="5.0302556" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181196891</name>
+    <desc>gemeente=Landen, osm_way_id=181196891, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7844712" lon="5.0242932" />
+      <trkpt lat="50.7844997" lon="5.0243407" />
+      <trkpt lat="50.7845151" lon="5.0244024" />
+      <trkpt lat="50.7845188" lon="5.0245604" />
+      <trkpt lat="50.7845061" lon="5.0248065" />
+      <trkpt lat="50.7845042" lon="5.0249506" />
+      <trkpt lat="50.7845098" lon="5.0251130" />
+      <trkpt lat="50.7845251" lon="5.0251937" />
+      <trkpt lat="50.7845479" lon="5.0252589" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Overhespenstraat</name>
+    <desc>gemeente=Landen, osm_way_id=181196892, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7885679" lon="5.0337340" />
+      <trkpt lat="50.7881001" lon="5.0330915" />
+      <trkpt lat="50.7879196" lon="5.0328756" />
+      <trkpt lat="50.7878060" lon="5.0327577" />
+      <trkpt lat="50.7877278" lon="5.0326811" />
+      <trkpt lat="50.7876466" lon="5.0325972" />
+      <trkpt lat="50.7875109" lon="5.0324179" />
+      <trkpt lat="50.7873934" lon="5.0321855" />
+      <trkpt lat="50.7872529" lon="5.0317521" />
+      <trkpt lat="50.7871108" lon="5.0312271" />
+      <trkpt lat="50.7870565" lon="5.0311034" />
+      <trkpt lat="50.7870102" lon="5.0310356" />
+      <trkpt lat="50.7868088" lon="5.0307835" />
+      <trkpt lat="50.7862334" lon="5.0300864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sint-Jansstraat</name>
+    <desc>gemeente=Landen, osm_way_id=181196893, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7869827" lon="5.0337274" />
+      <trkpt lat="50.7878060" lon="5.0327577" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Eliksemstraat</name>
+    <desc>gemeente=Landen, osm_way_id=181196894, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7846632" lon="5.0254893" />
+      <trkpt lat="50.7846870" lon="5.0255624" />
+      <trkpt lat="50.7853778" lon="5.0276809" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181198595</name>
+    <desc>gemeente=Landen, osm_way_id=181198595, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7907077" lon="5.0272584" />
+      <trkpt lat="50.7904477" lon="5.0271318" />
+      <trkpt lat="50.7901380" lon="5.0270308" />
+      <trkpt lat="50.7896956" lon="5.0269843" />
+      <trkpt lat="50.7895507" lon="5.0269342" />
+      <trkpt lat="50.7893665" lon="5.0267492" />
+      <trkpt lat="50.7892700" lon="5.0266236" />
+      <trkpt lat="50.7891921" lon="5.0264736" />
+      <trkpt lat="50.7890236" lon="5.0261309" />
+      <trkpt lat="50.7887133" lon="5.0254868" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181198596</name>
+    <desc>gemeente=Landen, osm_way_id=181198596, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7895683" lon="5.0308748" />
+      <trkpt lat="50.7885475" lon="5.0292601" />
+      <trkpt lat="50.7884466" lon="5.0290779" />
+      <trkpt lat="50.7884003" lon="5.0288189" />
+      <trkpt lat="50.7878330" lon="5.0279090" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Longa</name>
+    <desc>gemeente=Landen, osm_way_id=181348496, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7692280" lon="4.9865527" />
+      <trkpt lat="50.7692411" lon="4.9867659" />
+      <trkpt lat="50.7692258" lon="4.9869490" />
+      <trkpt lat="50.7691895" lon="4.9872323" />
+      <trkpt lat="50.7691384" lon="4.9875624" />
+      <trkpt lat="50.7690670" lon="4.9877929" />
+      <trkpt lat="50.7689526" lon="4.9880714" />
+      <trkpt lat="50.7686274" lon="4.9887909" />
+      <trkpt lat="50.7684826" lon="4.9892135" />
+      <trkpt lat="50.7683750" lon="4.9896385" />
+      <trkpt lat="50.7681934" lon="4.9905110" />
+      <trkpt lat="50.7680835" lon="4.9909131" />
+      <trkpt lat="50.7679205" lon="4.9914135" />
+      <trkpt lat="50.7676257" lon="4.9921957" />
+      <trkpt lat="50.7672315" lon="4.9933027" />
+      <trkpt lat="50.7671350" lon="4.9936185" />
+      <trkpt lat="50.7670607" lon="4.9939005" />
+      <trkpt lat="50.7669883" lon="4.9942073" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Donkerstraat</name>
+    <desc>gemeente=Landen, osm_way_id=181521103, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7702157" lon="5.0364985" />
+      <trkpt lat="50.7702815" lon="5.0368825" />
+      <trkpt lat="50.7703708" lon="5.0374437" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Donkerstraat</name>
+    <desc>gemeente=Landen, osm_way_id=181521104, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7698397" lon="5.0337309" />
+      <trkpt lat="50.7698499" lon="5.0338237" />
+      <trkpt lat="50.7698880" lon="5.0348226" />
+      <trkpt lat="50.7699085" lon="5.0349757" />
+      <trkpt lat="50.7699864" lon="5.0353268" />
+      <trkpt lat="50.7701390" lon="5.0360510" />
+      <trkpt lat="50.7702157" lon="5.0364985" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 181674215</name>
+    <desc>gemeente=Landen, osm_way_id=181674215, highway=unclassified, surface=cobblestone, smoothness=bad, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7480053" lon="5.0283684" />
+      <trkpt lat="50.7475772" lon="5.0284832" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 183260322</name>
+    <desc>gemeente=Landen, osm_way_id=183260322, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7460926" lon="5.0797143" />
+      <trkpt lat="50.7461931" lon="5.0798707" />
+      <trkpt lat="50.7461666" lon="5.0801522" />
+      <trkpt lat="50.7461474" lon="5.0803901" />
+      <trkpt lat="50.7461783" lon="5.0804951" />
+      <trkpt lat="50.7461966" lon="5.0805571" />
+      <trkpt lat="50.7461804" lon="5.0806396" />
+      <trkpt lat="50.7461225" lon="5.0810121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 183788059</name>
+    <desc>gemeente=Landen, osm_way_id=183788059, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7086123" lon="5.0698111" />
+      <trkpt lat="50.7089928" lon="5.0693099" />
+      <trkpt lat="50.7091225" lon="5.0690853" />
+      <trkpt lat="50.7092102" lon="5.0688281" />
+      <trkpt lat="50.7093115" lon="5.0684566" />
+      <trkpt lat="50.7093724" lon="5.0682887" />
+      <trkpt lat="50.7094526" lon="5.0681538" />
+      <trkpt lat="50.7095210" lon="5.0680567" />
+      <trkpt lat="50.7099345" lon="5.0676641" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>L127</name>
+    <desc>gemeente=Landen, osm_way_id=183794529, highway=cycleway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7353712" lon="5.0764654" />
+      <trkpt lat="50.7354407" lon="5.0765037" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sonvalweg</name>
+    <desc>gemeente=Landen, osm_way_id=183911646, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7336568" lon="5.0723932" />
+      <trkpt lat="50.7340064" lon="5.0718344" />
+      <trkpt lat="50.7341795" lon="5.0715610" />
+      <trkpt lat="50.7343442" lon="5.0712790" />
+      <trkpt lat="50.7346214" lon="5.0707715" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 183922142</name>
+    <desc>gemeente=Landen, osm_way_id=183922142, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7419312" lon="5.0819061" />
+      <trkpt lat="50.7414471" lon="5.0811896" />
+      <trkpt lat="50.7414253" lon="5.0810937" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 183924633</name>
+    <desc>gemeente=Landen, osm_way_id=183924633, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7470553" lon="5.1025892" />
+      <trkpt lat="50.7477450" lon="5.1030009" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 186338245</name>
+    <desc>gemeente=Landen, osm_way_id=186338245, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7509723" lon="5.0901929" />
+      <trkpt lat="50.7508940" lon="5.0902564" />
+      <trkpt lat="50.7508306" lon="5.0902917" />
+      <trkpt lat="50.7501667" lon="5.0901567" />
+      <trkpt lat="50.7493618" lon="5.0900622" />
+      <trkpt lat="50.7488908" lon="5.0900472" />
+      <trkpt lat="50.7487917" lon="5.0901065" />
+      <trkpt lat="50.7485890" lon="5.0904030" />
+      <trkpt lat="50.7484071" lon="5.0906352" />
+      <trkpt lat="50.7481655" lon="5.0908022" />
+      <trkpt lat="50.7479251" lon="5.0908417" />
+      <trkpt lat="50.7477500" lon="5.0907987" />
+      <trkpt lat="50.7475507" lon="5.0908274" />
+      <trkpt lat="50.7474811" lon="5.0903231" />
+      <trkpt lat="50.7474748" lon="5.0901404" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 186338246</name>
+    <desc>gemeente=Landen, osm_way_id=186338246, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7481609" lon="5.0600433" />
+      <trkpt lat="50.7481982" lon="5.0601065" />
+      <trkpt lat="50.7482466" lon="5.0601825" />
+      <trkpt lat="50.7482683" lon="5.0602699" />
+      <trkpt lat="50.7483049" lon="5.0604584" />
+      <trkpt lat="50.7483588" lon="5.0606604" />
+      <trkpt lat="50.7484327" lon="5.0609368" />
+      <trkpt lat="50.7484723" lon="5.0611044" />
+      <trkpt lat="50.7485767" lon="5.0616086" />
+      <trkpt lat="50.7486475" lon="5.0619736" />
+      <trkpt lat="50.7486521" lon="5.0620581" />
+      <trkpt lat="50.7486450" lon="5.0621265" />
+      <trkpt lat="50.7486172" lon="5.0622018" />
+      <trkpt lat="50.7485590" lon="5.0622938" />
+      <trkpt lat="50.7485140" lon="5.0624047" />
+      <trkpt lat="50.7484823" lon="5.0625469" />
+      <trkpt lat="50.7484777" lon="5.0626964" />
+      <trkpt lat="50.7484823" lon="5.0628209" />
+      <trkpt lat="50.7484889" lon="5.0629506" />
+      <trkpt lat="50.7485259" lon="5.0630949" />
+      <trkpt lat="50.7485617" lon="5.0632580" />
+      <trkpt lat="50.7485603" lon="5.0633563" />
+      <trkpt lat="50.7485273" lon="5.0634713" />
+      <trkpt lat="50.7484902" lon="5.0635655" />
+      <trkpt lat="50.7484611" lon="5.0636680" />
+      <trkpt lat="50.7484354" lon="5.0638022" />
+      <trkpt lat="50.7484320" lon="5.0639378" />
+      <trkpt lat="50.7484505" lon="5.0641302" />
+      <trkpt lat="50.7484412" lon="5.0642912" />
+      <trkpt lat="50.7484581" lon="5.0646657" />
+      <trkpt lat="50.7484704" lon="5.0647848" />
+      <trkpt lat="50.7484968" lon="5.0648727" />
+      <trkpt lat="50.7485299" lon="5.0650003" />
+      <trkpt lat="50.7485755" lon="5.0652128" />
+      <trkpt lat="50.7487588" lon="5.0661736" />
+      <trkpt lat="50.7487827" lon="5.0662489" />
+      <trkpt lat="50.7488118" lon="5.0662970" />
+      <trkpt lat="50.7489034" lon="5.0663889" />
+      <trkpt lat="50.7491114" lon="5.0665697" />
+      <trkpt lat="50.7496629" lon="5.0672199" />
+      <trkpt lat="50.7496932" lon="5.0672816" />
+      <trkpt lat="50.7497223" lon="5.0673833" />
+      <trkpt lat="50.7499949" lon="5.0676283" />
+      <trkpt lat="50.7500168" lon="5.0676834" />
+      <trkpt lat="50.7501111" lon="5.0679652" />
+      <trkpt lat="50.7501496" lon="5.0681307" />
+      <trkpt lat="50.7501562" lon="5.0682470" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Taminse Rut</name>
+    <desc>gemeente=Landen, osm_way_id=187868756, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7500680" lon="5.0534142" />
+      <trkpt lat="50.7499583" lon="5.0533423" />
+      <trkpt lat="50.7496842" lon="5.0532487" />
+      <trkpt lat="50.7494308" lon="5.0531998" />
+      <trkpt lat="50.7490648" lon="5.0531906" />
+      <trkpt lat="50.7486359" lon="5.0531607" />
+      <trkpt lat="50.7480216" lon="5.0531085" />
+      <trkpt lat="50.7475573" lon="5.0530188" />
+      <trkpt lat="50.7467823" lon="5.0528097" />
+      <trkpt lat="50.7464846" lon="5.0527425" />
+      <trkpt lat="50.7461585" lon="5.0526940" />
+      <trkpt lat="50.7460797" lon="5.0526843" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 187868758</name>
+    <desc>gemeente=Landen, osm_way_id=187868758, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7348838" lon="5.0440147" />
+      <trkpt lat="50.7349393" lon="5.0439118" />
+      <trkpt lat="50.7350932" lon="5.0435902" />
+      <trkpt lat="50.7352596" lon="5.0432179" />
+      <trkpt lat="50.7354091" lon="5.0429194" />
+      <trkpt lat="50.7356412" lon="5.0425248" />
+      <trkpt lat="50.7358799" lon="5.0421388" />
+      <trkpt lat="50.7362616" lon="5.0416144" />
+      <trkpt lat="50.7366247" lon="5.0411093" />
+      <trkpt lat="50.7369848" lon="5.0405933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 187873015</name>
+    <desc>gemeente=Landen, osm_way_id=187873015, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7348838" lon="5.0440147" />
+      <trkpt lat="50.7344032" lon="5.0448532" />
+      <trkpt lat="50.7331345" lon="5.0471675" />
+      <trkpt lat="50.7325169" lon="5.0483819" />
+      <trkpt lat="50.7323965" lon="5.0486459" />
+      <trkpt lat="50.7317263" lon="5.0503464" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 190714816</name>
+    <desc>gemeente=Landen, osm_way_id=190714816, highway=track, tracktype=grade3, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7755554" lon="5.0218406" />
+      <trkpt lat="50.7750684" lon="5.0223507" />
+      <trkpt lat="50.7740689" lon="5.0234151" />
+      <trkpt lat="50.7733922" lon="5.0241594" />
+      <trkpt lat="50.7732624" lon="5.0242737" />
+      <trkpt lat="50.7731540" lon="5.0243320" />
+      <trkpt lat="50.7729531" lon="5.0243896" />
+      <trkpt lat="50.7726407" lon="5.0244370" />
+      <trkpt lat="50.7724918" lon="5.0244563" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 190714817</name>
+    <desc>gemeente=Landen, osm_way_id=190714817, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7748609" lon="5.0278606" />
+      <trkpt lat="50.7748929" lon="5.0277822" />
+      <trkpt lat="50.7749088" lon="5.0276791" />
+      <trkpt lat="50.7748982" lon="5.0275570" />
+      <trkpt lat="50.7748338" lon="5.0271971" />
+      <trkpt lat="50.7747705" lon="5.0269410" />
+      <trkpt lat="50.7747481" lon="5.0267679" />
+      <trkpt lat="50.7747514" lon="5.0265314" />
+      <trkpt lat="50.7747721" lon="5.0262988" />
+      <trkpt lat="50.7748331" lon="5.0260482" />
+      <trkpt lat="50.7749056" lon="5.0257557" />
+      <trkpt lat="50.7749511" lon="5.0254230" />
+      <trkpt lat="50.7750276" lon="5.0247537" />
+      <trkpt lat="50.7751754" lon="5.0240198" />
+      <trkpt lat="50.7753480" lon="5.0232855" />
+      <trkpt lat="50.7753872" lon="5.0231562" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 190882622</name>
+    <desc>gemeente=Landen, osm_way_id=190882622, highway=service, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7295492" lon="5.1049201" />
+      <trkpt lat="50.7291081" lon="5.1047008" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zavelstraat</name>
+    <desc>gemeente=Landen, osm_way_id=191828090, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7715536" lon="5.0390954" />
+      <trkpt lat="50.7713437" lon="5.0394828" />
+      <trkpt lat="50.7711175" lon="5.0399007" />
+      <trkpt lat="50.7710454" lon="5.0400780" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 191828092</name>
+    <desc>gemeente=Landen, osm_way_id=191828092, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7721105" lon="5.0376194" />
+      <trkpt lat="50.7718978" lon="5.0380142" />
+      <trkpt lat="50.7717344" lon="5.0385894" />
+      <trkpt lat="50.7715536" lon="5.0390954" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199796958</name>
+    <desc>gemeente=Landen, osm_way_id=199796958, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7459450" lon="5.0833494" />
+      <trkpt lat="50.7452723" lon="5.0827641" />
+      <trkpt lat="50.7449869" lon="5.0823899" />
+      <trkpt lat="50.7446785" lon="5.0818952" />
+      <trkpt lat="50.7443813" lon="5.0814699" />
+      <trkpt lat="50.7443197" lon="5.0814094" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lazerijweg</name>
+    <desc>gemeente=Landen, osm_way_id=199803824, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7232218" lon="5.1016983" />
+      <trkpt lat="50.7235238" lon="5.1009670" />
+      <trkpt lat="50.7236675" lon="5.1006509" />
+      <trkpt lat="50.7239239" lon="5.1001762" />
+      <trkpt lat="50.7241973" lon="5.0997021" />
+      <trkpt lat="50.7243340" lon="5.0995056" />
+      <trkpt lat="50.7244337" lon="5.0994116" />
+      <trkpt lat="50.7248156" lon="5.0990637" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Hamberg</name>
+    <desc>gemeente=Landen, osm_way_id=199820851, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7283304" lon="5.1078332" />
+      <trkpt lat="50.7269762" lon="5.1067023" />
+      <trkpt lat="50.7253634" lon="5.1053491" />
+      <trkpt lat="50.7249152" lon="5.1049842" />
+      <trkpt lat="50.7247252" lon="5.1048155" />
+      <trkpt lat="50.7244966" lon="5.1046694" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 207878879</name>
+    <desc>gemeente=Landen, osm_way_id=207878879, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7857522" lon="5.0870004" />
+      <trkpt lat="50.7858032" lon="5.0868891" />
+      <trkpt lat="50.7858465" lon="5.0868398" />
+      <trkpt lat="50.7859052" lon="5.0867905" />
+      <trkpt lat="50.7859758" lon="5.0867459" />
+      <trkpt lat="50.7860402" lon="5.0867220" />
+      <trkpt lat="50.7862923" lon="5.0866615" />
+      <trkpt lat="50.7863951" lon="5.0866326" />
+      <trkpt lat="50.7864588" lon="5.0865756" />
+      <trkpt lat="50.7865022" lon="5.0865195" />
+      <trkpt lat="50.7865680" lon="5.0863897" />
+      <trkpt lat="50.7866937" lon="5.0861622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleenmauwweg</name>
+    <desc>gemeente=Landen, osm_way_id=207879838, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7776919" lon="5.0708828" />
+      <trkpt lat="50.7779812" lon="5.0709566" />
+      <trkpt lat="50.7782824" lon="5.0709920" />
+      <trkpt lat="50.7786070" lon="5.0709434" />
+      <trkpt lat="50.7787971" lon="5.0708767" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 207883903</name>
+    <desc>gemeente=Landen, osm_way_id=207883903, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7872229" lon="5.0850840" />
+      <trkpt lat="50.7873480" lon="5.0852172" />
+      <trkpt lat="50.7874904" lon="5.0853557" />
+      <trkpt lat="50.7876495" lon="5.0854604" />
+      <trkpt lat="50.7878102" lon="5.0855442" />
+      <trkpt lat="50.7879444" lon="5.0856312" />
+      <trkpt lat="50.7881065" lon="5.0857729" />
+      <trkpt lat="50.7881697" lon="5.0858378" />
+      <trkpt lat="50.7882264" lon="5.0858971" />
+      <trkpt lat="50.7883133" lon="5.0859949" />
+      <trkpt lat="50.7885102" lon="5.0862550" />
+      <trkpt lat="50.7886542" lon="5.0864430" />
+      <trkpt lat="50.7888030" lon="5.0866442" />
+      <trkpt lat="50.7888702" lon="5.0867315" />
+      <trkpt lat="50.7889590" lon="5.0868492" />
+      <trkpt lat="50.7890285" lon="5.0869055" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 207883904</name>
+    <desc>gemeente=Landen, osm_way_id=207883904, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7756582" lon="5.0702969" />
+      <trkpt lat="50.7756402" lon="5.0707234" />
+      <trkpt lat="50.7756456" lon="5.0710947" />
+      <trkpt lat="50.7756562" lon="5.0713925" />
+      <trkpt lat="50.7756654" lon="5.0716446" />
+      <trkpt lat="50.7756852" lon="5.0718354" />
+      <trkpt lat="50.7757914" lon="5.0721941" />
+      <trkpt lat="50.7758918" lon="5.0726268" />
+      <trkpt lat="50.7759216" lon="5.0728429" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wingbergstraat</name>
+    <desc>gemeente=Landen, osm_way_id=208986231, highway=unclassified, surface=cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7528368" lon="5.0518269" />
+      <trkpt lat="50.7523539" lon="5.0521635" />
+      <trkpt lat="50.7515676" lon="5.0527718" />
+      <trkpt lat="50.7513841" lon="5.0528830" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 210394168</name>
+    <desc>gemeente=Landen, osm_way_id=210394168, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7095070" lon="5.1018427" />
+      <trkpt lat="50.7095537" lon="5.1016845" />
+      <trkpt lat="50.7099305" lon="5.1015101" />
+      <trkpt lat="50.7105216" lon="5.1012741" />
+      <trkpt lat="50.7107434" lon="5.1011749" />
+      <trkpt lat="50.7108647" lon="5.1008932" />
+      <trkpt lat="50.7110481" lon="5.1006518" />
+      <trkpt lat="50.7112689" lon="5.1003997" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 234873464</name>
+    <desc>gemeente=Landen, osm_way_id=234873464, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7501562" lon="5.0682470" />
+      <trkpt lat="50.7503133" lon="5.0683959" />
+      <trkpt lat="50.7505113" lon="5.0685593" />
+      <trkpt lat="50.7506753" lon="5.0687048" />
+      <trkpt lat="50.7507686" lon="5.0688224" />
+      <trkpt lat="50.7508278" lon="5.0689360" />
+      <trkpt lat="50.7509628" lon="5.0692569" />
+      <trkpt lat="50.7509912" lon="5.0692686" />
+      <trkpt lat="50.7511557" lon="5.0690118" />
+      <trkpt lat="50.7511806" lon="5.0690209" />
+      <trkpt lat="50.7513683" lon="5.0693637" />
+      <trkpt lat="50.7514112" lon="5.0694554" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 234873470</name>
+    <desc>gemeente=Landen, osm_way_id=234873470, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7501562" lon="5.0682470" />
+      <trkpt lat="50.7500569" lon="5.0681530" />
+      <trkpt lat="50.7500297" lon="5.0681591" />
+      <trkpt lat="50.7500060" lon="5.0681818" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 242576087</name>
+    <desc>gemeente=Landen, osm_way_id=242576087, highway=path, surface=unhewn_cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7291081" lon="5.1047008" />
+      <trkpt lat="50.7290754" lon="5.1046528" />
+      <trkpt lat="50.7290108" lon="5.1045509" />
+      <trkpt lat="50.7289183" lon="5.1044222" />
+      <trkpt lat="50.7287443" lon="5.1045549" />
+      <trkpt lat="50.7287357" lon="5.1045643" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 268496705</name>
+    <desc>gemeente=Landen, osm_way_id=268496705, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7178599" lon="5.0991324" />
+      <trkpt lat="50.7177567" lon="5.0990975" />
+      <trkpt lat="50.7176611" lon="5.0990774" />
+      <trkpt lat="50.7174207" lon="5.0990598" />
+      <trkpt lat="50.7172424" lon="5.0990346" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bortombestraat</name>
+    <desc>gemeente=Landen, osm_way_id=268758088, highway=unclassified, surface=cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7357792" lon="5.0919416" />
+      <trkpt lat="50.7359272" lon="5.0917219" />
+      <trkpt lat="50.7359870" lon="5.0916327" />
+      <trkpt lat="50.7360486" lon="5.0915167" />
+      <trkpt lat="50.7360846" lon="5.0914329" />
+      <trkpt lat="50.7361508" lon="5.0912033" />
+      <trkpt lat="50.7364073" lon="5.0902358" />
+      <trkpt lat="50.7366007" lon="5.0896925" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 269724189</name>
+    <desc>gemeente=Landen, osm_way_id=269724189, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7515789" lon="5.0907349" />
+      <trkpt lat="50.7515811" lon="5.0906886" />
+      <trkpt lat="50.7515686" lon="5.0905112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nonnensteegje</name>
+    <desc>gemeente=Landen, osm_way_id=309750185, highway=footway, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7554232" lon="5.0773317" />
+      <trkpt lat="50.7552676" lon="5.0774962" />
+      <trkpt lat="50.7553580" lon="5.0776720" />
+      <trkpt lat="50.7554064" lon="5.0777662" />
+      <trkpt lat="50.7554375" lon="5.0778101" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321130478</name>
+    <desc>gemeente=Landen, osm_way_id=321130478, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7254905" lon="5.0728476" />
+      <trkpt lat="50.7253433" lon="5.0729298" />
+      <trkpt lat="50.7253286" lon="5.0729467" />
+      <trkpt lat="50.7253135" lon="5.0730008" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321130479</name>
+    <desc>gemeente=Landen, osm_way_id=321130479, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7263737" lon="5.0720886" />
+      <trkpt lat="50.7262496" lon="5.0722738" />
+      <trkpt lat="50.7261258" lon="5.0724661" />
+      <trkpt lat="50.7260581" lon="5.0725492" />
+      <trkpt lat="50.7259435" lon="5.0726357" />
+      <trkpt lat="50.7258148" lon="5.0727113" />
+      <trkpt lat="50.7256671" lon="5.0727894" />
+      <trkpt lat="50.7255679" lon="5.0728283" />
+      <trkpt lat="50.7254905" lon="5.0728476" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>'t Vonderke</name>
+    <desc>gemeente=Landen, osm_way_id=324469741, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7572649" lon="5.0824982" />
+      <trkpt lat="50.7572287" lon="5.0824184" />
+      <trkpt lat="50.7571582" lon="5.0823935" />
+      <trkpt lat="50.7570385" lon="5.0824958" />
+      <trkpt lat="50.7569858" lon="5.0825154" />
+      <trkpt lat="50.7568434" lon="5.0825975" />
+      <trkpt lat="50.7568067" lon="5.0826082" />
+      <trkpt lat="50.7567804" lon="5.0826070" />
+      <trkpt lat="50.7565849" lon="5.0825637" />
+      <trkpt lat="50.7559814" lon="5.0823953" />
+      <trkpt lat="50.7555409" lon="5.0822714" />
+      <trkpt lat="50.7554522" lon="5.0822610" />
+      <trkpt lat="50.7553585" lon="5.0822706" />
+      <trkpt lat="50.7552592" lon="5.0823316" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 350994503</name>
+    <desc>gemeente=Landen, osm_way_id=350994503, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7516613" lon="5.0849581" />
+      <trkpt lat="50.7516384" lon="5.0851425" />
+      <trkpt lat="50.7516220" lon="5.0852327" />
+      <trkpt lat="50.7516142" lon="5.0853018" />
+      <trkpt lat="50.7516444" lon="5.0853410" />
+      <trkpt lat="50.7517561" lon="5.0853975" />
+      <trkpt lat="50.7519383" lon="5.0854341" />
+      <trkpt lat="50.7519778" lon="5.0854173" />
+      <trkpt lat="50.7520204" lon="5.0853992" />
+      <trkpt lat="50.7520846" lon="5.0853160" />
+      <trkpt lat="50.7520994" lon="5.0852211" />
+      <trkpt lat="50.7521025" lon="5.0851362" />
+      <trkpt lat="50.7521352" lon="5.0850596" />
+      <trkpt lat="50.7521610" lon="5.0850304" />
+      <trkpt lat="50.7520823" lon="5.0847590" />
+      <trkpt lat="50.7522848" lon="5.0846083" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 350994507</name>
+    <desc>gemeente=Landen, osm_way_id=350994507, highway=footway, surface=woodchips</desc>
+    <trkseg>
+      <trkpt lat="50.7499986" lon="5.0859501" />
+      <trkpt lat="50.7495479" lon="5.0857820" />
+      <trkpt lat="50.7495100" lon="5.0857770" />
+      <trkpt lat="50.7494689" lon="5.0857953" />
+      <trkpt lat="50.7494300" lon="5.0858336" />
+      <trkpt lat="50.7493773" lon="5.0858219" />
+      <trkpt lat="50.7490656" lon="5.0856804" />
+      <trkpt lat="50.7489961" lon="5.0856122" />
+      <trkpt lat="50.7489950" lon="5.0855473" />
+      <trkpt lat="50.7490435" lon="5.0849565" />
+      <trkpt lat="50.7490846" lon="5.0847185" />
+      <trkpt lat="50.7491225" lon="5.0845038" />
+      <trkpt lat="50.7490867" lon="5.0844155" />
+      <trkpt lat="50.7488497" lon="5.0843140" />
+      <trkpt lat="50.7486763" lon="5.0842485" />
+      <trkpt lat="50.7486629" lon="5.0842941" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 350994516</name>
+    <desc>gemeente=Landen, osm_way_id=350994516, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7627518" lon="5.0871820" />
+      <trkpt lat="50.7627384" lon="5.0872037" />
+      <trkpt lat="50.7627142" lon="5.0872057" />
+      <trkpt lat="50.7626376" lon="5.0871685" />
+      <trkpt lat="50.7625823" lon="5.0871827" />
+      <trkpt lat="50.7625221" lon="5.0872172" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 350994521</name>
+    <desc>gemeente=Landen, osm_way_id=350994521, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7618210" lon="5.0865814" />
+      <trkpt lat="50.7622415" lon="5.0870255" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 350994522</name>
+    <desc>gemeente=Landen, osm_way_id=350994522, highway=track, surface=grass, tracktype=grade5, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7637999" lon="5.1067333" />
+      <trkpt lat="50.7639436" lon="5.1060286" />
+      <trkpt lat="50.7641159" lon="5.1050054" />
+      <trkpt lat="50.7641078" lon="5.1045792" />
+      <trkpt lat="50.7640780" lon="5.1042413" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 350994524</name>
+    <desc>gemeente=Landen, osm_way_id=350994524, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7516582" lon="5.0858802" />
+      <trkpt lat="50.7514876" lon="5.0858469" />
+      <trkpt lat="50.7509074" lon="5.0856954" />
+      <trkpt lat="50.7508716" lon="5.0860100" />
+      <trkpt lat="50.7508347" lon="5.0860965" />
+      <trkpt lat="50.7507863" lon="5.0861065" />
+      <trkpt lat="50.7507539" lon="5.0860939" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380677029</name>
+    <desc>gemeente=Landen, osm_way_id=380677029, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7454492" lon="5.0721509" />
+      <trkpt lat="50.7453616" lon="5.0728874" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380679493</name>
+    <desc>gemeente=Landen, osm_way_id=380679493, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7463913" lon="5.0631566" />
+      <trkpt lat="50.7463121" lon="5.0633127" />
+      <trkpt lat="50.7462557" lon="5.0634674" />
+      <trkpt lat="50.7462340" lon="5.0635476" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380679495</name>
+    <desc>gemeente=Landen, osm_way_id=380679495, highway=path, surface=cobblestone, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7463913" lon="5.0631566" />
+      <trkpt lat="50.7465013" lon="5.0637349" />
+      <trkpt lat="50.7465171" lon="5.0638677" />
+      <trkpt lat="50.7465108" lon="5.0641559" />
+      <trkpt lat="50.7464886" lon="5.0642574" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380679498</name>
+    <desc>gemeente=Landen, osm_way_id=380679498, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7468674" lon="5.0623012" />
+      <trkpt lat="50.7468429" lon="5.0623250" />
+      <trkpt lat="50.7466692" lon="5.0624931" />
+      <trkpt lat="50.7465252" lon="5.0626266" />
+      <trkpt lat="50.7464809" lon="5.0626654" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 412190359</name>
+    <desc>gemeente=Landen, osm_way_id=412190359, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7776016" lon="5.0807973" />
+      <trkpt lat="50.7776563" lon="5.0808348" />
+      <trkpt lat="50.7777479" lon="5.0809019" />
+      <trkpt lat="50.7778752" lon="5.0809888" />
+      <trkpt lat="50.7779359" lon="5.0810309" />
+      <trkpt lat="50.7779462" lon="5.0810381" />
+      <trkpt lat="50.7779712" lon="5.0810573" />
+      <trkpt lat="50.7781317" lon="5.0811617" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Abdijstraat</name>
+    <desc>gemeente=Landen, osm_way_id=412196796, highway=residential, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7790190" lon="5.0791718" />
+      <trkpt lat="50.7790515" lon="5.0792183" />
+      <trkpt lat="50.7792313" lon="5.0793618" />
+      <trkpt lat="50.7793736" lon="5.0794803" />
+      <trkpt lat="50.7794558" lon="5.0795391" />
+      <trkpt lat="50.7795608" lon="5.0796256" />
+      <trkpt lat="50.7797058" lon="5.0797463" />
+      <trkpt lat="50.7799153" lon="5.0798697" />
+      <trkpt lat="50.7802724" lon="5.0800100" />
+      <trkpt lat="50.7803339" lon="5.0800432" />
+      <trkpt lat="50.7803688" lon="5.0800785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 412197615</name>
+    <desc>gemeente=Landen, osm_way_id=412197615, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7803688" lon="5.0800785" />
+      <trkpt lat="50.7805113" lon="5.0801868" />
+      <trkpt lat="50.7806174" lon="5.0802530" />
+      <trkpt lat="50.7807417" lon="5.0803105" />
+      <trkpt lat="50.7808317" lon="5.0803658" />
+      <trkpt lat="50.7808886" lon="5.0803979" />
+      <trkpt lat="50.7810360" lon="5.0804748" />
+      <trkpt lat="50.7811127" lon="5.0805033" />
+      <trkpt lat="50.7811979" lon="5.0805433" />
+      <trkpt lat="50.7813198" lon="5.0806270" />
+      <trkpt lat="50.7814118" lon="5.0807325" />
+      <trkpt lat="50.7814785" lon="5.0807980" />
+      <trkpt lat="50.7815453" lon="5.0808562" />
+      <trkpt lat="50.7815982" lon="5.0809072" />
+      <trkpt lat="50.7816603" lon="5.0809617" />
+      <trkpt lat="50.7817454" lon="5.0810309" />
+      <trkpt lat="50.7817985" lon="5.0810684" />
+      <trkpt lat="50.7818795" lon="5.0811148" />
+      <trkpt lat="50.7819080" lon="5.0811049" />
+      <trkpt lat="50.7823320" lon="5.0809717" />
+      <trkpt lat="50.7825511" lon="5.0809400" />
+      <trkpt lat="50.7827542" lon="5.0809508" />
+      <trkpt lat="50.7828534" lon="5.0809088" />
+      <trkpt lat="50.7831228" lon="5.0811191" />
+      <trkpt lat="50.7831474" lon="5.0812346" />
+      <trkpt lat="50.7831556" lon="5.0814019" />
+      <trkpt lat="50.7833692" lon="5.0816125" />
+      <trkpt lat="50.7836922" lon="5.0820264" />
+      <trkpt lat="50.7840203" lon="5.0823284" />
+      <trkpt lat="50.7843366" lon="5.0825822" />
+      <trkpt lat="50.7846039" lon="5.0828645" />
+      <trkpt lat="50.7846989" lon="5.0829889" />
+      <trkpt lat="50.7851018" lon="5.0834117" />
+      <trkpt lat="50.7852864" lon="5.0835386" />
+      <trkpt lat="50.7855272" lon="5.0832108" />
+      <trkpt lat="50.7856019" lon="5.0831212" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fabriekstraat</name>
+    <desc>gemeente=Landen, osm_way_id=438031858, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7507641" lon="5.0901069" />
+      <trkpt lat="50.7508124" lon="5.0900005" />
+      <trkpt lat="50.7508820" lon="5.0898585" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 446594533</name>
+    <desc>gemeente=Landen, osm_way_id=446594533, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7928350" lon="5.0158308" />
+      <trkpt lat="50.7908150" lon="5.0101039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 461385538</name>
+    <desc>gemeente=Landen, osm_way_id=461385538, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7627823" lon="5.0870837" />
+      <trkpt lat="50.7627986" lon="5.0870374" />
+      <trkpt lat="50.7628181" lon="5.0870238" />
+      <trkpt lat="50.7629394" lon="5.0871125" />
+      <trkpt lat="50.7630595" lon="5.0872242" />
+      <trkpt lat="50.7631397" lon="5.0872887" />
+      <trkpt lat="50.7631698" lon="5.0872971" />
+      <trkpt lat="50.7634017" lon="5.0873618" />
+      <trkpt lat="50.7635561" lon="5.0873415" />
+      <trkpt lat="50.7636121" lon="5.0872989" />
+      <trkpt lat="50.7636517" lon="5.0872371" />
+      <trkpt lat="50.7636808" lon="5.0871594" />
+      <trkpt lat="50.7637044" lon="5.0870349" />
+      <trkpt lat="50.7637046" lon="5.0869234" />
+      <trkpt lat="50.7636950" lon="5.0868416" />
+      <trkpt lat="50.7636615" lon="5.0867458" />
+      <trkpt lat="50.7636028" lon="5.0866847" />
+      <trkpt lat="50.7635351" lon="5.0866284" />
+      <trkpt lat="50.7631758" lon="5.0865159" />
+      <trkpt lat="50.7630212" lon="5.0864061" />
+      <trkpt lat="50.7629462" lon="5.0863078" />
+      <trkpt lat="50.7628759" lon="5.0861842" />
+      <trkpt lat="50.7625514" lon="5.0855032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 461385539</name>
+    <desc>gemeente=Landen, osm_way_id=461385539, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7618575" lon="5.0860552" />
+      <trkpt lat="50.7618629" lon="5.0860101" />
+      <trkpt lat="50.7619223" lon="5.0858304" />
+      <trkpt lat="50.7619393" lon="5.0857379" />
+      <trkpt lat="50.7619809" lon="5.0856480" />
+      <trkpt lat="50.7621856" lon="5.0850731" />
+      <trkpt lat="50.7622226" lon="5.0850217" />
+      <trkpt lat="50.7622713" lon="5.0850046" />
+      <trkpt lat="50.7623304" lon="5.0850512" />
+      <trkpt lat="50.7623759" lon="5.0851333" />
+      <trkpt lat="50.7624176" lon="5.0853207" />
+      <trkpt lat="50.7625514" lon="5.0855032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vijverpad</name>
+    <desc>gemeente=Landen, osm_way_id=461971131, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7667877" lon="5.0866299" />
+      <trkpt lat="50.7664521" lon="5.0859290" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 461971133</name>
+    <desc>gemeente=Landen, osm_way_id=461971133, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7620872" lon="5.0866384" />
+      <trkpt lat="50.7620994" lon="5.0866103" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 461971135</name>
+    <desc>gemeente=Landen, osm_way_id=461971135, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7627823" lon="5.0870837" />
+      <trkpt lat="50.7627518" lon="5.0871820" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 461971141</name>
+    <desc>gemeente=Landen, osm_way_id=461971141, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7605748" lon="5.0785017" />
+      <trkpt lat="50.7616254" lon="5.0801716" />
+      <trkpt lat="50.7618761" lon="5.0808039" />
+      <trkpt lat="50.7631974" lon="5.0822290" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 461971143</name>
+    <desc>gemeente=Landen, osm_way_id=461971143, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7619196" lon="5.0864506" />
+      <trkpt lat="50.7619859" lon="5.0865195" />
+      <trkpt lat="50.7620872" lon="5.0866384" />
+      <trkpt lat="50.7621483" lon="5.0867109" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 464322478</name>
+    <desc>gemeente=Landen, osm_way_id=464322478, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7337884" lon="5.1143548" />
+      <trkpt lat="50.7324528" lon="5.1156897" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 464522156</name>
+    <desc>gemeente=Landen, osm_way_id=464522156, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7636691" lon="5.0876959" />
+      <trkpt lat="50.7636963" lon="5.0876025" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 464522163</name>
+    <desc>gemeente=Landen, osm_way_id=464522163, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7622415" lon="5.0870255" />
+      <trkpt lat="50.7623185" lon="5.0870751" />
+      <trkpt lat="50.7624114" lon="5.0871176" />
+      <trkpt lat="50.7624821" lon="5.0871698" />
+      <trkpt lat="50.7625221" lon="5.0872172" />
+      <trkpt lat="50.7625486" lon="5.0872972" />
+      <trkpt lat="50.7626075" lon="5.0873944" />
+      <trkpt lat="50.7626637" lon="5.0874437" />
+      <trkpt lat="50.7627364" lon="5.0874884" />
+      <trkpt lat="50.7628247" lon="5.0874773" />
+      <trkpt lat="50.7628860" lon="5.0874758" />
+      <trkpt lat="50.7629468" lon="5.0874968" />
+      <trkpt lat="50.7630452" lon="5.0874751" />
+      <trkpt lat="50.7631241" lon="5.0875120" />
+      <trkpt lat="50.7631518" lon="5.0875349" />
+      <trkpt lat="50.7631902" lon="5.0876041" />
+      <trkpt lat="50.7632117" lon="5.0876731" />
+      <trkpt lat="50.7632246" lon="5.0877538" />
+      <trkpt lat="50.7632677" lon="5.0878233" />
+      <trkpt lat="50.7633364" lon="5.0878537" />
+      <trkpt lat="50.7634170" lon="5.0878514" />
+      <trkpt lat="50.7634926" lon="5.0878268" />
+      <trkpt lat="50.7636529" lon="5.0877354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 464522164</name>
+    <desc>gemeente=Landen, osm_way_id=464522164, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7621582" lon="5.0864437" />
+      <trkpt lat="50.7621432" lon="5.0862381" />
+      <trkpt lat="50.7621935" lon="5.0860795" />
+      <trkpt lat="50.7621955" lon="5.0860463" />
+      <trkpt lat="50.7621862" lon="5.0860208" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 464522165</name>
+    <desc>gemeente=Landen, osm_way_id=464522165, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7618575" lon="5.0860552" />
+      <trkpt lat="50.7617543" lon="5.0860350" />
+      <trkpt lat="50.7615709" lon="5.0857644" />
+      <trkpt lat="50.7614828" lon="5.0856271" />
+      <trkpt lat="50.7613811" lon="5.0855669" />
+      <trkpt lat="50.7611860" lon="5.0853800" />
+      <trkpt lat="50.7610407" lon="5.0852535" />
+      <trkpt lat="50.7606259" lon="5.0848807" />
+      <trkpt lat="50.7604806" lon="5.0847409" />
+      <trkpt lat="50.7601395" lon="5.0843015" />
+      <trkpt lat="50.7599496" lon="5.0840364" />
+      <trkpt lat="50.7598993" lon="5.0839519" />
+      <trkpt lat="50.7597846" lon="5.0837035" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 549320480</name>
+    <desc>gemeente=Landen, osm_way_id=549320480, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7428961" lon="5.0824527" />
+      <trkpt lat="50.7428155" lon="5.0825286" />
+      <trkpt lat="50.7427876" lon="5.0825520" />
+      <trkpt lat="50.7427030" lon="5.0827340" />
+      <trkpt lat="50.7426532" lon="5.0828319" />
+      <trkpt lat="50.7426419" lon="5.0828760" />
+      <trkpt lat="50.7426471" lon="5.0829229" />
+      <trkpt lat="50.7429185" lon="5.0833503" />
+      <trkpt lat="50.7431663" lon="5.0837336" />
+      <trkpt lat="50.7434132" lon="5.0840852" />
+      <trkpt lat="50.7436610" lon="5.0843582" />
+      <trkpt lat="50.7438590" lon="5.0845540" />
+      <trkpt lat="50.7441574" lon="5.0847333" />
+      <trkpt lat="50.7444898" lon="5.0848643" />
+      <trkpt lat="50.7445352" lon="5.0848740" />
+      <trkpt lat="50.7446234" lon="5.0843566" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 549320481</name>
+    <desc>gemeente=Landen, osm_way_id=549320481, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7445352" lon="5.0848740" />
+      <trkpt lat="50.7445623" lon="5.0849084" />
+      <trkpt lat="50.7446896" lon="5.0849442" />
+      <trkpt lat="50.7448842" lon="5.0849153" />
+      <trkpt lat="50.7454103" lon="5.0847802" />
+      <trkpt lat="50.7457637" lon="5.0845692" />
+      <trkpt lat="50.7459155" lon="5.0844672" />
+      <trkpt lat="50.7457577" lon="5.0836994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 549320482</name>
+    <desc>gemeente=Landen, osm_way_id=549320482, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7434132" lon="5.0840852" />
+      <trkpt lat="50.7437030" lon="5.0834093" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 549320483</name>
+    <desc>gemeente=Landen, osm_way_id=549320483, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7419312" lon="5.0819061" />
+      <trkpt lat="50.7424398" lon="5.0821478" />
+      <trkpt lat="50.7425792" lon="5.0822159" />
+      <trkpt lat="50.7426281" lon="5.0822296" />
+      <trkpt lat="50.7428330" lon="5.0822214" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bortombestraat</name>
+    <desc>gemeente=Landen, osm_way_id=551412130, highway=unclassified, surface=cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7366007" lon="5.0896925" />
+      <trkpt lat="50.7370427" lon="5.0884198" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grimoaldlaan</name>
+    <desc>gemeente=Landen, osm_way_id=554713315, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7493343" lon="5.0692820" />
+      <trkpt lat="50.7487827" lon="5.0700120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 561900555</name>
+    <desc>gemeente=Landen, osm_way_id=561900555, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7663253" lon="5.0857048" />
+      <trkpt lat="50.7662985" lon="5.0856627" />
+      <trkpt lat="50.7661941" lon="5.0854684" />
+      <trkpt lat="50.7661098" lon="5.0853114" />
+      <trkpt lat="50.7659601" lon="5.0851062" />
+      <trkpt lat="50.7659296" lon="5.0850425" />
+      <trkpt lat="50.7659113" lon="5.0849546" />
+      <trkpt lat="50.7658944" lon="5.0847770" />
+      <trkpt lat="50.7659059" lon="5.0846784" />
+      <trkpt lat="50.7659436" lon="5.0846026" />
+      <trkpt lat="50.7660059" lon="5.0846019" />
+      <trkpt lat="50.7660831" lon="5.0846770" />
+      <trkpt lat="50.7661348" lon="5.0847951" />
+      <trkpt lat="50.7662027" lon="5.0848795" />
+      <trkpt lat="50.7662595" lon="5.0849211" />
+      <trkpt lat="50.7662892" lon="5.0849640" />
+      <trkpt lat="50.7663155" lon="5.0850418" />
+      <trkpt lat="50.7663172" lon="5.0851719" />
+      <trkpt lat="50.7663223" lon="5.0852618" />
+      <trkpt lat="50.7663019" lon="5.0853221" />
+      <trkpt lat="50.7662587" lon="5.0853811" />
+      <trkpt lat="50.7661941" lon="5.0854684" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565852150</name>
+    <desc>gemeente=Landen, osm_way_id=565852150, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7632486" lon="5.1008866" />
+      <trkpt lat="50.7638454" lon="5.1015070" />
+      <trkpt lat="50.7642630" lon="5.1005345" />
+      <trkpt lat="50.7642310" lon="5.1004466" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 586479584</name>
+    <desc>gemeente=Landen, osm_way_id=586479584, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7670789" lon="5.0796983" />
+      <trkpt lat="50.7671493" lon="5.0796493" />
+      <trkpt lat="50.7674305" lon="5.0792455" />
+      <trkpt lat="50.7675189" lon="5.0791584" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 624439103</name>
+    <desc>gemeente=Landen, osm_way_id=624439103, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7511920" lon="5.0845679" />
+      <trkpt lat="50.7512131" lon="5.0846564" />
+      <trkpt lat="50.7512510" lon="5.0847071" />
+      <trkpt lat="50.7512935" lon="5.0847278" />
+      <trkpt lat="50.7514473" lon="5.0847283" />
+      <trkpt lat="50.7515410" lon="5.0847605" />
+      <trkpt lat="50.7515823" lon="5.0847980" />
+      <trkpt lat="50.7516249" lon="5.0848675" />
+      <trkpt lat="50.7516613" lon="5.0849581" />
+      <trkpt lat="50.7517034" lon="5.0849215" />
+      <trkpt lat="50.7521257" lon="5.0842358" />
+      <trkpt lat="50.7521371" lon="5.0842501" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 626344855</name>
+    <desc>gemeente=Landen, osm_way_id=626344855, highway=footway, surface=unpaved, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7618343" lon="5.0935432" />
+      <trkpt lat="50.7618674" lon="5.0934545" />
+      <trkpt lat="50.7617466" lon="5.0933405" />
+      <trkpt lat="50.7615973" lon="5.0926141" />
+      <trkpt lat="50.7619147" lon="5.0918770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 626345063</name>
+    <desc>gemeente=Landen, osm_way_id=626345063, highway=footway, surface=unpaved, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7657424" lon="5.0941418" />
+      <trkpt lat="50.7655637" lon="5.0939491" />
+      <trkpt lat="50.7654974" lon="5.0940723" />
+      <trkpt lat="50.7651089" lon="5.0935646" />
+      <trkpt lat="50.7639899" lon="5.0922079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 626345617</name>
+    <desc>gemeente=Landen, osm_way_id=626345617, highway=footway, surface=unpaved, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7666092" lon="5.0949389" />
+      <trkpt lat="50.7660817" lon="5.0944894" />
+      <trkpt lat="50.7660604" lon="5.0943990" />
+      <trkpt lat="50.7660654" lon="5.0943703" />
+      <trkpt lat="50.7657509" lon="5.0941207" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 657746623</name>
+    <desc>gemeente=Landen, osm_way_id=657746623, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7672161" lon="5.0393376" />
+      <trkpt lat="50.7676439" lon="5.0385409" />
+      <trkpt lat="50.7680575" lon="5.0378583" />
+      <trkpt lat="50.7681262" lon="5.0378411" />
+      <trkpt lat="50.7682082" lon="5.0378888" />
+      <trkpt lat="50.7685615" lon="5.0384265" />
+      <trkpt lat="50.7688546" lon="5.0380013" />
+      <trkpt lat="50.7690620" lon="5.0383044" />
+      <trkpt lat="50.7695660" lon="5.0375189" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Landen, osm_way_id=754682100, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7707023" lon="5.0084946" />
+      <trkpt lat="50.7706302" lon="5.0083964" />
+      <trkpt lat="50.7693921" lon="5.0065630" />
+      <trkpt lat="50.7679381" lon="5.0044656" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 754683878</name>
+    <desc>gemeente=Landen, osm_way_id=754683878, highway=track, surface=gravel, tracktype=grade4, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7609357" lon="5.0985883" />
+      <trkpt lat="50.7613964" lon="5.0982262" />
+      <trkpt lat="50.7615525" lon="5.0981122" />
+      <trkpt lat="50.7616008" lon="5.0980613" />
+      <trkpt lat="50.7616568" lon="5.0979660" />
+      <trkpt lat="50.7626756" lon="5.0956285" />
+      <trkpt lat="50.7630481" lon="5.0947439" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 761207207</name>
+    <desc>gemeente=Landen, osm_way_id=761207207, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7351748" lon="5.0765772" />
+      <trkpt lat="50.7352163" lon="5.0766224" />
+      <trkpt lat="50.7352399" lon="5.0766781" />
+      <trkpt lat="50.7353442" lon="5.0770058" />
+      <trkpt lat="50.7353992" lon="5.0771294" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Cl. Gregoirestraat</name>
+    <desc>gemeente=Landen, osm_way_id=797925375, highway=unclassified, surface=cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7322663" lon="5.0920635" />
+      <trkpt lat="50.7323459" lon="5.0920902" />
+      <trkpt lat="50.7331029" lon="5.0930522" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 805697386</name>
+    <desc>gemeente=Landen, osm_way_id=805697386, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7662131" lon="5.0824320" />
+      <trkpt lat="50.7661484" lon="5.0823408" />
+      <trkpt lat="50.7661077" lon="5.0823006" />
+      <trkpt lat="50.7660653" lon="5.0822912" />
+      <trkpt lat="50.7660534" lon="5.0823301" />
+      <trkpt lat="50.7660771" lon="5.0824342" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 805714068</name>
+    <desc>gemeente=Landen, osm_way_id=805714068, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7600730" lon="5.0808401" />
+      <trkpt lat="50.7601205" lon="5.0807704" />
+      <trkpt lat="50.7603343" lon="5.0804754" />
+      <trkpt lat="50.7603792" lon="5.0804780" />
+      <trkpt lat="50.7604149" lon="5.0804982" />
+      <trkpt lat="50.7604081" lon="5.0805545" />
+      <trkpt lat="50.7603631" lon="5.0806484" />
+      <trkpt lat="50.7602986" lon="5.0807060" />
+      <trkpt lat="50.7602639" lon="5.0807731" />
+      <trkpt lat="50.7602265" lon="5.0808978" />
+      <trkpt lat="50.7602011" lon="5.0809340" />
+      <trkpt lat="50.7601442" lon="5.0809126" />
+      <trkpt lat="50.7600730" lon="5.0808401" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 805714069</name>
+    <desc>gemeente=Landen, osm_way_id=805714069, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7597520" lon="5.0818660" />
+      <trkpt lat="50.7598269" lon="5.0818822" />
+      <trkpt lat="50.7598534" lon="5.0818928" />
+      <trkpt lat="50.7598899" lon="5.0818945" />
+      <trkpt lat="50.7599159" lon="5.0818844" />
+      <trkpt lat="50.7599405" lon="5.0818649" />
+      <trkpt lat="50.7599610" lon="5.0818347" />
+      <trkpt lat="50.7600713" lon="5.0816019" />
+      <trkpt lat="50.7600764" lon="5.0815214" />
+      <trkpt lat="50.7600560" lon="5.0814383" />
+      <trkpt lat="50.7600187" lon="5.0813578" />
+      <trkpt lat="50.7600153" lon="5.0812814" />
+      <trkpt lat="50.7600925" lon="5.0809568" />
+      <trkpt lat="50.7600730" lon="5.0808401" />
+      <trkpt lat="50.7598015" lon="5.0806323" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 806179652</name>
+    <desc>gemeente=Landen, osm_way_id=806179652, highway=footway, surface=dirt, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7474088" lon="5.0627232" />
+      <trkpt lat="50.7469966" lon="5.0626503" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 808162304</name>
+    <desc>gemeente=Landen, osm_way_id=808162304, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7351748" lon="5.0765772" />
+      <trkpt lat="50.7351841" lon="5.0764927" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 885621781</name>
+    <desc>gemeente=Landen, osm_way_id=885621781, highway=track, surface=grass, tracktype=grade5, smoothness=very_bad, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.7707160" lon="5.0785570" />
+      <trkpt lat="50.7708767" lon="5.0785177" />
+      <trkpt lat="50.7710614" lon="5.0784662" />
+      <trkpt lat="50.7712794" lon="5.0784309" />
+      <trkpt lat="50.7714515" lon="5.0784704" />
+      <trkpt lat="50.7715940" lon="5.0785402" />
+      <trkpt lat="50.7718111" lon="5.0786904" />
+      <trkpt lat="50.7720757" lon="5.0788567" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 914344993</name>
+    <desc>gemeente=Landen, osm_way_id=914344993, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7711745" lon="5.0259383" />
+      <trkpt lat="50.7711707" lon="5.0259323" />
+      <trkpt lat="50.7711120" lon="5.0258689" />
+      <trkpt lat="50.7711076" lon="5.0258428" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 914344994</name>
+    <desc>gemeente=Landen, osm_way_id=914344994, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7711172" lon="5.0261019" />
+      <trkpt lat="50.7711500" lon="5.0260671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 914344996</name>
+    <desc>gemeente=Landen, osm_way_id=914344996, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7708974" lon="5.0252270" />
+      <trkpt lat="50.7709237" lon="5.0252856" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 914355973</name>
+    <desc>gemeente=Landen, osm_way_id=914355973, highway=track, surface=grass, tracktype=grade5, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7654876" lon="5.0448843" />
+      <trkpt lat="50.7648014" lon="5.0452298" />
+      <trkpt lat="50.7646292" lon="5.0453103" />
+      <trkpt lat="50.7643925" lon="5.0453854" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 916767429</name>
+    <desc>gemeente=Landen, osm_way_id=916767429, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7653301" lon="5.0863325" />
+      <trkpt lat="50.7652729" lon="5.0860866" />
+      <trkpt lat="50.7652624" lon="5.0858702" />
+      <trkpt lat="50.7652238" lon="5.0857039" />
+      <trkpt lat="50.7652340" lon="5.0854779" />
+      <trkpt lat="50.7651444" lon="5.0852884" />
+      <trkpt lat="50.7651122" lon="5.0851252" />
+      <trkpt lat="50.7650859" lon="5.0850890" />
+      <trkpt lat="50.7650215" lon="5.0850354" />
+      <trkpt lat="50.7649299" lon="5.0850112" />
+      <trkpt lat="50.7648137" lon="5.0849495" />
+      <trkpt lat="50.7647662" lon="5.0848302" />
+      <trkpt lat="50.7647670" lon="5.0847055" />
+      <trkpt lat="50.7647457" lon="5.0846445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 916767430</name>
+    <desc>gemeente=Landen, osm_way_id=916767430, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7648137" lon="5.0849495" />
+      <trkpt lat="50.7648158" lon="5.0850472" />
+      <trkpt lat="50.7648637" lon="5.0852164" />
+      <trkpt lat="50.7648577" lon="5.0853519" />
+      <trkpt lat="50.7648790" lon="5.0857046" />
+      <trkpt lat="50.7649197" lon="5.0858963" />
+      <trkpt lat="50.7649141" lon="5.0860018" />
+      <trkpt lat="50.7649215" lon="5.0861651" />
+      <trkpt lat="50.7649700" lon="5.0863151" />
+      <trkpt lat="50.7649753" lon="5.0864304" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 942995894</name>
+    <desc>gemeente=Landen, osm_way_id=942995894, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7845479" lon="5.0252589" />
+      <trkpt lat="50.7845779" lon="5.0253362" />
+      <trkpt lat="50.7846632" lon="5.0254893" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 949860293</name>
+    <desc>gemeente=Landen, osm_way_id=949860293, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7531533" lon="5.0817671" />
+      <trkpt lat="50.7531483" lon="5.0818226" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 972948343</name>
+    <desc>gemeente=Landen, osm_way_id=972948343, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7580022" lon="5.0139704" />
+      <trkpt lat="50.7581095" lon="5.0137123" />
+      <trkpt lat="50.7582875" lon="5.0133283" />
+      <trkpt lat="50.7584047" lon="5.0131078" />
+      <trkpt lat="50.7585214" lon="5.0129213" />
+      <trkpt lat="50.7587252" lon="5.0126258" />
+      <trkpt lat="50.7589423" lon="5.0123479" />
+      <trkpt lat="50.7591606" lon="5.0121037" />
+      <trkpt lat="50.7592681" lon="5.0119781" />
+      <trkpt lat="50.7594920" lon="5.0117675" />
+      <trkpt lat="50.7597304" lon="5.0115268" />
+      <trkpt lat="50.7600286" lon="5.0112734" />
+      <trkpt lat="50.7603002" lon="5.0110172" />
+      <trkpt lat="50.7606405" lon="5.0106951" />
+      <trkpt lat="50.7608442" lon="5.0104987" />
+      <trkpt lat="50.7610860" lon="5.0102704" />
+      <trkpt lat="50.7612539" lon="5.0100758" />
+      <trkpt lat="50.7614733" lon="5.0098121" />
+      <trkpt lat="50.7617117" lon="5.0095130" />
+      <trkpt lat="50.7619882" lon="5.0091662" />
+      <trkpt lat="50.7623553" lon="5.0086902" />
+      <trkpt lat="50.7627728" lon="5.0081328" />
+      <trkpt lat="50.7631847" lon="5.0075523" />
+      <trkpt lat="50.7633761" lon="5.0072957" />
+      <trkpt lat="50.7636922" lon="5.0067999" />
+      <trkpt lat="50.7639347" lon="5.0064009" />
+      <trkpt lat="50.7643799" lon="5.0056404" />
+      <trkpt lat="50.7645270" lon="5.0054229" />
+      <trkpt lat="50.7646184" lon="5.0053324" />
+      <trkpt lat="50.7646878" lon="5.0052906" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 972949035</name>
+    <desc>gemeente=Landen, osm_way_id=972949035, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7628117" lon="5.0348361" />
+      <trkpt lat="50.7628101" lon="5.0341068" />
+      <trkpt lat="50.7628041" lon="5.0339924" />
+      <trkpt lat="50.7626653" lon="5.0332942" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006114361</name>
+    <desc>gemeente=Landen, osm_way_id=1006114361, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7696464" lon="5.0329332" />
+      <trkpt lat="50.7698397" lon="5.0337309" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006114362</name>
+    <desc>gemeente=Landen, osm_way_id=1006114362, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7704679" lon="5.0319686" />
+      <trkpt lat="50.7704174" lon="5.0320387" />
+      <trkpt lat="50.7696464" lon="5.0329332" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006114363</name>
+    <desc>gemeente=Landen, osm_way_id=1006114363, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7704679" lon="5.0319686" />
+      <trkpt lat="50.7707804" lon="5.0315586" />
+      <trkpt lat="50.7710272" lon="5.0312206" />
+      <trkpt lat="50.7714894" lon="5.0306989" />
+      <trkpt lat="50.7713834" lon="5.0304870" />
+      <trkpt lat="50.7716760" lon="5.0301638" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006114364</name>
+    <desc>gemeente=Landen, osm_way_id=1006114364, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7728930" lon="5.0289542" />
+      <trkpt lat="50.7728328" lon="5.0290105" />
+      <trkpt lat="50.7726123" lon="5.0291848" />
+      <trkpt lat="50.7724953" lon="5.0292706" />
+      <trkpt lat="50.7722985" lon="5.0294182" />
+      <trkpt lat="50.7716760" lon="5.0301638" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006147162</name>
+    <desc>gemeente=Landen, osm_way_id=1006147162, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7708700" lon="5.0399882" />
+      <trkpt lat="50.7708686" lon="5.0402784" />
+      <trkpt lat="50.7710416" lon="5.0414640" />
+      <trkpt lat="50.7710653" lon="5.0422740" />
+      <trkpt lat="50.7710891" lon="5.0426227" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006147509</name>
+    <desc>gemeente=Landen, osm_way_id=1006147509, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7658710" lon="5.0363463" />
+      <trkpt lat="50.7658693" lon="5.0363731" />
+      <trkpt lat="50.7658006" lon="5.0364898" />
+      <trkpt lat="50.7657633" lon="5.0365716" />
+      <trkpt lat="50.7657692" lon="5.0366092" />
+      <trkpt lat="50.7658006" lon="5.0366910" />
+      <trkpt lat="50.7658154" lon="5.0367669" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006147510</name>
+    <desc>gemeente=Landen, osm_way_id=1006147510, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7652943" lon="5.0357992" />
+      <trkpt lat="50.7655928" lon="5.0360566" />
+      <trkpt lat="50.7656454" lon="5.0361371" />
+      <trkpt lat="50.7658710" lon="5.0363463" />
+      <trkpt lat="50.7659584" lon="5.0361492" />
+      <trkpt lat="50.7659372" lon="5.0361103" />
+      <trkpt lat="50.7660780" lon="5.0358313" />
+      <trkpt lat="50.7661043" lon="5.0357951" />
+      <trkpt lat="50.7661565" lon="5.0358681" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006147640</name>
+    <desc>gemeente=Landen, osm_way_id=1006147640, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7671145" lon="5.0348025" />
+      <trkpt lat="50.7669305" lon="5.0348510" />
+      <trkpt lat="50.7668219" lon="5.0350253" />
+      <trkpt lat="50.7668423" lon="5.0352118" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006147711</name>
+    <desc>gemeente=Landen, osm_way_id=1006147711, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7544823" lon="5.0481194" />
+      <trkpt lat="50.7546814" lon="5.0488723" />
+      <trkpt lat="50.7546696" lon="5.0489071" />
+      <trkpt lat="50.7548198" lon="5.0492933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006148163</name>
+    <desc>gemeente=Landen, osm_way_id=1006148163, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7495020" lon="5.0685236" />
+      <trkpt lat="50.7492253" lon="5.0691071" />
+      <trkpt lat="50.7491941" lon="5.0691729" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006148234</name>
+    <desc>gemeente=Landen, osm_way_id=1006148234, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7467220" lon="5.0727983" />
+      <trkpt lat="50.7467165" lon="5.0731489" />
+      <trkpt lat="50.7466005" lon="5.0735433" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006151994</name>
+    <desc>gemeente=Landen, osm_way_id=1006151994, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7226915" lon="5.0941182" />
+      <trkpt lat="50.7228359" lon="5.0939079" />
+      <trkpt lat="50.7229179" lon="5.0937617" />
+      <trkpt lat="50.7233347" lon="5.0929758" />
+      <trkpt lat="50.7236405" lon="5.0931782" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006151995</name>
+    <desc>gemeente=Landen, osm_way_id=1006151995, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7233141" lon="5.0915268" />
+      <trkpt lat="50.7235317" lon="5.0917943" />
+      <trkpt lat="50.7236024" lon="5.0918749" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006151996</name>
+    <desc>gemeente=Landen, osm_way_id=1006151996, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7234641" lon="5.0921933" />
+      <trkpt lat="50.7234341" lon="5.0921792" />
+      <trkpt lat="50.7233523" lon="5.0921422" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006151997</name>
+    <desc>gemeente=Landen, osm_way_id=1006151997, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7403598" lon="5.0841791" />
+      <trkpt lat="50.7403356" lon="5.0848246" />
+      <trkpt lat="50.7402846" lon="5.0857848" />
+      <trkpt lat="50.7401930" lon="5.0862676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006151998</name>
+    <desc>gemeente=Landen, osm_way_id=1006151998, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7442919" lon="5.0723154" />
+      <trkpt lat="50.7438643" lon="5.0721994" />
+      <trkpt lat="50.7434892" lon="5.0721779" />
+      <trkpt lat="50.7430717" lon="5.0722343" />
+      <trkpt lat="50.7427220" lon="5.0722477" />
+      <trkpt lat="50.7419922" lon="5.0721967" />
+      <trkpt lat="50.7416816" lon="5.0721592" />
+      <trkpt lat="50.7405511" lon="5.0722396" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006151999</name>
+    <desc>gemeente=Landen, osm_way_id=1006151999, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7407999" lon="5.0668875" />
+      <trkpt lat="50.7415916" lon="5.0673057" />
+      <trkpt lat="50.7419294" lon="5.0676222" />
+      <trkpt lat="50.7420456" lon="5.0677590" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006152219</name>
+    <desc>gemeente=Landen, osm_way_id=1006152219, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7194618" lon="5.0952421" />
+      <trkpt lat="50.7194376" lon="5.0957116" />
+      <trkpt lat="50.7194625" lon="5.0957888" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006152220</name>
+    <desc>gemeente=Landen, osm_way_id=1006152220, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7195438" lon="5.0960903" />
+      <trkpt lat="50.7195225" lon="5.0962642" />
+      <trkpt lat="50.7195480" lon="5.0966156" />
+      <trkpt lat="50.7195446" lon="5.0968033" />
+      <trkpt lat="50.7195955" lon="5.0969750" />
+      <trkpt lat="50.7196613" lon="5.0970101" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006152221</name>
+    <desc>gemeente=Landen, osm_way_id=1006152221, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7190352" lon="5.0977367" />
+      <trkpt lat="50.7191336" lon="5.0981873" />
+      <trkpt lat="50.7191472" lon="5.0984663" />
+      <trkpt lat="50.7191303" lon="5.0986379" />
+      <trkpt lat="50.7190827" lon="5.0988471" />
+      <trkpt lat="50.7190012" lon="5.0990242" />
+      <trkpt lat="50.7188857" lon="5.0994056" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006152222</name>
+    <desc>gemeente=Landen, osm_way_id=1006152222, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7181289" lon="5.0971302" />
+      <trkpt lat="50.7183831" lon="5.0972968" />
+      <trkpt lat="50.7186683" lon="5.0975007" />
+      <trkpt lat="50.7189061" lon="5.0976884" />
+      <trkpt lat="50.7190352" lon="5.0977367" />
+      <trkpt lat="50.7192695" lon="5.0975007" />
+      <trkpt lat="50.7194461" lon="5.0972700" />
+      <trkpt lat="50.7196613" lon="5.0970101" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006152524</name>
+    <desc>gemeente=Landen, osm_way_id=1006152524, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7188407" lon="5.0815152" />
+      <trkpt lat="50.7188399" lon="5.0816141" />
+      <trkpt lat="50.7188203" lon="5.0818057" />
+      <trkpt lat="50.7189935" lon="5.0825219" />
+      <trkpt lat="50.7188393" lon="5.0830481" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006152666</name>
+    <desc>gemeente=Landen, osm_way_id=1006152666, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7223988" lon="5.0856895" />
+      <trkpt lat="50.7228185" lon="5.0843230" />
+      <trkpt lat="50.7227201" lon="5.0842558" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1061353138</name>
+    <desc>gemeente=Landen, osm_way_id=1061353138, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7594702" lon="5.0856867" />
+      <trkpt lat="50.7593902" lon="5.0858157" />
+      <trkpt lat="50.7593393" lon="5.0858889" />
+      <trkpt lat="50.7591648" lon="5.0862020" />
+      <trkpt lat="50.7589883" lon="5.0865420" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1061353139</name>
+    <desc>gemeente=Landen, osm_way_id=1061353139, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7589883" lon="5.0865420" />
+      <trkpt lat="50.7589813" lon="5.0865475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Beekstraat</name>
+    <desc>gemeente=Landen, osm_way_id=1067554540, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7369714" lon="5.0857624" />
+      <trkpt lat="50.7366580" lon="5.0852982" />
+      <trkpt lat="50.7366335" lon="5.0852764" />
+      <trkpt lat="50.7365713" lon="5.0852203" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1125994916</name>
+    <desc>gemeente=Landen, osm_way_id=1125994916, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7554875" lon="5.0846016" />
+      <trkpt lat="50.7557461" lon="5.0843840" />
+      <trkpt lat="50.7559555" lon="5.0843758" />
+      <trkpt lat="50.7561954" lon="5.0842326" />
+      <trkpt lat="50.7570235" lon="5.0834847" />
+      <trkpt lat="50.7570859" lon="5.0835951" />
+      <trkpt lat="50.7575830" lon="5.0830169" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1126001916</name>
+    <desc>gemeente=Landen, osm_way_id=1126001916, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7553465" lon="5.0852389" />
+      <trkpt lat="50.7552143" lon="5.0850740" />
+      <trkpt lat="50.7551200" lon="5.0850329" />
+      <trkpt lat="50.7546595" lon="5.0850493" />
+      <trkpt lat="50.7546294" lon="5.0850751" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132238634</name>
+    <desc>gemeente=Landen, osm_way_id=1132238634, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7543848" lon="5.0889759" />
+      <trkpt lat="50.7542339" lon="5.0896177" />
+      <trkpt lat="50.7542119" lon="5.0897117" />
+      <trkpt lat="50.7541067" lon="5.0901592" />
+      <trkpt lat="50.7542042" lon="5.0902161" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132238635</name>
+    <desc>gemeente=Landen, osm_way_id=1132238635, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7543877" lon="5.0897074" />
+      <trkpt lat="50.7542339" lon="5.0896177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132238636</name>
+    <desc>gemeente=Landen, osm_way_id=1132238636, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7542119" lon="5.0897117" />
+      <trkpt lat="50.7540448" lon="5.0896117" />
+      <trkpt lat="50.7540311" lon="5.0896686" />
+      <trkpt lat="50.7539330" lon="5.0900734" />
+      <trkpt lat="50.7538222" lon="5.0905307" />
+      <trkpt lat="50.7537724" lon="5.0904978" />
+      <trkpt lat="50.7537230" lon="5.0906934" />
+      <trkpt lat="50.7535654" lon="5.0913172" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132238637</name>
+    <desc>gemeente=Landen, osm_way_id=1132238637, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7538222" lon="5.0905307" />
+      <trkpt lat="50.7539821" lon="5.0906298" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132238638</name>
+    <desc>gemeente=Landen, osm_way_id=1132238638, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7540311" lon="5.0896686" />
+      <trkpt lat="50.7538807" lon="5.0895821" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132238639</name>
+    <desc>gemeente=Landen, osm_way_id=1132238639, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7539330" lon="5.0900734" />
+      <trkpt lat="50.7537191" lon="5.0899513" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1132238640</name>
+    <desc>gemeente=Landen, osm_way_id=1132238640, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7537230" lon="5.0906934" />
+      <trkpt lat="50.7535573" lon="5.0905977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1144174636</name>
+    <desc>gemeente=Landen, osm_way_id=1144174636, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7659612" lon="4.9997613" />
+      <trkpt lat="50.7660068" lon="4.9997878" />
+      <trkpt lat="50.7664317" lon="5.0002062" />
+      <trkpt lat="50.7666217" lon="5.0003591" />
+      <trkpt lat="50.7667651" lon="5.0004812" />
+      <trkpt lat="50.7668948" lon="5.0006072" />
+      <trkpt lat="50.7669720" lon="5.0006475" />
+      <trkpt lat="50.7672252" lon="5.0008251" />
+      <trkpt lat="50.7673130" lon="5.0008138" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1144174645</name>
+    <desc>gemeente=Landen, osm_way_id=1144174645, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7540333" lon="5.0416204" />
+      <trkpt lat="50.7539200" lon="5.0415581" />
+      <trkpt lat="50.7530592" lon="5.0409597" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1144190528</name>
+    <desc>gemeente=Landen, osm_way_id=1144190528, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7753872" lon="5.0231562" />
+      <trkpt lat="50.7755205" lon="5.0229454" />
+      <trkpt lat="50.7757263" lon="5.0226814" />
+      <trkpt lat="50.7758450" lon="5.0225522" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1150554301</name>
+    <desc>gemeente=Landen, osm_way_id=1150554301, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7844712" lon="5.0242932" />
+      <trkpt lat="50.7844725" lon="5.0242335" />
+      <trkpt lat="50.7844625" lon="5.0241609" />
+      <trkpt lat="50.7834392" lon="5.0218240" />
+      <trkpt lat="50.7831899" lon="5.0204613" />
+      <trkpt lat="50.7830879" lon="5.0200751" />
+      <trkpt lat="50.7829690" lon="5.0198116" />
+      <trkpt lat="50.7828208" lon="5.0195087" />
+      <trkpt lat="50.7826461" lon="5.0192171" />
+      <trkpt lat="50.7822883" lon="5.0186634" />
+      <trkpt lat="50.7818065" lon="5.0179647" />
+      <trkpt lat="50.7817775" lon="5.0179275" />
+      <trkpt lat="50.7815806" lon="5.0176817" />
+      <trkpt lat="50.7815574" lon="5.0176382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getestraat</name>
+    <desc>gemeente=Landen, osm_way_id=1150554302, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7786739" lon="5.0012865" />
+      <trkpt lat="50.7785601" lon="5.0014745" />
+      <trkpt lat="50.7784338" lon="5.0017172" />
+      <trkpt lat="50.7782855" lon="5.0021032" />
+      <trkpt lat="50.7781858" lon="5.0024981" />
+      <trkpt lat="50.7781218" lon="5.0026540" />
+      <trkpt lat="50.7780442" lon="5.0028187" />
+      <trkpt lat="50.7779038" lon="5.0030784" />
+      <trkpt lat="50.7777979" lon="5.0032316" />
+      <trkpt lat="50.7776999" lon="5.0033310" />
+      <trkpt lat="50.7775557" lon="5.0034000" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1152248955</name>
+    <desc>gemeente=Landen, osm_way_id=1152248955, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7589770" lon="5.0515962" />
+      <trkpt lat="50.7609921" lon="5.0495054" />
+      <trkpt lat="50.7621853" lon="5.0482736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1152248956</name>
+    <desc>gemeente=Landen, osm_way_id=1152248956, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7589469" lon="5.0460092" />
+      <trkpt lat="50.7590516" lon="5.0460707" />
+      <trkpt lat="50.7593570" lon="5.0461149" />
+      <trkpt lat="50.7596972" lon="5.0461605" />
+      <trkpt lat="50.7602130" lon="5.0462557" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1152248957</name>
+    <desc>gemeente=Landen, osm_way_id=1152248957, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7664153" lon="5.0509848" />
+      <trkpt lat="50.7656310" lon="5.0507015" />
+      <trkpt lat="50.7648548" lon="5.0504038" />
+      <trkpt lat="50.7632940" lon="5.0497922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1178728665</name>
+    <desc>gemeente=Landen, osm_way_id=1178728665, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7524026" lon="5.0850567" />
+      <trkpt lat="50.7524344" lon="5.0850980" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1178728667</name>
+    <desc>gemeente=Landen, osm_way_id=1178728667, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7525802" lon="5.0849159" />
+      <trkpt lat="50.7525554" lon="5.0848759" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1178728669</name>
+    <desc>gemeente=Landen, osm_way_id=1178728669, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7516952" lon="5.0879524" />
+      <trkpt lat="50.7517148" lon="5.0879605" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Eénmeilaan</name>
+    <desc>gemeente=Landen, osm_way_id=1178728673, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7521817" lon="5.0873300" />
+      <trkpt lat="50.7521382" lon="5.0872726" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1199284498</name>
+    <desc>gemeente=Landen, osm_way_id=1199284498, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7351008" lon="5.0765303" />
+      <trkpt lat="50.7351748" lon="5.0765772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1199285125</name>
+    <desc>gemeente=Landen, osm_way_id=1199285125, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7280212" lon="5.0731769" />
+      <trkpt lat="50.7279538" lon="5.0731555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1199289912</name>
+    <desc>gemeente=Landen, osm_way_id=1199289912, highway=path, surface=grass, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7632326" lon="5.1088902" />
+      <trkpt lat="50.7635520" lon="5.1079526" />
+      <trkpt lat="50.7637999" lon="5.1067333" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1213041427</name>
+    <desc>gemeente=Landen, osm_way_id=1213041427, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7200736" lon="5.0989538" />
+      <trkpt lat="50.7200711" lon="5.0991086" />
+      <trkpt lat="50.7200583" lon="5.0992616" />
+      <trkpt lat="50.7199955" lon="5.0995405" />
+      <trkpt lat="50.7189961" lon="5.1032352" />
+      <trkpt lat="50.7182952" lon="5.1058222" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1213041430</name>
+    <desc>gemeente=Landen, osm_way_id=1213041430, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7261060" lon="5.0765684" />
+      <trkpt lat="50.7270948" lon="5.0761811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1218269777</name>
+    <desc>gemeente=Landen, osm_way_id=1218269777, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7809961" lon="5.0150388" />
+      <trkpt lat="50.7810122" lon="5.0150902" />
+      <trkpt lat="50.7810196" lon="5.0151139" />
+      <trkpt lat="50.7809969" lon="5.0151427" />
+      <trkpt lat="50.7806332" lon="5.0155690" />
+      <trkpt lat="50.7803427" lon="5.0159796" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1225261855</name>
+    <desc>gemeente=Landen, osm_way_id=1225261855, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7692280" lon="4.9865527" />
+      <trkpt lat="50.7691028" lon="4.9865132" />
+      <trkpt lat="50.7688881" lon="4.9864453" />
+      <trkpt lat="50.7687235" lon="4.9863726" />
+      <trkpt lat="50.7685987" lon="4.9862492" />
+      <trkpt lat="50.7682961" lon="4.9859674" />
+      <trkpt lat="50.7678657" lon="4.9855483" />
+      <trkpt lat="50.7675596" lon="4.9852762" />
+      <trkpt lat="50.7673636" lon="4.9851012" />
+      <trkpt lat="50.7672233" lon="4.9850022" />
+      <trkpt lat="50.7671060" lon="4.9849504" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Longa</name>
+    <desc>gemeente=Landen, osm_way_id=1225261856, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7669883" lon="4.9942073" />
+      <trkpt lat="50.7669298" lon="4.9944193" />
+      <trkpt lat="50.7668978" lon="4.9945162" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1225261883</name>
+    <desc>gemeente=Landen, osm_way_id=1225261883, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7748453" lon="5.0024307" />
+      <trkpt lat="50.7745855" lon="5.0022891" />
+      <trkpt lat="50.7744591" lon="5.0022592" />
+      <trkpt lat="50.7743913" lon="5.0022625" />
+      <trkpt lat="50.7743263" lon="5.0022910" />
+      <trkpt lat="50.7742454" lon="5.0023384" />
+      <trkpt lat="50.7741756" lon="5.0023807" />
+      <trkpt lat="50.7741079" lon="5.0023972" />
+      <trkpt lat="50.7738780" lon="5.0024226" />
+      <trkpt lat="50.7736756" lon="5.0024271" />
+      <trkpt lat="50.7735335" lon="5.0024297" />
+      <trkpt lat="50.7734200" lon="5.0024484" />
+      <trkpt lat="50.7733038" lon="5.0024933" />
+      <trkpt lat="50.7731235" lon="5.0026612" />
+      <trkpt lat="50.7730289" lon="5.0027831" />
+      <trkpt lat="50.7729344" lon="5.0029566" />
+      <trkpt lat="50.7728281" lon="5.0031864" />
+      <trkpt lat="50.7727607" lon="5.0032537" />
+      <trkpt lat="50.7726827" lon="5.0032986" />
+      <trkpt lat="50.7725273" lon="5.0033019" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1225287482</name>
+    <desc>gemeente=Landen, osm_way_id=1225287482, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7640818" lon="5.0269529" />
+      <trkpt lat="50.7640578" lon="5.0277005" />
+      <trkpt lat="50.7640324" lon="5.0286798" />
+      <trkpt lat="50.7640117" lon="5.0296088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1227018599</name>
+    <desc>gemeente=Landen, osm_way_id=1227018599, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7763473" lon="5.0756057" />
+      <trkpt lat="50.7757601" lon="5.0750163" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1227018600</name>
+    <desc>gemeente=Landen, osm_way_id=1227018600, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7759216" lon="5.0728429" />
+      <trkpt lat="50.7759893" lon="5.0732556" />
+      <trkpt lat="50.7761099" lon="5.0739138" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1227018615</name>
+    <desc>gemeente=Landen, osm_way_id=1227018615, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7890285" lon="5.0869055" />
+      <trkpt lat="50.7890828" lon="5.0868697" />
+      <trkpt lat="50.7893244" lon="5.0866964" />
+      <trkpt lat="50.7895007" lon="5.0865887" />
+      <trkpt lat="50.7897389" lon="5.0864211" />
+      <trkpt lat="50.7898278" lon="5.0863421" />
+      <trkpt lat="50.7898680" lon="5.0863125" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233610330</name>
+    <desc>gemeente=Landen, osm_way_id=1233610330, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7835923" lon="5.0148994" />
+      <trkpt lat="50.7835772" lon="5.0149611" />
+      <trkpt lat="50.7831218" lon="5.0156933" />
+      <trkpt lat="50.7829794" lon="5.0158864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233610331</name>
+    <desc>gemeente=Landen, osm_way_id=1233610331, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7803427" lon="5.0159796" />
+      <trkpt lat="50.7803054" lon="5.0159227" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233610332</name>
+    <desc>gemeente=Landen, osm_way_id=1233610332, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7827574" lon="5.0256644" />
+      <trkpt lat="50.7843082" lon="5.0242926" />
+      <trkpt lat="50.7843727" lon="5.0242548" />
+      <trkpt lat="50.7844267" lon="5.0242552" />
+      <trkpt lat="50.7844712" lon="5.0242932" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234414275</name>
+    <desc>gemeente=Landen, osm_way_id=1234414275, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7592077" lon="5.0639690" />
+      <trkpt lat="50.7627656" lon="5.0683662" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234414277</name>
+    <desc>gemeente=Landen, osm_way_id=1234414277, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7496932" lon="5.0672816" />
+      <trkpt lat="50.7496427" lon="5.0674190" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234414278</name>
+    <desc>gemeente=Landen, osm_way_id=1234414278, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7470589" lon="5.0619165" />
+      <trkpt lat="50.7472621" lon="5.0616248" />
+      <trkpt lat="50.7481982" lon="5.0601065" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234414279</name>
+    <desc>gemeente=Landen, osm_way_id=1234414279, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7467619" lon="5.0621675" />
+      <trkpt lat="50.7468429" lon="5.0623250" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234414286</name>
+    <desc>gemeente=Landen, osm_way_id=1234414286, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7636354" lon="5.1022622" />
+      <trkpt lat="50.7637199" lon="5.1020575" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234414287</name>
+    <desc>gemeente=Landen, osm_way_id=1234414287, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7634023" lon="5.1028994" />
+      <trkpt lat="50.7636354" lon="5.1022622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234414295</name>
+    <desc>gemeente=Landen, osm_way_id=1234414295, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7521371" lon="5.0842501" />
+      <trkpt lat="50.7521676" lon="5.0842946" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234414296</name>
+    <desc>gemeente=Landen, osm_way_id=1234414296, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7521676" lon="5.0842946" />
+      <trkpt lat="50.7522289" lon="5.0844289" />
+      <trkpt lat="50.7522848" lon="5.0846083" />
+      <trkpt lat="50.7523118" lon="5.0846820" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234449273</name>
+    <desc>gemeente=Landen, osm_way_id=1234449273, highway=footway, surface=woodchips</desc>
+    <trkseg>
+      <trkpt lat="50.7507539" lon="5.0860939" />
+      <trkpt lat="50.7499986" lon="5.0859501" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1263544204</name>
+    <desc>gemeente=Landen, osm_way_id=1263544204, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7803339" lon="5.0800432" />
+      <trkpt lat="50.7803358" lon="5.0800844" />
+      <trkpt lat="50.7803340" lon="5.0801220" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1263544205</name>
+    <desc>gemeente=Landen, osm_way_id=1263544205, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7803278" lon="5.0801641" />
+      <trkpt lat="50.7803371" lon="5.0802118" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1278493448</name>
+    <desc>gemeente=Landen, osm_way_id=1278493448, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7621390" lon="5.0865241" />
+      <trkpt lat="50.7621539" lon="5.0864828" />
+      <trkpt lat="50.7621582" lon="5.0864437" />
+      <trkpt lat="50.7620662" lon="5.0862776" />
+      <trkpt lat="50.7620022" lon="5.0862101" />
+      <trkpt lat="50.7618725" lon="5.0860860" />
+      <trkpt lat="50.7618575" lon="5.0860552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vijverpad</name>
+    <desc>gemeente=Landen, osm_way_id=1278493450, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7626451" lon="5.0853892" />
+      <trkpt lat="50.7626421" lon="5.0853603" />
+      <trkpt lat="50.7625840" lon="5.0852229" />
+      <trkpt lat="50.7625730" lon="5.0851504" />
+      <trkpt lat="50.7625781" lon="5.0850257" />
+      <trkpt lat="50.7625671" lon="5.0849386" />
+      <trkpt lat="50.7625316" lon="5.0847995" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1288336240</name>
+    <desc>gemeente=Landen, osm_way_id=1288336240, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7702055" lon="5.0834439" />
+      <trkpt lat="50.7700401" lon="5.0839317" />
+      <trkpt lat="50.7698530" lon="5.0844131" />
+      <trkpt lat="50.7696533" lon="5.0849221" />
+      <trkpt lat="50.7695383" lon="5.0851626" />
+      <trkpt lat="50.7692342" lon="5.0857366" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1351264922</name>
+    <desc>gemeente=Landen, osm_way_id=1351264922, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7734667" lon="4.9925684" />
+      <trkpt lat="50.7734854" lon="4.9926006" />
+      <trkpt lat="50.7735237" lon="4.9926405" />
+      <trkpt lat="50.7735660" lon="4.9926829" />
+      <trkpt lat="50.7736165" lon="4.9927267" />
+      <trkpt lat="50.7736841" lon="4.9927794" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1356156741</name>
+    <desc>gemeente=Landen, osm_way_id=1356156741, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7753368" lon="4.9938847" />
+      <trkpt lat="50.7757300" lon="4.9948538" />
+      <trkpt lat="50.7758008" lon="4.9950219" />
+      <trkpt lat="50.7759213" lon="4.9952291" />
+      <trkpt lat="50.7762365" lon="4.9957893" />
+      <trkpt lat="50.7764703" lon="4.9962095" />
+      <trkpt lat="50.7765908" lon="4.9964055" />
+      <trkpt lat="50.7770561" lon="4.9972120" />
+      <trkpt lat="50.7772875" lon="4.9976259" />
+      <trkpt lat="50.7773786" lon="4.9978329" />
+      <trkpt lat="50.7774651" lon="4.9980251" />
+      <trkpt lat="50.7775001" lon="4.9981027" />
+      <trkpt lat="50.7775341" lon="4.9982205" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1429764499</name>
+    <desc>gemeente=Landen, osm_way_id=1429764499, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7417987" lon="5.0451669" />
+      <trkpt lat="50.7438405" lon="5.0395676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1429764501</name>
+    <desc>gemeente=Landen, osm_way_id=1429764501, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7530469" lon="5.0486516" />
+      <trkpt lat="50.7528450" lon="5.0479294" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1429764502</name>
+    <desc>gemeente=Landen, osm_way_id=1429764502, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7531205" lon="5.0488846" />
+      <trkpt lat="50.7530469" lon="5.0486516" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433605474</name>
+    <desc>gemeente=Landen, osm_way_id=1433605474, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7333927" lon="5.0975905" />
+      <trkpt lat="50.7331542" lon="5.0975932" />
+      <trkpt lat="50.7328791" lon="5.0976039" />
+      <trkpt lat="50.7327603" lon="5.0976241" />
+      <trkpt lat="50.7325965" lon="5.0976884" />
+      <trkpt lat="50.7325591" lon="5.0977112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walsbetsestraat</name>
+    <desc>gemeente=Landen, osm_way_id=1433605480, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7354131" lon="5.0764275" />
+      <trkpt lat="50.7353912" lon="5.0765292" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walsbetsestraat</name>
+    <desc>gemeente=Landen, osm_way_id=1433605481, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7353912" lon="5.0765292" />
+      <trkpt lat="50.7353763" lon="5.0765919" />
+      <trkpt lat="50.7353624" lon="5.0766845" />
+      <trkpt lat="50.7353568" lon="5.0768183" />
+      <trkpt lat="50.7353681" lon="5.0769913" />
+      <trkpt lat="50.7353992" lon="5.0771294" />
+      <trkpt lat="50.7354688" lon="5.0774378" />
+      <trkpt lat="50.7359996" lon="5.0797245" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1436777222</name>
+    <desc>gemeente=Landen, osm_way_id=1436777222, highway=path, surface=grass, access=unknown</desc>
+    <trkseg>
+      <trkpt lat="50.7688330" lon="4.9989591" />
+      <trkpt lat="50.7692354" lon="4.9982011" />
+      <trkpt lat="50.7694347" lon="4.9978684" />
+      <trkpt lat="50.7695578" lon="4.9977269" />
+      <trkpt lat="50.7696090" lon="4.9976532" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1436777223</name>
+    <desc>gemeente=Landen, osm_way_id=1436777223, highway=path, surface=dirt, access=unknown</desc>
+    <trkseg>
+      <trkpt lat="50.7672252" lon="5.0008251" />
+      <trkpt lat="50.7674223" lon="5.0009723" />
+      <trkpt lat="50.7676344" lon="5.0011472" />
+      <trkpt lat="50.7676464" lon="5.0011877" />
+      <trkpt lat="50.7676677" lon="5.0012323" />
+      <trkpt lat="50.7677172" lon="5.0012424" />
+      <trkpt lat="50.7677432" lon="5.0012145" />
+      <trkpt lat="50.7678285" lon="5.0010270" />
+      <trkpt lat="50.7679662" lon="5.0007111" />
+      <trkpt lat="50.7682026" lon="5.0001701" />
+      <trkpt lat="50.7682971" lon="4.9999827" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1447821089</name>
+    <desc>gemeente=Landen, osm_way_id=1447821089, highway=path, surface=dirt, access=unknown</desc>
+    <trkseg>
+      <trkpt lat="50.7682971" lon="4.9999827" />
+      <trkpt lat="50.7683455" lon="4.9998669" />
+      <trkpt lat="50.7688330" lon="4.9989591" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1447822174</name>
+    <desc>gemeente=Landen, osm_way_id=1447822174, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7815214" lon="5.0175905" />
+      <trkpt lat="50.7814801" lon="5.0175854" />
+      <trkpt lat="50.7811440" lon="5.0170470" />
+      <trkpt lat="50.7810062" lon="5.0169083" />
+      <trkpt lat="50.7808841" lon="5.0168225" />
+      <trkpt lat="50.7808239" lon="5.0167501" />
+      <trkpt lat="50.7807998" lon="5.0167026" />
+      <trkpt lat="50.7807790" lon="5.0166616" />
+      <trkpt lat="50.7804003" lon="5.0160688" />
+      <trkpt lat="50.7803759" lon="5.0160282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1447822175</name>
+    <desc>gemeente=Landen, osm_way_id=1447822175, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7815574" lon="5.0176382" />
+      <trkpt lat="50.7815214" lon="5.0175905" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg door boomgaard De Grooten Hof in Attenhoven</name>
+    <desc>gemeente=Landen, osm_way_id=1462898814, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7666876" lon="5.0893733" />
+      <trkpt lat="50.7667137" lon="5.0893413" />
+      <trkpt lat="50.7668418" lon="5.0896216" />
+      <trkpt lat="50.7669148" lon="5.0897570" />
+      <trkpt lat="50.7669809" lon="5.0898469" />
+      <trkpt lat="50.7670361" lon="5.0898724" />
+      <trkpt lat="50.7671311" lon="5.0898617" />
+      <trkpt lat="50.7672405" lon="5.0896913" />
+      <trkpt lat="50.7673236" lon="5.0895157" />
+      <trkpt lat="50.7674644" lon="5.0893681" />
+      <trkpt lat="50.7675636" lon="5.0895049" />
+      <trkpt lat="50.7676332" lon="5.0895934" />
+      <trkpt lat="50.7677214" lon="5.0896565" />
+      <trkpt lat="50.7678359" lon="5.0896001" />
+      <trkpt lat="50.7679377" lon="5.0894687" />
+      <trkpt lat="50.7680293" lon="5.0893266" />
+      <trkpt lat="50.7681367" lon="5.0892669" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1469564418</name>
+    <desc>gemeente=Landen, osm_way_id=1469564418, highway=footway, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7066085" lon="5.0862435" />
+      <trkpt lat="50.7064796" lon="5.0859574" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1475381620</name>
+    <desc>gemeente=Landen, osm_way_id=1475381620, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7634926" lon="5.0878268" />
+      <trkpt lat="50.7635298" lon="5.0878984" />
+      <trkpt lat="50.7635757" lon="5.0879332" />
+      <trkpt lat="50.7636134" lon="5.0879547" />
+      <trkpt lat="50.7636431" lon="5.0879393" />
+      <trkpt lat="50.7637661" lon="5.0880264" />
+      <trkpt lat="50.7636826" lon="5.0882801" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497499943, highway=footway, surface=grass, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7483883" lon="5.0621393" />
+      <trkpt lat="50.7483902" lon="5.0622042" />
+      <trkpt lat="50.7483865" lon="5.0623058" />
+      <trkpt lat="50.7483802" lon="5.0623792" />
+      <trkpt lat="50.7483738" lon="5.0625153" />
+      <trkpt lat="50.7483767" lon="5.0625375" />
+      <trkpt lat="50.7483767" lon="5.0625904" />
+      <trkpt lat="50.7483735" lon="5.0626041" />
+      <trkpt lat="50.7483770" lon="5.0626967" />
+      <trkpt lat="50.7483740" lon="5.0627159" />
+      <trkpt lat="50.7483778" lon="5.0627509" />
+      <trkpt lat="50.7483743" lon="5.0627662" />
+      <trkpt lat="50.7483721" lon="5.0628068" />
+      <trkpt lat="50.7483773" lon="5.0629885" />
+      <trkpt lat="50.7483811" lon="5.0629979" />
+      <trkpt lat="50.7483800" lon="5.0630568" />
+      <trkpt lat="50.7483762" lon="5.0631097" />
+      <trkpt lat="50.7483697" lon="5.0631428" />
+      <trkpt lat="50.7483676" lon="5.0631776" />
+      <trkpt lat="50.7483649" lon="5.0633274" />
+      <trkpt lat="50.7483692" lon="5.0633278" />
+      <trkpt lat="50.7483678" lon="5.0634059" />
+      <trkpt lat="50.7483721" lon="5.0634059" />
+      <trkpt lat="50.7483711" lon="5.0634814" />
+      <trkpt lat="50.7483649" lon="5.0634819" />
+      <trkpt lat="50.7483630" lon="5.0635576" />
+      <trkpt lat="50.7483577" lon="5.0635576" />
+      <trkpt lat="50.7483544" lon="5.0637004" />
+      <trkpt lat="50.7483620" lon="5.0637019" />
+      <trkpt lat="50.7483620" lon="5.0637334" />
+      <trkpt lat="50.7483563" lon="5.0637492" />
+      <trkpt lat="50.7483458" lon="5.0639896" />
+      <trkpt lat="50.7483411" lon="5.0643600" />
+      <trkpt lat="50.7483349" lon="5.0643773" />
+      <trkpt lat="50.7483340" lon="5.0645658" />
+      <trkpt lat="50.7483435" lon="5.0646552" />
+      <trkpt lat="50.7483477" lon="5.0647259" />
+      <trkpt lat="50.7483473" lon="5.0647762" />
+      <trkpt lat="50.7483568" lon="5.0648881" />
+      <trkpt lat="50.7483777" lon="5.0650106" />
+      <trkpt lat="50.7483796" lon="5.0650940" />
+      <trkpt lat="50.7483634" lon="5.0650940" />
+      <trkpt lat="50.7483496" lon="5.0651023" />
+      <trkpt lat="50.7482132" lon="5.0652074" />
+      <trkpt lat="50.7482099" lon="5.0651947" />
+      <trkpt lat="50.7479856" lon="5.0653556" />
+      <trkpt lat="50.7479571" lon="5.0651107" />
+      <trkpt lat="50.7479014" lon="5.0648921" />
+      <trkpt lat="50.7478919" lon="5.0648388" />
+      <trkpt lat="50.7478758" lon="5.0647065" />
+      <trkpt lat="50.7479076" lon="5.0645555" />
+      <trkpt lat="50.7479813" lon="5.0644195" />
+      <trkpt lat="50.7480412" lon="5.0643294" />
+      <trkpt lat="50.7480612" lon="5.0640477" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497499945, highway=footway, surface=grass, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7480840" lon="5.0635939" />
+      <trkpt lat="50.7480759" lon="5.0635481" />
+      <trkpt lat="50.7480640" lon="5.0635060" />
+      <trkpt lat="50.7480089" lon="5.0633805" />
+      <trkpt lat="50.7479813" lon="5.0632926" />
+      <trkpt lat="50.7479704" lon="5.0632228" />
+      <trkpt lat="50.7479737" lon="5.0630755" />
+      <trkpt lat="50.7479908" lon="5.0629929" />
+      <trkpt lat="50.7480531" lon="5.0628599" />
+      <trkpt lat="50.7480716" lon="5.0628050" />
+      <trkpt lat="50.7481177" lon="5.0626871" />
+      <trkpt lat="50.7481211" lon="5.0626525" />
+      <trkpt lat="50.7481405" lon="5.0625586" />
+      <trkpt lat="50.7481410" lon="5.0624775" />
+      <trkpt lat="50.7481310" lon="5.0624662" />
+      <trkpt lat="50.7481282" lon="5.0623956" />
+      <trkpt lat="50.7481306" lon="5.0623618" />
+      <trkpt lat="50.7481230" lon="5.0622716" />
+      <trkpt lat="50.7481106" lon="5.0622529" />
+      <trkpt lat="50.7480721" lon="5.0622506" />
+      <trkpt lat="50.7480379" lon="5.0622243" />
+      <trkpt lat="50.7480041" lon="5.0620786" />
+      <trkpt lat="50.7479399" lon="5.0618517" />
+      <trkpt lat="50.7479376" lon="5.0618149" />
+      <trkpt lat="50.7479390" lon="5.0617683" />
+      <trkpt lat="50.7479504" lon="5.0616669" />
+      <trkpt lat="50.7479937" lon="5.0614197" />
+      <trkpt lat="50.7479894" lon="5.0613070" />
+      <trkpt lat="50.7479713" lon="5.0611447" />
+      <trkpt lat="50.7479628" lon="5.0611350" />
+      <trkpt lat="50.7479528" lon="5.0611432" />
+      <trkpt lat="50.7479447" lon="5.0611665" />
+      <trkpt lat="50.7479347" lon="5.0613370" />
+      <trkpt lat="50.7479214" lon="5.0613896" />
+      <trkpt lat="50.7478691" lon="5.0618351" />
+      <trkpt lat="50.7478924" lon="5.0619937" />
+      <trkpt lat="50.7478587" lon="5.0623182" />
+      <trkpt lat="50.7477422" lon="5.0624948" />
+      <trkpt lat="50.7477103" lon="5.0625211" />
+      <trkpt lat="50.7476904" lon="5.0625744" />
+      <trkpt lat="50.7476799" lon="5.0626315" />
+      <trkpt lat="50.7476870" lon="5.0626886" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497499946, highway=footway, surface=mud, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7480612" lon="5.0640477" />
+      <trkpt lat="50.7480840" lon="5.0635939" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497987386, highway=footway, surface=ground, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7468641" lon="5.0647098" />
+      <trkpt lat="50.7473941" lon="5.0659821" />
+      <trkpt lat="50.7476941" lon="5.0656460" />
+      <trkpt lat="50.7477081" lon="5.0656393" />
+      <trkpt lat="50.7477275" lon="5.0656653" />
+      <trkpt lat="50.7477608" lon="5.0656716" />
+      <trkpt lat="50.7477901" lon="5.0657142" />
+      <trkpt lat="50.7478074" lon="5.0657623" />
+      <trkpt lat="50.7478253" lon="5.0657879" />
+      <trkpt lat="50.7478492" lon="5.0658338" />
+      <trkpt lat="50.7479155" lon="5.0658890" />
+      <trkpt lat="50.7479673" lon="5.0658772" />
+      <trkpt lat="50.7480184" lon="5.0658198" />
+      <trkpt lat="50.7480409" lon="5.0658150" />
+      <trkpt lat="50.7480641" lon="5.0657879" />
+      <trkpt lat="50.7480953" lon="5.0657727" />
+      <trkpt lat="50.7481394" lon="5.0657257" />
+      <trkpt lat="50.7481680" lon="5.0657142" />
+      <trkpt lat="50.7482177" lon="5.0656705" />
+      <trkpt lat="50.7482655" lon="5.0656149" />
+      <trkpt lat="50.7482901" lon="5.0655686" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497987388, highway=footway, surface=ground, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7484846" lon="5.0621258" />
+      <trkpt lat="50.7485620" lon="5.0621087" />
+      <trkpt lat="50.7486289" lon="5.0620743" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497987389, highway=footway, surface=ground, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7481923" lon="5.0652611" />
+      <trkpt lat="50.7482497" lon="5.0652274" />
+      <trkpt lat="50.7482656" lon="5.0652451" />
+      <trkpt lat="50.7483042" lon="5.0652152" />
+      <trkpt lat="50.7483105" lon="5.0651767" />
+      <trkpt lat="50.7483483" lon="5.0651685" />
+      <trkpt lat="50.7483943" lon="5.0651430" />
+      <trkpt lat="50.7484167" lon="5.0650686" />
+      <trkpt lat="50.7484039" lon="5.0649920" />
+      <trkpt lat="50.7484052" lon="5.0649747" />
+      <trkpt lat="50.7483902" lon="5.0649093" />
+      <trkpt lat="50.7483872" lon="5.0648691" />
+      <trkpt lat="50.7483809" lon="5.0648431" />
+      <trkpt lat="50.7483790" lon="5.0647557" />
+      <trkpt lat="50.7483746" lon="5.0647345" />
+      <trkpt lat="50.7483768" lon="5.0647137" />
+      <trkpt lat="50.7483729" lon="5.0646822" />
+      <trkpt lat="50.7483771" lon="5.0646415" />
+      <trkpt lat="50.7483702" lon="5.0646125" />
+      <trkpt lat="50.7483757" lon="5.0645900" />
+      <trkpt lat="50.7483710" lon="5.0645485" />
+      <trkpt lat="50.7483724" lon="5.0645130" />
+      <trkpt lat="50.7483695" lon="5.0644948" />
+      <trkpt lat="50.7483677" lon="5.0644658" />
+      <trkpt lat="50.7483704" lon="5.0644451" />
+      <trkpt lat="50.7483675" lon="5.0644178" />
+      <trkpt lat="50.7483720" lon="5.0643893" />
+      <trkpt lat="50.7483697" lon="5.0643555" />
+      <trkpt lat="50.7483750" lon="5.0642875" />
+      <trkpt lat="50.7483724" lon="5.0642577" />
+      <trkpt lat="50.7483798" lon="5.0641897" />
+      <trkpt lat="50.7483729" lon="5.0641776" />
+      <trkpt lat="50.7483789" lon="5.0641525" />
+      <trkpt lat="50.7483809" lon="5.0640837" />
+      <trkpt lat="50.7483740" lon="5.0640656" />
+      <trkpt lat="50.7483792" lon="5.0640284" />
+      <trkpt lat="50.7483823" lon="5.0639323" />
+      <trkpt lat="50.7483938" lon="5.0637674" />
+      <trkpt lat="50.7484132" lon="5.0635667" />
+      <trkpt lat="50.7484151" lon="5.0631811" />
+      <trkpt lat="50.7484247" lon="5.0631595" />
+      <trkpt lat="50.7484239" lon="5.0629938" />
+      <trkpt lat="50.7484189" lon="5.0627606" />
+      <trkpt lat="50.7484192" lon="5.0625161" />
+      <trkpt lat="50.7484261" lon="5.0623655" />
+      <trkpt lat="50.7484622" lon="5.0621738" />
+      <trkpt lat="50.7484846" lon="5.0621258" />
+      <trkpt lat="50.7484361" lon="5.0621348" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497987392, highway=footway, surface=grass, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7469966" lon="5.0626503" />
+      <trkpt lat="50.7469335" lon="5.0626386" />
+      <trkpt lat="50.7468758" lon="5.0623185" />
+      <trkpt lat="50.7468674" lon="5.0623012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1497987393</name>
+    <desc>gemeente=Landen, osm_way_id=1497987393, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7468674" lon="5.0623012" />
+      <trkpt lat="50.7469303" lon="5.0622511" />
+      <trkpt lat="50.7469877" lon="5.0621907" />
+      <trkpt lat="50.7470194" lon="5.0621317" />
+      <trkpt lat="50.7470529" lon="5.0620211" />
+      <trkpt lat="50.7470716" lon="5.0619641" />
+      <trkpt lat="50.7470589" lon="5.0619165" />
+      <trkpt lat="50.7470330" lon="5.0618725" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1497987394</name>
+    <desc>gemeente=Landen, osm_way_id=1497987394, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7464809" lon="5.0626654" />
+      <trkpt lat="50.7464449" lon="5.0626605" />
+      <trkpt lat="50.7464263" lon="5.0626465" />
+      <trkpt lat="50.7463792" lon="5.0625437" />
+      <trkpt lat="50.7463664" lon="5.0624976" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1497987395</name>
+    <desc>gemeente=Landen, osm_way_id=1497987395, highway=path, surface=cobblestone, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7464809" lon="5.0626654" />
+      <trkpt lat="50.7464643" lon="5.0627012" />
+      <trkpt lat="50.7463913" lon="5.0631566" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497987396, highway=footway, surface=ground, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7482901" lon="5.0655686" />
+      <trkpt lat="50.7481923" lon="5.0652611" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1497987397</name>
+    <desc>gemeente=Landen, osm_way_id=1497987397, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7468192" lon="5.0645440" />
+      <trkpt lat="50.7468641" lon="5.0647098" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497988055, highway=footway, surface=grass, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7476961" lon="5.0627615" />
+      <trkpt lat="50.7477083" lon="5.0628421" />
+      <trkpt lat="50.7476991" lon="5.0628818" />
+      <trkpt lat="50.7476121" lon="5.0628421" />
+      <trkpt lat="50.7474838" lon="5.0628054" />
+      <trkpt lat="50.7474260" lon="5.0627601" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blotevoetenpad</name>
+    <desc>gemeente=Landen, osm_way_id=1497988056, highway=footway, surface=mud, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.7476870" lon="5.0626886" />
+      <trkpt lat="50.7476961" lon="5.0627615" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1508292623</name>
+    <desc>gemeente=Landen, osm_way_id=1508292623, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7615494" lon="5.1009893" />
+      <trkpt lat="50.7613593" lon="5.1007720" />
+      <trkpt lat="50.7610903" lon="5.1004745" />
+      <trkpt lat="50.7607035" lon="5.1000765" />
+      <trkpt lat="50.7603198" lon="5.0996724" />
+      <trkpt lat="50.7600107" lon="5.0993054" />
+      <trkpt lat="50.7599974" lon="5.0992872" />
+      <trkpt lat="50.7602551" lon="5.0990886" />
+      <trkpt lat="50.7606521" lon="5.0987840" />
+      <trkpt lat="50.7609357" lon="5.0985883" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Eliksemstraat</name>
+    <desc>gemeente=Landen, osm_way_id=1548719934, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7853778" lon="5.0276809" />
+      <trkpt lat="50.7855868" lon="5.0281782" />
+      <trkpt lat="50.7862828" lon="5.0296435" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Theetweg</name>
+    <desc>gemeente=Landen, osm_way_id=1550797014, highway=track, surface=gravel, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7106373" lon="5.0816945" />
+      <trkpt lat="50.7106360" lon="5.0816203" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1554491570</name>
+    <desc>gemeente=Landen, osm_way_id=1554491570, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7601232" lon="5.1157091" />
+      <trkpt lat="50.7602576" lon="5.1153369" />
+      <trkpt lat="50.7607866" lon="5.1140781" />
+      <trkpt lat="50.7609552" lon="5.1136415" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1571940122</name>
+    <desc>gemeente=Landen, osm_way_id=1571940122, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7785374" lon="5.0794420" />
+      <trkpt lat="50.7782805" lon="5.0799137" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Abdijstraat</name>
+    <desc>gemeente=Landen, osm_way_id=1571940124, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7790190" lon="5.0791718" />
+      <trkpt lat="50.7790295" lon="5.0790928" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1574244999</name>
+    <desc>gemeente=Landen, osm_way_id=1574244999, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7620662" lon="5.0862776" />
+      <trkpt lat="50.7621073" lon="5.0862689" />
+      <trkpt lat="50.7621432" lon="5.0862381" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vijverpad</name>
+    <desc>gemeente=Landen, osm_way_id=1574245000, highway=path, surface=compacted, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7626451" lon="5.0853892" />
+      <trkpt lat="50.7626381" lon="5.0853995" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vijverpad</name>
+    <desc>gemeente=Landen, osm_way_id=1574245001, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7664521" lon="5.0859290" />
+      <trkpt lat="50.7663844" lon="5.0858019" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1574245002</name>
+    <desc>gemeente=Landen, osm_way_id=1574245002, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7597846" lon="5.0837035" />
+      <trkpt lat="50.7597739" lon="5.0836798" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1574245003</name>
+    <desc>gemeente=Landen, osm_way_id=1574245003, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7597739" lon="5.0836798" />
+      <trkpt lat="50.7597082" lon="5.0835287" />
+      <trkpt lat="50.7596497" lon="5.0834268" />
+      <trkpt lat="50.7595019" lon="5.0832657" />
+      <trkpt lat="50.7593457" lon="5.0830266" />
+      <trkpt lat="50.7593053" lon="5.0829701" />
+      <trkpt lat="50.7590342" lon="5.0827626" />
+      <trkpt lat="50.7587724" lon="5.0825697" />
+      <trkpt lat="50.7587533" lon="5.0825437" />
+      <trkpt lat="50.7587543" lon="5.0824196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1574245007</name>
+    <desc>gemeente=Landen, osm_way_id=1574245007, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7620994" lon="5.0866103" />
+      <trkpt lat="50.7621390" lon="5.0865241" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1574293693</name>
+    <desc>gemeente=Landen, osm_way_id=1574293693, highway=service, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7716358" lon="5.0495755" />
+      <trkpt lat="50.7716484" lon="5.0496695" />
+      <trkpt lat="50.7716654" lon="5.0497258" />
+      <trkpt lat="50.7717074" lon="5.0498278" />
+      <trkpt lat="50.7717947" lon="5.0500081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1574293696</name>
+    <desc>gemeente=Landen, osm_way_id=1574293696, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7680815" lon="5.0211516" />
+      <trkpt lat="50.7689781" lon="5.0227826" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1574293719</name>
+    <desc>gemeente=Landen, osm_way_id=1574293719, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7548198" lon="5.0492933" />
+      <trkpt lat="50.7549887" lon="5.0497683" />
+    </trkseg>
+  </trk>
+</gpx>

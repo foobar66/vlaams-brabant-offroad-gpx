@@ -1,0 +1,4558 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Way 22824102</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=22824102, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7690420" lon="4.8881771" />
+      <trkpt lat="50.7691171" lon="4.8882704" />
+      <trkpt lat="50.7692515" lon="4.8883402" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brouwerij Loriersstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=22824349, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7757638" lon="4.8802840" />
+      <trkpt lat="50.7756995" lon="4.8801853" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brouwerij Loriersstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=22824350, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7756995" lon="4.8801853" />
+      <trkpt lat="50.7754131" lon="4.8797040" />
+      <trkpt lat="50.7753825" lon="4.8796352" />
+      <trkpt lat="50.7753452" lon="4.8795380" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=22824531, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7692882" lon="4.8741932" />
+      <trkpt lat="50.7693941" lon="4.8745161" />
+      <trkpt lat="50.7695550" lon="4.8749552" />
+      <trkpt lat="50.7700531" lon="4.8760966" />
+      <trkpt lat="50.7701149" lon="4.8762059" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=22824535, highway=track, surface=fine_gravel, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7725797" lon="4.8817543" />
+      <trkpt lat="50.7725709" lon="4.8821229" />
+      <trkpt lat="50.7725818" lon="4.8824304" />
+      <trkpt lat="50.7726001" lon="4.8827004" />
+      <trkpt lat="50.7726327" lon="4.8831037" />
+      <trkpt lat="50.7726643" lon="4.8833733" />
+      <trkpt lat="50.7727701" lon="4.8838118" />
+      <trkpt lat="50.7729194" lon="4.8843804" />
+      <trkpt lat="50.7729677" lon="4.8846151" />
+      <trkpt lat="50.7729965" lon="4.8847961" />
+      <trkpt lat="50.7730084" lon="4.8849437" />
+      <trkpt lat="50.7730067" lon="4.8850536" />
+      <trkpt lat="50.7730010" lon="4.8851763" />
+      <trkpt lat="50.7728685" lon="4.8861372" />
+      <trkpt lat="50.7728162" lon="4.8865139" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 22824646</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=22824646, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7692515" lon="4.8883402" />
+      <trkpt lat="50.7696757" lon="4.8885525" />
+      <trkpt lat="50.7703138" lon="4.8887210" />
+      <trkpt lat="50.7705831" lon="4.8888087" />
+      <trkpt lat="50.7707206" lon="4.8888778" />
+      <trkpt lat="50.7708750" lon="4.8889676" />
+      <trkpt lat="50.7710462" lon="4.8890905" />
+      <trkpt lat="50.7712080" lon="4.8892392" />
+      <trkpt lat="50.7713186" lon="4.8893730" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 22824647</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=22824647, highway=footway, surface=compacted, smoothness=good, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7714824" lon="4.8893747" />
+      <trkpt lat="50.7715485" lon="4.8893198" />
+      <trkpt lat="50.7716560" lon="4.8892186" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nermstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=24295121, highway=track, surface=cobblestone, tracktype=grade1, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7761822" lon="4.8544095" />
+      <trkpt lat="50.7758596" lon="4.8541439" />
+      <trkpt lat="50.7755498" lon="4.8539119" />
+      <trkpt lat="50.7752919" lon="4.8537250" />
+      <trkpt lat="50.7751619" lon="4.8536472" />
+      <trkpt lat="50.7749454" lon="4.8535471" />
+      <trkpt lat="50.7748403" lon="4.8534921" />
+      <trkpt lat="50.7747603" lon="4.8534314" />
+      <trkpt lat="50.7747012" lon="4.8533553" />
+      <trkpt lat="50.7746281" lon="4.8532377" />
+      <trkpt lat="50.7745019" lon="4.8530053" />
+      <trkpt lat="50.7743836" lon="4.8527579" />
+      <trkpt lat="50.7742882" lon="4.8524822" />
+      <trkpt lat="50.7740138" lon="4.8516215" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 24514832</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=24514832, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7909887" lon="4.8485007" />
+      <trkpt lat="50.7908728" lon="4.8485661" />
+      <trkpt lat="50.7907739" lon="4.8486291" />
+      <trkpt lat="50.7907078" lon="4.8486836" />
+      <trkpt lat="50.7906579" lon="4.8487410" />
+      <trkpt lat="50.7905999" lon="4.8488189" />
+      <trkpt lat="50.7904916" lon="4.8489617" />
+      <trkpt lat="50.7898445" lon="4.8498676" />
+      <trkpt lat="50.7885727" lon="4.8515549" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 24514858</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=24514858, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7968840" lon="4.8629278" />
+      <trkpt lat="50.7970351" lon="4.8626131" />
+      <trkpt lat="50.7970479" lon="4.8625802" />
+      <trkpt lat="50.7970558" lon="4.8625434" />
+      <trkpt lat="50.7970586" lon="4.8624974" />
+      <trkpt lat="50.7970556" lon="4.8624480" />
+      <trkpt lat="50.7970542" lon="4.8623983" />
+      <trkpt lat="50.7970569" lon="4.8623457" />
+      <trkpt lat="50.7970666" lon="4.8622970" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 24514859</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=24514859, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7909887" lon="4.8485007" />
+      <trkpt lat="50.7910280" lon="4.8486029" />
+      <trkpt lat="50.7910728" lon="4.8486937" />
+      <trkpt lat="50.7911235" lon="4.8487799" />
+      <trkpt lat="50.7911612" lon="4.8488387" />
+      <trkpt lat="50.7912258" lon="4.8489180" />
+      <trkpt lat="50.7912950" lon="4.8489787" />
+      <trkpt lat="50.7913689" lon="4.8490245" />
+      <trkpt lat="50.7914480" lon="4.8490561" />
+      <trkpt lat="50.7915295" lon="4.8490674" />
+      <trkpt lat="50.7916450" lon="4.8490611" />
+      <trkpt lat="50.7917564" lon="4.8490441" />
+      <trkpt lat="50.7918788" lon="4.8490040" />
+      <trkpt lat="50.7922562" lon="4.8488932" />
+      <trkpt lat="50.7924218" lon="4.8488477" />
+      <trkpt lat="50.7925694" lon="4.8488233" />
+      <trkpt lat="50.7927091" lon="4.8488338" />
+      <trkpt lat="50.7927897" lon="4.8488572" />
+      <trkpt lat="50.7928792" lon="4.8489085" />
+      <trkpt lat="50.7929455" lon="4.8489576" />
+      <trkpt lat="50.7930537" lon="4.8490551" />
+      <trkpt lat="50.7931548" lon="4.8491588" />
+      <trkpt lat="50.7932800" lon="4.8493104" />
+      <trkpt lat="50.7933529" lon="4.8494244" />
+      <trkpt lat="50.7935529" lon="4.8497412" />
+      <trkpt lat="50.7937353" lon="4.8500434" />
+      <trkpt lat="50.7939049" lon="4.8502787" />
+      <trkpt lat="50.7944409" lon="4.8509505" />
+      <trkpt lat="50.7945178" lon="4.8510335" />
+      <trkpt lat="50.7945965" lon="4.8510982" />
+      <trkpt lat="50.7946682" lon="4.8511421" />
+      <trkpt lat="50.7948415" lon="4.8511952" />
+      <trkpt lat="50.7949076" lon="4.8512221" />
+      <trkpt lat="50.7949613" lon="4.8512674" />
+      <trkpt lat="50.7950320" lon="4.8513611" />
+      <trkpt lat="50.7951655" lon="4.8516186" />
+      <trkpt lat="50.7953244" lon="4.8519704" />
+      <trkpt lat="50.7954256" lon="4.8522104" />
+      <trkpt lat="50.7954924" lon="4.8523689" />
+      <trkpt lat="50.7955566" lon="4.8525263" />
+      <trkpt lat="50.7955949" lon="4.8526322" />
+      <trkpt lat="50.7956436" lon="4.8527863" />
+      <trkpt lat="50.7957957" lon="4.8531742" />
+      <trkpt lat="50.7958555" lon="4.8532775" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 24514860</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=24514860, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7916151" lon="4.8476017" />
+      <trkpt lat="50.7915361" lon="4.8475040" />
+      <trkpt lat="50.7913992" lon="4.8473484" />
+      <trkpt lat="50.7911181" lon="4.8469874" />
+      <trkpt lat="50.7907925" lon="4.8465797" />
+      <trkpt lat="50.7903313" lon="4.8460432" />
+      <trkpt lat="50.7899432" lon="4.8455279" />
+      <trkpt lat="50.7898398" lon="4.8453688" />
+      <trkpt lat="50.7894197" lon="4.8445084" />
+      <trkpt lat="50.7893999" lon="4.8444589" />
+      <trkpt lat="50.7894031" lon="4.8444176" />
+      <trkpt lat="50.7894160" lon="4.8443819" />
+      <trkpt lat="50.7896088" lon="4.8441373" />
+      <trkpt lat="50.7898355" lon="4.8438362" />
+      <trkpt lat="50.7898521" lon="4.8438038" />
+      <trkpt lat="50.7898491" lon="4.8437619" />
+      <trkpt lat="50.7898354" lon="4.8437264" />
+      <trkpt lat="50.7894153" lon="4.8428595" />
+      <trkpt lat="50.7892651" lon="4.8425822" />
+      <trkpt lat="50.7892472" lon="4.8425520" />
+      <trkpt lat="50.7892339" lon="4.8425359" />
+      <trkpt lat="50.7892088" lon="4.8425165" />
+      <trkpt lat="50.7891742" lon="4.8425122" />
+      <trkpt lat="50.7891230" lon="4.8425167" />
+      <trkpt lat="50.7890737" lon="4.8425281" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Babelomstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=28450335, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7980301" lon="4.8338323" />
+      <trkpt lat="50.7981527" lon="4.8336691" />
+      <trkpt lat="50.7985614" lon="4.8330884" />
+      <trkpt lat="50.7988013" lon="4.8328225" />
+      <trkpt lat="50.7995720" lon="4.8321422" />
+      <trkpt lat="50.7996925" lon="4.8320322" />
+      <trkpt lat="50.7998177" lon="4.8318690" />
+      <trkpt lat="50.7999706" lon="4.8316747" />
+      <trkpt lat="50.8002511" lon="4.8312108" />
+      <trkpt lat="50.8007784" lon="4.8303105" />
+      <trkpt lat="50.8009615" lon="4.8299988" />
+      <trkpt lat="50.8011780" lon="4.8294554" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 28450481</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=28450481, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7890066" lon="4.8238602" />
+      <trkpt lat="50.7889463" lon="4.8238923" />
+      <trkpt lat="50.7881816" lon="4.8246226" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=28452678, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7696282" lon="4.8467131" />
+      <trkpt lat="50.7693390" lon="4.8470567" />
+      <trkpt lat="50.7690094" lon="4.8476341" />
+      <trkpt lat="50.7689144" lon="4.8478366" />
+      <trkpt lat="50.7688847" lon="4.8479386" />
+      <trkpt lat="50.7688652" lon="4.8480780" />
+      <trkpt lat="50.7688576" lon="4.8481867" />
+      <trkpt lat="50.7688262" lon="4.8483013" />
+      <trkpt lat="50.7686537" lon="4.8487127" />
+      <trkpt lat="50.7685124" lon="4.8489055" />
+      <trkpt lat="50.7682491" lon="4.8491746" />
+      <trkpt lat="50.7678995" lon="4.8495244" />
+      <trkpt lat="50.7676667" lon="4.8497879" />
+      <trkpt lat="50.7675314" lon="4.8499804" />
+      <trkpt lat="50.7674888" lon="4.8500436" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31056542</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=31056542, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7649360" lon="4.9044961" />
+      <trkpt lat="50.7649583" lon="4.9046968" />
+      <trkpt lat="50.7652819" lon="4.9060277" />
+      <trkpt lat="50.7653508" lon="4.9061876" />
+      <trkpt lat="50.7655585" lon="4.9065886" />
+      <trkpt lat="50.7656286" lon="4.9067138" />
+      <trkpt lat="50.7656528" lon="4.9068272" />
+      <trkpt lat="50.7657182" lon="4.9069358" />
+      <trkpt lat="50.7670683" lon="4.9082450" />
+      <trkpt lat="50.7681746" lon="4.9093612" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=31056543, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7661113" lon="4.9152294" />
+      <trkpt lat="50.7651210" lon="4.9145131" />
+      <trkpt lat="50.7644036" lon="4.9140108" />
+      <trkpt lat="50.7641370" lon="4.9138112" />
+      <trkpt lat="50.7638573" lon="4.9135897" />
+      <trkpt lat="50.7637105" lon="4.9135328" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Doornestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=32143644, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8050584" lon="4.8650164" />
+      <trkpt lat="50.8053771" lon="4.8644623" />
+      <trkpt lat="50.8056432" lon="4.8639930" />
+      <trkpt lat="50.8058319" lon="4.8637922" />
+      <trkpt lat="50.8061220" lon="4.8635602" />
+      <trkpt lat="50.8063805" lon="4.8632285" />
+      <trkpt lat="50.8066490" lon="4.8629850" />
+      <trkpt lat="50.8069602" lon="4.8627162" />
+      <trkpt lat="50.8073108" lon="4.8625133" />
+      <trkpt lat="50.8076006" lon="4.8623913" />
+      <trkpt lat="50.8078518" lon="4.8621985" />
+      <trkpt lat="50.8081074" lon="4.8619554" />
+      <trkpt lat="50.8089671" lon="4.8614189" />
+      <trkpt lat="50.8094229" lon="4.8610210" />
+      <trkpt lat="50.8096315" lon="4.8608084" />
+      <trkpt lat="50.8101941" lon="4.8601225" />
+      <trkpt lat="50.8107946" lon="4.8594355" />
+      <trkpt lat="50.8111026" lon="4.8591891" />
+      <trkpt lat="50.8114484" lon="4.8589337" />
+      <trkpt lat="50.8117770" lon="4.8587584" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keulenstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35326846, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7781540" lon="4.8312938" />
+      <trkpt lat="50.7788558" lon="4.8310669" />
+      <trkpt lat="50.7801590" lon="4.8306347" />
+      <trkpt lat="50.7803208" lon="4.8305756" />
+      <trkpt lat="50.7815014" lon="4.8301327" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35326928</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35326928, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7761254" lon="4.8191123" />
+      <trkpt lat="50.7759676" lon="4.8190531" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schoorbroekstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35326930, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7781068" lon="4.8544002" />
+      <trkpt lat="50.7777211" lon="4.8522608" />
+      <trkpt lat="50.7777087" lon="4.8520501" />
+      <trkpt lat="50.7777132" lon="4.8518941" />
+      <trkpt lat="50.7777293" lon="4.8517482" />
+      <trkpt lat="50.7777652" lon="4.8515419" />
+      <trkpt lat="50.7778152" lon="4.8513450" />
+      <trkpt lat="50.7778737" lon="4.8511503" />
+      <trkpt lat="50.7781050" lon="4.8504968" />
+      <trkpt lat="50.7781573" lon="4.8503353" />
+      <trkpt lat="50.7781730" lon="4.8501876" />
+      <trkpt lat="50.7781553" lon="4.8498510" />
+      <trkpt lat="50.7781451" lon="4.8497127" />
+      <trkpt lat="50.7780060" lon="4.8492031" />
+      <trkpt lat="50.7777872" lon="4.8485835" />
+      <trkpt lat="50.7777321" lon="4.8485030" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35416430</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35416430, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7900324" lon="4.8222734" />
+      <trkpt lat="50.7897886" lon="4.8226335" />
+      <trkpt lat="50.7895442" lon="4.8230322" />
+      <trkpt lat="50.7892002" lon="4.8235619" />
+      <trkpt lat="50.7891201" lon="4.8236766" />
+      <trkpt lat="50.7890066" lon="4.8238602" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35416642</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35416642, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_horrible</desc>
+    <trkseg>
+      <trkpt lat="50.7893694" lon="4.8203998" />
+      <trkpt lat="50.7894026" lon="4.8202694" />
+      <trkpt lat="50.7896382" lon="4.8195434" />
+      <trkpt lat="50.7896744" lon="4.8194126" />
+      <trkpt lat="50.7897048" lon="4.8192765" />
+      <trkpt lat="50.7897348" lon="4.8191330" />
+      <trkpt lat="50.7897565" lon="4.8189941" />
+      <trkpt lat="50.7897686" lon="4.8188449" />
+      <trkpt lat="50.7897894" lon="4.8185743" />
+      <trkpt lat="50.7898161" lon="4.8178356" />
+      <trkpt lat="50.7898801" lon="4.8143171" />
+      <trkpt lat="50.7898829" lon="4.8142080" />
+      <trkpt lat="50.7898903" lon="4.8140808" />
+      <trkpt lat="50.7900775" lon="4.8115786" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keulenstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35418005, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7815014" lon="4.8301327" />
+      <trkpt lat="50.7818935" lon="4.8299928" />
+      <trkpt lat="50.7831690" lon="4.8296860" />
+      <trkpt lat="50.7832218" lon="4.8296654" />
+      <trkpt lat="50.7840732" lon="4.8290478" />
+      <trkpt lat="50.7841783" lon="4.8290131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rue Gauthier</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35423455, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7755055" lon="4.8322883" />
+      <trkpt lat="50.7755901" lon="4.8324996" />
+      <trkpt lat="50.7757414" lon="4.8329413" />
+      <trkpt lat="50.7758794" lon="4.8334321" />
+      <trkpt lat="50.7759402" lon="4.8337118" />
+      <trkpt lat="50.7759944" lon="4.8340301" />
+      <trkpt lat="50.7760831" lon="4.8347002" />
+      <trkpt lat="50.7761231" lon="4.8348885" />
+      <trkpt lat="50.7761505" lon="4.8349835" />
+      <trkpt lat="50.7761961" lon="4.8350783" />
+      <trkpt lat="50.7762353" lon="4.8351283" />
+      <trkpt lat="50.7762841" lon="4.8351794" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schoorbroekstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35423456, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7774391" lon="4.8342387" />
+      <trkpt lat="50.7773238" lon="4.8343528" />
+      <trkpt lat="50.7771360" lon="4.8345959" />
+      <trkpt lat="50.7769793" lon="4.8347637" />
+      <trkpt lat="50.7767866" lon="4.8349205" />
+      <trkpt lat="50.7766975" lon="4.8349772" />
+      <trkpt lat="50.7765857" lon="4.8350380" />
+      <trkpt lat="50.7762841" lon="4.8351794" />
+      <trkpt lat="50.7762205" lon="4.8352134" />
+      <trkpt lat="50.7750873" lon="4.8358650" />
+      <trkpt lat="50.7750533" lon="4.8358926" />
+      <trkpt lat="50.7750112" lon="4.8359416" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rue de Schoor</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35423458, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7750112" lon="4.8359416" />
+      <trkpt lat="50.7748990" lon="4.8356037" />
+      <trkpt lat="50.7743492" lon="4.8343119" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Begijnenweg</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35954062, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7868176" lon="4.8209562" />
+      <trkpt lat="50.7862205" lon="4.8212769" />
+      <trkpt lat="50.7861485" lon="4.8213034" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meerstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=35954065, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7848382" lon="4.8229317" />
+      <trkpt lat="50.7850359" lon="4.8219439" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 38099519</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=38099519, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7584288" lon="4.8541641" />
+      <trkpt lat="50.7585741" lon="4.8543966" />
+      <trkpt lat="50.7589392" lon="4.8550554" />
+      <trkpt lat="50.7596052" lon="4.8562151" />
+      <trkpt lat="50.7598585" lon="4.8567937" />
+      <trkpt lat="50.7601571" lon="4.8575179" />
+      <trkpt lat="50.7603437" lon="4.8579578" />
+      <trkpt lat="50.7604489" lon="4.8581402" />
+      <trkpt lat="50.7605426" lon="4.8582736" />
+      <trkpt lat="50.7605971" lon="4.8583415" />
+      <trkpt lat="50.7607008" lon="4.8584446" />
+      <trkpt lat="50.7607916" lon="4.8584942" />
+      <trkpt lat="50.7613515" lon="4.8587517" />
+      <trkpt lat="50.7616534" lon="4.8589101" />
+      <trkpt lat="50.7619292" lon="4.8590843" />
+      <trkpt lat="50.7621845" lon="4.8592521" />
+      <trkpt lat="50.7624459" lon="4.8594397" />
+      <trkpt lat="50.7627062" lon="4.8596422" />
+      <trkpt lat="50.7628887" lon="4.8598246" />
+      <trkpt lat="50.7638698" lon="4.8609637" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=39444515, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7669357" lon="4.8549772" />
+      <trkpt lat="50.7669258" lon="4.8550639" />
+      <trkpt lat="50.7669334" lon="4.8551591" />
+      <trkpt lat="50.7669848" lon="4.8553517" />
+      <trkpt lat="50.7671686" lon="4.8559216" />
+      <trkpt lat="50.7674733" lon="4.8568545" />
+      <trkpt lat="50.7675895" lon="4.8571386" />
+      <trkpt lat="50.7676854" lon="4.8573062" />
+      <trkpt lat="50.7677565" lon="4.8574291" />
+      <trkpt lat="50.7679610" lon="4.8577206" />
+      <trkpt lat="50.7680560" lon="4.8578869" />
+      <trkpt lat="50.7681366" lon="4.8580652" />
+      <trkpt lat="50.7682146" lon="4.8582637" />
+      <trkpt lat="50.7682757" lon="4.8584689" />
+      <trkpt lat="50.7683207" lon="4.8586540" />
+      <trkpt lat="50.7683993" lon="4.8590508" />
+      <trkpt lat="50.7685022" lon="4.8601963" />
+      <trkpt lat="50.7685412" lon="4.8603961" />
+      <trkpt lat="50.7686006" lon="4.8605798" />
+      <trkpt lat="50.7687007" lon="4.8608078" />
+      <trkpt lat="50.7688041" lon="4.8610143" />
+      <trkpt lat="50.7689076" lon="4.8611779" />
+      <trkpt lat="50.7690275" lon="4.8613482" />
+      <trkpt lat="50.7693012" lon="4.8616500" />
+      <trkpt lat="50.7693968" lon="4.8617958" />
+      <trkpt lat="50.7694674" lon="4.8619531" />
+      <trkpt lat="50.7695056" lon="4.8620859" />
+      <trkpt lat="50.7695395" lon="4.8622830" />
+      <trkpt lat="50.7695603" lon="4.8625674" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vroentepad</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=39480273, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7779417" lon="4.8970850" />
+      <trkpt lat="50.7779796" lon="4.8972203" />
+      <trkpt lat="50.7779442" lon="4.8975722" />
+      <trkpt lat="50.7779325" lon="4.8977408" />
+      <trkpt lat="50.7779504" lon="4.8978417" />
+      <trkpt lat="50.7780438" lon="4.8982032" />
+      <trkpt lat="50.7782406" lon="4.8986402" />
+      <trkpt lat="50.7783232" lon="4.8988114" />
+      <trkpt lat="50.7784242" lon="4.8989996" />
+      <trkpt lat="50.7786521" lon="4.8993926" />
+      <trkpt lat="50.7786831" lon="4.8995025" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39480390</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=39480390, highway=path, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7797483" lon="4.9072298" />
+      <trkpt lat="50.7797559" lon="4.9071765" />
+      <trkpt lat="50.7798302" lon="4.9070580" />
+      <trkpt lat="50.7801185" lon="4.9066177" />
+      <trkpt lat="50.7802149" lon="4.9065167" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39694705</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=39694705, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7670524" lon="4.8866797" />
+      <trkpt lat="50.7675232" lon="4.8870169" />
+      <trkpt lat="50.7679507" lon="4.8873387" />
+      <trkpt lat="50.7680186" lon="4.8874031" />
+      <trkpt lat="50.7686599" lon="4.8879481" />
+      <trkpt lat="50.7687844" lon="4.8880608" />
+      <trkpt lat="50.7688323" lon="4.8881280" />
+      <trkpt lat="50.7688693" lon="4.8882117" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39694707</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=39694707, highway=path, surface=compacted, smoothness=good</desc>
+    <trkseg>
+      <trkpt lat="50.7714824" lon="4.8893747" />
+      <trkpt lat="50.7715259" lon="4.8894951" />
+      <trkpt lat="50.7716323" lon="4.8895994" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rue de la Pepiniere</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=39696794, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7503771" lon="4.8541492" />
+      <trkpt lat="50.7509257" lon="4.8534769" />
+      <trkpt lat="50.7515096" lon="4.8526731" />
+      <trkpt lat="50.7518019" lon="4.8522822" />
+      <trkpt lat="50.7519368" lon="4.8521440" />
+      <trkpt lat="50.7520521" lon="4.8520665" />
+      <trkpt lat="50.7521684" lon="4.8519899" />
+      <trkpt lat="50.7522693" lon="4.8519444" />
+      <trkpt lat="50.7523789" lon="4.8519228" />
+      <trkpt lat="50.7525621" lon="4.8518960" />
+      <trkpt lat="50.7527522" lon="4.8518826" />
+      <trkpt lat="50.7529557" lon="4.8518237" />
+      <trkpt lat="50.7531187" lon="4.8517672" />
+      <trkpt lat="50.7536244" lon="4.8514883" />
+      <trkpt lat="50.7542048" lon="4.8511450" />
+      <trkpt lat="50.7544661" lon="4.8509411" />
+      <trkpt lat="50.7545849" lon="4.8507909" />
+      <trkpt lat="50.7548685" lon="4.8503862" />
+      <trkpt lat="50.7552042" lon="4.8499431" />
+      <trkpt lat="50.7557591" lon="4.8492352" />
+      <trkpt lat="50.7564802" lon="4.8480671" />
+      <trkpt lat="50.7568756" lon="4.8473899" />
+      <trkpt lat="50.7572310" lon="4.8467772" />
+      <trkpt lat="50.7573235" lon="4.8465906" />
+      <trkpt lat="50.7582194" lon="4.8445736" />
+      <trkpt lat="50.7585655" lon="4.8437329" />
+      <trkpt lat="50.7587479" lon="4.8433024" />
+      <trkpt lat="50.7589253" lon="4.8429065" />
+      <trkpt lat="50.7590271" lon="4.8427175" />
+      <trkpt lat="50.7591900" lon="4.8424171" />
+      <trkpt lat="50.7593936" lon="4.8419879" />
+      <trkpt lat="50.7596277" lon="4.8414890" />
+      <trkpt lat="50.7596888" lon="4.8412744" />
+      <trkpt lat="50.7597336" lon="4.8411137" />
+      <trkpt lat="50.7597745" lon="4.8408963" />
+      <trkpt lat="50.7598177" lon="4.8407755" />
+      <trkpt lat="50.7599535" lon="4.8405127" />
+      <trkpt lat="50.7602894" lon="4.8399387" />
+      <trkpt lat="50.7604828" lon="4.8395632" />
+      <trkpt lat="50.7608934" lon="4.8385815" />
+      <trkpt lat="50.7613456" lon="4.8375448" />
+      <trkpt lat="50.7619080" lon="4.8364465" />
+      <trkpt lat="50.7620200" lon="4.8361997" />
+      <trkpt lat="50.7621659" lon="4.8358296" />
+      <trkpt lat="50.7622473" lon="4.8357008" />
+      <trkpt lat="50.7623271" lon="4.8355721" />
+      <trkpt lat="50.7625731" lon="4.8353114" />
+      <trkpt lat="50.7628185" lon="4.8351026" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Klein Overlaar</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=57174322, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7830722" lon="4.9031013" />
+      <trkpt lat="50.7830126" lon="4.9031321" />
+      <trkpt lat="50.7822206" lon="4.9044156" />
+      <trkpt lat="50.7817178" lon="4.9053021" />
+      <trkpt lat="50.7814550" lon="4.9057287" />
+      <trkpt lat="50.7811859" lon="4.9061896" />
+      <trkpt lat="50.7810657" lon="4.9063602" />
+      <trkpt lat="50.7809159" lon="4.9065839" />
+      <trkpt lat="50.7808614" lon="4.9066414" />
+      <trkpt lat="50.7807094" lon="4.9067187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 57174323</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=57174323, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7801027" lon="4.9052485" />
+      <trkpt lat="50.7801512" lon="4.9052134" />
+      <trkpt lat="50.7801580" lon="4.9052084" />
+      <trkpt lat="50.7801903" lon="4.9052968" />
+      <trkpt lat="50.7802026" lon="4.9053306" />
+      <trkpt lat="50.7805442" lon="4.9062661" />
+      <trkpt lat="50.7807094" lon="4.9067187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 79050862</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=79050862, highway=track, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7904190" lon="4.8005786" />
+      <trkpt lat="50.7901762" lon="4.8003514" />
+      <trkpt lat="50.7890554" lon="4.7994964" />
+      <trkpt lat="50.7877483" lon="4.7988130" />
+      <trkpt lat="50.7875716" lon="4.7986425" />
+      <trkpt lat="50.7864359" lon="4.7967131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaapweg</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=83824331, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7695856" lon="4.9212267" />
+      <trkpt lat="50.7701026" lon="4.9217725" />
+      <trkpt lat="50.7703737" lon="4.9220244" />
+      <trkpt lat="50.7706522" lon="4.9222689" />
+      <trkpt lat="50.7709078" lon="4.9223618" />
+      <trkpt lat="50.7713355" lon="4.9225223" />
+      <trkpt lat="50.7714877" lon="4.9226502" />
+      <trkpt lat="50.7716032" lon="4.9227748" />
+      <trkpt lat="50.7718290" lon="4.9230618" />
+      <trkpt lat="50.7722962" lon="4.9236710" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 92705829</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=92705829, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8051915" lon="4.8663667" />
+      <trkpt lat="50.8053832" lon="4.8662645" />
+      <trkpt lat="50.8055085" lon="4.8662073" />
+      <trkpt lat="50.8057888" lon="4.8661130" />
+      <trkpt lat="50.8059024" lon="4.8660661" />
+      <trkpt lat="50.8062480" lon="4.8659125" />
+      <trkpt lat="50.8064768" lon="4.8657458" />
+      <trkpt lat="50.8066694" lon="4.8656025" />
+      <trkpt lat="50.8068224" lon="4.8654280" />
+      <trkpt lat="50.8069558" lon="4.8652666" />
+      <trkpt lat="50.8071671" lon="4.8650462" />
+      <trkpt lat="50.8072866" lon="4.8649597" />
+      <trkpt lat="50.8074816" lon="4.8649362" />
+      <trkpt lat="50.8080850" lon="4.8649332" />
+      <trkpt lat="50.8086402" lon="4.8649771" />
+      <trkpt lat="50.8089693" lon="4.8650020" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 92926236</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=92926236, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7843124" lon="4.8869439" />
+      <trkpt lat="50.7849135" lon="4.8867809" />
+      <trkpt lat="50.7849763" lon="4.8867460" />
+      <trkpt lat="50.7851805" lon="4.8865798" />
+      <trkpt lat="50.7853917" lon="4.8863544" />
+      <trkpt lat="50.7856817" lon="4.8860513" />
+      <trkpt lat="50.7857953" lon="4.8859682" />
+      <trkpt lat="50.7859200" lon="4.8858676" />
+      <trkpt lat="50.7860327" lon="4.8857428" />
+      <trkpt lat="50.7862200" lon="4.8854680" />
+      <trkpt lat="50.7863693" lon="4.8852587" />
+      <trkpt lat="50.7865592" lon="4.8849449" />
+      <trkpt lat="50.7868729" lon="4.8844877" />
+      <trkpt lat="50.7871663" lon="4.8840960" />
+      <trkpt lat="50.7872876" lon="4.8838868" />
+      <trkpt lat="50.7875588" lon="4.8834631" />
+      <trkpt lat="50.7878353" lon="4.8830821" />
+      <trkpt lat="50.7880235" lon="4.8827844" />
+      <trkpt lat="50.7882236" lon="4.8823982" />
+      <trkpt lat="50.7884449" lon="4.8820669" />
+      <trkpt lat="50.7885721" lon="4.8819033" />
+      <trkpt lat="50.7888476" lon="4.8816686" />
+      <trkpt lat="50.7891467" lon="4.8814524" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 92926270</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=92926270, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7916742" lon="4.8850608" />
+      <trkpt lat="50.7921927" lon="4.8859440" />
+      <trkpt lat="50.7929274" lon="4.8870881" />
+      <trkpt lat="50.7929857" lon="4.8871604" />
+      <trkpt lat="50.7930442" lon="4.8872202" />
+      <trkpt lat="50.7930975" lon="4.8872656" />
+      <trkpt lat="50.7931569" lon="4.8872953" />
+      <trkpt lat="50.7932370" lon="4.8873128" />
+      <trkpt lat="50.7933108" lon="4.8873112" />
+      <trkpt lat="50.7934748" lon="4.8872690" />
+      <trkpt lat="50.7936783" lon="4.8871993" />
+      <trkpt lat="50.7938275" lon="4.8871886" />
+      <trkpt lat="50.7939360" lon="4.8872100" />
+      <trkpt lat="50.7941157" lon="4.8872744" />
+      <trkpt lat="50.7943938" lon="4.8874246" />
+      <trkpt lat="50.7945635" lon="4.8874946" />
+      <trkpt lat="50.7946434" lon="4.8875149" />
+      <trkpt lat="50.7947247" lon="4.8875258" />
+      <trkpt lat="50.7947800" lon="4.8875174" />
+      <trkpt lat="50.7948292" lon="4.8874860" />
+      <trkpt lat="50.7948857" lon="4.8874330" />
+      <trkpt lat="50.7953873" lon="4.8867755" />
+      <trkpt lat="50.7954617" lon="4.8867345" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 93564235</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=93564235, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7781640" lon="4.8689966" />
+      <trkpt lat="50.7783104" lon="4.8690262" />
+      <trkpt lat="50.7784210" lon="4.8690324" />
+      <trkpt lat="50.7785690" lon="4.8690333" />
+      <trkpt lat="50.7787336" lon="4.8690248" />
+      <trkpt lat="50.7791068" lon="4.8689470" />
+      <trkpt lat="50.7793951" lon="4.8688907" />
+      <trkpt lat="50.7796631" lon="4.8687995" />
+      <trkpt lat="50.7798954" lon="4.8687593" />
+      <trkpt lat="50.7802184" lon="4.8687317" />
+      <trkpt lat="50.7802600" lon="4.8687304" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 93564237</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=93564237, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7802667" lon="4.8919961" />
+      <trkpt lat="50.7804009" lon="4.8919629" />
+      <trkpt lat="50.7805642" lon="4.8919133" />
+      <trkpt lat="50.7808855" lon="4.8917934" />
+      <trkpt lat="50.7812217" lon="4.8916303" />
+      <trkpt lat="50.7814066" lon="4.8915300" />
+      <trkpt lat="50.7815846" lon="4.8913782" />
+      <trkpt lat="50.7819249" lon="4.8910648" />
+      <trkpt lat="50.7820621" lon="4.8909398" />
+      <trkpt lat="50.7821601" lon="4.8908610" />
+      <trkpt lat="50.7822718" lon="4.8907930" />
+      <trkpt lat="50.7829572" lon="4.8904573" />
+      <trkpt lat="50.7831068" lon="4.8903974" />
+      <trkpt lat="50.7831944" lon="4.8903720" />
+      <trkpt lat="50.7832860" lon="4.8903497" />
+      <trkpt lat="50.7833799" lon="4.8903171" />
+      <trkpt lat="50.7834689" lon="4.8902716" />
+      <trkpt lat="50.7835441" lon="4.8902125" />
+      <trkpt lat="50.7836178" lon="4.8901289" />
+      <trkpt lat="50.7837678" lon="4.8899296" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Persstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=93745760, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7989309" lon="4.8645110" />
+      <trkpt lat="50.7989566" lon="4.8645171" />
+      <trkpt lat="50.7989796" lon="4.8645339" />
+      <trkpt lat="50.7990031" lon="4.8645614" />
+      <trkpt lat="50.7990255" lon="4.8646068" />
+      <trkpt lat="50.7990450" lon="4.8646461" />
+      <trkpt lat="50.7991113" lon="4.8648484" />
+      <trkpt lat="50.7992012" lon="4.8650696" />
+      <trkpt lat="50.7993032" lon="4.8652277" />
+      <trkpt lat="50.7994278" lon="4.8654278" />
+      <trkpt lat="50.7995567" lon="4.8656366" />
+      <trkpt lat="50.7996229" lon="4.8657162" />
+      <trkpt lat="50.7997075" lon="4.8657961" />
+      <trkpt lat="50.7998192" lon="4.8659163" />
+      <trkpt lat="50.7999458" lon="4.8660271" />
+      <trkpt lat="50.8000635" lon="4.8661638" />
+      <trkpt lat="50.8001678" lon="4.8663452" />
+      <trkpt lat="50.8002727" lon="4.8665824" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=94973910, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7711740" lon="4.8689067" />
+      <trkpt lat="50.7710264" lon="4.8683783" />
+      <trkpt lat="50.7708652" lon="4.8676514" />
+      <trkpt lat="50.7707974" lon="4.8674100" />
+      <trkpt lat="50.7707586" lon="4.8672667" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94973911</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=94973911, highway=track, surface=unhewn_cobblestone, tracktype=grade2, smoothness=horrible</desc>
+    <trkseg>
+      <trkpt lat="50.7715254" lon="4.8713732" />
+      <trkpt lat="50.7721646" lon="4.8702532" />
+      <trkpt lat="50.7723613" lon="4.8698562" />
+      <trkpt lat="50.7725717" lon="4.8691159" />
+      <trkpt lat="50.7727888" lon="4.8683703" />
+      <trkpt lat="50.7729856" lon="4.8676997" />
+      <trkpt lat="50.7731518" lon="4.8668521" />
+      <trkpt lat="50.7733078" lon="4.8658865" />
+      <trkpt lat="50.7734164" lon="4.8653930" />
+      <trkpt lat="50.7734876" lon="4.8649263" />
+      <trkpt lat="50.7735249" lon="4.8645722" />
+      <trkpt lat="50.7735724" lon="4.8642933" />
+      <trkpt lat="50.7738642" lon="4.8633438" />
+      <trkpt lat="50.7739965" lon="4.8628691" />
+      <trkpt lat="50.7740293" lon="4.8625746" />
+      <trkpt lat="50.7740592" lon="4.8623856" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=94973912, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7707586" lon="4.8672667" />
+      <trkpt lat="50.7708992" lon="4.8671076" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94973913</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=94973913, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7725241" lon="4.8634981" />
+      <trkpt lat="50.7729550" lon="4.8632741" />
+      <trkpt lat="50.7733519" lon="4.8630756" />
+      <trkpt lat="50.7734069" lon="4.8630222" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=94973914, highway=unclassified, surface=cobblestone, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7700368" lon="4.8650403" />
+      <trkpt lat="50.7700810" lon="4.8650005" />
+      <trkpt lat="50.7701075" lon="4.8649598" />
+      <trkpt lat="50.7701322" lon="4.8648774" />
+      <trkpt lat="50.7701428" lon="4.8647758" />
+      <trkpt lat="50.7701444" lon="4.8646801" />
+      <trkpt lat="50.7701379" lon="4.8645745" />
+      <trkpt lat="50.7701084" lon="4.8641879" />
+      <trkpt lat="50.7701043" lon="4.8640303" />
+      <trkpt lat="50.7701175" lon="4.8636227" />
+      <trkpt lat="50.7701431" lon="4.8631702" />
+      <trkpt lat="50.7701530" lon="4.8631020" />
+      <trkpt lat="50.7701709" lon="4.8630389" />
+      <trkpt lat="50.7702020" lon="4.8629951" />
+      <trkpt lat="50.7702439" lon="4.8629707" />
+      <trkpt lat="50.7704301" lon="4.8628630" />
+      <trkpt lat="50.7705497" lon="4.8627752" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 94976636</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=94976636, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7736912" lon="4.8542246" />
+      <trkpt lat="50.7737212" lon="4.8542303" />
+      <trkpt lat="50.7737556" lon="4.8542567" />
+      <trkpt lat="50.7738017" lon="4.8543237" />
+      <trkpt lat="50.7739065" lon="4.8544992" />
+      <trkpt lat="50.7739371" lon="4.8545850" />
+      <trkpt lat="50.7740838" lon="4.8547970" />
+      <trkpt lat="50.7741927" lon="4.8549873" />
+      <trkpt lat="50.7744247" lon="4.8553644" />
+      <trkpt lat="50.7744894" lon="4.8554795" />
+      <trkpt lat="50.7745734" lon="4.8556668" />
+      <trkpt lat="50.7745950" lon="4.8557591" />
+      <trkpt lat="50.7746070" lon="4.8558750" />
+      <trkpt lat="50.7746003" lon="4.8560214" />
+      <trkpt lat="50.7743934" lon="4.8568153" />
+      <trkpt lat="50.7742950" lon="4.8570674" />
+      <trkpt lat="50.7739931" lon="4.8576253" />
+      <trkpt lat="50.7738540" lon="4.8579901" />
+      <trkpt lat="50.7737997" lon="4.8584354" />
+      <trkpt lat="50.7737794" lon="4.8589557" />
+      <trkpt lat="50.7737862" lon="4.8599857" />
+      <trkpt lat="50.7737590" lon="4.8608118" />
+      <trkpt lat="50.7737457" lon="4.8611828" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 96699206</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=96699206, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7745807" lon="4.8695263" />
+      <trkpt lat="50.7746075" lon="4.8695082" />
+      <trkpt lat="50.7746435" lon="4.8695029" />
+      <trkpt lat="50.7747627" lon="4.8695632" />
+      <trkpt lat="50.7749153" lon="4.8696799" />
+      <trkpt lat="50.7752558" lon="4.8699689" />
+      <trkpt lat="50.7755914" lon="4.8702705" />
+      <trkpt lat="50.7757231" lon="4.8703578" />
+      <trkpt lat="50.7757791" lon="4.8703779" />
+      <trkpt lat="50.7758384" lon="4.8703871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 96699207</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=96699207, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7774957" lon="4.8698211" />
+      <trkpt lat="50.7774564" lon="4.8699365" />
+      <trkpt lat="50.7774056" lon="4.8701135" />
+      <trkpt lat="50.7773750" lon="4.8703549" />
+      <trkpt lat="50.7773750" lon="4.8705641" />
+      <trkpt lat="50.7773988" lon="4.8708485" />
+      <trkpt lat="50.7774327" lon="4.8714493" />
+      <trkpt lat="50.7774514" lon="4.8717926" />
+      <trkpt lat="50.7774327" lon="4.8720233" />
+      <trkpt lat="50.7773988" lon="4.8722619" />
+      <trkpt lat="50.7773072" lon="4.8726294" />
+      <trkpt lat="50.7772699" lon="4.8728923" />
+      <trkpt lat="50.7772427" lon="4.8741905" />
+      <trkpt lat="50.7772360" lon="4.8745714" />
+      <trkpt lat="50.7772178" lon="4.8747499" />
+      <trkpt lat="50.7771817" lon="4.8748986" />
+      <trkpt lat="50.7769171" lon="4.8757515" />
+      <trkpt lat="50.7766220" lon="4.8766420" />
+      <trkpt lat="50.7761132" lon="4.8780059" />
+      <trkpt lat="50.7759873" lon="4.8783072" />
+      <trkpt lat="50.7758800" lon="4.8785848" />
+      <trkpt lat="50.7757400" lon="4.8789755" />
+      <trkpt lat="50.7756722" lon="4.8791150" />
+      <trkpt lat="50.7756391" lon="4.8791715" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 96699768</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=96699768, highway=path, surface=dirt, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7656381" lon="4.8762714" />
+      <trkpt lat="50.7657734" lon="4.8762809" />
+      <trkpt lat="50.7659471" lon="4.8763443" />
+      <trkpt lat="50.7661284" lon="4.8763359" />
+      <trkpt lat="50.7662168" lon="4.8762667" />
+      <trkpt lat="50.7663663" lon="4.8761378" />
+      <trkpt lat="50.7665665" lon="4.8759178" />
+      <trkpt lat="50.7668280" lon="4.8756668" />
+      <trkpt lat="50.7669092" lon="4.8755960" />
+      <trkpt lat="50.7670491" lon="4.8755428" />
+      <trkpt lat="50.7672722" lon="4.8755209" />
+      <trkpt lat="50.7674283" lon="4.8755155" />
+      <trkpt lat="50.7675878" lon="4.8754297" />
+      <trkpt lat="50.7677511" lon="4.8752999" />
+      <trkpt lat="50.7678263" lon="4.8752153" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=96699770, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7662232" lon="4.8690514" />
+      <trkpt lat="50.7663968" lon="4.8688208" />
+      <trkpt lat="50.7670889" lon="4.8678659" />
+      <trkpt lat="50.7674689" lon="4.8674367" />
+      <trkpt lat="50.7677009" lon="4.8672105" />
+      <trkpt lat="50.7677895" lon="4.8671254" />
+      <trkpt lat="50.7678716" lon="4.8670671" />
+      <trkpt lat="50.7679719" lon="4.8670276" />
+      <trkpt lat="50.7680673" lon="4.8669975" />
+      <trkpt lat="50.7682854" lon="4.8669683" />
+      <trkpt lat="50.7684030" lon="4.8669575" />
+      <trkpt lat="50.7686327" lon="4.8669700" />
+      <trkpt lat="50.7688940" lon="4.8669861" />
+      <trkpt lat="50.7689806" lon="4.8669601" />
+      <trkpt lat="50.7690407" lon="4.8668942" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 96935162</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=96935162, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7668955" lon="4.8549537" />
+      <trkpt lat="50.7668243" lon="4.8549430" />
+      <trkpt lat="50.7666165" lon="4.8549511" />
+      <trkpt lat="50.7665581" lon="4.8549324" />
+      <trkpt lat="50.7665054" lon="4.8549430" />
+      <trkpt lat="50.7664443" lon="4.8550288" />
+      <trkpt lat="50.7664148" lon="4.8551336" />
+      <trkpt lat="50.7664137" lon="4.8552730" />
+      <trkpt lat="50.7663798" lon="4.8554352" />
+      <trkpt lat="50.7663255" lon="4.8555599" />
+      <trkpt lat="50.7661627" lon="4.8557745" />
+      <trkpt lat="50.7659048" lon="4.8563593" />
+      <trkpt lat="50.7656868" lon="4.8567803" />
+      <trkpt lat="50.7654663" lon="4.8571371" />
+      <trkpt lat="50.7653392" lon="4.8573918" />
+      <trkpt lat="50.7652708" lon="4.8575058" />
+      <trkpt lat="50.7651877" lon="4.8576513" />
+      <trkpt lat="50.7651540" lon="4.8577227" />
+      <trkpt lat="50.7650939" lon="4.8579082" />
+      <trkpt lat="50.7648958" lon="4.8585934" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tommestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=97218651, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7689654" lon="4.8898328" />
+      <trkpt lat="50.7687550" lon="4.8897663" />
+      <trkpt lat="50.7685785" lon="4.8897019" />
+      <trkpt lat="50.7683258" lon="4.8895866" />
+      <trkpt lat="50.7681697" lon="4.8894686" />
+      <trkpt lat="50.7678981" lon="4.8891963" />
+      <trkpt lat="50.7676506" lon="4.8889109" />
+      <trkpt lat="50.7672350" lon="4.8883394" />
+      <trkpt lat="50.7671945" lon="4.8882633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Chavée des Vignobles</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=97280672, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7500192" lon="4.9053047" />
+      <trkpt lat="50.7508483" lon="4.9056100" />
+      <trkpt lat="50.7512963" lon="4.9059425" />
+      <trkpt lat="50.7516900" lon="4.9061679" />
+      <trkpt lat="50.7522737" lon="4.9063932" />
+      <trkpt lat="50.7530000" lon="4.9067365" />
+      <trkpt lat="50.7533598" lon="4.9069296" />
+      <trkpt lat="50.7537602" lon="4.9071549" />
+      <trkpt lat="50.7541064" lon="4.9073158" />
+      <trkpt lat="50.7547105" lon="4.9077450" />
+      <trkpt lat="50.7550838" lon="4.9080132" />
+      <trkpt lat="50.7553621" lon="4.9081420" />
+      <trkpt lat="50.7556336" lon="4.9082278" />
+      <trkpt lat="50.7566776" lon="4.9087173" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rue de Source</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=97280673, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7487883" lon="4.9051045" />
+      <trkpt lat="50.7488551" lon="4.9052745" />
+      <trkpt lat="50.7492475" lon="4.9060049" />
+      <trkpt lat="50.7494236" lon="4.9064119" />
+      <trkpt lat="50.7494906" lon="4.9066292" />
+      <trkpt lat="50.7495166" lon="4.9068639" />
+      <trkpt lat="50.7495496" lon="4.9073929" />
+      <trkpt lat="50.7495859" lon="4.9077561" />
+      <trkpt lat="50.7496204" lon="4.9080345" />
+      <trkpt lat="50.7497334" lon="4.9087119" />
+      <trkpt lat="50.7497909" lon="4.9090063" />
+      <trkpt lat="50.7498942" lon="4.9095289" />
+      <trkpt lat="50.7499362" lon="4.9096504" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 97403201</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=97403201, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7476046" lon="4.9524464" />
+      <trkpt lat="50.7476378" lon="4.9524432" />
+      <trkpt lat="50.7476563" lon="4.9524306" />
+      <trkpt lat="50.7476736" lon="4.9524126" />
+      <trkpt lat="50.7477529" lon="4.9523340" />
+      <trkpt lat="50.7478518" lon="4.9522267" />
+      <trkpt lat="50.7479979" lon="4.9521275" />
+      <trkpt lat="50.7482552" lon="4.9520658" />
+      <trkpt lat="50.7487033" lon="4.9519585" />
+      <trkpt lat="50.7489952" lon="4.9518298" />
+      <trkpt lat="50.7491983" lon="4.9516737" />
+      <trkpt lat="50.7493278" lon="4.9515401" />
+      <trkpt lat="50.7498835" lon="4.9510104" />
+      <trkpt lat="50.7500748" lon="4.9509138" />
+      <trkpt lat="50.7502470" lon="4.9508719" />
+      <trkpt lat="50.7503455" lon="4.9508888" />
+      <trkpt lat="50.7504858" lon="4.9509272" />
+      <trkpt lat="50.7505534" lon="4.9509191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brugstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=97419373, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7689008" lon="4.9226030" />
+      <trkpt lat="50.7689309" lon="4.9231448" />
+      <trkpt lat="50.7688881" lon="4.9235351" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=97809378, highway=track, surface=cobblestone, tracktype=grade1, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7662232" lon="4.8690514" />
+      <trkpt lat="50.7662565" lon="4.8691818" />
+      <trkpt lat="50.7662935" lon="4.8692901" />
+      <trkpt lat="50.7664420" lon="4.8698011" />
+      <trkpt lat="50.7665599" lon="4.8703657" />
+      <trkpt lat="50.7666006" lon="4.8705427" />
+      <trkpt lat="50.7667524" lon="4.8709799" />
+      <trkpt lat="50.7669296" lon="4.8714280" />
+      <trkpt lat="50.7671198" lon="4.8718583" />
+      <trkpt lat="50.7673937" lon="4.8724833" />
+      <trkpt lat="50.7674928" lon="4.8726752" />
+      <trkpt lat="50.7675913" lon="4.8728494" />
+      <trkpt lat="50.7679126" lon="4.8733557" />
+      <trkpt lat="50.7681465" lon="4.8737795" />
+      <trkpt lat="50.7683819" lon="4.8743675" />
+      <trkpt lat="50.7684277" lon="4.8744775" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 115077577</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=115077577, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7916075" lon="4.8997990" />
+      <trkpt lat="50.7915923" lon="4.8998238" />
+      <trkpt lat="50.7915692" lon="4.8998617" />
+      <trkpt lat="50.7915265" lon="4.8999024" />
+      <trkpt lat="50.7913467" lon="4.8999882" />
+      <trkpt lat="50.7913155" lon="4.9000220" />
+      <trkpt lat="50.7913080" lon="4.9000702" />
+      <trkpt lat="50.7912849" lon="4.9004228" />
+      <trkpt lat="50.7912733" lon="4.9004979" />
+      <trkpt lat="50.7912413" lon="4.9005780" />
+      <trkpt lat="50.7911513" lon="4.9007299" />
+      <trkpt lat="50.7910636" lon="4.9008546" />
+      <trkpt lat="50.7909109" lon="4.9009872" />
+      <trkpt lat="50.7908267" lon="4.9010694" />
+      <trkpt lat="50.7907428" lon="4.9011825" />
+      <trkpt lat="50.7907035" lon="4.9012441" />
+      <trkpt lat="50.7906757" lon="4.9013081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135718201</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=135718201, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7798670" lon="4.9096275" />
+      <trkpt lat="50.7799029" lon="4.9095541" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135718202</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=135718202, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7799959" lon="4.9094509" />
+      <trkpt lat="50.7799438" lon="4.9097059" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135718204</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=135718204, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7819698" lon="4.8043345" />
+      <trkpt lat="50.7819059" lon="4.8047990" />
+      <trkpt lat="50.7818392" lon="4.8051358" />
+      <trkpt lat="50.7817292" lon="4.8055077" />
+      <trkpt lat="50.7816766" lon="4.8058168" />
+      <trkpt lat="50.7815268" lon="4.8068919" />
+      <trkpt lat="50.7812940" lon="4.8080336" />
+      <trkpt lat="50.7806704" lon="4.8104336" />
+      <trkpt lat="50.7804609" lon="4.8110813" />
+      <trkpt lat="50.7799508" lon="4.8124694" />
+      <trkpt lat="50.7798772" lon="4.8127175" />
+      <trkpt lat="50.7798094" lon="4.8130723" />
+      <trkpt lat="50.7797074" lon="4.8137330" />
+      <trkpt lat="50.7796796" lon="4.8140844" />
+      <trkpt lat="50.7796586" lon="4.8144914" />
+      <trkpt lat="50.7796021" lon="4.8148996" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135718207</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=135718207, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7799959" lon="4.9094509" />
+      <trkpt lat="50.7803495" lon="4.9090342" />
+      <trkpt lat="50.7803567" lon="4.9089937" />
+      <trkpt lat="50.7803540" lon="4.9089502" />
+      <trkpt lat="50.7802263" lon="4.9085836" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vandormaelstraatje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=138461358, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7759296" lon="4.8967680" />
+      <trkpt lat="50.7759386" lon="4.8968320" />
+      <trkpt lat="50.7760894" lon="4.8975701" />
+      <trkpt lat="50.7760013" lon="4.8980060" />
+      <trkpt lat="50.7759880" lon="4.8981307" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146511441</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=146511441, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7904190" lon="4.8005786" />
+      <trkpt lat="50.7902939" lon="4.8006929" />
+      <trkpt lat="50.7901277" lon="4.8008877" />
+      <trkpt lat="50.7898767" lon="4.8012345" />
+      <trkpt lat="50.7896190" lon="4.8016153" />
+      <trkpt lat="50.7894528" lon="4.8018479" />
+      <trkpt lat="50.7893104" lon="4.8020445" />
+      <trkpt lat="50.7891069" lon="4.8023932" />
+      <trkpt lat="50.7889611" lon="4.8025863" />
+      <trkpt lat="50.7885838" lon="4.8030533" />
+      <trkpt lat="50.7883642" lon="4.8032729" />
+      <trkpt lat="50.7882082" lon="4.8033553" />
+      <trkpt lat="50.7880488" lon="4.8033581" />
+      <trkpt lat="50.7878072" lon="4.8033641" />
+      <trkpt lat="50.7871391" lon="4.8032669" />
+      <trkpt lat="50.7865931" lon="4.8030972" />
+      <trkpt lat="50.7865235" lon="4.8031006" />
+      <trkpt lat="50.7864553" lon="4.8031296" />
+      <trkpt lat="50.7863667" lon="4.8031139" />
+      <trkpt lat="50.7862073" lon="4.8030423" />
+      <trkpt lat="50.7860751" lon="4.8029583" />
+      <trkpt lat="50.7859496" lon="4.8029315" />
+      <trkpt lat="50.7857732" lon="4.8029296" />
+      <trkpt lat="50.7856986" lon="4.8029028" />
+      <trkpt lat="50.7855901" lon="4.8027867" />
+      <trkpt lat="50.7854408" lon="4.8023092" />
+      <trkpt lat="50.7853800" lon="4.8021667" />
+      <trkpt lat="50.7852579" lon="4.8020862" />
+      <trkpt lat="50.7852376" lon="4.8023759" />
+      <trkpt lat="50.7852342" lon="4.8027031" />
+      <trkpt lat="50.7854241" lon="4.8027675" />
+      <trkpt lat="50.7855901" lon="4.8027867" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lange Grachtstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=154891496, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7825383" lon="4.9000648" />
+      <trkpt lat="50.7825703" lon="4.9001838" />
+      <trkpt lat="50.7826343" lon="4.9004643" />
+      <trkpt lat="50.7827028" lon="4.9006995" />
+      <trkpt lat="50.7828624" lon="4.9012339" />
+      <trkpt lat="50.7828963" lon="4.9013796" />
+      <trkpt lat="50.7829315" lon="4.9015432" />
+      <trkpt lat="50.7829915" lon="4.9018578" />
+      <trkpt lat="50.7830518" lon="4.9022100" />
+      <trkpt lat="50.7830769" lon="4.9023499" />
+      <trkpt lat="50.7831051" lon="4.9025127" />
+      <trkpt lat="50.7831379" lon="4.9026945" />
+      <trkpt lat="50.7831498" lon="4.9027850" />
+      <trkpt lat="50.7831592" lon="4.9028672" />
+      <trkpt lat="50.7831532" lon="4.9029366" />
+      <trkpt lat="50.7831326" lon="4.9030000" />
+      <trkpt lat="50.7831083" lon="4.9030419" />
+      <trkpt lat="50.7830722" lon="4.9031013" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 155000223</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=155000223, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7768515" lon="4.9116496" />
+      <trkpt lat="50.7769164" lon="4.9114098" />
+      <trkpt lat="50.7770460" lon="4.9110459" />
+      <trkpt lat="50.7771592" lon="4.9108133" />
+      <trkpt lat="50.7772935" lon="4.9105841" />
+      <trkpt lat="50.7775300" lon="4.9102747" />
+      <trkpt lat="50.7775910" lon="4.9101421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 155000224</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=155000224, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7775910" lon="4.9101421" />
+      <trkpt lat="50.7774989" lon="4.9097322" />
+      <trkpt lat="50.7774254" lon="4.9093222" />
+      <trkpt lat="50.7773996" lon="4.9090637" />
+      <trkpt lat="50.7773792" lon="4.9087450" />
+      <trkpt lat="50.7773457" lon="4.9082392" />
+      <trkpt lat="50.7772812" lon="4.9077677" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 155001216</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=155001216, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7808709" lon="4.9146584" />
+      <trkpt lat="50.7807967" lon="4.9140361" />
+      <trkpt lat="50.7807440" lon="4.9137491" />
+      <trkpt lat="50.7806691" lon="4.9135223" />
+      <trkpt lat="50.7805988" lon="4.9133410" />
+      <trkpt lat="50.7804582" lon="4.9130666" />
+      <trkpt lat="50.7803259" lon="4.9128999" />
+      <trkpt lat="50.7802669" lon="4.9128220" />
+      <trkpt lat="50.7801707" lon="4.9127867" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165286902</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=165286902, highway=cycleway, surface=compacted, smoothness=intermediate, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7713889" lon="4.8935780" />
+      <trkpt lat="50.7713288" lon="4.8936236" />
+      <trkpt lat="50.7711824" lon="4.8936541" />
+      <trkpt lat="50.7708364" lon="4.8937779" />
+      <trkpt lat="50.7705764" lon="4.8940074" />
+      <trkpt lat="50.7705622" lon="4.8940726" />
+      <trkpt lat="50.7705800" lon="4.8941224" />
+      <trkpt lat="50.7707435" lon="4.8943153" />
+      <trkpt lat="50.7707727" lon="4.8943871" />
+      <trkpt lat="50.7707955" lon="4.8944608" />
+      <trkpt lat="50.7708045" lon="4.8945426" />
+      <trkpt lat="50.7708081" lon="4.8946266" />
+      <trkpt lat="50.7708008" lon="4.8947082" />
+      <trkpt lat="50.7707856" lon="4.8947970" />
+      <trkpt lat="50.7707024" lon="4.8950057" />
+      <trkpt lat="50.7706468" lon="4.8951280" />
+      <trkpt lat="50.7705892" lon="4.8952935" />
+      <trkpt lat="50.7705688" lon="4.8953111" />
+      <trkpt lat="50.7705405" lon="4.8953147" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 165286906</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=165286906, highway=footway, surface=unpaved, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7716766" lon="4.8933036" />
+      <trkpt lat="50.7716071" lon="4.8931842" />
+      <trkpt lat="50.7716208" lon="4.8930091" />
+      <trkpt lat="50.7715719" lon="4.8929806" />
+      <trkpt lat="50.7715693" lon="4.8929766" />
+      <trkpt lat="50.7715367" lon="4.8929264" />
+      <trkpt lat="50.7715220" lon="4.8928523" />
+      <trkpt lat="50.7715162" lon="4.8928232" />
+      <trkpt lat="50.7715325" lon="4.8927432" />
+      <trkpt lat="50.7715479" lon="4.8926998" />
+      <trkpt lat="50.7715599" lon="4.8926658" />
+      <trkpt lat="50.7714797" lon="4.8925320" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 168538013</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=168538013, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7803634" lon="4.8914614" />
+      <trkpt lat="50.7792844" lon="4.8911787" />
+      <trkpt lat="50.7789131" lon="4.8912156" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Babelomwegje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=169685616, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7958357" lon="4.8357132" />
+      <trkpt lat="50.7956777" lon="4.8359078" />
+      <trkpt lat="50.7954958" lon="4.8362022" />
+      <trkpt lat="50.7952224" lon="4.8366011" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169686327</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=169686327, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7980505" lon="4.8422341" />
+      <trkpt lat="50.7982152" lon="4.8432697" />
+      <trkpt lat="50.7982356" lon="4.8434149" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molecomblokwegje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=184585622, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7748233" lon="4.8818940" />
+      <trkpt lat="50.7747877" lon="4.8817934" />
+      <trkpt lat="50.7747703" lon="4.8816948" />
+      <trkpt lat="50.7747576" lon="4.8815507" />
+      <trkpt lat="50.7747377" lon="4.8812819" />
+      <trkpt lat="50.7747182" lon="4.8810773" />
+      <trkpt lat="50.7746844" lon="4.8808415" />
+      <trkpt lat="50.7746227" lon="4.8805026" />
+      <trkpt lat="50.7745768" lon="4.8802851" />
+      <trkpt lat="50.7745243" lon="4.8800847" />
+      <trkpt lat="50.7744332" lon="4.8797469" />
+      <trkpt lat="50.7743432" lon="4.8794357" />
+      <trkpt lat="50.7742479" lon="4.8791340" />
+      <trkpt lat="50.7741181" lon="4.8787504" />
+      <trkpt lat="50.7740065" lon="4.8784224" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 184585625</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=184585625, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7733603" lon="4.8761469" />
+      <trkpt lat="50.7733710" lon="4.8761105" />
+      <trkpt lat="50.7733591" lon="4.8760803" />
+      <trkpt lat="50.7731605" lon="4.8756332" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hellekenswegje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=184585627, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7740065" lon="4.8784224" />
+      <trkpt lat="50.7737233" lon="4.8775461" />
+      <trkpt lat="50.7736257" lon="4.8771751" />
+      <trkpt lat="50.7735809" lon="4.8769453" />
+      <trkpt lat="50.7735293" lon="4.8767466" />
+      <trkpt lat="50.7733366" lon="4.8762607" />
+      <trkpt lat="50.7733298" lon="4.8762050" />
+      <trkpt lat="50.7733354" lon="4.8761807" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 184590944</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=184590944, highway=track, surface=cobblestone, tracktype=grade1, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7684277" lon="4.8744775" />
+      <trkpt lat="50.7685649" lon="4.8743031" />
+      <trkpt lat="50.7687448" lon="4.8740216" />
+      <trkpt lat="50.7688449" lon="4.8738365" />
+      <trkpt lat="50.7689055" lon="4.8737060" />
+      <trkpt lat="50.7689483" lon="4.8735797" />
+      <trkpt lat="50.7689771" lon="4.8734942" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 187448040</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=187448040, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7735000" lon="4.8716159" />
+      <trkpt lat="50.7732204" lon="4.8713154" />
+      <trkpt lat="50.7730198" lon="4.8710678" />
+      <trkpt lat="50.7728744" lon="4.8708554" />
+      <trkpt lat="50.7728417" lon="4.8708322" />
+      <trkpt lat="50.7727930" lon="4.8708339" />
+      <trkpt lat="50.7727387" lon="4.8708768" />
+      <trkpt lat="50.7724448" lon="4.8713836" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Babelomstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=187781026, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8033305" lon="4.8450080" />
+      <trkpt lat="50.8034370" lon="4.8450096" />
+      <trkpt lat="50.8035280" lon="4.8450181" />
+      <trkpt lat="50.8037920" lon="4.8451300" />
+      <trkpt lat="50.8039463" lon="4.8451904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Persstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=187781028, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7991203" lon="4.8666268" />
+      <trkpt lat="50.7991684" lon="4.8669831" />
+      <trkpt lat="50.7992008" lon="4.8672055" />
+      <trkpt lat="50.7992634" lon="4.8674934" />
+      <trkpt lat="50.7993112" lon="4.8676887" />
+      <trkpt lat="50.7993719" lon="4.8678689" />
+      <trkpt lat="50.7995028" lon="4.8682114" />
+      <trkpt lat="50.7998197" lon="4.8688669" />
+      <trkpt lat="50.7998533" lon="4.8689365" />
+      <trkpt lat="50.7999287" lon="4.8691035" />
+      <trkpt lat="50.7999575" lon="4.8691797" />
+      <trkpt lat="50.7999747" lon="4.8692554" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ridderstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=187781974, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7965082" lon="4.8751549" />
+      <trkpt lat="50.7966296" lon="4.8750763" />
+      <trkpt lat="50.7967069" lon="4.8750197" />
+      <trkpt lat="50.7968520" lon="4.8748934" />
+      <trkpt lat="50.7974487" lon="4.8742926" />
+      <trkpt lat="50.7976182" lon="4.8741692" />
+      <trkpt lat="50.7978793" lon="4.8740056" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 189179105</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=189179105, highway=footway, surface=compacted, smoothness=good, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7717920" lon="4.8890904" />
+      <trkpt lat="50.7717781" lon="4.8890600" />
+      <trkpt lat="50.7717566" lon="4.8890355" />
+      <trkpt lat="50.7717312" lon="4.8890235" />
+      <trkpt lat="50.7717047" lon="4.8890254" />
+      <trkpt lat="50.7716801" lon="4.8890408" />
+      <trkpt lat="50.7716600" lon="4.8890682" />
+      <trkpt lat="50.7716467" lon="4.8891044" />
+      <trkpt lat="50.7716416" lon="4.8891455" />
+      <trkpt lat="50.7716453" lon="4.8891870" />
+      <trkpt lat="50.7716560" lon="4.8892186" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 190006419</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=190006419, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7655486" lon="4.9068803" />
+      <trkpt lat="50.7654345" lon="4.9070003" />
+      <trkpt lat="50.7653601" lon="4.9071093" />
+      <trkpt lat="50.7652823" lon="4.9072192" />
+      <trkpt lat="50.7652182" lon="4.9073248" />
+      <trkpt lat="50.7651565" lon="4.9073836" />
+      <trkpt lat="50.7650890" lon="4.9074216" />
+      <trkpt lat="50.7650207" lon="4.9074330" />
+      <trkpt lat="50.7649594" lon="4.9074248" />
+      <trkpt lat="50.7649055" lon="4.9073972" />
+      <trkpt lat="50.7648364" lon="4.9073421" />
+      <trkpt lat="50.7645313" lon="4.9070007" />
+      <trkpt lat="50.7640606" lon="4.9064492" />
+      <trkpt lat="50.7635986" lon="4.9059501" />
+      <trkpt lat="50.7634636" lon="4.9057848" />
+      <trkpt lat="50.7629609" lon="4.9051174" />
+      <trkpt lat="50.7624852" lon="4.9045608" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 190006421</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=190006421, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7656528" lon="4.9068272" />
+      <trkpt lat="50.7656177" lon="4.9068555" />
+      <trkpt lat="50.7655486" lon="4.9068803" />
+      <trkpt lat="50.7655012" lon="4.9068680" />
+      <trkpt lat="50.7654536" lon="4.9068233" />
+      <trkpt lat="50.7654252" lon="4.9067683" />
+      <trkpt lat="50.7654256" lon="4.9066764" />
+      <trkpt lat="50.7654548" lon="4.9066301" />
+      <trkpt lat="50.7655585" lon="4.9065886" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rafaelpad</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=190197234, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7733298" lon="4.8762050" />
+      <trkpt lat="50.7733070" lon="4.8762196" />
+      <trkpt lat="50.7727800" lon="4.8766014" />
+      <trkpt lat="50.7725496" lon="4.8767844" />
+      <trkpt lat="50.7720707" lon="4.8770853" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boomgaardstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=190197237, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7739751" lon="4.8855408" />
+      <trkpt lat="50.7737713" lon="4.8857058" />
+      <trkpt lat="50.7735006" lon="4.8859941" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Coutermanswegje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=190462978, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7877935" lon="4.8349495" />
+      <trkpt lat="50.7877470" lon="4.8349956" />
+      <trkpt lat="50.7875690" lon="4.8352161" />
+      <trkpt lat="50.7874571" lon="4.8353396" />
+      <trkpt lat="50.7874012" lon="4.8353615" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Huzaarstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=190600295, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7643849" lon="4.9219413" />
+      <trkpt lat="50.7644858" lon="4.9222277" />
+      <trkpt lat="50.7645792" lon="4.9225473" />
+      <trkpt lat="50.7646479" lon="4.9228674" />
+      <trkpt lat="50.7647073" lon="4.9232213" />
+      <trkpt lat="50.7649006" lon="4.9242820" />
+      <trkpt lat="50.7649358" lon="4.9243651" />
+      <trkpt lat="50.7649932" lon="4.9243866" />
+      <trkpt lat="50.7651418" lon="4.9244182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hoogstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=190608770, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7698965" lon="4.9192040" />
+      <trkpt lat="50.7699121" lon="4.9192451" />
+      <trkpt lat="50.7703594" lon="4.9204242" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerveloweg</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=194785014, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7763080" lon="4.9159151" />
+      <trkpt lat="50.7761231" lon="4.9177815" />
+      <trkpt lat="50.7761065" lon="4.9178769" />
+      <trkpt lat="50.7760845" lon="4.9179585" />
+      <trkpt lat="50.7759768" lon="4.9181236" />
+      <trkpt lat="50.7758927" lon="4.9180126" />
+      <trkpt lat="50.7752889" lon="4.9166501" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 194785015</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=194785015, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7773632" lon="4.9147277" />
+      <trkpt lat="50.7775465" lon="4.9147621" />
+      <trkpt lat="50.7776325" lon="4.9147508" />
+      <trkpt lat="50.7776983" lon="4.9147144" />
+      <trkpt lat="50.7777723" lon="4.9146605" />
+      <trkpt lat="50.7782068" lon="4.9143110" />
+      <trkpt lat="50.7787319" lon="4.9137380" />
+      <trkpt lat="50.7789613" lon="4.9135433" />
+      <trkpt lat="50.7790935" lon="4.9133657" />
+      <trkpt lat="50.7791414" lon="4.9132201" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 194785016</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=194785016, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7780209" lon="4.9237107" />
+      <trkpt lat="50.7775802" lon="4.9235510" />
+      <trkpt lat="50.7770595" lon="4.9232471" />
+      <trkpt lat="50.7767374" lon="4.9231410" />
+      <trkpt lat="50.7763433" lon="4.9230473" />
+      <trkpt lat="50.7758850" lon="4.9229266" />
+      <trkpt lat="50.7755927" lon="4.9228040" />
+      <trkpt lat="50.7753635" lon="4.9226716" />
+      <trkpt lat="50.7751051" lon="4.9225728" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 194785017</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=194785017, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7744818" lon="4.9221198" />
+      <trkpt lat="50.7744171" lon="4.9220118" />
+      <trkpt lat="50.7743738" lon="4.9218348" />
+      <trkpt lat="50.7742642" lon="4.9216125" />
+      <trkpt lat="50.7740590" lon="4.9211172" />
+      <trkpt lat="50.7738183" lon="4.9203086" />
+      <trkpt lat="50.7735846" lon="4.9196401" />
+      <trkpt lat="50.7734138" lon="4.9191459" />
+      <trkpt lat="50.7733187" lon="4.9189272" />
+      <trkpt lat="50.7731551" lon="4.9185718" />
+      <trkpt lat="50.7730940" lon="4.9184288" />
+      <trkpt lat="50.7730534" lon="4.9183096" />
+      <trkpt lat="50.7730195" lon="4.9181155" />
+      <trkpt lat="50.7730381" lon="4.9176214" />
+      <trkpt lat="50.7730381" lon="4.9173139" />
+      <trkpt lat="50.7730156" lon="4.9169777" />
+      <trkpt lat="50.7729809" lon="4.9165342" />
+      <trkpt lat="50.7729701" lon="4.9160186" />
+      <trkpt lat="50.7729870" lon="4.9151547" />
+      <trkpt lat="50.7730182" lon="4.9146039" />
+      <trkpt lat="50.7730155" lon="4.9142653" />
+      <trkpt lat="50.7730038" lon="4.9140756" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hauthem</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=196766240, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7805241" lon="4.8834892" />
+      <trkpt lat="50.7806765" lon="4.8833603" />
+      <trkpt lat="50.7810657" lon="4.8830312" />
+      <trkpt lat="50.7812421" lon="4.8828005" />
+      <trkpt lat="50.7814134" lon="4.8824656" />
+      <trkpt lat="50.7814530" lon="4.8823924" />
+      <trkpt lat="50.7815077" lon="4.8823078" />
+      <trkpt lat="50.7815542" lon="4.8822520" />
+      <trkpt lat="50.7815959" lon="4.8822097" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Persstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=196883677, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8022442" lon="4.8537292" />
+      <trkpt lat="50.8019302" lon="4.8541532" />
+      <trkpt lat="50.8017817" lon="4.8544630" />
+      <trkpt lat="50.8015964" lon="4.8549628" />
+      <trkpt lat="50.8013266" lon="4.8556231" />
+      <trkpt lat="50.8012502" lon="4.8558683" />
+      <trkpt lat="50.8012362" lon="4.8559141" />
+      <trkpt lat="50.8012239" lon="4.8559685" />
+      <trkpt lat="50.8011761" lon="4.8561748" />
+      <trkpt lat="50.8011413" lon="4.8564189" />
+      <trkpt lat="50.8011024" lon="4.8567481" />
+      <trkpt lat="50.8010866" lon="4.8568407" />
+      <trkpt lat="50.8010699" lon="4.8569231" />
+      <trkpt lat="50.8010347" lon="4.8570256" />
+      <trkpt lat="50.8009784" lon="4.8571536" />
+      <trkpt lat="50.8009271" lon="4.8572697" />
+      <trkpt lat="50.8007512" lon="4.8575608" />
+      <trkpt lat="50.8006106" lon="4.8577840" />
+      <trkpt lat="50.8001183" lon="4.8585330" />
+      <trkpt lat="50.7999850" lon="4.8587409" />
+      <trkpt lat="50.7999341" lon="4.8588589" />
+      <trkpt lat="50.7998298" lon="4.8591271" />
+      <trkpt lat="50.7997002" lon="4.8594061" />
+      <trkpt lat="50.7994246" lon="4.8599535" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 205901495</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=205901495, highway=track, surface=grass, tracktype=grade5, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7774420" lon="4.8830070" />
+      <trkpt lat="50.7774935" lon="4.8829808" />
+      <trkpt lat="50.7775447" lon="4.8829331" />
+      <trkpt lat="50.7775765" lon="4.8828782" />
+      <trkpt lat="50.7775994" lon="4.8828147" />
+      <trkpt lat="50.7777193" lon="4.8822540" />
+      <trkpt lat="50.7778104" lon="4.8819485" />
+      <trkpt lat="50.7778769" lon="4.8817917" />
+      <trkpt lat="50.7780162" lon="4.8815507" />
+      <trkpt lat="50.7781234" lon="4.8813821" />
+      <trkpt lat="50.7783953" lon="4.8810062" />
+      <trkpt lat="50.7784563" lon="4.8810370" />
+      <trkpt lat="50.7787546" lon="4.8806728" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pietrainstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=216184289, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7591668" lon="4.9215338" />
+      <trkpt lat="50.7595360" lon="4.9213694" />
+      <trkpt lat="50.7597319" lon="4.9213117" />
+      <trkpt lat="50.7598830" lon="4.9212782" />
+      <trkpt lat="50.7600045" lon="4.9212419" />
+      <trkpt lat="50.7601513" lon="4.9211802" />
+      <trkpt lat="50.7603249" lon="4.9210905" />
+      <trkpt lat="50.7604456" lon="4.9210112" />
+      <trkpt lat="50.7605741" lon="4.9209234" />
+      <trkpt lat="50.7607018" lon="4.9208583" />
+      <trkpt lat="50.7609048" lon="4.9207608" />
+      <trkpt lat="50.7621166" lon="4.9203354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 228057748</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=228057748, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7635393" lon="4.8749702" />
+      <trkpt lat="50.7640116" lon="4.8739746" />
+      <trkpt lat="50.7643729" lon="4.8732141" />
+      <trkpt lat="50.7645511" lon="4.8728870" />
+      <trkpt lat="50.7646707" lon="4.8725892" />
+      <trkpt lat="50.7647614" lon="4.8722325" />
+      <trkpt lat="50.7647988" lon="4.8719965" />
+      <trkpt lat="50.7648157" lon="4.8717390" />
+      <trkpt lat="50.7648523" lon="4.8716184" />
+      <trkpt lat="50.7649014" lon="4.8714680" />
+      <trkpt lat="50.7650736" lon="4.8711274" />
+      <trkpt lat="50.7652331" lon="4.8709021" />
+      <trkpt lat="50.7655554" lon="4.8704569" />
+      <trkpt lat="50.7657243" lon="4.8702074" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 228057749</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=228057749, highway=track, tracktype=grade4, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7708992" lon="4.8671076" />
+      <trkpt lat="50.7711672" lon="4.8669306" />
+      <trkpt lat="50.7716163" lon="4.8667376" />
+      <trkpt lat="50.7721929" lon="4.8664173" />
+      <trkpt lat="50.7723912" lon="4.8661500" />
+      <trkpt lat="50.7726545" lon="4.8657146" />
+      <trkpt lat="50.7728320" lon="4.8653041" />
+      <trkpt lat="50.7729423" lon="4.8648364" />
+      <trkpt lat="50.7730045" lon="4.8644898" />
+      <trkpt lat="50.7730806" lon="4.8640894" />
+      <trkpt lat="50.7731625" lon="4.8637142" />
+      <trkpt lat="50.7733123" lon="4.8632729" />
+      <trkpt lat="50.7733905" lon="4.8630647" />
+      <trkpt lat="50.7734069" lon="4.8630222" />
+      <trkpt lat="50.7736181" lon="4.8626470" />
+      <trkpt lat="50.7739278" lon="4.8622917" />
+      <trkpt lat="50.7739945" lon="4.8622586" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 228057755</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=228057755, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7657243" lon="4.8702074" />
+      <trkpt lat="50.7659550" lon="4.8697930" />
+      <trkpt lat="50.7662565" lon="4.8691818" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 235421617</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=235421617, highway=footway, surface=compacted, smoothness=good, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7717920" lon="4.8890904" />
+      <trkpt lat="50.7718555" lon="4.8890304" />
+      <trkpt lat="50.7723224" lon="4.8885903" />
+      <trkpt lat="50.7726563" lon="4.8882756" />
+      <trkpt lat="50.7727807" lon="4.8881583" />
+      <trkpt lat="50.7728295" lon="4.8881288" />
+      <trkpt lat="50.7728613" lon="4.8881171" />
+      <trkpt lat="50.7728939" lon="4.8881195" />
+      <trkpt lat="50.7729225" lon="4.8881409" />
+      <trkpt lat="50.7729963" lon="4.8882138" />
+      <trkpt lat="50.7730168" lon="4.8882281" />
+      <trkpt lat="50.7730427" lon="4.8882316" />
+      <trkpt lat="50.7731161" lon="4.8881790" />
+      <trkpt lat="50.7731754" lon="4.8881339" />
+      <trkpt lat="50.7732041" lon="4.8881097" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brouwerij Loriersstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=240802684, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7753452" lon="4.8795380" />
+      <trkpt lat="50.7753202" lon="4.8794634" />
+      <trkpt lat="50.7752853" lon="4.8793360" />
+      <trkpt lat="50.7751384" lon="4.8787513" />
+      <trkpt lat="50.7750466" lon="4.8785113" />
+      <trkpt lat="50.7748850" lon="4.8781883" />
+      <trkpt lat="50.7746273" lon="4.8776511" />
+      <trkpt lat="50.7742526" lon="4.8765859" />
+      <trkpt lat="50.7741076" lon="4.8761549" />
+      <trkpt lat="50.7739614" lon="4.8755761" />
+      <trkpt lat="50.7737596" lon="4.8749439" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=240802688, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7708072" lon="4.8776835" />
+      <trkpt lat="50.7709133" lon="4.8778437" />
+      <trkpt lat="50.7714036" lon="4.8785086" />
+      <trkpt lat="50.7718648" lon="4.8792012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 240802689</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=240802689, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7705497" lon="4.8627752" />
+      <trkpt lat="50.7705873" lon="4.8628615" />
+      <trkpt lat="50.7706169" lon="4.8629443" />
+      <trkpt lat="50.7706392" lon="4.8630198" />
+      <trkpt lat="50.7706615" lon="4.8631199" />
+      <trkpt lat="50.7706804" lon="4.8632418" />
+      <trkpt lat="50.7707025" lon="4.8634172" />
+      <trkpt lat="50.7707392" lon="4.8639006" />
+      <trkpt lat="50.7707635" lon="4.8643469" />
+      <trkpt lat="50.7707707" lon="4.8647647" />
+      <trkpt lat="50.7707141" lon="4.8650361" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 244039551</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=244039551, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7735000" lon="4.8716159" />
+      <trkpt lat="50.7735351" lon="4.8716842" />
+      <trkpt lat="50.7735058" lon="4.8718205" />
+      <trkpt lat="50.7734621" lon="4.8720248" />
+      <trkpt lat="50.7734292" lon="4.8722185" />
+      <trkpt lat="50.7734313" lon="4.8724781" />
+      <trkpt lat="50.7734629" lon="4.8726536" />
+      <trkpt lat="50.7736021" lon="4.8731516" />
+      <trkpt lat="50.7737699" lon="4.8736317" />
+      <trkpt lat="50.7738870" lon="4.8739710" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 244661370</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=244661370, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7791414" lon="4.9132201" />
+      <trkpt lat="50.7790720" lon="4.9131983" />
+      <trkpt lat="50.7790378" lon="4.9131683" />
+      <trkpt lat="50.7789566" lon="4.9130651" />
+      <trkpt lat="50.7788944" lon="4.9129726" />
+      <trkpt lat="50.7788625" lon="4.9129054" />
+      <trkpt lat="50.7787464" lon="4.9125909" />
+      <trkpt lat="50.7786803" lon="4.9123845" />
+      <trkpt lat="50.7785656" lon="4.9120316" />
+      <trkpt lat="50.7785016" lon="4.9118691" />
+      <trkpt lat="50.7784131" lon="4.9116668" />
+      <trkpt lat="50.7783561" lon="4.9115723" />
+      <trkpt lat="50.7782704" lon="4.9114277" />
+      <trkpt lat="50.7781676" lon="4.9112427" />
+      <trkpt lat="50.7780705" lon="4.9110742" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 245656927</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=245656927, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7798277" lon="4.9097227" />
+      <trkpt lat="50.7798257" lon="4.9096500" />
+      <trkpt lat="50.7798557" lon="4.9095640" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rommersom</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=256092419, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7786439" lon="4.9161196" />
+      <trkpt lat="50.7785295" lon="4.9160584" />
+      <trkpt lat="50.7782841" lon="4.9158541" />
+      <trkpt lat="50.7770854" lon="4.9148738" />
+      <trkpt lat="50.7770367" lon="4.9147926" />
+      <trkpt lat="50.7770124" lon="4.9147024" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 258607485</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=258607485, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7750112" lon="4.8359416" />
+      <trkpt lat="50.7749415" lon="4.8360493" />
+      <trkpt lat="50.7749041" lon="4.8361115" />
+      <trkpt lat="50.7748705" lon="4.8361978" />
+      <trkpt lat="50.7748501" lon="4.8363025" />
+      <trkpt lat="50.7748481" lon="4.8363986" />
+      <trkpt lat="50.7748577" lon="4.8364804" />
+      <trkpt lat="50.7748775" lon="4.8365807" />
+      <trkpt lat="50.7749449" lon="4.8367946" />
+      <trkpt lat="50.7749535" lon="4.8368589" />
+      <trkpt lat="50.7749498" lon="4.8369104" />
+      <trkpt lat="50.7749354" lon="4.8369608" />
+      <trkpt lat="50.7749041" lon="4.8369991" />
+      <trkpt lat="50.7747333" lon="4.8371452" />
+      <trkpt lat="50.7746958" lon="4.8372125" />
+      <trkpt lat="50.7746778" lon="4.8372973" />
+      <trkpt lat="50.7746820" lon="4.8374123" />
+      <trkpt lat="50.7747007" lon="4.8376796" />
+      <trkpt lat="50.7747163" lon="4.8381519" />
+      <trkpt lat="50.7747265" lon="4.8382510" />
+      <trkpt lat="50.7747424" lon="4.8383319" />
+      <trkpt lat="50.7747594" lon="4.8383986" />
+      <trkpt lat="50.7748506" lon="4.8386459" />
+      <trkpt lat="50.7748927" lon="4.8388175" />
+      <trkpt lat="50.7749265" lon="4.8390049" />
+      <trkpt lat="50.7749420" lon="4.8392503" />
+      <trkpt lat="50.7749292" lon="4.8395131" />
+      <trkpt lat="50.7748935" lon="4.8397492" />
+      <trkpt lat="50.7748235" lon="4.8400115" />
+      <trkpt lat="50.7747651" lon="4.8401813" />
+      <trkpt lat="50.7746884" lon="4.8403246" />
+      <trkpt lat="50.7742822" lon="4.8408861" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 275981427</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=275981427, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7761521" lon="4.9142157" />
+      <trkpt lat="50.7760761" lon="4.9141003" />
+      <trkpt lat="50.7760260" lon="4.9139970" />
+      <trkpt lat="50.7759819" lon="4.9137181" />
+      <trkpt lat="50.7759275" lon="4.9132946" />
+      <trkpt lat="50.7758514" lon="4.9130006" />
+      <trkpt lat="50.7758725" lon="4.9128638" />
+      <trkpt lat="50.7758588" lon="4.9127461" />
+      <trkpt lat="50.7758675" lon="4.9125204" />
+      <trkpt lat="50.7759209" lon="4.9123448" />
+      <trkpt lat="50.7759716" lon="4.9122526" />
+      <trkpt lat="50.7761192" lon="4.9120755" />
+      <trkpt lat="50.7761871" lon="4.9118834" />
+      <trkpt lat="50.7763237" lon="4.9115897" />
+      <trkpt lat="50.7763966" lon="4.9114355" />
+      <trkpt lat="50.7764551" lon="4.9112907" />
+      <trkpt lat="50.7765525" lon="4.9112146" />
+      <trkpt lat="50.7766502" lon="4.9111861" />
+      <trkpt lat="50.7767307" lon="4.9111968" />
+      <trkpt lat="50.7767834" lon="4.9112692" />
+      <trkpt lat="50.7768044" lon="4.9113406" />
+      <trkpt lat="50.7767757" lon="4.9114435" />
+      <trkpt lat="50.7767560" lon="4.9115498" />
+      <trkpt lat="50.7767967" lon="4.9116571" />
+      <trkpt lat="50.7768515" lon="4.9116496" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 275981429</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=275981429, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7785656" lon="4.9120316" />
+      <trkpt lat="50.7786447" lon="4.9118513" />
+      <trkpt lat="50.7789211" lon="4.9113683" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraatje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=299403206, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7801027" lon="4.9052485" />
+      <trkpt lat="50.7803483" lon="4.9063127" />
+      <trkpt lat="50.7803326" lon="4.9063954" />
+      <trkpt lat="50.7803113" lon="4.9064322" />
+      <trkpt lat="50.7802737" lon="4.9064724" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744011</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744011, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7854093" lon="4.8359080" />
+      <trkpt lat="50.7853694" lon="4.8357523" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744016</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744016, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7839804" lon="4.8322257" />
+      <trkpt lat="50.7845381" lon="4.8318867" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744017</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744017, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7853694" lon="4.8357523" />
+      <trkpt lat="50.7852806" lon="4.8353715" />
+      <trkpt lat="50.7850327" lon="4.8346060" />
+      <trkpt lat="50.7847351" lon="4.8338710" />
+      <trkpt lat="50.7839804" lon="4.8322257" />
+      <trkpt lat="50.7838086" lon="4.8319185" />
+      <trkpt lat="50.7833451" lon="4.8314746" />
+      <trkpt lat="50.7832801" lon="4.8313969" />
+      <trkpt lat="50.7824719" lon="4.8309681" />
+      <trkpt lat="50.7820449" lon="4.8308653" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744018</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744018, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7820449" lon="4.8308653" />
+      <trkpt lat="50.7818863" lon="4.8308466" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744025</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744025, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7818863" lon="4.8308466" />
+      <trkpt lat="50.7817747" lon="4.8308007" />
+      <trkpt lat="50.7809763" lon="4.8311124" />
+      <trkpt lat="50.7807879" lon="4.8312277" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744028</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744028, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7799079" lon="4.8316695" />
+      <trkpt lat="50.7798321" lon="4.8326645" />
+      <trkpt lat="50.7799035" lon="4.8333222" />
+      <trkpt lat="50.7801149" lon="4.8331740" />
+      <trkpt lat="50.7803087" lon="4.8332193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744030</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744030, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7803087" lon="4.8332193" />
+      <trkpt lat="50.7804622" lon="4.8330540" />
+      <trkpt lat="50.7806261" lon="4.8329938" />
+      <trkpt lat="50.7807368" lon="4.8331296" />
+      <trkpt lat="50.7809427" lon="4.8334767" />
+      <trkpt lat="50.7810445" lon="4.8335872" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744031</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744031, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7869932" lon="4.8359927" />
+      <trkpt lat="50.7868847" lon="4.8360209" />
+      <trkpt lat="50.7863465" lon="4.8361386" />
+      <trkpt lat="50.7862131" lon="4.8360967" />
+      <trkpt lat="50.7861298" lon="4.8361766" />
+      <trkpt lat="50.7854760" lon="4.8363193" />
+      <trkpt lat="50.7854093" lon="4.8359080" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370744032</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=370744032, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7810445" lon="4.8335872" />
+      <trkpt lat="50.7811512" lon="4.8340434" />
+      <trkpt lat="50.7813687" lon="4.8346145" />
+      <trkpt lat="50.7815486" lon="4.8350554" />
+      <trkpt lat="50.7815506" lon="4.8353362" />
+      <trkpt lat="50.7814195" lon="4.8360803" />
+      <trkpt lat="50.7815616" lon="4.8361690" />
+      <trkpt lat="50.7819001" lon="4.8362515" />
+      <trkpt lat="50.7821551" lon="4.8363193" />
+      <trkpt lat="50.7828475" lon="4.8363606" />
+      <trkpt lat="50.7831295" lon="4.8363310" />
+      <trkpt lat="50.7835120" lon="4.8364022" />
+      <trkpt lat="50.7838441" lon="4.8364230" />
+      <trkpt lat="50.7844708" lon="4.8364423" />
+      <trkpt lat="50.7850542" lon="4.8364196" />
+      <trkpt lat="50.7854760" lon="4.8363193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 458485766</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=458485766, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7994516" lon="4.8705602" />
+      <trkpt lat="50.7993779" lon="4.8707118" />
+      <trkpt lat="50.7991186" lon="4.8712870" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 458485779</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=458485779, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7999747" lon="4.8692554" />
+      <trkpt lat="50.7999695" lon="4.8693685" />
+      <trkpt lat="50.7999441" lon="4.8694763" />
+      <trkpt lat="50.7995584" lon="4.8704972" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 458497009</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=458497009, highway=path, surface=mud, smoothness=horrible</desc>
+    <trkseg>
+      <trkpt lat="50.7989594" lon="4.8620170" />
+      <trkpt lat="50.7980093" lon="4.8619060" />
+      <trkpt lat="50.7979733" lon="4.8618927" />
+      <trkpt lat="50.7979451" lon="4.8618640" />
+      <trkpt lat="50.7976553" lon="4.8614461" />
+      <trkpt lat="50.7976299" lon="4.8614057" />
+      <trkpt lat="50.7976103" lon="4.8613515" />
+      <trkpt lat="50.7974781" lon="4.8607959" />
+      <trkpt lat="50.7974264" lon="4.8605918" />
+      <trkpt lat="50.7973985" lon="4.8604949" />
+      <trkpt lat="50.7973776" lon="4.8604378" />
+      <trkpt lat="50.7973497" lon="4.8603896" />
+      <trkpt lat="50.7973302" lon="4.8603716" />
+      <trkpt lat="50.7973167" lon="4.8603623" />
+      <trkpt lat="50.7972973" lon="4.8603466" />
+      <trkpt lat="50.7972617" lon="4.8603341" />
+      <trkpt lat="50.7971354" lon="4.8603107" />
+      <trkpt lat="50.7970973" lon="4.8602986" />
+      <trkpt lat="50.7970757" lon="4.8602821" />
+      <trkpt lat="50.7970591" lon="4.8602633" />
+      <trkpt lat="50.7970411" lon="4.8602245" />
+      <trkpt lat="50.7968527" lon="4.8595636" />
+      <trkpt lat="50.7968527" lon="4.8595350" />
+      <trkpt lat="50.7968658" lon="4.8595142" />
+      <trkpt lat="50.7969000" lon="4.8595014" />
+      <trkpt lat="50.7970368" lon="4.8594490" />
+      <trkpt lat="50.7971415" lon="4.8594069" />
+      <trkpt lat="50.7972322" lon="4.8593634" />
+      <trkpt lat="50.7973079" lon="4.8593142" />
+      <trkpt lat="50.7973589" lon="4.8592782" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 475105492</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=475105492, highway=path, surface=compacted, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7724182" lon="4.8903411" />
+      <trkpt lat="50.7725723" lon="4.8901009" />
+      <trkpt lat="50.7725904" lon="4.8900901" />
+      <trkpt lat="50.7726042" lon="4.8900990" />
+      <trkpt lat="50.7726690" lon="4.8901919" />
+      <trkpt lat="50.7727881" lon="4.8903744" />
+      <trkpt lat="50.7728002" lon="4.8903864" />
+      <trkpt lat="50.7728120" lon="4.8903982" />
+      <trkpt lat="50.7728418" lon="4.8904045" />
+      <trkpt lat="50.7728684" lon="4.8903835" />
+      <trkpt lat="50.7728924" lon="4.8903477" />
+      <trkpt lat="50.7730479" lon="4.8900766" />
+      <trkpt lat="50.7730700" lon="4.8899858" />
+      <trkpt lat="50.7731476" lon="4.8897920" />
+      <trkpt lat="50.7732010" lon="4.8895622" />
+      <trkpt lat="50.7732289" lon="4.8894536" />
+      <trkpt lat="50.7732313" lon="4.8893842" />
+      <trkpt lat="50.7732459" lon="4.8892964" />
+      <trkpt lat="50.7732511" lon="4.8892413" />
+      <trkpt lat="50.7732563" lon="4.8891599" />
+      <trkpt lat="50.7732945" lon="4.8890253" />
+      <trkpt lat="50.7732869" lon="4.8889242" />
+      <trkpt lat="50.7732370" lon="4.8887095" />
+      <trkpt lat="50.7732165" lon="4.8886714" />
+      <trkpt lat="50.7732009" lon="4.8886077" />
+      <trkpt lat="50.7731971" lon="4.8885157" />
+      <trkpt lat="50.7731934" lon="4.8884397" />
+      <trkpt lat="50.7731757" lon="4.8883396" />
+      <trkpt lat="50.7731435" lon="4.8882497" />
+      <trkpt lat="50.7731161" lon="4.8881790" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 480521929</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=480521929, highway=path, surface=compacted, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7726690" lon="4.8901919" />
+      <trkpt lat="50.7726964" lon="4.8901193" />
+      <trkpt lat="50.7727191" lon="4.8900448" />
+      <trkpt lat="50.7727366" lon="4.8899315" />
+      <trkpt lat="50.7727428" lon="4.8898059" />
+      <trkpt lat="50.7727348" lon="4.8896971" />
+      <trkpt lat="50.7727144" lon="4.8895954" />
+      <trkpt lat="50.7726784" lon="4.8894627" />
+      <trkpt lat="50.7726376" lon="4.8893474" />
+      <trkpt lat="50.7725969" lon="4.8892616" />
+      <trkpt lat="50.7725468" lon="4.8891386" />
+      <trkpt lat="50.7723224" lon="4.8885903" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 480521930</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=480521930, highway=path, surface=compacted, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7726563" lon="4.8882756" />
+      <trkpt lat="50.7727719" lon="4.8885079" />
+      <trkpt lat="50.7728144" lon="4.8886760" />
+      <trkpt lat="50.7728293" lon="4.8887906" />
+      <trkpt lat="50.7728323" lon="4.8888140" />
+      <trkpt lat="50.7728334" lon="4.8889521" />
+      <trkpt lat="50.7728267" lon="4.8891149" />
+      <trkpt lat="50.7728323" lon="4.8892069" />
+      <trkpt lat="50.7728592" lon="4.8892971" />
+      <trkpt lat="50.7729028" lon="4.8893661" />
+      <trkpt lat="50.7729476" lon="4.8893927" />
+      <trkpt lat="50.7729957" lon="4.8894175" />
+      <trkpt lat="50.7730651" lon="4.8894422" />
+      <trkpt lat="50.7731334" lon="4.8894812" />
+      <trkpt lat="50.7732010" lon="4.8895622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 480521931</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=480521931, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7728293" lon="4.8887906" />
+      <trkpt lat="50.7725468" lon="4.8891386" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 480521932</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=480521932, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7728293" lon="4.8887906" />
+      <trkpt lat="50.7728569" lon="4.8888654" />
+      <trkpt lat="50.7729286" lon="4.8889875" />
+      <trkpt lat="50.7729655" lon="4.8890317" />
+      <trkpt lat="50.7729957" lon="4.8890405" />
+      <trkpt lat="50.7730629" lon="4.8889450" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 480521933</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=480521933, highway=path, surface=compacted, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7715485" lon="4.8893198" />
+      <trkpt lat="50.7715185" lon="4.8892175" />
+      <trkpt lat="50.7714726" lon="4.8891414" />
+      <trkpt lat="50.7714536" lon="4.8890565" />
+      <trkpt lat="50.7714648" lon="4.8889786" />
+      <trkpt lat="50.7715118" lon="4.8889220" />
+      <trkpt lat="50.7715491" lon="4.8888636" />
+      <trkpt lat="50.7716040" lon="4.8887013" />
+      <trkpt lat="50.7716521" lon="4.8885878" />
+      <trkpt lat="50.7717188" lon="4.8884902" />
+      <trkpt lat="50.7717703" lon="4.8884017" />
+      <trkpt lat="50.7718128" lon="4.8883132" />
+      <trkpt lat="50.7718542" lon="4.8882159" />
+      <trkpt lat="50.7719147" lon="4.8882708" />
+      <trkpt lat="50.7719740" lon="4.8882849" />
+      <trkpt lat="50.7720434" lon="4.8882619" />
+      <trkpt lat="50.7721295" lon="4.8882885" />
+      <trkpt lat="50.7722045" lon="4.8883557" />
+      <trkpt lat="50.7722605" lon="4.8884389" />
+      <trkpt lat="50.7723224" lon="4.8885903" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Babelomstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=491772562, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8022697" lon="4.8443494" />
+      <trkpt lat="50.8026260" lon="4.8453428" />
+      <trkpt lat="50.8026539" lon="4.8453744" />
+      <trkpt lat="50.8026804" lon="4.8453856" />
+      <trkpt lat="50.8027569" lon="4.8453699" />
+      <trkpt lat="50.8029290" lon="4.8452594" />
+      <trkpt lat="50.8032184" lon="4.8450699" />
+      <trkpt lat="50.8033305" lon="4.8450080" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Doornestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248796, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8043993" lon="4.8661899" />
+      <trkpt lat="50.8043058" lon="4.8662406" />
+      <trkpt lat="50.8042121" lon="4.8662639" />
+      <trkpt lat="50.8037837" lon="4.8660904" />
+      <trkpt lat="50.8033360" lon="4.8659690" />
+      <trkpt lat="50.8027562" lon="4.8658270" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ridderstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248799, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7983058" lon="4.8737184" />
+      <trkpt lat="50.7984056" lon="4.8736649" />
+      <trkpt lat="50.7984798" lon="4.8736325" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 501248802</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248802, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7777321" lon="4.8485030" />
+      <trkpt lat="50.7773429" lon="4.8486936" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keulenstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248803, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7769215" lon="4.8317531" />
+      <trkpt lat="50.7773429" lon="4.8316133" />
+      <trkpt lat="50.7777953" lon="4.8314517" />
+      <trkpt lat="50.7779475" lon="4.8313565" />
+      <trkpt lat="50.7781540" lon="4.8312938" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 501248807</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248807, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7890066" lon="4.8238602" />
+      <trkpt lat="50.7888000" lon="4.8236284" />
+      <trkpt lat="50.7882693" lon="4.8230725" />
+      <trkpt lat="50.7881709" lon="4.8229310" />
+      <trkpt lat="50.7880922" lon="4.8227900" />
+      <trkpt lat="50.7880155" lon="4.8225772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Paardskerkhofstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248808, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7893708" lon="4.8264921" />
+      <trkpt lat="50.7891379" lon="4.8268119" />
+      <trkpt lat="50.7891153" lon="4.8268561" />
+      <trkpt lat="50.7890949" lon="4.8269104" />
+      <trkpt lat="50.7890724" lon="4.8270223" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 501248811</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248811, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7927788" lon="4.8407795" />
+      <trkpt lat="50.7931070" lon="4.8403105" />
+      <trkpt lat="50.7935154" lon="4.8397090" />
+      <trkpt lat="50.7937409" lon="4.8393645" />
+      <trkpt lat="50.7940969" lon="4.8387909" />
+      <trkpt lat="50.7942031" lon="4.8385955" />
+      <trkpt lat="50.7943037" lon="4.8383990" />
+      <trkpt lat="50.7947897" lon="4.8373884" />
+      <trkpt lat="50.7950485" lon="4.8368300" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 501248812</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248812, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7932761" lon="4.8452887" />
+      <trkpt lat="50.7938562" lon="4.8443672" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 501248816</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248816, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7967881" lon="4.8579871" />
+      <trkpt lat="50.7973868" lon="4.8573742" />
+      <trkpt lat="50.7974966" lon="4.8572445" />
+      <trkpt lat="50.7978916" lon="4.8568194" />
+      <trkpt lat="50.7979073" lon="4.8567963" />
+      <trkpt lat="50.7979147" lon="4.8567643" />
+      <trkpt lat="50.7979127" lon="4.8567325" />
+      <trkpt lat="50.7979036" lon="4.8567114" />
+      <trkpt lat="50.7967031" lon="4.8546954" />
+      <trkpt lat="50.7961395" lon="4.8537304" />
+      <trkpt lat="50.7959556" lon="4.8534155" />
+      <trkpt lat="50.7958555" lon="4.8532775" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 501248818</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248818, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7999747" lon="4.8692554" />
+      <trkpt lat="50.8000755" lon="4.8693446" />
+      <trkpt lat="50.8000967" lon="4.8693627" />
+      <trkpt lat="50.8001162" lon="4.8693933" />
+      <trkpt lat="50.8002709" lon="4.8697321" />
+      <trkpt lat="50.8002931" lon="4.8697709" />
+      <trkpt lat="50.8003172" lon="4.8697980" />
+      <trkpt lat="50.8004466" lon="4.8699433" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Persstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=501248819, highway=track, surface=grass, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7989309" lon="4.8645110" />
+      <trkpt lat="50.7989151" lon="4.8646554" />
+      <trkpt lat="50.7989200" lon="4.8649451" />
+      <trkpt lat="50.7989240" lon="4.8650724" />
+      <trkpt lat="50.7989320" lon="4.8651811" />
+      <trkpt lat="50.7989573" lon="4.8653512" />
+      <trkpt lat="50.7990192" lon="4.8657017" />
+      <trkpt lat="50.7990660" lon="4.8660796" />
+      <trkpt lat="50.7991203" lon="4.8666268" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515344478</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=515344478, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7699697" lon="4.8543491" />
+      <trkpt lat="50.7699609" lon="4.8542403" />
+      <trkpt lat="50.7700830" lon="4.8541433" />
+      <trkpt lat="50.7702119" lon="4.8540633" />
+      <trkpt lat="50.7703470" lon="4.8540245" />
+      <trkpt lat="50.7704904" lon="4.8539448" />
+      <trkpt lat="50.7706957" lon="4.8537946" />
+      <trkpt lat="50.7707839" lon="4.8537758" />
+      <trkpt lat="50.7709145" lon="4.8537678" />
+      <trkpt lat="50.7712012" lon="4.8538469" />
+      <trkpt lat="50.7717491" lon="4.8539944" />
+      <trkpt lat="50.7719662" lon="4.8540051" />
+      <trkpt lat="50.7720629" lon="4.8540454" />
+      <trkpt lat="50.7724258" lon="4.8543297" />
+      <trkpt lat="50.7726599" lon="4.8545148" />
+      <trkpt lat="50.7727243" lon="4.8545496" />
+      <trkpt lat="50.7728067" lon="4.8545724" />
+      <trkpt lat="50.7730390" lon="4.8545671" />
+      <trkpt lat="50.7732527" lon="4.8545027" />
+      <trkpt lat="50.7734987" lon="4.8543793" />
+      <trkpt lat="50.7736038" lon="4.8542962" />
+      <trkpt lat="50.7736912" lon="4.8542246" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515344479</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=515344479, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7704346" lon="4.8566414" />
+      <trkpt lat="50.7702953" lon="4.8560886" />
+      <trkpt lat="50.7701790" lon="4.8554018" />
+      <trkpt lat="50.7701137" lon="4.8549619" />
+      <trkpt lat="50.7700493" lon="4.8546521" />
+      <trkpt lat="50.7699697" lon="4.8543491" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515344825</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=515344825, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7736912" lon="4.8542246" />
+      <trkpt lat="50.7738032" lon="4.8541842" />
+      <trkpt lat="50.7739041" lon="4.8541782" />
+      <trkpt lat="50.7740313" lon="4.8542345" />
+      <trkpt lat="50.7741500" lon="4.8543418" />
+      <trkpt lat="50.7742662" lon="4.8544209" />
+      <trkpt lat="50.7743382" lon="4.8544842" />
+      <trkpt lat="50.7744131" lon="4.8545207" />
+      <trkpt lat="50.7744582" lon="4.8545587" />
+      <trkpt lat="50.7744796" lon="4.8545909" />
+      <trkpt lat="50.7744993" lon="4.8546292" />
+      <trkpt lat="50.7745385" lon="4.8546703" />
+      <trkpt lat="50.7745809" lon="4.8547012" />
+      <trkpt lat="50.7746221" lon="4.8547218" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515345267</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=515345267, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7753037" lon="4.8443236" />
+      <trkpt lat="50.7757007" lon="4.8456916" />
+      <trkpt lat="50.7757862" lon="4.8460417" />
+      <trkpt lat="50.7758714" lon="4.8464597" />
+      <trkpt lat="50.7760015" lon="4.8473682" />
+      <trkpt lat="50.7760424" lon="4.8475700" />
+      <trkpt lat="50.7760867" lon="4.8477500" />
+      <trkpt lat="50.7764021" lon="4.8487840" />
+      <trkpt lat="50.7765940" lon="4.8493535" />
+      <trkpt lat="50.7766230" lon="4.8494769" />
+      <trkpt lat="50.7766403" lon="4.8496082" />
+      <trkpt lat="50.7766489" lon="4.8497966" />
+      <trkpt lat="50.7766452" lon="4.8499601" />
+      <trkpt lat="50.7766338" lon="4.8501890" />
+      <trkpt lat="50.7766341" lon="4.8503805" />
+      <trkpt lat="50.7766352" lon="4.8505236" />
+      <trkpt lat="50.7766386" lon="4.8507099" />
+      <trkpt lat="50.7766547" lon="4.8509237" />
+      <trkpt lat="50.7766750" lon="4.8511828" />
+      <trkpt lat="50.7767054" lon="4.8514795" />
+      <trkpt lat="50.7767643" lon="4.8517614" />
+      <trkpt lat="50.7768140" lon="4.8520720" />
+      <trkpt lat="50.7768261" lon="4.8522876" />
+      <trkpt lat="50.7768357" lon="4.8524705" />
+      <trkpt lat="50.7768172" lon="4.8527516" />
+      <trkpt lat="50.7768330" lon="4.8532728" />
+      <trkpt lat="50.7768100" lon="4.8535034" />
+      <trkpt lat="50.7767763" lon="4.8536146" />
+      <trkpt lat="50.7767471" lon="4.8537110" />
+      <trkpt lat="50.7766915" lon="4.8538162" />
+      <trkpt lat="50.7766290" lon="4.8538941" />
+      <trkpt lat="50.7765449" lon="4.8539818" />
+      <trkpt lat="50.7762721" lon="4.8542091" />
+      <trkpt lat="50.7762402" lon="4.8542492" />
+      <trkpt lat="50.7762191" lon="4.8543001" />
+      <trkpt lat="50.7761822" lon="4.8544095" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 515346052</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=515346052, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7922095" lon="4.8466840" />
+      <trkpt lat="50.7917564" lon="4.8462737" />
+      <trkpt lat="50.7911612" lon="4.8457185" />
+      <trkpt lat="50.7910832" lon="4.8455924" />
+      <trkpt lat="50.7906576" lon="4.8448172" />
+      <trkpt lat="50.7905966" lon="4.8446402" />
+      <trkpt lat="50.7905746" lon="4.8444927" />
+      <trkpt lat="50.7905067" lon="4.8439348" />
+      <trkpt lat="50.7904223" lon="4.8436578" />
+      <trkpt lat="50.7903274" lon="4.8434687" />
+      <trkpt lat="50.7902553" lon="4.8433707" />
+      <trkpt lat="50.7901744" lon="4.8432812" />
+      <trkpt lat="50.7900725" lon="4.8431795" />
+      <trkpt lat="50.7894719" lon="4.8425435" />
+      <trkpt lat="50.7893952" lon="4.8424862" />
+      <trkpt lat="50.7893351" lon="4.8424596" />
+      <trkpt lat="50.7892774" lon="4.8424703" />
+      <trkpt lat="50.7892088" lon="4.8425165" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=517098611, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7813956" lon="4.9020407" />
+      <trkpt lat="50.7810415" lon="4.9017359" />
+      <trkpt lat="50.7808482" lon="4.9015307" />
+      <trkpt lat="50.7806701" lon="4.9012953" />
+      <trkpt lat="50.7802793" lon="4.9007086" />
+      <trkpt lat="50.7800637" lon="4.9004080" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552840558</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=552840558, highway=path, surface=compacted, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7718542" lon="4.8882159" />
+      <trkpt lat="50.7718699" lon="4.8881730" />
+      <trkpt lat="50.7718954" lon="4.8881378" />
+      <trkpt lat="50.7719233" lon="4.8881181" />
+      <trkpt lat="50.7719732" lon="4.8881078" />
+      <trkpt lat="50.7720360" lon="4.8880879" />
+      <trkpt lat="50.7720713" lon="4.8880683" />
+      <trkpt lat="50.7721137" lon="4.8880534" />
+      <trkpt lat="50.7721570" lon="4.8880581" />
+      <trkpt lat="50.7722015" lon="4.8880765" />
+      <trkpt lat="50.7722516" lon="4.8880901" />
+      <trkpt lat="50.7722865" lon="4.8880861" />
+      <trkpt lat="50.7723221" lon="4.8880581" />
+      <trkpt lat="50.7723663" lon="4.8880100" />
+      <trkpt lat="50.7724169" lon="4.8879610" />
+      <trkpt lat="50.7724767" lon="4.8879212" />
+      <trkpt lat="50.7725451" lon="4.8879009" />
+      <trkpt lat="50.7725995" lon="4.8878962" />
+      <trkpt lat="50.7726617" lon="4.8879026" />
+      <trkpt lat="50.7726927" lon="4.8879048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 554977275</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=554977275, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7718555" lon="4.8890304" />
+      <trkpt lat="50.7719626" lon="4.8893846" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 566293773</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=566293773, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7958555" lon="4.8532775" />
+      <trkpt lat="50.7958215" lon="4.8533718" />
+      <trkpt lat="50.7956145" lon="4.8536903" />
+      <trkpt lat="50.7955215" lon="4.8538095" />
+      <trkpt lat="50.7953162" lon="4.8540551" />
+      <trkpt lat="50.7951555" lon="4.8542512" />
+      <trkpt lat="50.7950020" lon="4.8544620" />
+      <trkpt lat="50.7947244" lon="4.8548818" />
+      <trkpt lat="50.7945767" lon="4.8550895" />
+      <trkpt lat="50.7942353" lon="4.8555246" />
+      <trkpt lat="50.7935227" lon="4.8565326" />
+      <trkpt lat="50.7934929" lon="4.8565955" />
+      <trkpt lat="50.7934806" lon="4.8566357" />
+      <trkpt lat="50.7934755" lon="4.8566749" />
+      <trkpt lat="50.7934794" lon="4.8567254" />
+      <trkpt lat="50.7934930" lon="4.8567801" />
+      <trkpt lat="50.7936493" lon="4.8572767" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 566293774</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=566293774, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7916151" lon="4.8476017" />
+      <trkpt lat="50.7912576" lon="4.8482118" />
+      <trkpt lat="50.7911917" lon="4.8483054" />
+      <trkpt lat="50.7911230" lon="4.8483878" />
+      <trkpt lat="50.7909887" lon="4.8485007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 566293775</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=566293775, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.7931075" lon="4.8453029" />
+      <trkpt lat="50.7926545" lon="4.8460338" />
+      <trkpt lat="50.7922095" lon="4.8466840" />
+      <trkpt lat="50.7916151" lon="4.8476017" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 567831423</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=567831423, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7663523" lon="4.9201038" />
+      <trkpt lat="50.7663932" lon="4.9200206" />
+      <trkpt lat="50.7664671" lon="4.9198702" />
+      <trkpt lat="50.7666198" lon="4.9196369" />
+      <trkpt lat="50.7667505" lon="4.9196838" />
+      <trkpt lat="50.7668047" lon="4.9196637" />
+      <trkpt lat="50.7670541" lon="4.9194679" />
+      <trkpt lat="50.7670658" lon="4.9194246" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 582615715</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=582615715, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8043993" lon="4.8661899" />
+      <trkpt lat="50.8044622" lon="4.8662406" />
+      <trkpt lat="50.8045215" lon="4.8662500" />
+      <trkpt lat="50.8045972" lon="4.8662771" />
+      <trkpt lat="50.8047371" lon="4.8663605" />
+      <trkpt lat="50.8049025" lon="4.8665107" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 583800086</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=583800086, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7714824" lon="4.8893747" />
+      <trkpt lat="50.7713616" lon="4.8894849" />
+      <trkpt lat="50.7712635" lon="4.8895702" />
+      <trkpt lat="50.7712936" lon="4.8896136" />
+      <trkpt lat="50.7712891" lon="4.8897056" />
+      <trkpt lat="50.7713059" lon="4.8897463" />
+      <trkpt lat="50.7713361" lon="4.8897198" />
+      <trkpt lat="50.7713831" lon="4.8897233" />
+      <trkpt lat="50.7713764" lon="4.8897888" />
+      <trkpt lat="50.7713540" lon="4.8898507" />
+      <trkpt lat="50.7714006" lon="4.8898945" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 583800097</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=583800097, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7711727" lon="4.8900259" />
+      <trkpt lat="50.7711917" lon="4.8900171" />
+      <trkpt lat="50.7712332" lon="4.8899781" />
+      <trkpt lat="50.7712499" lon="4.8899374" />
+      <trkpt lat="50.7712410" lon="4.8899073" />
+      <trkpt lat="50.7712164" lon="4.8899091" />
+      <trkpt lat="50.7711526" lon="4.8899268" />
+      <trkpt lat="50.7711224" lon="4.8899091" />
+      <trkpt lat="50.7711224" lon="4.8898826" />
+      <trkpt lat="50.7711391" lon="4.8898596" />
+      <trkpt lat="50.7711940" lon="4.8898401" />
+      <trkpt lat="50.7712097" lon="4.8898189" />
+      <trkpt lat="50.7712186" lon="4.8897799" />
+      <trkpt lat="50.7712600" lon="4.8897799" />
+      <trkpt lat="50.7712746" lon="4.8897959" />
+      <trkpt lat="50.7712869" lon="4.8898401" />
+      <trkpt lat="50.7713148" lon="4.8898684" />
+      <trkpt lat="50.7713540" lon="4.8898507" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 587725133</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=587725133, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7764984" lon="4.9048148" />
+      <trkpt lat="50.7772869" lon="4.9040007" />
+      <trkpt lat="50.7773624" lon="4.9039350" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=651196638, highway=track, surface=cobblestone, tracktype=grade1, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7684277" lon="4.8744775" />
+      <trkpt lat="50.7685342" lon="4.8747994" />
+      <trkpt lat="50.7686166" lon="4.8750873" />
+      <trkpt lat="50.7686822" lon="4.8753420" />
+      <trkpt lat="50.7687686" lon="4.8756268" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meerstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=651200797, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7850359" lon="4.8219439" />
+      <trkpt lat="50.7851153" lon="4.8217186" />
+      <trkpt lat="50.7851980" lon="4.8215481" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651705601</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=651705601, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7630705" lon="4.9035297" />
+      <trkpt lat="50.7629565" lon="4.9037269" />
+      <trkpt lat="50.7624852" lon="4.9045608" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651705603</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=651705603, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7624852" lon="4.9045608" />
+      <trkpt lat="50.7621658" lon="4.9041988" />
+      <trkpt lat="50.7618317" lon="4.9038659" />
+      <trkpt lat="50.7610615" lon="4.9031014" />
+      <trkpt lat="50.7606418" lon="4.9026814" />
+      <trkpt lat="50.7604744" lon="4.9025009" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651705607</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=651705607, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7452811" lon="4.9229967" />
+      <trkpt lat="50.7453328" lon="4.9228979" />
+      <trkpt lat="50.7456838" lon="4.9223316" />
+      <trkpt lat="50.7461714" lon="4.9216100" />
+      <trkpt lat="50.7465315" lon="4.9211012" />
+      <trkpt lat="50.7467253" lon="4.9208864" />
+      <trkpt lat="50.7471021" lon="4.9204885" />
+      <trkpt lat="50.7473818" lon="4.9202174" />
+      <trkpt lat="50.7476235" lon="4.9199280" />
+      <trkpt lat="50.7477531" lon="4.9197332" />
+      <trkpt lat="50.7478670" lon="4.9194970" />
+      <trkpt lat="50.7479680" lon="4.9191647" />
+      <trkpt lat="50.7481074" lon="4.9185371" />
+      <trkpt lat="50.7481736" lon="4.9182594" />
+      <trkpt lat="50.7482697" lon="4.9179480" />
+      <trkpt lat="50.7486084" lon="4.9170864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 710706447</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=710706447, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7925584" lon="4.8196335" />
+      <trkpt lat="50.7924755" lon="4.8196878" />
+      <trkpt lat="50.7922781" lon="4.8197996" />
+      <trkpt lat="50.7920042" lon="4.8198587" />
+      <trkpt lat="50.7915787" lon="4.8199316" />
+      <trkpt lat="50.7915303" lon="4.8199742" />
+      <trkpt lat="50.7907954" lon="4.8211538" />
+      <trkpt lat="50.7904214" lon="4.8217454" />
+      <trkpt lat="50.7900324" lon="4.8222734" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 710706448</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=710706448, highway=track, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7885671" lon="4.8097339" />
+      <trkpt lat="50.7900775" lon="4.8115786" />
+      <trkpt lat="50.7902603" lon="4.8118035" />
+      <trkpt lat="50.7903860" lon="4.8119566" />
+      <trkpt lat="50.7905249" lon="4.8121024" />
+      <trkpt lat="50.7906280" lon="4.8121914" />
+      <trkpt lat="50.7913570" lon="4.8127234" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 710706449</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=710706449, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7880155" lon="4.8225772" />
+      <trkpt lat="50.7876711" lon="4.8213676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 710706450</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=710706450, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7831545" lon="4.8086970" />
+      <trkpt lat="50.7825936" lon="4.8072197" />
+      <trkpt lat="50.7819698" lon="4.8043345" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 799483333</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=799483333, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7972973" lon="4.8603466" />
+      <trkpt lat="50.7974725" lon="4.8612109" />
+      <trkpt lat="50.7974902" lon="4.8613181" />
+      <trkpt lat="50.7974948" lon="4.8613882" />
+      <trkpt lat="50.7974947" lon="4.8614423" />
+      <trkpt lat="50.7974891" lon="4.8615012" />
+      <trkpt lat="50.7974788" lon="4.8615468" />
+      <trkpt lat="50.7974584" lon="4.8615917" />
+      <trkpt lat="50.7973703" lon="4.8617311" />
+      <trkpt lat="50.7972724" lon="4.8618819" />
+      <trkpt lat="50.7971983" lon="4.8620060" />
+      <trkpt lat="50.7970809" lon="4.8622580" />
+      <trkpt lat="50.7970666" lon="4.8622970" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 799483334</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=799483334, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7959303" lon="4.8506626" />
+      <trkpt lat="50.7959519" lon="4.8507251" />
+      <trkpt lat="50.7959697" lon="4.8507587" />
+      <trkpt lat="50.7962446" lon="4.8511706" />
+      <trkpt lat="50.7962795" lon="4.8512793" />
+      <trkpt lat="50.7965230" lon="4.8516924" />
+      <trkpt lat="50.7965841" lon="4.8518498" />
+      <trkpt lat="50.7966608" lon="4.8520681" />
+      <trkpt lat="50.7967084" lon="4.8521502" />
+      <trkpt lat="50.7967452" lon="4.8522256" />
+      <trkpt lat="50.7967804" lon="4.8523388" />
+      <trkpt lat="50.7968035" lon="4.8523917" />
+      <trkpt lat="50.7968446" lon="4.8524451" />
+      <trkpt lat="50.7969278" lon="4.8524465" />
+      <trkpt lat="50.7970378" lon="4.8524737" />
+      <trkpt lat="50.7971496" lon="4.8525441" />
+      <trkpt lat="50.7972423" lon="4.8526247" />
+      <trkpt lat="50.7973292" lon="4.8527510" />
+      <trkpt lat="50.7974345" lon="4.8529665" />
+      <trkpt lat="50.7976947" lon="4.8535331" />
+      <trkpt lat="50.7979782" lon="4.8539994" />
+      <trkpt lat="50.7980626" lon="4.8541669" />
+      <trkpt lat="50.7980816" lon="4.8542211" />
+      <trkpt lat="50.7980887" lon="4.8542846" />
+      <trkpt lat="50.7981092" lon="4.8546216" />
+      <trkpt lat="50.7981607" lon="4.8550121" />
+      <trkpt lat="50.7982173" lon="4.8552532" />
+      <trkpt lat="50.7982840" lon="4.8554066" />
+      <trkpt lat="50.7983396" lon="4.8555259" />
+      <trkpt lat="50.7983826" lon="4.8555986" />
+      <trkpt lat="50.7984255" lon="4.8556648" />
+      <trkpt lat="50.7986072" lon="4.8558911" />
+      <trkpt lat="50.7986275" lon="4.8559240" />
+      <trkpt lat="50.7986489" lon="4.8559752" />
+      <trkpt lat="50.7986599" lon="4.8560295" />
+      <trkpt lat="50.7986600" lon="4.8560747" />
+      <trkpt lat="50.7986510" lon="4.8561367" />
+      <trkpt lat="50.7986167" lon="4.8562074" />
+      <trkpt lat="50.7984859" lon="4.8563454" />
+      <trkpt lat="50.7982844" lon="4.8565026" />
+      <trkpt lat="50.7981975" lon="4.8565545" />
+      <trkpt lat="50.7981513" lon="4.8565761" />
+      <trkpt lat="50.7981208" lon="4.8566087" />
+      <trkpt lat="50.7979558" lon="4.8567582" />
+      <trkpt lat="50.7979323" lon="4.8567084" />
+      <trkpt lat="50.7979127" lon="4.8567325" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 801922959</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=801922959, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7962105" lon="4.8644960" />
+      <trkpt lat="50.7965694" lon="4.8635761" />
+      <trkpt lat="50.7968840" lon="4.8629278" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 801922960</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=801922960, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7973589" lon="4.8592782" />
+      <trkpt lat="50.7976597" lon="4.8589731" />
+      <trkpt lat="50.7976866" lon="4.8589279" />
+      <trkpt lat="50.7977078" lon="4.8588829" />
+      <trkpt lat="50.7977182" lon="4.8588347" />
+      <trkpt lat="50.7977207" lon="4.8587762" />
+      <trkpt lat="50.7977165" lon="4.8586984" />
+      <trkpt lat="50.7976974" lon="4.8585912" />
+      <trkpt lat="50.7973831" lon="4.8574930" />
+      <trkpt lat="50.7973774" lon="4.8574497" />
+      <trkpt lat="50.7973784" lon="4.8574106" />
+      <trkpt lat="50.7973868" lon="4.8573742" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 801922963</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=801922963, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7961857" lon="4.8492997" />
+      <trkpt lat="50.7967825" lon="4.8499411" />
+      <trkpt lat="50.7971928" lon="4.8504243" />
+      <trkpt lat="50.7977474" lon="4.8511241" />
+      <trkpt lat="50.7979110" lon="4.8513536" />
+      <trkpt lat="50.7981081" lon="4.8516592" />
+      <trkpt lat="50.7982202" lon="4.8518449" />
+      <trkpt lat="50.7986310" lon="4.8526493" />
+      <trkpt lat="50.7990260" lon="4.8534136" />
+      <trkpt lat="50.7991380" lon="4.8536547" />
+      <trkpt lat="50.7992635" lon="4.8539722" />
+      <trkpt lat="50.7996691" lon="4.8550535" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860368076</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860368076, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7699766" lon="4.8662223" />
+      <trkpt lat="50.7700953" lon="4.8665112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860368078, highway=track, surface=gravel, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7690407" lon="4.8668942" />
+      <trkpt lat="50.7691347" lon="4.8665761" />
+      <trkpt lat="50.7691580" lon="4.8664731" />
+      <trkpt lat="50.7691852" lon="4.8663924" />
+      <trkpt lat="50.7692246" lon="4.8663242" />
+      <trkpt lat="50.7693081" lon="4.8662579" />
+      <trkpt lat="50.7693711" lon="4.8662242" />
+      <trkpt lat="50.7694177" lon="4.8662122" />
+      <trkpt lat="50.7694771" lon="4.8662007" />
+      <trkpt lat="50.7697175" lon="4.8662232" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860368079</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860368079, highway=track, surface=cobblestone, tracktype=grade1, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7713011" lon="4.8736368" />
+      <trkpt lat="50.7711349" lon="4.8736703" />
+      <trkpt lat="50.7709562" lon="4.8736299" />
+      <trkpt lat="50.7707820" lon="4.8735447" />
+      <trkpt lat="50.7705216" lon="4.8733364" />
+      <trkpt lat="50.7702095" lon="4.8731498" />
+      <trkpt lat="50.7696741" lon="4.8729553" />
+      <trkpt lat="50.7695387" lon="4.8729515" />
+      <trkpt lat="50.7694321" lon="4.8729940" />
+      <trkpt lat="50.7693249" lon="4.8730481" />
+      <trkpt lat="50.7692309" lon="4.8731471" />
+      <trkpt lat="50.7691129" lon="4.8732763" />
+      <trkpt lat="50.7690612" lon="4.8733463" />
+      <trkpt lat="50.7690084" lon="4.8734286" />
+      <trkpt lat="50.7689771" lon="4.8734942" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860368081, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7692882" lon="4.8741932" />
+      <trkpt lat="50.7692145" lon="4.8739892" />
+      <trkpt lat="50.7691019" lon="4.8737494" />
+      <trkpt lat="50.7690185" lon="4.8736129" />
+      <trkpt lat="50.7689771" lon="4.8734942" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860381486, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7705013" lon="4.8624989" />
+      <trkpt lat="50.7705497" lon="4.8627752" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860381487, highway=unclassified, surface=cobblestone, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7705497" lon="4.8627752" />
+      <trkpt lat="50.7706692" lon="4.8627216" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860385127</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860385127, highway=track, surface=cobblestone, tracktype=grade1, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7776279" lon="4.8567189" />
+      <trkpt lat="50.7775338" lon="4.8567248" />
+      <trkpt lat="50.7774985" lon="4.8567550" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860385128</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860385128, highway=track, surface=cobblestone, tracktype=grade1, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7740330" lon="4.8618800" />
+      <trkpt lat="50.7739608" lon="4.8620228" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860447722</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860447722, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7960525" lon="4.8500733" />
+      <trkpt lat="50.7960033" lon="4.8501958" />
+      <trkpt lat="50.7959588" lon="4.8503500" />
+      <trkpt lat="50.7959240" lon="4.8504939" />
+      <trkpt lat="50.7959226" lon="4.8505742" />
+      <trkpt lat="50.7959303" lon="4.8506626" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860447723</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860447723, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7960885" lon="4.8499417" />
+      <trkpt lat="50.7960525" lon="4.8500733" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860447730</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860447730, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7990019" lon="4.8620316" />
+      <trkpt lat="50.7989594" lon="4.8620170" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860447731</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860447731, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7990884" lon="4.8620698" />
+      <trkpt lat="50.7990440" lon="4.8620591" />
+      <trkpt lat="50.7990019" lon="4.8620316" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860447737</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=860447737, highway=unclassified, surface=cobblestone, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7910158" lon="4.8627754" />
+      <trkpt lat="50.7906499" lon="4.8630501" />
+      <trkpt lat="50.7904677" lon="4.8631681" />
+      <trkpt lat="50.7903765" lon="4.8632108" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866084633</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=866084633, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7767722" lon="4.8554576" />
+      <trkpt lat="50.7767014" lon="4.8554266" />
+      <trkpt lat="50.7766219" lon="4.8554145" />
+      <trkpt lat="50.7765373" lon="4.8554362" />
+      <trkpt lat="50.7764633" lon="4.8554264" />
+      <trkpt lat="50.7764024" lon="4.8553967" />
+      <trkpt lat="50.7763295" lon="4.8553439" />
+      <trkpt lat="50.7762755" lon="4.8552995" />
+      <trkpt lat="50.7762308" lon="4.8552785" />
+      <trkpt lat="50.7759493" lon="4.8551468" />
+      <trkpt lat="50.7758812" lon="4.8550928" />
+      <trkpt lat="50.7757957" lon="4.8550255" />
+      <trkpt lat="50.7756997" lon="4.8549678" />
+      <trkpt lat="50.7755762" lon="4.8549216" />
+      <trkpt lat="50.7753736" lon="4.8548496" />
+      <trkpt lat="50.7751210" lon="4.8547803" />
+      <trkpt lat="50.7748712" lon="4.8547038" />
+      <trkpt lat="50.7747548" lon="4.8546804" />
+      <trkpt lat="50.7746563" lon="4.8546974" />
+      <trkpt lat="50.7746221" lon="4.8547218" />
+      <trkpt lat="50.7746040" lon="4.8547533" />
+      <trkpt lat="50.7745656" lon="4.8548491" />
+      <trkpt lat="50.7744736" lon="4.8551522" />
+      <trkpt lat="50.7744247" lon="4.8553644" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schoorbroekstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=866084635, highway=track, tracktype=grade4, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7777321" lon="4.8485030" />
+      <trkpt lat="50.7776532" lon="4.8482804" />
+      <trkpt lat="50.7775718" lon="4.8480336" />
+      <trkpt lat="50.7775107" lon="4.8477439" />
+      <trkpt lat="50.7774379" lon="4.8470707" />
+      <trkpt lat="50.7772273" lon="4.8455469" />
+      <trkpt lat="50.7771443" lon="4.8447266" />
+      <trkpt lat="50.7770570" lon="4.8438305" />
+      <trkpt lat="50.7769912" lon="4.8432690" />
+      <trkpt lat="50.7768177" lon="4.8420639" />
+      <trkpt lat="50.7767707" lon="4.8417109" />
+      <trkpt lat="50.7767230" lon="4.8414036" />
+      <trkpt lat="50.7766554" lon="4.8411408" />
+      <trkpt lat="50.7765427" lon="4.8407673" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866084636</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=866084636, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7767722" lon="4.8554576" />
+      <trkpt lat="50.7768861" lon="4.8554675" />
+      <trkpt lat="50.7769243" lon="4.8554891" />
+      <trkpt lat="50.7770831" lon="4.8554643" />
+      <trkpt lat="50.7771663" lon="4.8552575" />
+      <trkpt lat="50.7771964" lon="4.8551829" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 868032411</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=868032411, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7787398" lon="4.8903548" />
+      <trkpt lat="50.7788913" lon="4.8902341" />
+      <trkpt lat="50.7790288" lon="4.8900246" />
+      <trkpt lat="50.7791037" lon="4.8899785" />
+      <trkpt lat="50.7793233" lon="4.8903137" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 868368779</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=868368779, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.7961276" lon="4.8495364" />
+      <trkpt lat="50.7961566" lon="4.8495625" />
+      <trkpt lat="50.7961683" lon="4.8495814" />
+      <trkpt lat="50.7961720" lon="4.8496133" />
+      <trkpt lat="50.7961658" lon="4.8496559" />
+      <trkpt lat="50.7960885" lon="4.8499417" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 868368783</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=868368783, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7959303" lon="4.8506626" />
+      <trkpt lat="50.7958876" lon="4.8508288" />
+      <trkpt lat="50.7958849" lon="4.8508882" />
+      <trkpt lat="50.7959318" lon="4.8510049" />
+      <trkpt lat="50.7959976" lon="4.8511567" />
+      <trkpt lat="50.7960358" lon="4.8513042" />
+      <trkpt lat="50.7960372" lon="4.8514231" />
+      <trkpt lat="50.7960090" lon="4.8515048" />
+      <trkpt lat="50.7958721" lon="4.8517182" />
+      <trkpt lat="50.7954256" lon="4.8522104" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nermstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=868834299, highway=track, surface=cobblestone, tracktype=grade1, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7777302" lon="4.8556643" />
+      <trkpt lat="50.7777078" lon="4.8556219" />
+      <trkpt lat="50.7776402" lon="4.8555351" />
+      <trkpt lat="50.7775341" lon="4.8554298" />
+      <trkpt lat="50.7771964" lon="4.8551829" />
+      <trkpt lat="50.7771201" lon="4.8551271" />
+      <trkpt lat="50.7768047" lon="4.8550006" />
+      <trkpt lat="50.7767616" lon="4.8549820" />
+      <trkpt lat="50.7766440" lon="4.8548908" />
+      <trkpt lat="50.7764730" lon="4.8546985" />
+      <trkpt lat="50.7761822" lon="4.8544095" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 879040527</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=879040527, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7829012" lon="4.9135757" />
+      <trkpt lat="50.7829067" lon="4.9134757" />
+      <trkpt lat="50.7829467" lon="4.9134040" />
+      <trkpt lat="50.7831868" lon="4.9131151" />
+      <trkpt lat="50.7833815" lon="4.9128430" />
+      <trkpt lat="50.7834548" lon="4.9127755" />
+      <trkpt lat="50.7837988" lon="4.9129253" />
+      <trkpt lat="50.7840402" lon="4.9130054" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 886685255</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=886685255, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7812096" lon="4.8213632" />
+      <trkpt lat="50.7812454" lon="4.8216630" />
+      <trkpt lat="50.7812971" lon="4.8222223" />
+      <trkpt lat="50.7813187" lon="4.8223773" />
+      <trkpt lat="50.7813487" lon="4.8225389" />
+      <trkpt lat="50.7813839" lon="4.8226898" />
+      <trkpt lat="50.7815452" lon="4.8233312" />
+      <trkpt lat="50.7815774" lon="4.8234344" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 886789625</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=886789625, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7572921" lon="4.9222201" />
+      <trkpt lat="50.7570530" lon="4.9221083" />
+      <trkpt lat="50.7568485" lon="4.9220534" />
+      <trkpt lat="50.7566544" lon="4.9220382" />
+      <trkpt lat="50.7565496" lon="4.9220412" />
+      <trkpt lat="50.7563342" lon="4.9220717" />
+      <trkpt lat="50.7560577" lon="4.9221286" />
+      <trkpt lat="50.7556526" lon="4.9221906" />
+      <trkpt lat="50.7553883" lon="4.9222039" />
+      <trkpt lat="50.7553464" lon="4.9222129" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 893251827</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=893251827, highway=footway, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7806682" lon="4.8963695" />
+      <trkpt lat="50.7819612" lon="4.8978042" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894012187</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894012187, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7874869" lon="4.8207438" />
+      <trkpt lat="50.7874258" lon="4.8206425" />
+      <trkpt lat="50.7874202" lon="4.8205486" />
+      <trkpt lat="50.7874070" lon="4.8204682" />
+      <trkpt lat="50.7873653" lon="4.8202847" />
+      <trkpt lat="50.7873054" lon="4.8200784" />
+      <trkpt lat="50.7872144" lon="4.8198427" />
+      <trkpt lat="50.7868000" lon="4.8188589" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894012188</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894012188, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7876711" lon="4.8213676" />
+      <trkpt lat="50.7875692" lon="4.8209333" />
+      <trkpt lat="50.7875484" lon="4.8208596" />
+      <trkpt lat="50.7875312" lon="4.8208126" />
+      <trkpt lat="50.7874869" lon="4.8207438" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Begijnenweg</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894012189, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7874869" lon="4.8207438" />
+      <trkpt lat="50.7874033" lon="4.8207406" />
+      <trkpt lat="50.7873756" lon="4.8207738" />
+      <trkpt lat="50.7873457" lon="4.8207922" />
+      <trkpt lat="50.7873035" lon="4.8208115" />
+      <trkpt lat="50.7869345" lon="4.8209111" />
+      <trkpt lat="50.7868726" lon="4.8209303" />
+      <trkpt lat="50.7868176" lon="4.8209562" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894020878</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894020878, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7835871" lon="4.9039298" />
+      <trkpt lat="50.7844310" lon="4.9025474" />
+      <trkpt lat="50.7845410" lon="4.9024101" />
+      <trkpt lat="50.7854595" lon="4.9011978" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894195852</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894195852, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7767584" lon="4.8966469" />
+      <trkpt lat="50.7770613" lon="4.8968795" />
+      <trkpt lat="50.7775150" lon="4.8954393" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894195853</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894195853, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7769078" lon="4.8950653" />
+      <trkpt lat="50.7766114" lon="4.8959867" />
+      <trkpt lat="50.7764779" lon="4.8964222" />
+      <trkpt lat="50.7767584" lon="4.8966469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894234529</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894234529, highway=service, surface=gravel, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7772021" lon="4.9080241" />
+      <trkpt lat="50.7772309" lon="4.9085551" />
+      <trkpt lat="50.7772513" lon="4.9090259" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894234537</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894234537, highway=service, surface=grass_paver</desc>
+    <trkseg>
+      <trkpt lat="50.7757956" lon="4.9075137" />
+      <trkpt lat="50.7759692" lon="4.9083473" />
+      <trkpt lat="50.7760793" lon="4.9082787" />
+      <trkpt lat="50.7759382" lon="4.9075725" />
+      <trkpt lat="50.7757956" lon="4.9075137" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894234538</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894234538, highway=service, surface=grass_paver</desc>
+    <trkseg>
+      <trkpt lat="50.7761338" lon="4.9054173" />
+      <trkpt lat="50.7761049" lon="4.9055498" />
+      <trkpt lat="50.7760591" lon="4.9056380" />
+      <trkpt lat="50.7757112" lon="4.9063168" />
+      <trkpt lat="50.7756671" lon="4.9064991" />
+      <trkpt lat="50.7756208" lon="4.9067095" />
+      <trkpt lat="50.7757956" lon="4.9075137" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 894236259</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=894236259, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7797483" lon="4.9072298" />
+      <trkpt lat="50.7796791" lon="4.9072342" />
+      <trkpt lat="50.7794035" lon="4.9073428" />
+      <trkpt lat="50.7791712" lon="4.9073964" />
+      <trkpt lat="50.7789168" lon="4.9074823" />
+      <trkpt lat="50.7788065" lon="4.9075037" />
+      <trkpt lat="50.7787574" lon="4.9074849" />
+      <trkpt lat="50.7787048" lon="4.9073857" />
+      <trkpt lat="50.7786183" lon="4.9070317" />
+      <trkpt lat="50.7785131" lon="4.9065945" />
+      <trkpt lat="50.7783893" lon="4.9062324" />
+      <trkpt lat="50.7782740" lon="4.9059588" />
+      <trkpt lat="50.7781247" lon="4.9056450" />
+      <trkpt lat="50.7779925" lon="4.9053848" />
+      <trkpt lat="50.7778797" lon="4.9051769" />
+      <trkpt lat="50.7777593" lon="4.9049087" />
+      <trkpt lat="50.7776685" lon="4.9047022" />
+      <trkpt lat="50.7773819" lon="4.9039847" />
+      <trkpt lat="50.7773624" lon="4.9039350" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 897247541</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=897247541, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7757969" lon="4.9154337" />
+      <trkpt lat="50.7759436" lon="4.9154538" />
+      <trkpt lat="50.7760814" lon="4.9155898" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 897247542</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=897247542, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7752889" lon="4.9166501" />
+      <trkpt lat="50.7753143" lon="4.9163201" />
+      <trkpt lat="50.7753262" lon="4.9162719" />
+      <trkpt lat="50.7754568" lon="4.9161310" />
+      <trkpt lat="50.7754449" lon="4.9160251" />
+      <trkpt lat="50.7756553" lon="4.9157260" />
+      <trkpt lat="50.7757960" lon="4.9154940" />
+      <trkpt lat="50.7757969" lon="4.9154337" />
+      <trkpt lat="50.7757469" lon="4.9154431" />
+      <trkpt lat="50.7751278" lon="4.9157904" />
+      <trkpt lat="50.7751659" lon="4.9160211" />
+      <trkpt lat="50.7752770" lon="4.9164784" />
+      <trkpt lat="50.7752889" lon="4.9166501" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 908624260</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=908624260, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7799029" lon="4.9095541" />
+      <trkpt lat="50.7799959" lon="4.9094509" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 934564751</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=934564751, highway=track, surface=gravel, tracktype=grade2, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7893694" lon="4.8203998" />
+      <trkpt lat="50.7896313" lon="4.8202735" />
+      <trkpt lat="50.7898534" lon="4.8201930" />
+      <trkpt lat="50.7901688" lon="4.8200750" />
+      <trkpt lat="50.7904485" lon="4.8199462" />
+      <trkpt lat="50.7907466" lon="4.8198840" />
+      <trkpt lat="50.7910442" lon="4.8198358" />
+      <trkpt lat="50.7915439" lon="4.8199149" />
+      <trkpt lat="50.7915787" lon="4.8199316" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 934564752</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=934564752, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_horrible</desc>
+    <trkseg>
+      <trkpt lat="50.7891201" lon="4.8236766" />
+      <trkpt lat="50.7891204" lon="4.8235853" />
+      <trkpt lat="50.7892193" lon="4.8231498" />
+      <trkpt lat="50.7892878" lon="4.8228153" />
+      <trkpt lat="50.7893289" lon="4.8225461" />
+      <trkpt lat="50.7893619" lon="4.8222607" />
+      <trkpt lat="50.7893817" lon="4.8220347" />
+      <trkpt lat="50.7893966" lon="4.8217512" />
+      <trkpt lat="50.7893945" lon="4.8214817" />
+      <trkpt lat="50.7893820" lon="4.8211681" />
+      <trkpt lat="50.7893544" lon="4.8207507" />
+      <trkpt lat="50.7893476" lon="4.8206139" />
+      <trkpt lat="50.7893562" lon="4.8204959" />
+      <trkpt lat="50.7893694" lon="4.8203998" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 934564753</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=934564753, highway=track, surface=compacted, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7874869" lon="4.8207438" />
+      <trkpt lat="50.7876134" lon="4.8207670" />
+      <trkpt lat="50.7878847" lon="4.8207321" />
+      <trkpt lat="50.7881001" lon="4.8207160" />
+      <trkpt lat="50.7883273" lon="4.8206999" />
+      <trkpt lat="50.7885698" lon="4.8206409" />
+      <trkpt lat="50.7888123" lon="4.8205953" />
+      <trkpt lat="50.7891768" lon="4.8204451" />
+      <trkpt lat="50.7893694" lon="4.8203998" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ridderstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1110722051, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7949678" lon="4.8761183" />
+      <trkpt lat="50.7950249" lon="4.8760367" />
+      <trkpt lat="50.7950685" lon="4.8759963" />
+      <trkpt lat="50.7960255" lon="4.8754248" />
+      <trkpt lat="50.7963836" lon="4.8752293" />
+      <trkpt lat="50.7965082" lon="4.8751549" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Valleistraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1122256928, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7736593" lon="4.8747297" />
+      <trkpt lat="50.7736164" lon="4.8747806" />
+      <trkpt lat="50.7733298" lon="4.8750342" />
+      <trkpt lat="50.7730294" lon="4.8752496" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1122256937</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1122256937, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7770124" lon="4.9147024" />
+      <trkpt lat="50.7769680" lon="4.9144211" />
+      <trkpt lat="50.7768547" lon="4.9141945" />
+      <trkpt lat="50.7768120" lon="4.9138176" />
+      <trkpt lat="50.7768038" lon="4.9132453" />
+      <trkpt lat="50.7768365" lon="4.9126490" />
+      <trkpt lat="50.7768684" lon="4.9118786" />
+      <trkpt lat="50.7768483" lon="4.9117826" />
+      <trkpt lat="50.7768515" lon="4.9116496" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1122256938</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1122256938, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7772222" lon="4.9146822" />
+      <trkpt lat="50.7771131" lon="4.9146652" />
+      <trkpt lat="50.7770124" lon="4.9147024" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1122256939</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1122256939, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7772222" lon="4.9146822" />
+      <trkpt lat="50.7772386" lon="4.9145888" />
+      <trkpt lat="50.7771648" lon="4.9144399" />
+      <trkpt lat="50.7771597" lon="4.9141221" />
+      <trkpt lat="50.7771673" lon="4.9139424" />
+      <trkpt lat="50.7771539" lon="4.9137267" />
+      <trkpt lat="50.7771775" lon="4.9137023" />
+      <trkpt lat="50.7772292" lon="4.9139196" />
+      <trkpt lat="50.7772453" lon="4.9140818" />
+      <trkpt lat="50.7772835" lon="4.9142937" />
+      <trkpt lat="50.7773225" lon="4.9146156" />
+      <trkpt lat="50.7773632" lon="4.9147277" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1122256941</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1122256941, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7772222" lon="4.9146822" />
+      <trkpt lat="50.7773632" lon="4.9147277" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1122261328</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1122261328, highway=footway, surface=compacted, smoothness=good, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7716560" lon="4.8892186" />
+      <trkpt lat="50.7716647" lon="4.8892333" />
+      <trkpt lat="50.7716762" lon="4.8892528" />
+      <trkpt lat="50.7716997" lon="4.8892703" />
+      <trkpt lat="50.7717256" lon="4.8892749" />
+      <trkpt lat="50.7717510" lon="4.8892660" />
+      <trkpt lat="50.7717733" lon="4.8892447" />
+      <trkpt lat="50.7717901" lon="4.8892132" />
+      <trkpt lat="50.7717995" lon="4.8891749" />
+      <trkpt lat="50.7718007" lon="4.8891337" />
+      <trkpt lat="50.7717969" lon="4.8891149" />
+      <trkpt lat="50.7717920" lon="4.8890904" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1122261332, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7681417" lon="4.8530623" />
+      <trkpt lat="50.7681252" lon="4.8531005" />
+      <trkpt lat="50.7680669" lon="4.8531902" />
+      <trkpt lat="50.7669691" lon="4.8548942" />
+      <trkpt lat="50.7669357" lon="4.8549772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1122261336, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7707586" lon="4.8672667" />
+      <trkpt lat="50.7706904" lon="4.8672836" />
+      <trkpt lat="50.7703045" lon="4.8674087" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1126169841</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1126169841, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7874602" lon="4.8739386" />
+      <trkpt lat="50.7874367" lon="4.8739573" />
+      <trkpt lat="50.7873626" lon="4.8740100" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraatje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1149982489, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7792774" lon="4.9018584" />
+      <trkpt lat="50.7793298" lon="4.9018956" />
+      <trkpt lat="50.7796467" lon="4.9032616" />
+      <trkpt lat="50.7801027" lon="4.9052485" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brouwerij Loriersstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1179588624, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7761637" lon="4.8842350" />
+      <trkpt lat="50.7761763" lon="4.8843243" />
+      <trkpt lat="50.7762048" lon="4.8845272" />
+      <trkpt lat="50.7762099" lon="4.8846365" />
+      <trkpt lat="50.7762117" lon="4.8847238" />
+      <trkpt lat="50.7762141" lon="4.8848364" />
+      <trkpt lat="50.7762481" lon="4.8849772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1182282630</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1182282630, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7807879" lon="4.8312277" />
+      <trkpt lat="50.7806606" lon="4.8309496" />
+      <trkpt lat="50.7803208" lon="4.8305756" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1182282631</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1182282631, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7801590" lon="4.8306347" />
+      <trkpt lat="50.7800205" lon="4.8310457" />
+      <trkpt lat="50.7799147" lon="4.8315803" />
+      <trkpt lat="50.7799079" lon="4.8316695" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1207168149</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1207168149, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7486084" lon="4.9170864" />
+      <trkpt lat="50.7486232" lon="4.9169719" />
+      <trkpt lat="50.7486809" lon="4.9168164" />
+      <trkpt lat="50.7491340" lon="4.9159554" />
+      <trkpt lat="50.7492766" lon="4.9155208" />
+      <trkpt lat="50.7492698" lon="4.9154109" />
+      <trkpt lat="50.7492291" lon="4.9153036" />
+      <trkpt lat="50.7485978" lon="4.9152768" />
+      <trkpt lat="50.7484552" lon="4.9151963" />
+      <trkpt lat="50.7484043" lon="4.9149227" />
+      <trkpt lat="50.7484145" lon="4.9144828" />
+      <trkpt lat="50.7483568" lon="4.9143058" />
+      <trkpt lat="50.7482108" lon="4.9140805" />
+      <trkpt lat="50.7480751" lon="4.9139357" />
+      <trkpt lat="50.7478884" lon="4.9137479" />
+      <trkpt lat="50.7476677" lon="4.9135923" />
+      <trkpt lat="50.7471925" lon="4.9135601" />
+      <trkpt lat="50.7470543" lon="4.9135467" />
+      <trkpt lat="50.7469991" lon="4.9134849" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1207174901</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1207174901, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7688881" lon="4.9235351" />
+      <trkpt lat="50.7689059" lon="4.9237995" />
+      <trkpt lat="50.7689424" lon="4.9240851" />
+      <trkpt lat="50.7682766" lon="4.9253122" />
+      <trkpt lat="50.7682528" lon="4.9254397" />
+      <trkpt lat="50.7682884" lon="4.9255644" />
+      <trkpt lat="50.7683410" lon="4.9256690" />
+      <trkpt lat="50.7683885" lon="4.9257964" />
+      <trkpt lat="50.7683690" lon="4.9258661" />
+      <trkpt lat="50.7681471" lon="4.9261316" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1207438603</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1207438603, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7761764" lon="4.9142471" />
+      <trkpt lat="50.7761607" lon="4.9143541" />
+      <trkpt lat="50.7761590" lon="4.9145150" />
+      <trkpt lat="50.7763507" lon="4.9148181" />
+      <trkpt lat="50.7765762" lon="4.9150193" />
+      <trkpt lat="50.7766458" lon="4.9149576" />
+      <trkpt lat="50.7766475" lon="4.9148825" />
+      <trkpt lat="50.7766695" lon="4.9147484" />
+      <trkpt lat="50.7766807" lon="4.9146354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235593926</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235593926, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7706933" lon="4.8891942" />
+      <trkpt lat="50.7706725" lon="4.8891818" />
+      <trkpt lat="50.7706520" lon="4.8891676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235593932</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235593932, highway=path, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7802263" lon="4.9085836" />
+      <trkpt lat="50.7797629" lon="4.9073194" />
+      <trkpt lat="50.7797483" lon="4.9072298" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tommestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235593937, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7671945" lon="4.8882633" />
+      <trkpt lat="50.7671485" lon="4.8881732" />
+      <trkpt lat="50.7671061" lon="4.8880309" />
+      <trkpt lat="50.7670942" lon="4.8879290" />
+      <trkpt lat="50.7671316" lon="4.8877779" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235619063</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619063, highway=path, surface=compacted, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7715485" lon="4.8893198" />
+      <trkpt lat="50.7715786" lon="4.8893979" />
+      <trkpt lat="50.7716592" lon="4.8895069" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235619065</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619065, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7711411" lon="4.8901119" />
+      <trkpt lat="50.7711578" lon="4.8900483" />
+      <trkpt lat="50.7711727" lon="4.8900259" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235619067</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619067, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7704701" lon="4.8898315" />
+      <trkpt lat="50.7705065" lon="4.8898806" />
+      <trkpt lat="50.7705281" lon="4.8899329" />
+      <trkpt lat="50.7705555" lon="4.8900086" />
+      <trkpt lat="50.7706004" lon="4.8900338" />
+      <trkpt lat="50.7706242" lon="4.8900256" />
+      <trkpt lat="50.7707113" lon="4.8900377" />
+      <trkpt lat="50.7707752" lon="4.8901359" />
+      <trkpt lat="50.7708152" lon="4.8901626" />
+      <trkpt lat="50.7708694" lon="4.8901763" />
+      <trkpt lat="50.7709534" lon="4.8901922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brouwerij Loriersstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619072, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7737596" lon="4.8749439" />
+      <trkpt lat="50.7736593" lon="4.8747297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235619073</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619073, highway=service, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7723467" lon="4.8715748" />
+      <trkpt lat="50.7721320" lon="4.8719938" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235619075</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619075, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7758384" lon="4.8703871" />
+      <trkpt lat="50.7766220" lon="4.8701404" />
+      <trkpt lat="50.7767662" lon="4.8701202" />
+      <trkpt lat="50.7768832" lon="4.8700921" />
+      <trkpt lat="50.7770731" lon="4.8700653" />
+      <trkpt lat="50.7772258" lon="4.8700331" />
+      <trkpt lat="50.7773445" lon="4.8699687" />
+      <trkpt lat="50.7774957" lon="4.8698211" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235619076</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619076, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7735000" lon="4.8716159" />
+      <trkpt lat="50.7736043" lon="4.8713830" />
+      <trkpt lat="50.7737454" lon="4.8711236" />
+      <trkpt lat="50.7738811" lon="4.8708916" />
+      <trkpt lat="50.7740278" lon="4.8706703" />
+      <trkpt lat="50.7741919" lon="4.8704587" />
+      <trkpt lat="50.7743280" lon="4.8703068" />
+      <trkpt lat="50.7744332" lon="4.8701305" />
+      <trkpt lat="50.7744803" lon="4.8700165" />
+      <trkpt lat="50.7745214" lon="4.8698589" />
+      <trkpt lat="50.7745807" lon="4.8695263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235619077</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619077, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7767662" lon="4.8701202" />
+      <trkpt lat="50.7766967" lon="4.8702183" />
+      <trkpt lat="50.7765796" lon="4.8703954" />
+      <trkpt lat="50.7762718" lon="4.8708875" />
+      <trkpt lat="50.7758444" lon="4.8715326" />
+      <trkpt lat="50.7757129" lon="4.8717056" />
+      <trkpt lat="50.7755526" lon="4.8718961" />
+      <trkpt lat="50.7753194" lon="4.8721535" />
+      <trkpt lat="50.7750548" lon="4.8724191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1235619078</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1235619078, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7717435" lon="4.8733493" />
+      <trkpt lat="50.7713848" lon="4.8735991" />
+      <trkpt lat="50.7713011" lon="4.8736368" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1264824518</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1264824518, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7793624" lon="4.8973064" />
+      <trkpt lat="50.7794280" lon="4.8974439" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1264824519</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1264824519, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7794280" lon="4.8974439" />
+      <trkpt lat="50.7794451" lon="4.8974356" />
+      <trkpt lat="50.7794660" lon="4.8974421" />
+      <trkpt lat="50.7794768" lon="4.8974533" />
+      <trkpt lat="50.7794865" lon="4.8974840" />
+      <trkpt lat="50.7794798" lon="4.8975176" />
+      <trkpt lat="50.7794715" lon="4.8975287" />
+      <trkpt lat="50.7794630" lon="4.8975400" />
+      <trkpt lat="50.7794451" lon="4.8975441" />
+      <trkpt lat="50.7794291" lon="4.8975300" />
+      <trkpt lat="50.7794259" lon="4.8975216" />
+      <trkpt lat="50.7794198" lon="4.8975058" />
+      <trkpt lat="50.7794175" lon="4.8974733" />
+      <trkpt lat="50.7794280" lon="4.8974439" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1264824520</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1264824520, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7794768" lon="4.8974533" />
+      <trkpt lat="50.7795091" lon="4.8974098" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1264824521</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1264824521, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7794715" lon="4.8975287" />
+      <trkpt lat="50.7795473" lon="4.8976875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1264824522</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1264824522, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7794259" lon="4.8975216" />
+      <trkpt lat="50.7793805" lon="4.8975871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1272369854, highway=track, surface=cobblestone, tracktype=grade1, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7660984" lon="4.8687336" />
+      <trkpt lat="50.7662232" lon="4.8690514" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1272369859</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1272369859, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7730038" lon="4.9140756" />
+      <trkpt lat="50.7728848" lon="4.9131930" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1272882867</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1272882867, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7648958" lon="4.8585934" />
+      <trkpt lat="50.7648359" lon="4.8587782" />
+      <trkpt lat="50.7647850" lon="4.8589789" />
+      <trkpt lat="50.7647037" lon="4.8592736" />
+      <trkpt lat="50.7645956" lon="4.8596256" />
+      <trkpt lat="50.7645289" lon="4.8598277" />
+      <trkpt lat="50.7644644" lon="4.8599762" />
+      <trkpt lat="50.7643508" lon="4.8601988" />
+      <trkpt lat="50.7642278" lon="4.8604013" />
+      <trkpt lat="50.7640753" lon="4.8606210" />
+      <trkpt lat="50.7639591" lon="4.8607984" />
+      <trkpt lat="50.7638698" lon="4.8609637" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Coutermanswegje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1323461547, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7885531" lon="4.8346626" />
+      <trkpt lat="50.7877935" lon="4.8349495" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Persstraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1323461549, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7994246" lon="4.8599535" />
+      <trkpt lat="50.7993471" lon="4.8601490" />
+      <trkpt lat="50.7993028" lon="4.8603135" />
+      <trkpt lat="50.7992258" lon="4.8605722" />
+      <trkpt lat="50.7991593" lon="4.8609537" />
+      <trkpt lat="50.7991001" lon="4.8613695" />
+      <trkpt lat="50.7990831" lon="4.8616753" />
+      <trkpt lat="50.7990831" lon="4.8618201" />
+      <trkpt lat="50.7990884" lon="4.8620698" />
+      <trkpt lat="50.7990899" lon="4.8621795" />
+      <trkpt lat="50.7990288" lon="4.8627052" />
+      <trkpt lat="50.7990013" lon="4.8629647" />
+      <trkpt lat="50.7989339" lon="4.8638155" />
+      <trkpt lat="50.7989203" lon="4.8639579" />
+      <trkpt lat="50.7989134" lon="4.8640618" />
+      <trkpt lat="50.7989124" lon="4.8641431" />
+      <trkpt lat="50.7989136" lon="4.8642180" />
+      <trkpt lat="50.7989309" lon="4.8645110" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1328443317</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1328443317, highway=service, surface=unhewn_cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8008988" lon="4.8673333" />
+      <trkpt lat="50.8008758" lon="4.8673728" />
+      <trkpt lat="50.8008109" lon="4.8674507" />
+      <trkpt lat="50.8006404" lon="4.8676710" />
+      <trkpt lat="50.8006001" lon="4.8677312" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1328443318</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1328443318, highway=path, surface=unhewn_cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8006001" lon="4.8677312" />
+      <trkpt lat="50.8005716" lon="4.8677763" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1328443319</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1328443319, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8005716" lon="4.8677763" />
+      <trkpt lat="50.8004648" lon="4.8679152" />
+      <trkpt lat="50.8002987" lon="4.8681461" />
+      <trkpt lat="50.8001147" lon="4.8684116" />
+      <trkpt lat="50.8000314" lon="4.8685328" />
+      <trkpt lat="50.7998197" lon="4.8688669" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Doornestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1331917033, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8049821" lon="4.8666202" />
+      <trkpt lat="50.8050256" lon="4.8666974" />
+      <trkpt lat="50.8050944" lon="4.8668704" />
+      <trkpt lat="50.8052287" lon="4.8673067" />
+      <trkpt lat="50.8053097" lon="4.8675272" />
+      <trkpt lat="50.8054388" lon="4.8677743" />
+      <trkpt lat="50.8055203" lon="4.8679747" />
+      <trkpt lat="50.8056049" lon="4.8682039" />
+      <trkpt lat="50.8058439" lon="4.8689475" />
+      <trkpt lat="50.8059857" lon="4.8694860" />
+      <trkpt lat="50.8061478" lon="4.8703963" />
+      <trkpt lat="50.8061847" lon="4.8705268" />
+      <trkpt lat="50.8062390" lon="4.8706555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1331918166</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1331918166, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7973891" lon="4.8393048" />
+      <trkpt lat="50.7977421" lon="4.8402322" />
+      <trkpt lat="50.7977866" lon="4.8403398" />
+      <trkpt lat="50.7978162" lon="4.8404504" />
+      <trkpt lat="50.7978400" lon="4.8405845" />
+      <trkpt lat="50.7980192" lon="4.8420343" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1369361066</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1369361066, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7829092" lon="4.8285104" />
+      <trkpt lat="50.7830462" lon="4.8290211" />
+      <trkpt lat="50.7832218" lon="4.8296654" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1414156622</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1414156622, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7681746" lon="4.9093612" />
+      <trkpt lat="50.7684252" lon="4.9095983" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1414486017</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1414486017, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7656335" lon="4.8861461" />
+      <trkpt lat="50.7657939" lon="4.8858798" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1414704722</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1414704722, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7638698" lon="4.8609637" />
+      <trkpt lat="50.7637657" lon="4.8611393" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1423380509</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1423380509, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7756391" lon="4.8791715" />
+      <trkpt lat="50.7755833" lon="4.8792435" />
+      <trkpt lat="50.7754381" lon="4.8794262" />
+      <trkpt lat="50.7753452" lon="4.8795380" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1423380511</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1423380511, highway=track, surface=dirt, tracktype=grade3, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.7678263" lon="4.8752153" />
+      <trkpt lat="50.7680531" lon="4.8749793" />
+      <trkpt lat="50.7681675" lon="4.8748353" />
+      <trkpt lat="50.7682587" lon="4.8747055" />
+      <trkpt lat="50.7684277" lon="4.8744775" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1423658914</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1423658914, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7775033" lon="4.8123941" />
+      <trkpt lat="50.7784951" lon="4.8137996" />
+      <trkpt lat="50.7789772" lon="4.8144315" />
+      <trkpt lat="50.7791697" lon="4.8146168" />
+      <trkpt lat="50.7793746" lon="4.8147559" />
+      <trkpt lat="50.7795212" lon="4.8148363" />
+      <trkpt lat="50.7796021" lon="4.8148996" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1423658944</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1423658944, highway=track, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7629488" lon="4.8350016" />
+      <trkpt lat="50.7628860" lon="4.8341735" />
+      <trkpt lat="50.7627745" lon="4.8325145" />
+      <trkpt lat="50.7627453" lon="4.8319810" />
+      <trkpt lat="50.7627572" lon="4.8317436" />
+      <trkpt lat="50.7627919" lon="4.8313989" />
+      <trkpt lat="50.7628810" lon="4.8306640" />
+      <trkpt lat="50.7628996" lon="4.8303273" />
+      <trkpt lat="50.7629123" lon="4.8300619" />
+      <trkpt lat="50.7629182" lon="4.8297344" />
+      <trkpt lat="50.7629022" lon="4.8295589" />
+      <trkpt lat="50.7628768" lon="4.8294167" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1423796280</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1423796280, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7899050" lon="4.8372057" />
+      <trkpt lat="50.7899465" lon="4.8371706" />
+      <trkpt lat="50.7899650" lon="4.8371586" />
+      <trkpt lat="50.7900533" lon="4.8370661" />
+      <trkpt lat="50.7901523" lon="4.8369237" />
+      <trkpt lat="50.7902578" lon="4.8367680" />
+      <trkpt lat="50.7903267" lon="4.8366786" />
+      <trkpt lat="50.7903646" lon="4.8366346" />
+      <trkpt lat="50.7903975" lon="4.8366110" />
+      <trkpt lat="50.7904175" lon="4.8366030" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433780863</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433780863, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7738870" lon="4.8739710" />
+      <trkpt lat="50.7739550" lon="4.8741846" />
+      <trkpt lat="50.7739715" lon="4.8742516" />
+      <trkpt lat="50.7739666" lon="4.8743091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433780864</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433780864, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.7739666" lon="4.8743091" />
+      <trkpt lat="50.7739215" lon="4.8743847" />
+      <trkpt lat="50.7738881" lon="4.8744209" />
+      <trkpt lat="50.7738289" lon="4.8744977" />
+      <trkpt lat="50.7737037" lon="4.8746598" />
+      <trkpt lat="50.7736593" lon="4.8747297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433780873</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433780873, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.7740138" lon="4.8516215" />
+      <trkpt lat="50.7739228" lon="4.8516920" />
+      <trkpt lat="50.7736761" lon="4.8518594" />
+      <trkpt lat="50.7734716" lon="4.8520192" />
+      <trkpt lat="50.7733597" lon="4.8520858" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433780878</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433780878, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7680669" lon="4.8531902" />
+      <trkpt lat="50.7681477" lon="4.8533195" />
+      <trkpt lat="50.7681850" lon="4.8533414" />
+      <trkpt lat="50.7685045" lon="4.8533005" />
+      <trkpt lat="50.7686513" lon="4.8532501" />
+      <trkpt lat="50.7688600" lon="4.8531816" />
+      <trkpt lat="50.7690032" lon="4.8530694" />
+      <trkpt lat="50.7691548" lon="4.8529057" />
+      <trkpt lat="50.7692408" lon="4.8528544" />
+      <trkpt lat="50.7693172" lon="4.8528553" />
+      <trkpt lat="50.7693936" lon="4.8528886" />
+      <trkpt lat="50.7694400" lon="4.8529343" />
+      <trkpt lat="50.7695025" lon="4.8530598" />
+      <trkpt lat="50.7695440" lon="4.8531921" />
+      <trkpt lat="50.7695645" lon="4.8532910" />
+      <trkpt lat="50.7696252" lon="4.8534632" />
+      <trkpt lat="50.7696607" lon="4.8534993" />
+      <trkpt lat="50.7697696" lon="4.8535488" />
+      <trkpt lat="50.7698370" lon="4.8536534" />
+      <trkpt lat="50.7698966" lon="4.8537438" />
+      <trkpt lat="50.7699176" lon="4.8538436" />
+      <trkpt lat="50.7699609" lon="4.8542403" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433780879</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433780879, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7668955" lon="4.8549537" />
+      <trkpt lat="50.7668879" lon="4.8548510" />
+      <trkpt lat="50.7668946" lon="4.8547216" />
+      <trkpt lat="50.7669222" lon="4.8545038" />
+      <trkpt lat="50.7669565" lon="4.8542412" />
+      <trkpt lat="50.7669613" lon="4.8541062" />
+      <trkpt lat="50.7669505" lon="4.8540072" />
+      <trkpt lat="50.7669066" lon="4.8538750" />
+      <trkpt lat="50.7668362" lon="4.8537209" />
+      <trkpt lat="50.7666653" lon="4.8534422" />
+      <trkpt lat="50.7665192" lon="4.8532330" />
+      <trkpt lat="50.7663561" lon="4.8530342" />
+      <trkpt lat="50.7662087" lon="4.8528496" />
+      <trkpt lat="50.7660421" lon="4.8526670" />
+      <trkpt lat="50.7658399" lon="4.8524482" />
+      <trkpt lat="50.7656420" lon="4.8522085" />
+      <trkpt lat="50.7653923" lon="4.8518946" />
+      <trkpt lat="50.7652557" lon="4.8516977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433780880</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433780880, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7669357" lon="4.8549772" />
+      <trkpt lat="50.7668955" lon="4.8549537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433829302</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433829302, highway=path, surface=compacted, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7727391" lon="4.8880337" />
+      <trkpt lat="50.7727807" lon="4.8881583" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433829303</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433829303, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7714006" lon="4.8898945" />
+      <trkpt lat="50.7713235" lon="4.8900491" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433829306</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433829306, highway=track, surface=compacted, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7802263" lon="4.9085836" />
+      <trkpt lat="50.7805992" lon="4.9082534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433829307</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433829307, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7783232" lon="4.8988114" />
+      <trkpt lat="50.7782189" lon="4.8990467" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1433829309</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1433829309, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7779325" lon="4.8977408" />
+      <trkpt lat="50.7779081" lon="4.8977418" />
+      <trkpt lat="50.7778477" lon="4.8977197" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1434163799</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1434163799, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7733219" lon="4.9111389" />
+      <trkpt lat="50.7731068" lon="4.9109718" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1434163800</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1434163800, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7726950" lon="4.9106794" />
+      <trkpt lat="50.7729626" lon="4.9108645" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Doornestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1435126834, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8117770" lon="4.8587584" />
+      <trkpt lat="50.8120840" lon="4.8586009" />
+      <trkpt lat="50.8122144" lon="4.8585105" />
+      <trkpt lat="50.8123019" lon="4.8584879" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1444558049</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1444558049, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7924549" lon="4.8412315" />
+      <trkpt lat="50.7923991" lon="4.8411228" />
+      <trkpt lat="50.7916693" lon="4.8394540" />
+      <trkpt lat="50.7912118" lon="4.8383624" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Doornestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1486991581, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8043993" lon="4.8661899" />
+      <trkpt lat="50.8044660" lon="4.8660449" />
+      <trkpt lat="50.8050584" lon="4.8650164" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rommersom</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507516189, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7791414" lon="4.9132201" />
+      <trkpt lat="50.7791975" lon="4.9130872" />
+      <trkpt lat="50.7792437" lon="4.9128570" />
+      <trkpt lat="50.7792634" lon="4.9126693" />
+      <trkpt lat="50.7792659" lon="4.9125661" />
+      <trkpt lat="50.7792851" lon="4.9124347" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507516190</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507516190, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7775910" lon="4.9101421" />
+      <trkpt lat="50.7780705" lon="4.9110742" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507516191</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507516191, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7780705" lon="4.9110742" />
+      <trkpt lat="50.7782716" lon="4.9112011" />
+      <trkpt lat="50.7784235" lon="4.9112170" />
+      <trkpt lat="50.7785630" lon="4.9112184" />
+      <trkpt lat="50.7787299" lon="4.9112850" />
+      <trkpt lat="50.7789211" lon="4.9113683" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507516192</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507516192, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7789211" lon="4.9113683" />
+      <trkpt lat="50.7791436" lon="4.9112821" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507516197, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7701149" lon="4.8762059" />
+      <trkpt lat="50.7703201" lon="4.8766688" />
+      <trkpt lat="50.7708072" lon="4.8776835" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Nerm</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507516198, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7718648" lon="4.8792012" />
+      <trkpt lat="50.7720434" lon="4.8795039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507529089</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529089, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7837678" lon="4.8899296" />
+      <trkpt lat="50.7844954" lon="4.8888380" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507529090</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529090, highway=cycleway, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7932082" lon="4.8775910" />
+      <trkpt lat="50.7931190" lon="4.8776951" />
+      <trkpt lat="50.7930834" lon="4.8777231" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507529092</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529092, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8045215" lon="4.8662500" />
+      <trkpt lat="50.8045232" lon="4.8661762" />
+      <trkpt lat="50.8045168" lon="4.8661387" />
+      <trkpt lat="50.8044973" lon="4.8660965" />
+      <trkpt lat="50.8044660" lon="4.8660449" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Doornestraat</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529093, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8049025" lon="4.8665107" />
+      <trkpt lat="50.8049821" lon="4.8666202" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507529094</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529094, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8049796" lon="4.8664552" />
+      <trkpt lat="50.8051915" lon="4.8663667" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507529095</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529095, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8049025" lon="4.8665107" />
+      <trkpt lat="50.8049796" lon="4.8664552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507529097</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529097, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8016533" lon="4.8626767" />
+      <trkpt lat="50.8017473" lon="4.8631714" />
+      <trkpt lat="50.8018066" lon="4.8636228" />
+      <trkpt lat="50.8018462" lon="4.8638695" />
+      <trkpt lat="50.8019307" lon="4.8642537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507529098</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529098, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8001408" lon="4.8462957" />
+      <trkpt lat="50.8009053" lon="4.8479158" />
+      <trkpt lat="50.8010613" lon="4.8482242" />
+      <trkpt lat="50.8014783" lon="4.8488894" />
+      <trkpt lat="50.8016427" lon="4.8491120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Babelomwegje</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507529102, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7952224" lon="4.8366011" />
+      <trkpt lat="50.7951727" lon="4.8366585" />
+      <trkpt lat="50.7950485" lon="4.8368300" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507533828</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507533828, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7766807" lon="4.9146354" />
+      <trkpt lat="50.7765678" lon="4.9145043" />
+      <trkpt lat="50.7765084" lon="4.9144185" />
+      <trkpt lat="50.7764660" lon="4.9143192" />
+      <trkpt lat="50.7764049" lon="4.9142709" />
+      <trkpt lat="50.7763015" lon="4.9141958" />
+      <trkpt lat="50.7762574" lon="4.9141556" />
+      <trkpt lat="50.7761946" lon="4.9141422" />
+      <trkpt lat="50.7761521" lon="4.9142157" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507533829</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507533829, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7770124" lon="4.9147024" />
+      <trkpt lat="50.7769647" lon="4.9147081" />
+      <trkpt lat="50.7768690" lon="4.9147025" />
+      <trkpt lat="50.7767883" lon="4.9146987" />
+      <trkpt lat="50.7766807" lon="4.9146354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1507533830</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1507533830, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7766807" lon="4.9146354" />
+      <trkpt lat="50.7764374" lon="4.9145925" />
+      <trkpt lat="50.7763635" lon="4.9145549" />
+      <trkpt lat="50.7762160" lon="4.9142948" />
+      <trkpt lat="50.7761764" lon="4.9142471" />
+      <trkpt lat="50.7761521" lon="4.9142157" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1512246925</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1512246925, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7967694" lon="4.8386008" />
+      <trkpt lat="50.7967919" lon="4.8385371" />
+      <trkpt lat="50.7968138" lon="4.8384721" />
+      <trkpt lat="50.7968401" lon="4.8384507" />
+      <trkpt lat="50.7968793" lon="4.8384436" />
+      <trkpt lat="50.7969229" lon="4.8384102" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1540723989</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1540723989, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7728828" lon="4.8902747" />
+      <trkpt lat="50.7728642" lon="4.8902445" />
+      <trkpt lat="50.7728293" lon="4.8902619" />
+      <trkpt lat="50.7728018" lon="4.8903093" />
+      <trkpt lat="50.7728002" lon="4.8903864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1540734172</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1540734172, highway=footway, surface=compacted, smoothness=good, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7713186" lon="4.8893730" />
+      <trkpt lat="50.7714824" lon="4.8893747" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1585427725</name>
+    <desc>gemeente=Hoegaarden, osm_way_id=1585427725, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7796021" lon="4.8148996" />
+      <trkpt lat="50.7793682" lon="4.8159200" />
+      <trkpt lat="50.7789444" lon="4.8167914" />
+      <trkpt lat="50.7786252" lon="4.8172478" />
+      <trkpt lat="50.7785852" lon="4.8177587" />
+    </trkseg>
+  </trk>
+</gpx>

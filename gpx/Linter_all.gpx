@@ -1,0 +1,3961 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>De Pen</name>
+    <desc>gemeente=Linter, osm_way_id=29132214, highway=track, surface=gravel, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8112518" lon="5.0826213" />
+      <trkpt lat="50.8111663" lon="5.0827387" />
+      <trkpt lat="50.8110034" lon="5.0828842" />
+      <trkpt lat="50.8106986" lon="5.0831599" />
+      <trkpt lat="50.8103050" lon="5.0834662" />
+      <trkpt lat="50.8100905" lon="5.0836168" />
+      <trkpt lat="50.8094067" lon="5.0840941" />
+      <trkpt lat="50.8089357" lon="5.0844310" />
+      <trkpt lat="50.8084679" lon="5.0847654" />
+      <trkpt lat="50.8079244" lon="5.0851534" />
+      <trkpt lat="50.8077160" lon="5.0853178" />
+      <trkpt lat="50.8075131" lon="5.0855378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 17</name>
+    <desc>gemeente=Linter, osm_way_id=30745240, highway=path, surface=paved</desc>
+    <trkseg>
+      <trkpt lat="50.8238801" lon="5.0601040" />
+      <trkpt lat="50.8239188" lon="5.0600167" />
+      <trkpt lat="50.8241547" lon="5.0597169" />
+      <trkpt lat="50.8243898" lon="5.0594532" />
+      <trkpt lat="50.8245998" lon="5.0592194" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadehaag</name>
+    <desc>gemeente=Linter, osm_way_id=30752020, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8301630" lon="5.0184539" />
+      <trkpt lat="50.8303187" lon="5.0183988" />
+      <trkpt lat="50.8308585" lon="5.0182287" />
+      <trkpt lat="50.8311489" lon="5.0181453" />
+      <trkpt lat="50.8313132" lon="5.0181174" />
+      <trkpt lat="50.8314039" lon="5.0181021" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getestraat</name>
+    <desc>gemeente=Linter, osm_way_id=30752022, highway=unclassified, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8308969" lon="5.0277695" />
+      <trkpt lat="50.8309175" lon="5.0277417" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkeveldstraat</name>
+    <desc>gemeente=Linter, osm_way_id=30752025, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8398230" lon="5.0252835" />
+      <trkpt lat="50.8400731" lon="5.0260890" />
+      <trkpt lat="50.8403269" lon="5.0268771" />
+      <trkpt lat="50.8404241" lon="5.0272252" />
+      <trkpt lat="50.8405268" lon="5.0276413" />
+      <trkpt lat="50.8406310" lon="5.0284843" />
+      <trkpt lat="50.8405957" lon="5.0291188" />
+      <trkpt lat="50.8405603" lon="5.0297644" />
+      <trkpt lat="50.8404859" lon="5.0304529" />
+      <trkpt lat="50.8404003" lon="5.0312512" />
+      <trkpt lat="50.8403520" lon="5.0315944" />
+      <trkpt lat="50.8403374" lon="5.0317282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 22</name>
+    <desc>gemeente=Linter, osm_way_id=30759472, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8252678" lon="5.0587623" />
+      <trkpt lat="50.8251033" lon="5.0586623" />
+      <trkpt lat="50.8249453" lon="5.0585780" />
+      <trkpt lat="50.8248554" lon="5.0585150" />
+      <trkpt lat="50.8247383" lon="5.0584275" />
+      <trkpt lat="50.8244831" lon="5.0582396" />
+      <trkpt lat="50.8242854" lon="5.0581252" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groenstraat</name>
+    <desc>gemeente=Linter, osm_way_id=30759475, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8259010" lon="5.0695163" />
+      <trkpt lat="50.8257845" lon="5.0697286" />
+      <trkpt lat="50.8255577" lon="5.0701271" />
+      <trkpt lat="50.8253242" lon="5.0705376" />
+      <trkpt lat="50.8247471" lon="5.0715805" />
+      <trkpt lat="50.8246924" lon="5.0717568" />
+      <trkpt lat="50.8246989" lon="5.0719019" />
+      <trkpt lat="50.8247515" lon="5.0720820" />
+      <trkpt lat="50.8251413" lon="5.0728990" />
+      <trkpt lat="50.8252506" lon="5.0730940" />
+      <trkpt lat="50.8253623" lon="5.0732558" />
+      <trkpt lat="50.8256231" lon="5.0735716" />
+      <trkpt lat="50.8257007" lon="5.0736298" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Getestraat</name>
+    <desc>gemeente=Linter, osm_way_id=30759476, highway=track, surface=gravel, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8186455" lon="5.0877110" />
+      <trkpt lat="50.8185331" lon="5.0874627" />
+      <trkpt lat="50.8184664" lon="5.0873265" />
+      <trkpt lat="50.8183039" lon="5.0871048" />
+      <trkpt lat="50.8181163" lon="5.0869168" />
+      <trkpt lat="50.8179450" lon="5.0867321" />
+      <trkpt lat="50.8178305" lon="5.0865865" />
+      <trkpt lat="50.8177436" lon="5.0864846" />
+      <trkpt lat="50.8176743" lon="5.0864538" />
+      <trkpt lat="50.8175690" lon="5.0864516" />
+      <trkpt lat="50.8173911" lon="5.0864295" />
+      <trkpt lat="50.8171627" lon="5.0863783" />
+      <trkpt lat="50.8169919" lon="5.0862552" />
+      <trkpt lat="50.8168725" lon="5.0860910" />
+      <trkpt lat="50.8166669" lon="5.0858092" />
+      <trkpt lat="50.8164248" lon="5.0854947" />
+      <trkpt lat="50.8163014" lon="5.0853786" />
+      <trkpt lat="50.8161758" lon="5.0852738" />
+      <trkpt lat="50.8160232" lon="5.0851953" />
+      <trkpt lat="50.8158229" lon="5.0851283" />
+      <trkpt lat="50.8157200" lon="5.0850666" />
+      <trkpt lat="50.8156196" lon="5.0849522" />
+      <trkpt lat="50.8155377" lon="5.0848125" />
+      <trkpt lat="50.8153963" lon="5.0844350" />
+      <trkpt lat="50.8152873" lon="5.0840340" />
+      <trkpt lat="50.8151004" lon="5.0833093" />
+      <trkpt lat="50.8149496" lon="5.0827562" />
+      <trkpt lat="50.8148712" lon="5.0826440" />
+      <trkpt lat="50.8147810" lon="5.0825779" />
+      <trkpt lat="50.8146722" lon="5.0825785" />
+      <trkpt lat="50.8144235" lon="5.0825726" />
+      <trkpt lat="50.8141886" lon="5.0825584" />
+      <trkpt lat="50.8138826" lon="5.0824809" />
+      <trkpt lat="50.8137253" lon="5.0824156" />
+      <trkpt lat="50.8135418" lon="5.0823639" />
+      <trkpt lat="50.8131998" lon="5.0823055" />
+      <trkpt lat="50.8130596" lon="5.0822978" />
+      <trkpt lat="50.8129734" lon="5.0823161" />
+      <trkpt lat="50.8129120" lon="5.0823652" />
+      <trkpt lat="50.8127989" lon="5.0824526" />
+      <trkpt lat="50.8127278" lon="5.0824536" />
+      <trkpt lat="50.8126443" lon="5.0824298" />
+      <trkpt lat="50.8125283" lon="5.0823120" />
+      <trkpt lat="50.8123864" lon="5.0821083" />
+      <trkpt lat="50.8123102" lon="5.0820200" />
+      <trkpt lat="50.8122217" lon="5.0819893" />
+      <trkpt lat="50.8120805" lon="5.0820061" />
+      <trkpt lat="50.8118451" lon="5.0820488" />
+      <trkpt lat="50.8117455" lon="5.0820887" />
+      <trkpt lat="50.8116720" lon="5.0821786" />
+      <trkpt lat="50.8116159" lon="5.0822872" />
+      <trkpt lat="50.8115634" lon="5.0824721" />
+      <trkpt lat="50.8115099" lon="5.0825884" />
+      <trkpt lat="50.8114398" lon="5.0826572" />
+      <trkpt lat="50.8113609" lon="5.0826737" />
+      <trkpt lat="50.8112911" lon="5.0826625" />
+      <trkpt lat="50.8112518" lon="5.0826213" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walsbergenpad</name>
+    <desc>gemeente=Linter, osm_way_id=30759484, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8115848" lon="5.0419995" />
+      <trkpt lat="50.8118872" lon="5.0417294" />
+      <trkpt lat="50.8121098" lon="5.0415363" />
+      <trkpt lat="50.8123559" lon="5.0413044" />
+      <trkpt lat="50.8128918" lon="5.0408324" />
+      <trkpt lat="50.8134943" lon="5.0402840" />
+      <trkpt lat="50.8136942" lon="5.0401199" />
+      <trkpt lat="50.8141328" lon="5.0397352" />
+      <trkpt lat="50.8142911" lon="5.0395985" />
+      <trkpt lat="50.8144671" lon="5.0394279" />
+      <trkpt lat="50.8146031" lon="5.0393054" />
+      <trkpt lat="50.8148845" lon="5.0390564" />
+      <trkpt lat="50.8151566" lon="5.0388360" />
+      <trkpt lat="50.8152098" lon="5.0388367" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hokstraat</name>
+    <desc>gemeente=Linter, osm_way_id=30759505, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8385671" lon="5.0489660" />
+      <trkpt lat="50.8383789" lon="5.0493743" />
+      <trkpt lat="50.8383044" lon="5.0494925" />
+      <trkpt lat="50.8382311" lon="5.0495992" />
+      <trkpt lat="50.8381687" lon="5.0496840" />
+      <trkpt lat="50.8377077" lon="5.0500999" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hokstraat</name>
+    <desc>gemeente=Linter, osm_way_id=30759506, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8315195" lon="5.0432379" />
+      <trkpt lat="50.8313574" lon="5.0428328" />
+      <trkpt lat="50.8312123" lon="5.0424533" />
+      <trkpt lat="50.8310898" lon="5.0421436" />
+      <trkpt lat="50.8309251" lon="5.0417634" />
+      <trkpt lat="50.8307904" lon="5.0414153" />
+      <trkpt lat="50.8306969" lon="5.0411665" />
+      <trkpt lat="50.8305790" lon="5.0407058" />
+      <trkpt lat="50.8305060" lon="5.0404244" />
+      <trkpt lat="50.8304181" lon="5.0401400" />
+      <trkpt lat="50.8303030" lon="5.0397253" />
+      <trkpt lat="50.8302665" lon="5.0395431" />
+      <trkpt lat="50.8301880" lon="5.0390972" />
+      <trkpt lat="50.8301224" lon="5.0387255" />
+      <trkpt lat="50.8300916" lon="5.0385137" />
+      <trkpt lat="50.8299244" lon="5.0376793" />
+      <trkpt lat="50.8298101" lon="5.0371835" />
+      <trkpt lat="50.8297139" lon="5.0366907" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Alvermannenpad</name>
+    <desc>gemeente=Linter, osm_way_id=30760236, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8198083" lon="5.0284183" />
+      <trkpt lat="50.8199165" lon="5.0283802" />
+      <trkpt lat="50.8199750" lon="5.0283303" />
+      <trkpt lat="50.8203436" lon="5.0284445" />
+      <trkpt lat="50.8205011" lon="5.0285239" />
+      <trkpt lat="50.8205376" lon="5.0285062" />
+      <trkpt lat="50.8205893" lon="5.0284378" />
+      <trkpt lat="50.8206206" lon="5.0284244" />
+      <trkpt lat="50.8206537" lon="5.0284373" />
+      <trkpt lat="50.8207053" lon="5.0285102" />
+      <trkpt lat="50.8208239" lon="5.0285934" />
+      <trkpt lat="50.8209146" lon="5.0286256" />
+      <trkpt lat="50.8209697" lon="5.0286578" />
+      <trkpt lat="50.8211332" lon="5.0287543" />
+      <trkpt lat="50.8212094" lon="5.0287691" />
+      <trkpt lat="50.8214618" lon="5.0289944" />
+      <trkpt lat="50.8215026" lon="5.0290132" />
+      <trkpt lat="50.8216305" lon="5.0290038" />
+      <trkpt lat="50.8216644" lon="5.0290078" />
+      <trkpt lat="50.8217017" lon="5.0290413" />
+      <trkpt lat="50.8217440" lon="5.0291524" />
+      <trkpt lat="50.8222502" lon="5.0297523" />
+      <trkpt lat="50.8225133" lon="5.0299908" />
+      <trkpt lat="50.8227813" lon="5.0301945" />
+      <trkpt lat="50.8228480" lon="5.0300487" />
+      <trkpt lat="50.8240995" lon="5.0277392" />
+      <trkpt lat="50.8243170" lon="5.0273180" />
+      <trkpt lat="50.8244321" lon="5.0271197" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30760242</name>
+    <desc>gemeente=Linter, osm_way_id=30760242, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8194462" lon="5.0127619" />
+      <trkpt lat="50.8195555" lon="5.0133967" />
+      <trkpt lat="50.8197132" lon="5.0141810" />
+      <trkpt lat="50.8198259" lon="5.0143277" />
+      <trkpt lat="50.8199953" lon="5.0145126" />
+      <trkpt lat="50.8201181" lon="5.0146404" />
+      <trkpt lat="50.8202311" lon="5.0147999" />
+      <trkpt lat="50.8202651" lon="5.0148746" />
+      <trkpt lat="50.8203002" lon="5.0149965" />
+      <trkpt lat="50.8203599" lon="5.0153082" />
+      <trkpt lat="50.8204036" lon="5.0153441" />
+      <trkpt lat="50.8206039" lon="5.0153207" />
+      <trkpt lat="50.8206463" lon="5.0153553" />
+      <trkpt lat="50.8206503" lon="5.0153842" />
+      <trkpt lat="50.8206552" lon="5.0154992" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30770793</name>
+    <desc>gemeente=Linter, osm_way_id=30770793, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8538365" lon="5.0467179" />
+      <trkpt lat="50.8533325" lon="5.0456026" />
+      <trkpt lat="50.8530234" lon="5.0449331" />
+      <trkpt lat="50.8528553" lon="5.0445689" />
+      <trkpt lat="50.8527675" lon="5.0443460" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkweg</name>
+    <desc>gemeente=Linter, osm_way_id=30782676, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8459718" lon="5.0466029" />
+      <trkpt lat="50.8459513" lon="5.0465491" />
+      <trkpt lat="50.8459117" lon="5.0464634" />
+      <trkpt lat="50.8457700" lon="5.0459308" />
+      <trkpt lat="50.8456050" lon="5.0453590" />
+      <trkpt lat="50.8454258" lon="5.0448309" />
+      <trkpt lat="50.8452884" lon="5.0445302" />
+      <trkpt lat="50.8452666" lon="5.0444862" />
+      <trkpt lat="50.8450103" lon="5.0440032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30796499</name>
+    <desc>gemeente=Linter, osm_way_id=30796499, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8084565" lon="5.0233196" />
+      <trkpt lat="50.8084721" lon="5.0232759" />
+      <trkpt lat="50.8087694" lon="5.0228825" />
+      <trkpt lat="50.8089920" lon="5.0226000" />
+      <trkpt lat="50.8091883" lon="5.0222995" />
+      <trkpt lat="50.8093412" lon="5.0220942" />
+      <trkpt lat="50.8092499" lon="5.0219097" />
+      <trkpt lat="50.8090829" lon="5.0216029" />
+      <trkpt lat="50.8089556" lon="5.0213704" />
+      <trkpt lat="50.8088132" lon="5.0211145" />
+      <trkpt lat="50.8089036" lon="5.0209240" />
+      <trkpt lat="50.8091821" lon="5.0203260" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30796500</name>
+    <desc>gemeente=Linter, osm_way_id=30796500, highway=track, surface=grass, tracktype=grade4, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8061124" lon="5.0163898" />
+      <trkpt lat="50.8061787" lon="5.0161553" />
+      <trkpt lat="50.8063451" lon="5.0157685" />
+      <trkpt lat="50.8064648" lon="5.0154768" />
+      <trkpt lat="50.8066254" lon="5.0151336" />
+      <trkpt lat="50.8067537" lon="5.0148879" />
+      <trkpt lat="50.8068193" lon="5.0147749" />
+      <trkpt lat="50.8070078" lon="5.0144705" />
+      <trkpt lat="50.8071901" lon="5.0141924" />
+      <trkpt lat="50.8073618" lon="5.0139173" />
+      <trkpt lat="50.8075524" lon="5.0136024" />
+      <trkpt lat="50.8076906" lon="5.0133489" />
+      <trkpt lat="50.8077872" lon="5.0131964" />
+      <trkpt lat="50.8079650" lon="5.0129695" />
+      <trkpt lat="50.8080747" lon="5.0128341" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bonastraat</name>
+    <desc>gemeente=Linter, osm_way_id=31105614, highway=unclassified, surface=cobblestone, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8044955" lon="5.0284760" />
+      <trkpt lat="50.8048604" lon="5.0277881" />
+      <trkpt lat="50.8050481" lon="5.0273860" />
+      <trkpt lat="50.8051669" lon="5.0271072" />
+      <trkpt lat="50.8053800" lon="5.0266085" />
+      <trkpt lat="50.8055390" lon="5.0262368" />
+      <trkpt lat="50.8056786" lon="5.0258557" />
+      <trkpt lat="50.8057379" lon="5.0257111" />
+      <trkpt lat="50.8058162" lon="5.0254844" />
+      <trkpt lat="50.8059871" lon="5.0249991" />
+      <trkpt lat="50.8060970" lon="5.0246383" />
+      <trkpt lat="50.8061925" lon="5.0243225" />
+      <trkpt lat="50.8062898" lon="5.0240669" />
+      <trkpt lat="50.8066458" lon="5.0232950" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenaarsweg</name>
+    <desc>gemeente=Linter, osm_way_id=31105632, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7910656" lon="5.0555074" />
+      <trkpt lat="50.7910043" lon="5.0555584" />
+      <trkpt lat="50.7909397" lon="5.0556142" />
+      <trkpt lat="50.7907443" lon="5.0557466" />
+      <trkpt lat="50.7904198" lon="5.0559673" />
+      <trkpt lat="50.7901525" lon="5.0561392" />
+      <trkpt lat="50.7899939" lon="5.0562902" />
+      <trkpt lat="50.7898603" lon="5.0564086" />
+      <trkpt lat="50.7897443" lon="5.0565178" />
+      <trkpt lat="50.7896194" lon="5.0566502" />
+      <trkpt lat="50.7895857" lon="5.0566944" />
+      <trkpt lat="50.7895592" lon="5.0567525" />
+      <trkpt lat="50.7895534" lon="5.0567998" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31105646</name>
+    <desc>gemeente=Linter, osm_way_id=31105646, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7964447" lon="5.0325192" />
+      <trkpt lat="50.7965517" lon="5.0324009" />
+      <trkpt lat="50.7968016" lon="5.0322018" />
+      <trkpt lat="50.7970882" lon="5.0318929" />
+      <trkpt lat="50.7974947" lon="5.0314408" />
+      <trkpt lat="50.7977739" lon="5.0311501" />
+      <trkpt lat="50.7979719" lon="5.0309405" />
+      <trkpt lat="50.7981600" lon="5.0307579" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31107220</name>
+    <desc>gemeente=Linter, osm_way_id=31107220, highway=track, surface=cobblestone, tracktype=grade1, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8466738" lon="5.0094124" />
+      <trkpt lat="50.8467654" lon="5.0096162" />
+      <trkpt lat="50.8468607" lon="5.0098683" />
+      <trkpt lat="50.8470001" lon="5.0102718" />
+      <trkpt lat="50.8471527" lon="5.0108067" />
+      <trkpt lat="50.8474323" lon="5.0116915" />
+      <trkpt lat="50.8475724" lon="5.0121733" />
+      <trkpt lat="50.8477610" lon="5.0127158" />
+      <trkpt lat="50.8478111" lon="5.0128197" />
+      <trkpt lat="50.8478651" lon="5.0128197" />
+      <trkpt lat="50.8479213" lon="5.0127781" />
+      <trkpt lat="50.8480114" lon="5.0126831" />
+      <trkpt lat="50.8480830" lon="5.0126368" />
+      <trkpt lat="50.8481399" lon="5.0126570" />
+      <trkpt lat="50.8482053" lon="5.0127906" />
+      <trkpt lat="50.8483286" lon="5.0131087" />
+      <trkpt lat="50.8484968" lon="5.0135298" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keizerrijkweg</name>
+    <desc>gemeente=Linter, osm_way_id=31107222, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8529327" lon="5.0182371" />
+      <trkpt lat="50.8529655" lon="5.0182201" />
+      <trkpt lat="50.8530511" lon="5.0181757" />
+      <trkpt lat="50.8531553" lon="5.0180805" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31111088</name>
+    <desc>gemeente=Linter, osm_way_id=31111088, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8566015" lon="5.0602573" />
+      <trkpt lat="50.8565537" lon="5.0603310" />
+      <trkpt lat="50.8563507" lon="5.0605229" />
+      <trkpt lat="50.8558982" lon="5.0608420" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31543082</name>
+    <desc>gemeente=Linter, osm_way_id=31543082, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8590473" lon="5.0666602" />
+      <trkpt lat="50.8596388" lon="5.0651812" />
+      <trkpt lat="50.8597315" lon="5.0650163" />
+      <trkpt lat="50.8599694" lon="5.0645009" />
+      <trkpt lat="50.8600852" lon="5.0642296" />
+      <trkpt lat="50.8602168" lon="5.0640085" />
+      <trkpt lat="50.8605100" lon="5.0635794" />
+      <trkpt lat="50.8605081" lon="5.0635086" />
+      <trkpt lat="50.8603349" lon="5.0630413" />
+      <trkpt lat="50.8601606" lon="5.0625715" />
+      <trkpt lat="50.8600781" lon="5.0623713" />
+      <trkpt lat="50.8600138" lon="5.0620777" />
+      <trkpt lat="50.8599661" lon="5.0618238" />
+      <trkpt lat="50.8599303" lon="5.0616531" />
+      <trkpt lat="50.8598727" lon="5.0614690" />
+      <trkpt lat="50.8598328" lon="5.0612913" />
+      <trkpt lat="50.8598085" lon="5.0611152" />
+      <trkpt lat="50.8598196" lon="5.0609583" />
+      <trkpt lat="50.8598837" lon="5.0602873" />
+      <trkpt lat="50.8599530" lon="5.0595462" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldbaan</name>
+    <desc>gemeente=Linter, osm_way_id=31902473, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8465503" lon="5.0488712" />
+      <trkpt lat="50.8466709" lon="5.0491867" />
+      <trkpt lat="50.8467968" lon="5.0494784" />
+      <trkpt lat="50.8468852" lon="5.0496802" />
+      <trkpt lat="50.8470268" lon="5.0499939" />
+      <trkpt lat="50.8471829" lon="5.0503461" />
+      <trkpt lat="50.8473380" lon="5.0506518" />
+      <trkpt lat="50.8475096" lon="5.0510308" />
+      <trkpt lat="50.8476580" lon="5.0513345" />
+      <trkpt lat="50.8477761" lon="5.0516309" />
+      <trkpt lat="50.8478512" lon="5.0518854" />
+      <trkpt lat="50.8478848" lon="5.0520169" />
+      <trkpt lat="50.8479253" lon="5.0521755" />
+      <trkpt lat="50.8479987" lon="5.0523541" />
+      <trkpt lat="50.8481177" lon="5.0526297" />
+      <trkpt lat="50.8482032" lon="5.0528304" />
+      <trkpt lat="50.8482353" lon="5.0529010" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Linter, osm_way_id=31902481, highway=track, surface=grass, tracktype=grade4, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8480153" lon="5.0389083" />
+      <trkpt lat="50.8483977" lon="5.0384730" />
+      <trkpt lat="50.8490930" lon="5.0377491" />
+      <trkpt lat="50.8512879" lon="5.0352858" />
+      <trkpt lat="50.8531106" lon="5.0330766" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 64</name>
+    <desc>gemeente=Linter, osm_way_id=31902482, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8480940" lon="5.0411317" />
+      <trkpt lat="50.8481812" lon="5.0410686" />
+      <trkpt lat="50.8491616" lon="5.0399365" />
+      <trkpt lat="50.8500637" lon="5.0387964" />
+      <trkpt lat="50.8541144" lon="5.0334141" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31902513</name>
+    <desc>gemeente=Linter, osm_way_id=31902513, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8267019" lon="5.0404781" />
+      <trkpt lat="50.8267627" lon="5.0408395" />
+      <trkpt lat="50.8268400" lon="5.0412526" />
+      <trkpt lat="50.8269382" lon="5.0416836" />
+      <trkpt lat="50.8270140" lon="5.0418105" />
+      <trkpt lat="50.8270773" lon="5.0419400" />
+      <trkpt lat="50.8271006" lon="5.0420713" />
+      <trkpt lat="50.8270809" lon="5.0424566" />
+      <trkpt lat="50.8270369" lon="5.0430830" />
+      <trkpt lat="50.8269893" lon="5.0435639" />
+      <trkpt lat="50.8269753" lon="5.0437540" />
+      <trkpt lat="50.8269841" lon="5.0440825" />
+      <trkpt lat="50.8269824" lon="5.0443052" />
+      <trkpt lat="50.8269673" lon="5.0448565" />
+      <trkpt lat="50.8269463" lon="5.0449607" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31902524</name>
+    <desc>gemeente=Linter, osm_way_id=31902524, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8444380" lon="5.0429286" />
+      <trkpt lat="50.8443604" lon="5.0427156" />
+      <trkpt lat="50.8442244" lon="5.0423457" />
+      <trkpt lat="50.8441003" lon="5.0420139" />
+      <trkpt lat="50.8438101" lon="5.0413941" />
+      <trkpt lat="50.8435320" lon="5.0408411" />
+      <trkpt lat="50.8431864" lon="5.0402423" />
+      <trkpt lat="50.8429252" lon="5.0398319" />
+      <trkpt lat="50.8427635" lon="5.0395497" />
+      <trkpt lat="50.8426425" lon="5.0392760" />
+      <trkpt lat="50.8425217" lon="5.0389780" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Negenbunderweg</name>
+    <desc>gemeente=Linter, osm_way_id=39525256, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_bad, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8105587" lon="5.0391460" />
+      <trkpt lat="50.8100594" lon="5.0380584" />
+      <trkpt lat="50.8098628" lon="5.0376753" />
+      <trkpt lat="50.8096307" lon="5.0372927" />
+      <trkpt lat="50.8095234" lon="5.0371184" />
+      <trkpt lat="50.8090916" lon="5.0363839" />
+      <trkpt lat="50.8085060" lon="5.0353539" />
+      <trkpt lat="50.8082560" lon="5.0349274" />
+      <trkpt lat="50.8081708" lon="5.0347734" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Negenbunderweg</name>
+    <desc>gemeente=Linter, osm_way_id=39528453, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_bad, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8044955" lon="5.0284760" />
+      <trkpt lat="50.8038902" lon="5.0276081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39528809</name>
+    <desc>gemeente=Linter, osm_way_id=39528809, highway=track, surface=grass_paver, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8113250" lon="5.0158133" />
+      <trkpt lat="50.8113365" lon="5.0158945" />
+      <trkpt lat="50.8114004" lon="5.0159877" />
+      <trkpt lat="50.8114398" lon="5.0160044" />
+      <trkpt lat="50.8114911" lon="5.0159864" />
+      <trkpt lat="50.8117733" lon="5.0157255" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getedijk</name>
+    <desc>gemeente=Linter, osm_way_id=39529969, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8215817" lon="5.0196071" />
+      <trkpt lat="50.8219824" lon="5.0196433" />
+      <trkpt lat="50.8224223" lon="5.0196031" />
+      <trkpt lat="50.8225422" lon="5.0196376" />
+      <trkpt lat="50.8229819" lon="5.0198989" />
+      <trkpt lat="50.8230631" lon="5.0199178" />
+      <trkpt lat="50.8231682" lon="5.0199272" />
+      <trkpt lat="50.8233715" lon="5.0199373" />
+      <trkpt lat="50.8234554" lon="5.0199728" />
+      <trkpt lat="50.8234989" lon="5.0200499" />
+      <trkpt lat="50.8235308" lon="5.0202276" />
+      <trkpt lat="50.8235511" lon="5.0204046" />
+      <trkpt lat="50.8235716" lon="5.0205546" />
+      <trkpt lat="50.8238359" lon="5.0214711" />
+      <trkpt lat="50.8239002" lon="5.0216049" />
+      <trkpt lat="50.8239642" lon="5.0217028" />
+      <trkpt lat="50.8240418" lon="5.0217678" />
+      <trkpt lat="50.8242153" lon="5.0218811" />
+      <trkpt lat="50.8242808" lon="5.0219645" />
+      <trkpt lat="50.8243481" lon="5.0220803" />
+      <trkpt lat="50.8244170" lon="5.0222594" />
+      <trkpt lat="50.8244966" lon="5.0225544" />
+      <trkpt lat="50.8245923" lon="5.0228789" />
+      <trkpt lat="50.8247473" lon="5.0233255" />
+      <trkpt lat="50.8248305" lon="5.0236607" />
+      <trkpt lat="50.8248833" lon="5.0238045" />
+      <trkpt lat="50.8250320" lon="5.0241300" />
+      <trkpt lat="50.8250834" lon="5.0242874" />
+      <trkpt lat="50.8251133" lon="5.0244277" />
+      <trkpt lat="50.8251350" lon="5.0246884" />
+      <trkpt lat="50.8251616" lon="5.0249445" />
+      <trkpt lat="50.8251988" lon="5.0250693" />
+      <trkpt lat="50.8252647" lon="5.0252072" />
+      <trkpt lat="50.8253422" lon="5.0253253" />
+      <trkpt lat="50.8254113" lon="5.0253990" />
+      <trkpt lat="50.8254846" lon="5.0254393" />
+      <trkpt lat="50.8255557" lon="5.0254436" />
+      <trkpt lat="50.8256258" lon="5.0254423" />
+      <trkpt lat="50.8256928" lon="5.0254276" />
+      <trkpt lat="50.8257667" lon="5.0253872" />
+      <trkpt lat="50.8258339" lon="5.0253266" />
+      <trkpt lat="50.8258752" lon="5.0252964" />
+      <trkpt lat="50.8259174" lon="5.0252778" />
+      <trkpt lat="50.8259611" lon="5.0252703" />
+      <trkpt lat="50.8260086" lon="5.0252816" />
+      <trkpt lat="50.8260435" lon="5.0253086" />
+      <trkpt lat="50.8260771" lon="5.0253445" />
+      <trkpt lat="50.8261124" lon="5.0253984" />
+      <trkpt lat="50.8261489" lon="5.0254735" />
+      <trkpt lat="50.8262474" lon="5.0257101" />
+      <trkpt lat="50.8263165" lon="5.0258354" />
+      <trkpt lat="50.8263836" lon="5.0259208" />
+      <trkpt lat="50.8264641" lon="5.0259818" />
+      <trkpt lat="50.8265341" lon="5.0260127" />
+      <trkpt lat="50.8265698" lon="5.0260154" />
+      <trkpt lat="50.8266251" lon="5.0260087" />
+      <trkpt lat="50.8266926" lon="5.0259725" />
+      <trkpt lat="50.8267805" lon="5.0258947" />
+      <trkpt lat="50.8268769" lon="5.0257665" />
+      <trkpt lat="50.8269449" lon="5.0256487" />
+      <trkpt lat="50.8270336" lon="5.0254520" />
+      <trkpt lat="50.8271020" lon="5.0253366" />
+      <trkpt lat="50.8271637" lon="5.0252745" />
+      <trkpt lat="50.8272471" lon="5.0252442" />
+      <trkpt lat="50.8274532" lon="5.0252089" />
+      <trkpt lat="50.8276370" lon="5.0251618" />
+      <trkpt lat="50.8277591" lon="5.0251083" />
+      <trkpt lat="50.8278330" lon="5.0250416" />
+      <trkpt lat="50.8279079" lon="5.0249491" />
+      <trkpt lat="50.8280441" lon="5.0247533" />
+      <trkpt lat="50.8281004" lon="5.0246885" />
+      <trkpt lat="50.8281578" lon="5.0246576" />
+      <trkpt lat="50.8282118" lon="5.0246598" />
+      <trkpt lat="50.8282574" lon="5.0246730" />
+      <trkpt lat="50.8283127" lon="5.0247245" />
+      <trkpt lat="50.8284864" lon="5.0249297" />
+      <trkpt lat="50.8285504" lon="5.0249780" />
+      <trkpt lat="50.8286367" lon="5.0250012" />
+      <trkpt lat="50.8287063" lon="5.0249861" />
+      <trkpt lat="50.8288200" lon="5.0249306" />
+      <trkpt lat="50.8288942" lon="5.0249230" />
+      <trkpt lat="50.8289386" lon="5.0249497" />
+      <trkpt lat="50.8289799" lon="5.0250046" />
+      <trkpt lat="50.8290022" lon="5.0250576" />
+      <trkpt lat="50.8290626" lon="5.0253147" />
+      <trkpt lat="50.8290887" lon="5.0253990" />
+      <trkpt lat="50.8291254" lon="5.0254654" />
+      <trkpt lat="50.8291822" lon="5.0255247" />
+      <trkpt lat="50.8292268" lon="5.0255411" />
+      <trkpt lat="50.8292885" lon="5.0255419" />
+      <trkpt lat="50.8293582" lon="5.0255135" />
+      <trkpt lat="50.8297740" lon="5.0252774" />
+      <trkpt lat="50.8298393" lon="5.0252653" />
+      <trkpt lat="50.8299088" lon="5.0252791" />
+      <trkpt lat="50.8299753" lon="5.0253452" />
+      <trkpt lat="50.8300422" lon="5.0254948" />
+      <trkpt lat="50.8301782" lon="5.0257808" />
+      <trkpt lat="50.8302823" lon="5.0259448" />
+      <trkpt lat="50.8306318" lon="5.0264535" />
+      <trkpt lat="50.8306668" lon="5.0265200" />
+      <trkpt lat="50.8306899" lon="5.0265830" />
+      <trkpt lat="50.8307226" lon="5.0266966" />
+      <trkpt lat="50.8307316" lon="5.0268311" />
+      <trkpt lat="50.8307130" lon="5.0271515" />
+      <trkpt lat="50.8307217" lon="5.0273097" />
+      <trkpt lat="50.8307486" lon="5.0274366" />
+      <trkpt lat="50.8307956" lon="5.0275690" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getedijk</name>
+    <desc>gemeente=Linter, osm_way_id=39530896, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8324656" lon="5.0338384" />
+      <trkpt lat="50.8326831" lon="5.0345635" />
+      <trkpt lat="50.8327946" lon="5.0349153" />
+      <trkpt lat="50.8331712" lon="5.0360508" />
+      <trkpt lat="50.8332024" lon="5.0363106" />
+      <trkpt lat="50.8332024" lon="5.0365705" />
+      <trkpt lat="50.8331960" lon="5.0368607" />
+      <trkpt lat="50.8332144" lon="5.0370608" />
+      <trkpt lat="50.8332498" lon="5.0371778" />
+      <trkpt lat="50.8332877" lon="5.0372691" />
+      <trkpt lat="50.8333665" lon="5.0374128" />
+      <trkpt lat="50.8334455" lon="5.0375803" />
+      <trkpt lat="50.8334874" lon="5.0377593" />
+      <trkpt lat="50.8335218" lon="5.0380515" />
+      <trkpt lat="50.8335508" lon="5.0381457" />
+      <trkpt lat="50.8339024" lon="5.0389348" />
+      <trkpt lat="50.8340246" lon="5.0393262" />
+      <trkpt lat="50.8341234" lon="5.0396773" />
+      <trkpt lat="50.8344190" lon="5.0404937" />
+      <trkpt lat="50.8346993" lon="5.0413261" />
+      <trkpt lat="50.8347921" lon="5.0417084" />
+      <trkpt lat="50.8348665" lon="5.0419146" />
+      <trkpt lat="50.8349478" lon="5.0420511" />
+      <trkpt lat="50.8356109" lon="5.0427913" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Motstraat</name>
+    <desc>gemeente=Linter, osm_way_id=39536479, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8439151" lon="5.0476195" />
+      <trkpt lat="50.8436830" lon="5.0478335" />
+      <trkpt lat="50.8436498" lon="5.0478959" />
+      <trkpt lat="50.8436472" lon="5.0479697" />
+      <trkpt lat="50.8437429" lon="5.0483069" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hopblockstraet</name>
+    <desc>gemeente=Linter, osm_way_id=39538022, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8324340" lon="5.0699285" />
+      <trkpt lat="50.8325834" lon="5.0696878" />
+      <trkpt lat="50.8328220" lon="5.0693095" />
+      <trkpt lat="50.8330247" lon="5.0689745" />
+      <trkpt lat="50.8332483" lon="5.0686010" />
+      <trkpt lat="50.8339591" lon="5.0674155" />
+      <trkpt lat="50.8342297" lon="5.0669821" />
+      <trkpt lat="50.8345115" lon="5.0665548" />
+      <trkpt lat="50.8351910" lon="5.0655304" />
+      <trkpt lat="50.8353702" lon="5.0653060" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koepoortstraat</name>
+    <desc>gemeente=Linter, osm_way_id=39538575, highway=unclassified, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8229000" lon="5.0944403" />
+      <trkpt lat="50.8228375" lon="5.0941974" />
+      <trkpt lat="50.8227718" lon="5.0939854" />
+      <trkpt lat="50.8227185" lon="5.0938631" />
+      <trkpt lat="50.8226491" lon="5.0937276" />
+      <trkpt lat="50.8222708" lon="5.0931011" />
+      <trkpt lat="50.8221018" lon="5.0928469" />
+      <trkpt lat="50.8216817" lon="5.0921906" />
+      <trkpt lat="50.8215509" lon="5.0920010" />
+      <trkpt lat="50.8213654" lon="5.0917186" />
+      <trkpt lat="50.8208999" lon="5.0910364" />
+      <trkpt lat="50.8208596" lon="5.0909654" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heerbaan</name>
+    <desc>gemeente=Linter, osm_way_id=39583913, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8566015" lon="5.0602573" />
+      <trkpt lat="50.8566637" lon="5.0603770" />
+      <trkpt lat="50.8567375" lon="5.0605341" />
+      <trkpt lat="50.8567990" lon="5.0606817" />
+      <trkpt lat="50.8568942" lon="5.0609868" />
+      <trkpt lat="50.8569688" lon="5.0612497" />
+      <trkpt lat="50.8570282" lon="5.0614815" />
+      <trkpt lat="50.8571795" lon="5.0620681" />
+      <trkpt lat="50.8572522" lon="5.0623813" />
+      <trkpt lat="50.8573623" lon="5.0628628" />
+      <trkpt lat="50.8574600" lon="5.0633611" />
+      <trkpt lat="50.8575930" lon="5.0638565" />
+      <trkpt lat="50.8577972" lon="5.0643902" />
+      <trkpt lat="50.8579188" lon="5.0646857" />
+      <trkpt lat="50.8581016" lon="5.0650648" />
+      <trkpt lat="50.8582725" lon="5.0653768" />
+      <trkpt lat="50.8585759" lon="5.0659069" />
+      <trkpt lat="50.8587349" lon="5.0661707" />
+      <trkpt lat="50.8589419" lon="5.0664850" />
+      <trkpt lat="50.8590473" lon="5.0666602" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135591787</name>
+    <desc>gemeente=Linter, osm_way_id=135591787, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8273504" lon="5.0487460" />
+      <trkpt lat="50.8274260" lon="5.0486644" />
+      <trkpt lat="50.8279634" lon="5.0482517" />
+      <trkpt lat="50.8283464" lon="5.0479591" />
+      <trkpt lat="50.8284613" lon="5.0478713" />
+      <trkpt lat="50.8286735" lon="5.0477063" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135591788</name>
+    <desc>gemeente=Linter, osm_way_id=135591788, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8372608" lon="5.0627481" />
+      <trkpt lat="50.8369807" lon="5.0631683" />
+      <trkpt lat="50.8369009" lon="5.0632903" />
+      <trkpt lat="50.8367180" lon="5.0634835" />
+      <trkpt lat="50.8366710" lon="5.0635306" />
+      <trkpt lat="50.8366179" lon="5.0635480" />
+      <trkpt lat="50.8365718" lon="5.0635480" />
+      <trkpt lat="50.8365052" lon="5.0635336" />
+      <trkpt lat="50.8364531" lon="5.0635680" />
+      <trkpt lat="50.8364049" lon="5.0636313" />
+      <trkpt lat="50.8354217" lon="5.0652226" />
+      <trkpt lat="50.8353702" lon="5.0653060" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135591789</name>
+    <desc>gemeente=Linter, osm_way_id=135591789, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8296354" lon="5.0547998" />
+      <trkpt lat="50.8282292" lon="5.0565862" />
+      <trkpt lat="50.8281397" lon="5.0566396" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135591792</name>
+    <desc>gemeente=Linter, osm_way_id=135591792, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8345516" lon="5.0597194" />
+      <trkpt lat="50.8343232" lon="5.0595525" />
+      <trkpt lat="50.8341791" lon="5.0595041" />
+      <trkpt lat="50.8340780" lon="5.0594117" />
+      <trkpt lat="50.8339184" lon="5.0591093" />
+      <trkpt lat="50.8336769" lon="5.0587006" />
+      <trkpt lat="50.8335760" lon="5.0584205" />
+      <trkpt lat="50.8334554" lon="5.0582588" />
+      <trkpt lat="50.8332671" lon="5.0580938" />
+      <trkpt lat="50.8330779" lon="5.0579154" />
+      <trkpt lat="50.8329053" lon="5.0577662" />
+      <trkpt lat="50.8328170" lon="5.0577048" />
+      <trkpt lat="50.8326897" lon="5.0576845" />
+      <trkpt lat="50.8326005" lon="5.0576510" />
+      <trkpt lat="50.8325709" lon="5.0576957" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135591793</name>
+    <desc>gemeente=Linter, osm_way_id=135591793, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8310146" lon="5.0602981" />
+      <trkpt lat="50.8309753" lon="5.0604311" />
+      <trkpt lat="50.8309875" lon="5.0607916" />
+      <trkpt lat="50.8309604" lon="5.0609203" />
+      <trkpt lat="50.8301811" lon="5.0619718" />
+      <trkpt lat="50.8296525" lon="5.0626584" />
+      <trkpt lat="50.8296272" lon="5.0627405" />
+      <trkpt lat="50.8295963" lon="5.0628404" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135591794</name>
+    <desc>gemeente=Linter, osm_way_id=135591794, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8325709" lon="5.0576957" />
+      <trkpt lat="50.8310146" lon="5.0602981" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143554043</name>
+    <desc>gemeente=Linter, osm_way_id=143554043, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7939952" lon="5.0371315" />
+      <trkpt lat="50.7940631" lon="5.0373413" />
+      <trkpt lat="50.7940961" lon="5.0374265" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 143554046</name>
+    <desc>gemeente=Linter, osm_way_id=143554046, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7944290" lon="5.0365209" />
+      <trkpt lat="50.7943929" lon="5.0365522" />
+      <trkpt lat="50.7942589" lon="5.0366342" />
+      <trkpt lat="50.7941085" lon="5.0367557" />
+      <trkpt lat="50.7940537" lon="5.0368316" />
+      <trkpt lat="50.7939969" lon="5.0369391" />
+      <trkpt lat="50.7939859" lon="5.0370074" />
+      <trkpt lat="50.7939952" lon="5.0371315" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 191984738</name>
+    <desc>gemeente=Linter, osm_way_id=191984738, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8381911" lon="5.0049350" />
+      <trkpt lat="50.8382355" lon="5.0049647" />
+      <trkpt lat="50.8382777" lon="5.0050416" />
+      <trkpt lat="50.8383283" lon="5.0051998" />
+      <trkpt lat="50.8385007" lon="5.0057641" />
+      <trkpt lat="50.8386435" lon="5.0062283" />
+      <trkpt lat="50.8387976" lon="5.0066967" />
+      <trkpt lat="50.8390983" lon="5.0075912" />
+      <trkpt lat="50.8393764" lon="5.0084891" />
+      <trkpt lat="50.8396179" lon="5.0091995" />
+      <trkpt lat="50.8398197" lon="5.0098234" />
+      <trkpt lat="50.8404461" lon="5.0117714" />
+      <trkpt lat="50.8404799" lon="5.0118380" />
+      <trkpt lat="50.8405215" lon="5.0118559" />
+      <trkpt lat="50.8405682" lon="5.0118516" />
+      <trkpt lat="50.8407008" lon="5.0117573" />
+      <trkpt lat="50.8412116" lon="5.0113937" />
+      <trkpt lat="50.8416826" lon="5.0110289" />
+      <trkpt lat="50.8418210" lon="5.0109259" />
+      <trkpt lat="50.8419071" lon="5.0108838" />
+      <trkpt lat="50.8420066" lon="5.0108705" />
+      <trkpt lat="50.8420919" lon="5.0109072" />
+      <trkpt lat="50.8421584" lon="5.0109788" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grote Steenweg</name>
+    <desc>gemeente=Linter, osm_way_id=196777996, highway=service, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8395031" lon="5.0194508" />
+      <trkpt lat="50.8394682" lon="5.0193392" />
+      <trkpt lat="50.8394112" lon="5.0191568" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kwadehaag</name>
+    <desc>gemeente=Linter, osm_way_id=197205416, highway=track, surface=fine_gravel, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8314039" lon="5.0181021" />
+      <trkpt lat="50.8316801" lon="5.0180081" />
+      <trkpt lat="50.8321264" lon="5.0178954" />
+      <trkpt lat="50.8323085" lon="5.0178736" />
+      <trkpt lat="50.8326910" lon="5.0178408" />
+      <trkpt lat="50.8327702" lon="5.0178552" />
+      <trkpt lat="50.8328467" lon="5.0178877" />
+      <trkpt lat="50.8329159" lon="5.0179222" />
+      <trkpt lat="50.8330101" lon="5.0180088" />
+      <trkpt lat="50.8331082" lon="5.0181583" />
+      <trkpt lat="50.8332327" lon="5.0183688" />
+      <trkpt lat="50.8333284" lon="5.0184947" />
+      <trkpt lat="50.8334690" lon="5.0186196" />
+      <trkpt lat="50.8335926" lon="5.0187098" />
+      <trkpt lat="50.8338978" lon="5.0189397" />
+      <trkpt lat="50.8344066" lon="5.0193130" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getestraat</name>
+    <desc>gemeente=Linter, osm_way_id=201799145, highway=unclassified, surface=cobblestone, smoothness=intermediate, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8310057" lon="5.0276378" />
+      <trkpt lat="50.8310606" lon="5.0275969" />
+      <trkpt lat="50.8311643" lon="5.0275365" />
+      <trkpt lat="50.8314479" lon="5.0274131" />
+      <trkpt lat="50.8320083" lon="5.0273929" />
+      <trkpt lat="50.8325004" lon="5.0274111" />
+      <trkpt lat="50.8326630" lon="5.0273873" />
+      <trkpt lat="50.8327806" lon="5.0273460" />
+      <trkpt lat="50.8328315" lon="5.0273182" />
+      <trkpt lat="50.8328834" lon="5.0272898" />
+      <trkpt lat="50.8331010" lon="5.0271903" />
+      <trkpt lat="50.8337403" lon="5.0269894" />
+      <trkpt lat="50.8338425" lon="5.0269566" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 225951904</name>
+    <desc>gemeente=Linter, osm_way_id=225951904, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7964811" lon="5.0471570" />
+      <trkpt lat="50.7964654" lon="5.0471268" />
+      <trkpt lat="50.7963874" lon="5.0469457" />
+      <trkpt lat="50.7962785" lon="5.0466178" />
+      <trkpt lat="50.7961306" lon="5.0461330" />
+      <trkpt lat="50.7960386" lon="5.0458259" />
+      <trkpt lat="50.7959937" lon="5.0456616" />
+      <trkpt lat="50.7959275" lon="5.0454672" />
+      <trkpt lat="50.7958729" lon="5.0453498" />
+      <trkpt lat="50.7958224" lon="5.0452150" />
+      <trkpt lat="50.7957699" lon="5.0450420" />
+      <trkpt lat="50.7956736" lon="5.0447497" />
+      <trkpt lat="50.7955838" lon="5.0444828" />
+      <trkpt lat="50.7955202" lon="5.0442816" />
+      <trkpt lat="50.7954782" lon="5.0441277" />
+      <trkpt lat="50.7953982" lon="5.0438671" />
+      <trkpt lat="50.7952646" lon="5.0434518" />
+      <trkpt lat="50.7952278" lon="5.0432609" />
+      <trkpt lat="50.7952940" lon="5.0425165" />
+      <trkpt lat="50.7953315" lon="5.0423560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 230673977</name>
+    <desc>gemeente=Linter, osm_way_id=230673977, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8520991" lon="5.0306957" />
+      <trkpt lat="50.8517517" lon="5.0310905" />
+      <trkpt lat="50.8513529" lon="5.0314993" />
+      <trkpt lat="50.8511649" lon="5.0317166" />
+      <trkpt lat="50.8508797" lon="5.0320375" />
+      <trkpt lat="50.8507303" lon="5.0322409" />
+      <trkpt lat="50.8506767" lon="5.0322785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 230673981</name>
+    <desc>gemeente=Linter, osm_way_id=230673981, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8537384" lon="5.0289076" />
+      <trkpt lat="50.8536874" lon="5.0289616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 230673982</name>
+    <desc>gemeente=Linter, osm_way_id=230673982, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8537384" lon="5.0289076" />
+      <trkpt lat="50.8547617" lon="5.0279118" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 230673989</name>
+    <desc>gemeente=Linter, osm_way_id=230673989, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8536874" lon="5.0289616" />
+      <trkpt lat="50.8533289" lon="5.0293040" />
+      <trkpt lat="50.8527125" lon="5.0300190" />
+      <trkpt lat="50.8520991" lon="5.0306957" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 230673990</name>
+    <desc>gemeente=Linter, osm_way_id=230673990, highway=track, surface=compacted, tracktype=grade3, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8312881" lon="5.0297159" />
+      <trkpt lat="50.8312148" lon="5.0297732" />
+      <trkpt lat="50.8303318" lon="5.0304648" />
+      <trkpt lat="50.8294370" lon="5.0311509" />
+      <trkpt lat="50.8291518" lon="5.0313736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Roelkauterweg</name>
+    <desc>gemeente=Linter, osm_way_id=230673995, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8449746" lon="5.0439475" />
+      <trkpt lat="50.8458936" lon="5.0430924" />
+      <trkpt lat="50.8459599" lon="5.0432264" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkweg</name>
+    <desc>gemeente=Linter, osm_way_id=230673997, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8450103" lon="5.0440032" />
+      <trkpt lat="50.8449746" lon="5.0439475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 231000623</name>
+    <desc>gemeente=Linter, osm_way_id=231000623, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8430603" lon="5.0513878" />
+      <trkpt lat="50.8426776" lon="5.0515697" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=254555979, highway=path, surface=fine_gravel, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8383396" lon="5.0381243" />
+      <trkpt lat="50.8382591" lon="5.0381862" />
+      <trkpt lat="50.8382349" lon="5.0381203" />
+      <trkpt lat="50.8382066" lon="5.0380967" />
+      <trkpt lat="50.8381313" lon="5.0381265" />
+      <trkpt lat="50.8380965" lon="5.0381632" />
+      <trkpt lat="50.8380946" lon="5.0382291" />
+      <trkpt lat="50.8381203" lon="5.0383496" />
+      <trkpt lat="50.8381503" lon="5.0384512" />
+      <trkpt lat="50.8381602" lon="5.0385273" />
+      <trkpt lat="50.8381391" lon="5.0385586" />
+      <trkpt lat="50.8378684" lon="5.0387431" />
+      <trkpt lat="50.8377440" lon="5.0388249" />
+      <trkpt lat="50.8376026" lon="5.0389283" />
+      <trkpt lat="50.8375780" lon="5.0389924" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 257251397</name>
+    <desc>gemeente=Linter, osm_way_id=257251397, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8336885" lon="5.0265943" />
+      <trkpt lat="50.8337403" lon="5.0269894" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Houtekruisweg</name>
+    <desc>gemeente=Linter, osm_way_id=257251398, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8398872" lon="5.0306533" />
+      <trkpt lat="50.8394690" lon="5.0295834" />
+      <trkpt lat="50.8392706" lon="5.0289971" />
+      <trkpt lat="50.8392486" lon="5.0289166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 257251399</name>
+    <desc>gemeente=Linter, osm_way_id=257251399, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8357188" lon="5.0430055" />
+      <trkpt lat="50.8356775" lon="5.0430619" />
+      <trkpt lat="50.8357222" lon="5.0431661" />
+      <trkpt lat="50.8358399" lon="5.0434477" />
+      <trkpt lat="50.8359253" lon="5.0436260" />
+      <trkpt lat="50.8359604" lon="5.0436972" />
+      <trkpt lat="50.8357879" lon="5.0439266" />
+      <trkpt lat="50.8355267" lon="5.0442465" />
+      <trkpt lat="50.8351373" lon="5.0447472" />
+      <trkpt lat="50.8350885" lon="5.0448200" />
+      <trkpt lat="50.8351349" lon="5.0449375" />
+      <trkpt lat="50.8351753" lon="5.0450040" />
+      <trkpt lat="50.8352989" lon="5.0452128" />
+      <trkpt lat="50.8354264" lon="5.0453706" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldbaan</name>
+    <desc>gemeente=Linter, osm_way_id=293581840, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8449037" lon="5.0438364" />
+      <trkpt lat="50.8448596" lon="5.0437728" />
+      <trkpt lat="50.8446715" lon="5.0434083" />
+      <trkpt lat="50.8444380" lon="5.0429286" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 87</name>
+    <desc>gemeente=Linter, osm_way_id=293581841, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8506767" lon="5.0322785" />
+      <trkpt lat="50.8502750" lon="5.0327141" />
+      <trkpt lat="50.8499004" lon="5.0331606" />
+      <trkpt lat="50.8495671" lon="5.0335331" />
+      <trkpt lat="50.8492521" lon="5.0338920" />
+      <trkpt lat="50.8488588" lon="5.0343263" />
+      <trkpt lat="50.8483318" lon="5.0349208" />
+      <trkpt lat="50.8479752" lon="5.0353043" />
+      <trkpt lat="50.8478937" lon="5.0354112" />
+      <trkpt lat="50.8477385" lon="5.0356139" />
+      <trkpt lat="50.8475396" lon="5.0359241" />
+      <trkpt lat="50.8472280" lon="5.0367747" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 64</name>
+    <desc>gemeente=Linter, osm_way_id=293581842, highway=path, surface=paving_stones</desc>
+    <trkseg>
+      <trkpt lat="50.8447750" lon="5.0439660" />
+      <trkpt lat="50.8448742" lon="5.0438637" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grote Steenweg</name>
+    <desc>gemeente=Linter, osm_way_id=293581843, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8425217" lon="5.0389780" />
+      <trkpt lat="50.8423327" lon="5.0386045" />
+      <trkpt lat="50.8420578" lon="5.0381172" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grote Steenweg</name>
+    <desc>gemeente=Linter, osm_way_id=293581844, highway=track, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8420578" lon="5.0381172" />
+      <trkpt lat="50.8418663" lon="5.0377962" />
+      <trkpt lat="50.8417354" lon="5.0375516" />
+      <trkpt lat="50.8416677" lon="5.0374327" />
+      <trkpt lat="50.8416032" lon="5.0373311" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=293584188, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8382729" lon="5.0424208" />
+      <trkpt lat="50.8382543" lon="5.0424427" />
+      <trkpt lat="50.8383474" lon="5.0427106" />
+      <trkpt lat="50.8382937" lon="5.0428160" />
+      <trkpt lat="50.8372219" lon="5.0436080" />
+      <trkpt lat="50.8370639" lon="5.0437782" />
+      <trkpt lat="50.8366104" lon="5.0436459" />
+      <trkpt lat="50.8362791" lon="5.0435009" />
+      <trkpt lat="50.8361785" lon="5.0434457" />
+      <trkpt lat="50.8360904" lon="5.0433442" />
+      <trkpt lat="50.8360162" lon="5.0432242" />
+      <trkpt lat="50.8357911" lon="5.0427251" />
+      <trkpt lat="50.8357232" lon="5.0425985" />
+      <trkpt lat="50.8356977" lon="5.0426337" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molensteeg</name>
+    <desc>gemeente=Linter, osm_way_id=321354722, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8049007" lon="5.0671343" />
+      <trkpt lat="50.8047071" lon="5.0664649" />
+      <trkpt lat="50.8046627" lon="5.0663386" />
+      <trkpt lat="50.8046358" lon="5.0661810" />
+      <trkpt lat="50.8046403" lon="5.0660747" />
+      <trkpt lat="50.8046585" lon="5.0659777" />
+      <trkpt lat="50.8047492" lon="5.0658239" />
+      <trkpt lat="50.8050753" lon="5.0655153" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getedijk</name>
+    <desc>gemeente=Linter, osm_way_id=321354733, highway=track, surface=gravel, tracktype=grade2, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.8312881" lon="5.0297159" />
+      <trkpt lat="50.8314251" lon="5.0299515" />
+      <trkpt lat="50.8315145" lon="5.0301406" />
+      <trkpt lat="50.8315639" lon="5.0302987" />
+      <trkpt lat="50.8316031" lon="5.0305132" />
+      <trkpt lat="50.8316304" lon="5.0308419" />
+      <trkpt lat="50.8316742" lon="5.0310759" />
+      <trkpt lat="50.8317235" lon="5.0312705" />
+      <trkpt lat="50.8317873" lon="5.0314633" />
+      <trkpt lat="50.8319322" lon="5.0318679" />
+      <trkpt lat="50.8320869" lon="5.0322879" />
+      <trkpt lat="50.8322018" lon="5.0326689" />
+      <trkpt lat="50.8323143" lon="5.0331369" />
+      <trkpt lat="50.8324065" lon="5.0335340" />
+      <trkpt lat="50.8324656" lon="5.0338384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321354753</name>
+    <desc>gemeente=Linter, osm_way_id=321354753, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8269463" lon="5.0449607" />
+      <trkpt lat="50.8269269" lon="5.0453732" />
+      <trkpt lat="50.8269304" lon="5.0457335" />
+      <trkpt lat="50.8269512" lon="5.0460856" />
+      <trkpt lat="50.8269867" lon="5.0464220" />
+      <trkpt lat="50.8270779" lon="5.0470986" />
+      <trkpt lat="50.8271507" lon="5.0477402" />
+      <trkpt lat="50.8271875" lon="5.0480591" />
+      <trkpt lat="50.8272485" lon="5.0484161" />
+      <trkpt lat="50.8273504" lon="5.0487460" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321354754</name>
+    <desc>gemeente=Linter, osm_way_id=321354754, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8246330" lon="5.0465199" />
+      <trkpt lat="50.8246884" lon="5.0466503" />
+      <trkpt lat="50.8251949" lon="5.0482334" />
+      <trkpt lat="50.8252112" lon="5.0483225" />
+      <trkpt lat="50.8252162" lon="5.0484175" />
+      <trkpt lat="50.8251849" lon="5.0485126" />
+      <trkpt lat="50.8251437" lon="5.0485997" />
+      <trkpt lat="50.8251286" lon="5.0486927" />
+      <trkpt lat="50.8251424" lon="5.0488017" />
+      <trkpt lat="50.8251712" lon="5.0488947" />
+      <trkpt lat="50.8255714" lon="5.0498690" />
+      <trkpt lat="50.8259730" lon="5.0509116" />
+      <trkpt lat="50.8260052" lon="5.0509772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321354756</name>
+    <desc>gemeente=Linter, osm_way_id=321354756, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8248305" lon="5.0236607" />
+      <trkpt lat="50.8248600" lon="5.0236380" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321354758</name>
+    <desc>gemeente=Linter, osm_way_id=321354758, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8168068" lon="4.9973785" />
+      <trkpt lat="50.8162147" lon="4.9973845" />
+      <trkpt lat="50.8159515" lon="4.9973815" />
+      <trkpt lat="50.8158313" lon="4.9974034" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321354761</name>
+    <desc>gemeente=Linter, osm_way_id=321354761, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8181009" lon="4.9978203" />
+      <trkpt lat="50.8176650" lon="4.9976730" />
+      <trkpt lat="50.8173944" lon="4.9975351" />
+      <trkpt lat="50.8172557" lon="4.9974155" />
+      <trkpt lat="50.8171370" lon="4.9972639" />
+      <trkpt lat="50.8170766" lon="4.9972297" />
+      <trkpt lat="50.8170173" lon="4.9972317" />
+      <trkpt lat="50.8169354" lon="4.9972536" />
+      <trkpt lat="50.8168068" lon="4.9973785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Getestraat</name>
+    <desc>gemeente=Linter, osm_way_id=321520593, highway=unclassified, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8208596" lon="5.0909654" />
+      <trkpt lat="50.8206522" lon="5.0902390" />
+      <trkpt lat="50.8206076" lon="5.0901539" />
+      <trkpt lat="50.8205278" lon="5.0900315" />
+      <trkpt lat="50.8204314" lon="5.0899809" />
+      <trkpt lat="50.8203621" lon="5.0899649" />
+      <trkpt lat="50.8201915" lon="5.0900086" />
+      <trkpt lat="50.8201075" lon="5.0899879" />
+      <trkpt lat="50.8200571" lon="5.0899425" />
+      <trkpt lat="50.8200060" lon="5.0898573" />
+      <trkpt lat="50.8197189" lon="5.0893883" />
+      <trkpt lat="50.8196398" lon="5.0892852" />
+      <trkpt lat="50.8193457" lon="5.0890638" />
+      <trkpt lat="50.8192345" lon="5.0889835" />
+      <trkpt lat="50.8188330" lon="5.0887488" />
+      <trkpt lat="50.8187285" lon="5.0886677" />
+      <trkpt lat="50.8186533" lon="5.0885785" />
+      <trkpt lat="50.8185997" lon="5.0884902" />
+      <trkpt lat="50.8185719" lon="5.0883996" />
+      <trkpt lat="50.8185525" lon="5.0883108" />
+      <trkpt lat="50.8185342" lon="5.0880614" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 80</name>
+    <desc>gemeente=Linter, osm_way_id=322846867, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8533358" lon="5.0178865" />
+      <trkpt lat="50.8533703" lon="5.0178120" />
+      <trkpt lat="50.8535210" lon="5.0175893" />
+      <trkpt lat="50.8538391" lon="5.0170622" />
+      <trkpt lat="50.8542362" lon="5.0164111" />
+      <trkpt lat="50.8548339" lon="5.0154508" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keizerrijkweg</name>
+    <desc>gemeente=Linter, osm_way_id=324049868, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8500821" lon="5.0200039" />
+      <trkpt lat="50.8501386" lon="5.0199587" />
+      <trkpt lat="50.8503107" lon="5.0197916" />
+      <trkpt lat="50.8506166" lon="5.0194978" />
+      <trkpt lat="50.8509147" lon="5.0192260" />
+      <trkpt lat="50.8511505" lon="5.0189904" />
+      <trkpt lat="50.8512899" lon="5.0189222" />
+      <trkpt lat="50.8514532" lon="5.0188762" />
+      <trkpt lat="50.8518195" lon="5.0187967" />
+      <trkpt lat="50.8521128" lon="5.0187390" />
+      <trkpt lat="50.8521959" lon="5.0187012" />
+      <trkpt lat="50.8524008" lon="5.0185851" />
+      <trkpt lat="50.8527682" lon="5.0183106" />
+      <trkpt lat="50.8529327" lon="5.0182371" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keizerrijkweg</name>
+    <desc>gemeente=Linter, osm_way_id=324049869, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8479058" lon="5.0159279" />
+      <trkpt lat="50.8482729" lon="5.0165990" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keizerrijkweg</name>
+    <desc>gemeente=Linter, osm_way_id=324049870, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8482729" lon="5.0165990" />
+      <trkpt lat="50.8483992" lon="5.0168232" />
+      <trkpt lat="50.8486870" lon="5.0173224" />
+      <trkpt lat="50.8490197" lon="5.0178798" />
+      <trkpt lat="50.8493324" lon="5.0184159" />
+      <trkpt lat="50.8493798" lon="5.0185058" />
+      <trkpt lat="50.8495447" lon="5.0188185" />
+      <trkpt lat="50.8497569" lon="5.0192683" />
+      <trkpt lat="50.8498984" lon="5.0195875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Viskot</name>
+    <desc>gemeente=Linter, osm_way_id=324049877, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.8497469" lon="5.0594958" />
+      <trkpt lat="50.8491731" lon="5.0599621" />
+      <trkpt lat="50.8484844" lon="5.0605825" />
+      <trkpt lat="50.8478350" lon="5.0611613" />
+      <trkpt lat="50.8477085" lon="5.0612580" />
+      <trkpt lat="50.8474234" lon="5.0614852" />
+      <trkpt lat="50.8472083" lon="5.0616419" />
+      <trkpt lat="50.8468754" lon="5.0618468" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Viskot</name>
+    <desc>gemeente=Linter, osm_way_id=324049878, highway=track, surface=ground, tracktype=grade3, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.8457419" lon="5.0625062" />
+      <trkpt lat="50.8456504" lon="5.0625327" />
+      <trkpt lat="50.8451471" lon="5.0627134" />
+      <trkpt lat="50.8447559" lon="5.0628625" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 324049879</name>
+    <desc>gemeente=Linter, osm_way_id=324049879, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8529000" lon="5.0666967" />
+      <trkpt lat="50.8528753" lon="5.0666440" />
+      <trkpt lat="50.8527976" lon="5.0665017" />
+      <trkpt lat="50.8526790" lon="5.0662442" />
+      <trkpt lat="50.8522984" lon="5.0653929" />
+      <trkpt lat="50.8520919" lon="5.0649657" />
+      <trkpt lat="50.8518069" lon="5.0644143" />
+      <trkpt lat="50.8515563" lon="5.0639417" />
+      <trkpt lat="50.8514377" lon="5.0636993" />
+      <trkpt lat="50.8511814" lon="5.0631389" />
+      <trkpt lat="50.8508811" lon="5.0624524" />
+      <trkpt lat="50.8508368" lon="5.0624059" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Daelsestraet</name>
+    <desc>gemeente=Linter, osm_way_id=324049881, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8458764" lon="5.0180102" />
+      <trkpt lat="50.8461340" lon="5.0186709" />
+      <trkpt lat="50.8465763" lon="5.0198762" />
+      <trkpt lat="50.8470378" lon="5.0210832" />
+      <trkpt lat="50.8475039" lon="5.0223061" />
+      <trkpt lat="50.8478617" lon="5.0232021" />
+      <trkpt lat="50.8483099" lon="5.0242561" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 324049882</name>
+    <desc>gemeente=Linter, osm_way_id=324049882, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8442671" lon="5.0630538" />
+      <trkpt lat="50.8443070" lon="5.0630229" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 324049885</name>
+    <desc>gemeente=Linter, osm_way_id=324049885, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8443070" lon="5.0630229" />
+      <trkpt lat="50.8443976" lon="5.0629689" />
+      <trkpt lat="50.8445631" lon="5.0629134" />
+      <trkpt lat="50.8447559" lon="5.0628625" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Viskotstraat</name>
+    <desc>gemeente=Linter, osm_way_id=324049888, highway=track, surface=cobblestone, tracktype=grade1, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8508368" lon="5.0624059" />
+      <trkpt lat="50.8508348" lon="5.0623195" />
+      <trkpt lat="50.8506631" lon="5.0619058" />
+      <trkpt lat="50.8503762" lon="5.0612302" />
+      <trkpt lat="50.8500988" lon="5.0605637" />
+      <trkpt lat="50.8499736" lon="5.0602528" />
+      <trkpt lat="50.8498425" lon="5.0599214" />
+      <trkpt lat="50.8497622" lon="5.0597002" />
+      <trkpt lat="50.8497402" lon="5.0596105" />
+      <trkpt lat="50.8497469" lon="5.0594958" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 324099129</name>
+    <desc>gemeente=Linter, osm_way_id=324099129, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8402264" lon="5.0622912" />
+      <trkpt lat="50.8403180" lon="5.0625807" />
+      <trkpt lat="50.8405030" lon="5.0629894" />
+      <trkpt lat="50.8405532" lon="5.0630760" />
+      <trkpt lat="50.8405970" lon="5.0631512" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 324099130</name>
+    <desc>gemeente=Linter, osm_way_id=324099130, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8245764" lon="5.0673932" />
+      <trkpt lat="50.8252507" lon="5.0693727" />
+      <trkpt lat="50.8255577" lon="5.0701271" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 324099131</name>
+    <desc>gemeente=Linter, osm_way_id=324099131, highway=path, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8235666" lon="5.0614495" />
+      <trkpt lat="50.8240867" lon="5.0602948" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 324099132</name>
+    <desc>gemeente=Linter, osm_way_id=324099132, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8369450" lon="5.0554544" />
+      <trkpt lat="50.8374633" lon="5.0549984" />
+      <trkpt lat="50.8379801" lon="5.0545106" />
+      <trkpt lat="50.8381797" lon="5.0543245" />
+      <trkpt lat="50.8383726" lon="5.0541808" />
+      <trkpt lat="50.8385961" lon="5.0540239" />
+      <trkpt lat="50.8387630" lon="5.0538961" />
+      <trkpt lat="50.8393686" lon="5.0533384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Getestraat</name>
+    <desc>gemeente=Linter, osm_way_id=356836290, highway=track, surface=gravel, tracktype=grade2, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8112518" lon="5.0826213" />
+      <trkpt lat="50.8111826" lon="5.0825266" />
+      <trkpt lat="50.8110923" lon="5.0824324" />
+      <trkpt lat="50.8109818" lon="5.0823920" />
+      <trkpt lat="50.8106456" lon="5.0823367" />
+      <trkpt lat="50.8103835" lon="5.0822983" />
+      <trkpt lat="50.8101373" lon="5.0822188" />
+      <trkpt lat="50.8099696" lon="5.0821269" />
+      <trkpt lat="50.8098027" lon="5.0820194" />
+      <trkpt lat="50.8097234" lon="5.0819351" />
+      <trkpt lat="50.8096422" lon="5.0818351" />
+      <trkpt lat="50.8095255" lon="5.0817190" />
+      <trkpt lat="50.8092771" lon="5.0815153" />
+      <trkpt lat="50.8092021" lon="5.0814256" />
+      <trkpt lat="50.8091414" lon="5.0812954" />
+      <trkpt lat="50.8090268" lon="5.0809621" />
+      <trkpt lat="50.8089653" lon="5.0808293" />
+      <trkpt lat="50.8088983" lon="5.0807273" />
+      <trkpt lat="50.8087653" lon="5.0805452" />
+      <trkpt lat="50.8085602" lon="5.0803209" />
+      <trkpt lat="50.8083959" lon="5.0802033" />
+      <trkpt lat="50.8081627" lon="5.0800917" />
+      <trkpt lat="50.8080512" lon="5.0799969" />
+      <trkpt lat="50.8079536" lon="5.0798257" />
+      <trkpt lat="50.8078684" lon="5.0795285" />
+      <trkpt lat="50.8078140" lon="5.0794134" />
+      <trkpt lat="50.8077495" lon="5.0793583" />
+      <trkpt lat="50.8075980" lon="5.0793370" />
+      <trkpt lat="50.8074132" lon="5.0793417" />
+      <trkpt lat="50.8073047" lon="5.0793114" />
+      <trkpt lat="50.8072171" lon="5.0792359" />
+      <trkpt lat="50.8071668" lon="5.0791441" />
+      <trkpt lat="50.8071234" lon="5.0790280" />
+      <trkpt lat="50.8070379" lon="5.0786750" />
+      <trkpt lat="50.8069566" lon="5.0784463" />
+      <trkpt lat="50.8067951" lon="5.0781403" />
+      <trkpt lat="50.8067258" lon="5.0779424" />
+      <trkpt lat="50.8066704" lon="5.0776567" />
+      <trkpt lat="50.8065502" lon="5.0771977" />
+      <trkpt lat="50.8065009" lon="5.0770315" />
+      <trkpt lat="50.8063972" lon="5.0767048" />
+      <trkpt lat="50.8062679" lon="5.0763978" />
+      <trkpt lat="50.8062137" lon="5.0762453" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Viskotstraat</name>
+    <desc>gemeente=Linter, osm_way_id=356836295, highway=track, surface=cobblestone, tracktype=grade1, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8501383" lon="5.0591356" />
+      <trkpt lat="50.8497737" lon="5.0594713" />
+      <trkpt lat="50.8497469" lon="5.0594958" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Viskot</name>
+    <desc>gemeente=Linter, osm_way_id=356836296, highway=track, surface=gravel, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8468754" lon="5.0618468" />
+      <trkpt lat="50.8465077" lon="5.0621451" />
+      <trkpt lat="50.8463691" lon="5.0622331" />
+      <trkpt lat="50.8458621" lon="5.0624292" />
+      <trkpt lat="50.8457419" lon="5.0625062" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 356836306</name>
+    <desc>gemeente=Linter, osm_way_id=356836306, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8508368" lon="5.0624059" />
+      <trkpt lat="50.8508194" lon="5.0624771" />
+      <trkpt lat="50.8507455" lon="5.0625802" />
+      <trkpt lat="50.8506249" lon="5.0627139" />
+      <trkpt lat="50.8505155" lon="5.0628196" />
+      <trkpt lat="50.8503395" lon="5.0629597" />
+      <trkpt lat="50.8498233" lon="5.0633265" />
+      <trkpt lat="50.8495821" lon="5.0635251" />
+      <trkpt lat="50.8493168" lon="5.0637518" />
+      <trkpt lat="50.8490844" lon="5.0639606" />
+      <trkpt lat="50.8485192" lon="5.0643936" />
+      <trkpt lat="50.8483745" lon="5.0645222" />
+      <trkpt lat="50.8482225" lon="5.0646623" />
+      <trkpt lat="50.8480689" lon="5.0648177" />
+      <trkpt lat="50.8479909" lon="5.0649132" />
+      <trkpt lat="50.8479692" lon="5.0649743" />
+      <trkpt lat="50.8479644" lon="5.0650444" />
+      <trkpt lat="50.8479974" lon="5.0651348" />
+      <trkpt lat="50.8481131" lon="5.0653474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 356836319</name>
+    <desc>gemeente=Linter, osm_way_id=356836319, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8543582" lon="5.0638266" />
+      <trkpt lat="50.8542297" lon="5.0640897" />
+      <trkpt lat="50.8540515" lon="5.0644213" />
+      <trkpt lat="50.8539067" lon="5.0646560" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 356836331</name>
+    <desc>gemeente=Linter, osm_way_id=356836331, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8558982" lon="5.0608420" />
+      <trkpt lat="50.8558261" lon="5.0609114" />
+      <trkpt lat="50.8557153" lon="5.0610469" />
+      <trkpt lat="50.8555001" lon="5.0613551" />
+      <trkpt lat="50.8553645" lon="5.0616213" />
+      <trkpt lat="50.8552266" lon="5.0619037" />
+      <trkpt lat="50.8550440" lon="5.0623098" />
+      <trkpt lat="50.8548363" lon="5.0627904" />
+      <trkpt lat="50.8545697" lon="5.0633613" />
+      <trkpt lat="50.8543582" lon="5.0638266" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 70</name>
+    <desc>gemeente=Linter, osm_way_id=356836332, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8497737" lon="5.0594713" />
+      <trkpt lat="50.8495194" lon="5.0587840" />
+      <trkpt lat="50.8494695" lon="5.0586783" />
+      <trkpt lat="50.8493747" lon="5.0585090" />
+      <trkpt lat="50.8492114" lon="5.0582721" />
+      <trkpt lat="50.8489566" lon="5.0579028" />
+      <trkpt lat="50.8486583" lon="5.0574265" />
+      <trkpt lat="50.8484798" lon="5.0571527" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=361263576, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8371948" lon="5.0402741" />
+      <trkpt lat="50.8373885" lon="5.0405301" />
+      <trkpt lat="50.8374793" lon="5.0406752" />
+      <trkpt lat="50.8375483" lon="5.0407968" />
+      <trkpt lat="50.8376585" lon="5.0410336" />
+      <trkpt lat="50.8376964" lon="5.0410842" />
+      <trkpt lat="50.8377805" lon="5.0412789" />
+      <trkpt lat="50.8378659" lon="5.0414539" />
+      <trkpt lat="50.8379194" lon="5.0415619" />
+      <trkpt lat="50.8379816" lon="5.0416475" />
+      <trkpt lat="50.8382700" lon="5.0422304" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Roelkauterweg</name>
+    <desc>gemeente=Linter, osm_way_id=361264254, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8459599" lon="5.0432264" />
+      <trkpt lat="50.8465811" lon="5.0426293" />
+      <trkpt lat="50.8471372" lon="5.0420915" />
+      <trkpt lat="50.8480940" lon="5.0411317" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 372729951</name>
+    <desc>gemeente=Linter, osm_way_id=372729951, highway=unclassified, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8193049" lon="5.0128884" />
+      <trkpt lat="50.8193956" lon="5.0128138" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Getestraat</name>
+    <desc>gemeente=Linter, osm_way_id=372752477, highway=unclassified, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8062137" lon="5.0762453" />
+      <trkpt lat="50.8061695" lon="5.0760395" />
+      <trkpt lat="50.8061568" lon="5.0757970" />
+      <trkpt lat="50.8061144" lon="5.0753817" />
+      <trkpt lat="50.8060724" lon="5.0750761" />
+      <trkpt lat="50.8060049" lon="5.0747455" />
+      <trkpt lat="50.8059888" lon="5.0746718" />
+      <trkpt lat="50.8058878" lon="5.0743973" />
+      <trkpt lat="50.8058247" lon="5.0742286" />
+      <trkpt lat="50.8057753" lon="5.0738981" />
+      <trkpt lat="50.8057547" lon="5.0737567" />
+      <trkpt lat="50.8057124" lon="5.0736105" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Negenbunderweg</name>
+    <desc>gemeente=Linter, osm_way_id=372756854, highway=track, surface=cobblestone, tracktype=grade1, smoothness=very_bad, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8081708" lon="5.0347734" />
+      <trkpt lat="50.8078687" lon="5.0342086" />
+      <trkpt lat="50.8073145" lon="5.0331196" />
+      <trkpt lat="50.8069975" lon="5.0324973" />
+      <trkpt lat="50.8066311" lon="5.0317906" />
+      <trkpt lat="50.8063992" lon="5.0313373" />
+      <trkpt lat="50.8061486" lon="5.0308861" />
+      <trkpt lat="50.8056415" lon="5.0301008" />
+      <trkpt lat="50.8050876" lon="5.0292908" />
+      <trkpt lat="50.8046664" lon="5.0287127" />
+      <trkpt lat="50.8045454" lon="5.0285660" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Negenbunderweg</name>
+    <desc>gemeente=Linter, osm_way_id=373175671, highway=track, surface=cobblestone, tracktype=grade1, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8045454" lon="5.0285660" />
+      <trkpt lat="50.8044955" lon="5.0284760" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 377594614</name>
+    <desc>gemeente=Linter, osm_way_id=377594614, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8466738" lon="5.0094124" />
+      <trkpt lat="50.8466338" lon="5.0092857" />
+      <trkpt lat="50.8453975" lon="5.0068521" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 377628345</name>
+    <desc>gemeente=Linter, osm_way_id=377628345, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8475386" lon="5.0154492" />
+      <trkpt lat="50.8472887" lon="5.0149372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 80</name>
+    <desc>gemeente=Linter, osm_way_id=377633675, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8548339" lon="5.0154508" />
+      <trkpt lat="50.8549200" lon="5.0153075" />
+      <trkpt lat="50.8551641" lon="5.0148950" />
+      <trkpt lat="50.8553748" lon="5.0145518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 378328071</name>
+    <desc>gemeente=Linter, osm_way_id=378328071, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8291518" lon="5.0313736" />
+      <trkpt lat="50.8286452" lon="5.0304498" />
+      <trkpt lat="50.8285103" lon="5.0303574" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 378328072</name>
+    <desc>gemeente=Linter, osm_way_id=378328072, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8307134" lon="5.0356546" />
+      <trkpt lat="50.8306234" lon="5.0353957" />
+      <trkpt lat="50.8305168" lon="5.0350973" />
+      <trkpt lat="50.8304623" lon="5.0349363" />
+      <trkpt lat="50.8304351" lon="5.0347918" />
+      <trkpt lat="50.8304220" lon="5.0345905" />
+      <trkpt lat="50.8304374" lon="5.0344827" />
+      <trkpt lat="50.8303427" lon="5.0341500" />
+      <trkpt lat="50.8302717" lon="5.0339049" />
+      <trkpt lat="50.8301911" lon="5.0337509" />
+      <trkpt lat="50.8301133" lon="5.0336130" />
+      <trkpt lat="50.8300597" lon="5.0335319" />
+      <trkpt lat="50.8300230" lon="5.0333992" />
+      <trkpt lat="50.8299898" lon="5.0332998" />
+      <trkpt lat="50.8299398" lon="5.0332102" />
+      <trkpt lat="50.8299105" lon="5.0331825" />
+      <trkpt lat="50.8296369" lon="5.0333448" />
+      <trkpt lat="50.8295315" lon="5.0334194" />
+      <trkpt lat="50.8294771" lon="5.0334383" />
+      <trkpt lat="50.8293930" lon="5.0334359" />
+      <trkpt lat="50.8293243" lon="5.0333294" />
+      <trkpt lat="50.8292592" lon="5.0331802" />
+      <trkpt lat="50.8291431" lon="5.0328462" />
+      <trkpt lat="50.8290579" lon="5.0326354" />
+      <trkpt lat="50.8288814" lon="5.0321878" />
+      <trkpt lat="50.8287664" lon="5.0318682" />
+      <trkpt lat="50.8287509" lon="5.0318027" />
+      <trkpt lat="50.8287489" lon="5.0317276" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 378328073</name>
+    <desc>gemeente=Linter, osm_way_id=378328073, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8357745" lon="5.0459566" />
+      <trkpt lat="50.8353942" lon="5.0464146" />
+      <trkpt lat="50.8345805" lon="5.0473971" />
+      <trkpt lat="50.8345713" lon="5.0474651" />
+      <trkpt lat="50.8345837" lon="5.0475259" />
+      <trkpt lat="50.8346079" lon="5.0475751" />
+      <trkpt lat="50.8346295" lon="5.0476318" />
+      <trkpt lat="50.8346245" lon="5.0476698" />
+      <trkpt lat="50.8346138" lon="5.0477040" />
+      <trkpt lat="50.8345958" lon="5.0477382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getedijk</name>
+    <desc>gemeente=Linter, osm_way_id=378356525, highway=track, surface=compacted, tracktype=grade2, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.8309850" lon="5.0279888" />
+      <trkpt lat="50.8310308" lon="5.0281707" />
+      <trkpt lat="50.8310491" lon="5.0283227" />
+      <trkpt lat="50.8310556" lon="5.0284976" />
+      <trkpt lat="50.8310626" lon="5.0286662" />
+      <trkpt lat="50.8310744" lon="5.0288692" />
+      <trkpt lat="50.8310902" lon="5.0290244" />
+      <trkpt lat="50.8311416" lon="5.0292804" />
+      <trkpt lat="50.8311700" lon="5.0294165" />
+      <trkpt lat="50.8312061" lon="5.0295331" />
+      <trkpt lat="50.8312881" lon="5.0297159" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getedijk</name>
+    <desc>gemeente=Linter, osm_way_id=378356526, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8356109" lon="5.0427913" />
+      <trkpt lat="50.8357188" lon="5.0430055" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getedijk</name>
+    <desc>gemeente=Linter, osm_way_id=378356527, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8357188" lon="5.0430055" />
+      <trkpt lat="50.8358151" lon="5.0431987" />
+      <trkpt lat="50.8358917" lon="5.0433810" />
+      <trkpt lat="50.8359574" lon="5.0434971" />
+      <trkpt lat="50.8360453" lon="5.0436227" />
+      <trkpt lat="50.8361556" lon="5.0437257" />
+      <trkpt lat="50.8362666" lon="5.0437801" />
+      <trkpt lat="50.8364169" lon="5.0438408" />
+      <trkpt lat="50.8365805" lon="5.0438865" />
+      <trkpt lat="50.8368641" lon="5.0439763" />
+      <trkpt lat="50.8370452" lon="5.0440287" />
+      <trkpt lat="50.8371465" lon="5.0441122" />
+      <trkpt lat="50.8372264" lon="5.0442114" />
+      <trkpt lat="50.8374828" lon="5.0445097" />
+      <trkpt lat="50.8376521" lon="5.0447029" />
+      <trkpt lat="50.8377902" lon="5.0448480" />
+      <trkpt lat="50.8379675" lon="5.0450123" />
+      <trkpt lat="50.8381434" lon="5.0451547" />
+      <trkpt lat="50.8383264" lon="5.0453225" />
+      <trkpt lat="50.8385720" lon="5.0455593" />
+      <trkpt lat="50.8388839" lon="5.0458642" />
+      <trkpt lat="50.8389644" lon="5.0459508" />
+      <trkpt lat="50.8391022" lon="5.0460697" />
+      <trkpt lat="50.8392292" lon="5.0461917" />
+      <trkpt lat="50.8395026" lon="5.0464193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hokstraat</name>
+    <desc>gemeente=Linter, osm_way_id=378356528, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8377077" lon="5.0500999" />
+      <trkpt lat="50.8371746" lon="5.0505707" />
+      <trkpt lat="50.8371134" lon="5.0505950" />
+      <trkpt lat="50.8370622" lon="5.0505564" />
+      <trkpt lat="50.8366597" lon="5.0501196" />
+      <trkpt lat="50.8363303" lon="5.0497417" />
+      <trkpt lat="50.8358609" lon="5.0492518" />
+      <trkpt lat="50.8354156" lon="5.0487791" />
+      <trkpt lat="50.8349438" lon="5.0481727" />
+      <trkpt lat="50.8345958" lon="5.0477382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hokstraat</name>
+    <desc>gemeente=Linter, osm_way_id=378356529, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8345958" lon="5.0477382" />
+      <trkpt lat="50.8345570" lon="5.0476897" />
+      <trkpt lat="50.8343004" lon="5.0474217" />
+      <trkpt lat="50.8338126" lon="5.0469518" />
+      <trkpt lat="50.8336299" lon="5.0467403" />
+      <trkpt lat="50.8332580" lon="5.0461810" />
+      <trkpt lat="50.8328904" lon="5.0456561" />
+      <trkpt lat="50.8326073" lon="5.0452814" />
+      <trkpt lat="50.8324473" lon="5.0450439" />
+      <trkpt lat="50.8319704" lon="5.0443345" />
+      <trkpt lat="50.8318828" lon="5.0441438" />
+      <trkpt lat="50.8315195" lon="5.0432379" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hokstraat</name>
+    <desc>gemeente=Linter, osm_way_id=378356530, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8397115" lon="5.0466604" />
+      <trkpt lat="50.8396438" lon="5.0467773" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 378356533</name>
+    <desc>gemeente=Linter, osm_way_id=378356533, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8357745" lon="5.0459566" />
+      <trkpt lat="50.8360724" lon="5.0462344" />
+      <trkpt lat="50.8361026" lon="5.0462418" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 378358143</name>
+    <desc>gemeente=Linter, osm_way_id=378358143, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8273504" lon="5.0487460" />
+      <trkpt lat="50.8274023" lon="5.0489553" />
+      <trkpt lat="50.8274307" lon="5.0490499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379062953</name>
+    <desc>gemeente=Linter, osm_way_id=379062953, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8538365" lon="5.0467179" />
+      <trkpt lat="50.8559361" lon="5.0445769" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379062954</name>
+    <desc>gemeente=Linter, osm_way_id=379062954, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8555122" lon="5.0518096" />
+      <trkpt lat="50.8556164" lon="5.0520708" />
+      <trkpt lat="50.8547099" lon="5.0530930" />
+      <trkpt lat="50.8557202" lon="5.0551962" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379062956</name>
+    <desc>gemeente=Linter, osm_way_id=379062956, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8534312" lon="5.0471437" />
+      <trkpt lat="50.8536709" lon="5.0477618" />
+      <trkpt lat="50.8539157" lon="5.0483567" />
+      <trkpt lat="50.8543256" lon="5.0493230" />
+      <trkpt lat="50.8546842" lon="5.0502394" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkweg</name>
+    <desc>gemeente=Linter, osm_way_id=379064954, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8449746" lon="5.0439475" />
+      <trkpt lat="50.8449037" lon="5.0438364" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379064955</name>
+    <desc>gemeente=Linter, osm_way_id=379064955, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8546842" lon="5.0502394" />
+      <trkpt lat="50.8549036" lon="5.0507444" />
+      <trkpt lat="50.8551201" lon="5.0512187" />
+      <trkpt lat="50.8553837" lon="5.0518186" />
+      <trkpt lat="50.8554183" lon="5.0518468" />
+      <trkpt lat="50.8554573" lon="5.0518475" />
+      <trkpt lat="50.8554771" lon="5.0518379" />
+      <trkpt lat="50.8555122" lon="5.0518096" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 379064956</name>
+    <desc>gemeente=Linter, osm_way_id=379064956, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8512080" lon="5.0495016" />
+      <trkpt lat="50.8513141" lon="5.0493954" />
+      <trkpt lat="50.8516777" lon="5.0490042" />
+      <trkpt lat="50.8521234" lon="5.0485354" />
+      <trkpt lat="50.8526136" lon="5.0479953" />
+      <trkpt lat="50.8530419" lon="5.0475487" />
+      <trkpt lat="50.8533668" lon="5.0472071" />
+      <trkpt lat="50.8534312" lon="5.0471437" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380220544</name>
+    <desc>gemeente=Linter, osm_way_id=380220544, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8570513" lon="5.0256433" />
+      <trkpt lat="50.8567687" lon="5.0252127" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380220546</name>
+    <desc>gemeente=Linter, osm_way_id=380220546, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8567687" lon="5.0252127" />
+      <trkpt lat="50.8564666" lon="5.0247440" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380220547</name>
+    <desc>gemeente=Linter, osm_way_id=380220547, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8575989" lon="5.0259583" />
+      <trkpt lat="50.8572048" lon="5.0253567" />
+      <trkpt lat="50.8570513" lon="5.0256433" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380220548</name>
+    <desc>gemeente=Linter, osm_way_id=380220548, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8564666" lon="5.0247440" />
+      <trkpt lat="50.8558980" lon="5.0236330" />
+      <trkpt lat="50.8558079" lon="5.0235887" />
+      <trkpt lat="50.8557325" lon="5.0236248" />
+      <trkpt lat="50.8554860" lon="5.0239277" />
+      <trkpt lat="50.8554336" lon="5.0239505" />
+      <trkpt lat="50.8553924" lon="5.0239411" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 380220549</name>
+    <desc>gemeente=Linter, osm_way_id=380220549, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8553687" lon="5.0290406" />
+      <trkpt lat="50.8562274" lon="5.0279591" />
+      <trkpt lat="50.8567321" lon="5.0273151" />
+      <trkpt lat="50.8570766" lon="5.0267819" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 28</name>
+    <desc>gemeente=Linter, osm_way_id=383610804, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8030835" lon="5.0600686" />
+      <trkpt lat="50.8030157" lon="5.0601120" />
+      <trkpt lat="50.8025416" lon="5.0607767" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 420069744</name>
+    <desc>gemeente=Linter, osm_way_id=420069744, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8315195" lon="5.0432379" />
+      <trkpt lat="50.8314336" lon="5.0432879" />
+      <trkpt lat="50.8311219" lon="5.0434931" />
+      <trkpt lat="50.8308982" lon="5.0435668" />
+      <trkpt lat="50.8306822" lon="5.0437452" />
+      <trkpt lat="50.8305132" lon="5.0439215" />
+      <trkpt lat="50.8304518" lon="5.0440952" />
+      <trkpt lat="50.8303781" lon="5.0441314" />
+      <trkpt lat="50.8303332" lon="5.0441596" />
+      <trkpt lat="50.8303332" lon="5.0442524" />
+      <trkpt lat="50.8303869" lon="5.0444828" />
+      <trkpt lat="50.8304460" lon="5.0447725" />
+      <trkpt lat="50.8304704" lon="5.0449104" />
+      <trkpt lat="50.8304772" lon="5.0450461" />
+      <trkpt lat="50.8304273" lon="5.0451681" />
+      <trkpt lat="50.8303191" lon="5.0452449" />
+      <trkpt lat="50.8301024" lon="5.0454039" />
+      <trkpt lat="50.8298719" lon="5.0455972" />
+      <trkpt lat="50.8297553" lon="5.0457074" />
+      <trkpt lat="50.8296459" lon="5.0458395" />
+      <trkpt lat="50.8296293" lon="5.0458963" />
+      <trkpt lat="50.8296327" lon="5.0459426" />
+      <trkpt lat="50.8297305" lon="5.0461230" />
+      <trkpt lat="50.8298432" lon="5.0462894" />
+      <trkpt lat="50.8300367" lon="5.0465834" />
+      <trkpt lat="50.8300441" lon="5.0466423" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 34</name>
+    <desc>gemeente=Linter, osm_way_id=426438212, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8038357" lon="5.0626858" />
+      <trkpt lat="50.8039630" lon="5.0624397" />
+      <trkpt lat="50.8041087" lon="5.0623064" />
+      <trkpt lat="50.8041541" lon="5.0622927" />
+      <trkpt lat="50.8042003" lon="5.0623184" />
+      <trkpt lat="50.8042650" lon="5.0623576" />
+      <trkpt lat="50.8043153" lon="5.0624584" />
+      <trkpt lat="50.8044261" lon="5.0626909" />
+      <trkpt lat="50.8044262" lon="5.0627379" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 70</name>
+    <desc>gemeente=Linter, osm_way_id=440467765, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8484798" lon="5.0571527" />
+      <trkpt lat="50.8484634" lon="5.0571113" />
+      <trkpt lat="50.8483023" lon="5.0568495" />
+      <trkpt lat="50.8482334" lon="5.0569104" />
+      <trkpt lat="50.8478095" lon="5.0559102" />
+      <trkpt lat="50.8475816" lon="5.0553962" />
+      <trkpt lat="50.8475223" lon="5.0551479" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 440469500</name>
+    <desc>gemeente=Linter, osm_way_id=440469500, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8299939" lon="5.0467075" />
+      <trkpt lat="50.8300441" lon="5.0466423" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 440469501</name>
+    <desc>gemeente=Linter, osm_way_id=440469501, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8286735" lon="5.0477063" />
+      <trkpt lat="50.8288474" lon="5.0475754" />
+      <trkpt lat="50.8290426" lon="5.0474215" />
+      <trkpt lat="50.8292577" lon="5.0472549" />
+      <trkpt lat="50.8296753" lon="5.0469387" />
+      <trkpt lat="50.8299651" lon="5.0467424" />
+      <trkpt lat="50.8299939" lon="5.0467075" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 446592490</name>
+    <desc>gemeente=Linter, osm_way_id=446592490, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8189925" lon="5.0219589" />
+      <trkpt lat="50.8182846" lon="5.0227584" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 446592492</name>
+    <desc>gemeente=Linter, osm_way_id=446592492, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8178185" lon="5.0147364" />
+      <trkpt lat="50.8182910" lon="5.0154471" />
+      <trkpt lat="50.8183851" lon="5.0156735" />
+      <trkpt lat="50.8188884" lon="5.0168612" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 509595785</name>
+    <desc>gemeente=Linter, osm_way_id=509595785, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8459513" lon="5.0465491" />
+      <trkpt lat="50.8453253" lon="5.0470767" />
+      <trkpt lat="50.8452411" lon="5.0470421" />
+      <trkpt lat="50.8450374" lon="5.0464420" />
+      <trkpt lat="50.8447945" lon="5.0466890" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keizerrijkweg</name>
+    <desc>gemeente=Linter, osm_way_id=509595786, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8498984" lon="5.0195875" />
+      <trkpt lat="50.8500821" lon="5.0200039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 511858348</name>
+    <desc>gemeente=Linter, osm_way_id=511858348, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7984519" lon="5.0462403" />
+      <trkpt lat="50.7985178" lon="5.0461766" />
+      <trkpt lat="50.7986023" lon="5.0460961" />
+      <trkpt lat="50.7991940" lon="5.0456251" />
+      <trkpt lat="50.7998064" lon="5.0451413" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>3e Regt. Lansiersstraat</name>
+    <desc>gemeente=Linter, osm_way_id=536913004, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8033586" lon="5.0628262" />
+      <trkpt lat="50.8034264" lon="5.0628118" />
+      <trkpt lat="50.8034906" lon="5.0627905" />
+      <trkpt lat="50.8038357" lon="5.0626858" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Getestraat</name>
+    <desc>gemeente=Linter, osm_way_id=536913006, highway=unclassified, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8185342" lon="5.0880614" />
+      <trkpt lat="50.8185509" lon="5.0879380" />
+      <trkpt lat="50.8185729" lon="5.0878397" />
+      <trkpt lat="50.8186455" lon="5.0877110" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 68</name>
+    <desc>gemeente=Linter, osm_way_id=554645073, highway=path, surface=paving_stones</desc>
+    <trkseg>
+      <trkpt lat="50.8398912" lon="5.0187453" />
+      <trkpt lat="50.8399000" lon="5.0192256" />
+      <trkpt lat="50.8399198" lon="5.0193524" />
+      <trkpt lat="50.8399676" lon="5.0195760" />
+      <trkpt lat="50.8400439" lon="5.0199244" />
+      <trkpt lat="50.8400854" lon="5.0201105" />
+      <trkpt lat="50.8402026" lon="5.0204664" />
+      <trkpt lat="50.8403515" lon="5.0209345" />
+      <trkpt lat="50.8404522" lon="5.0212461" />
+      <trkpt lat="50.8405152" lon="5.0214408" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grote Steenweg</name>
+    <desc>gemeente=Linter, osm_way_id=554645074, highway=service, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8394112" lon="5.0191568" />
+      <trkpt lat="50.8391739" lon="5.0193524" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Daelsestraat</name>
+    <desc>gemeente=Linter, osm_way_id=554645076, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8446368" lon="5.0113943" />
+      <trkpt lat="50.8452833" lon="5.0131180" />
+      <trkpt lat="50.8444229" lon="5.0138560" />
+      <trkpt lat="50.8434914" lon="5.0146526" />
+      <trkpt lat="50.8416186" lon="5.0158972" />
+      <trkpt lat="50.8413108" lon="5.0162961" />
+      <trkpt lat="50.8411181" lon="5.0165684" />
+      <trkpt lat="50.8410796" lon="5.0166008" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 81</name>
+    <desc>gemeente=Linter, osm_way_id=554645077, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8526742" lon="5.0157919" />
+      <trkpt lat="50.8524124" lon="5.0159222" />
+      <trkpt lat="50.8518935" lon="5.0161512" />
+      <trkpt lat="50.8515571" lon="5.0162600" />
+      <trkpt lat="50.8511377" lon="5.0166353" />
+      <trkpt lat="50.8508187" lon="5.0169813" />
+      <trkpt lat="50.8504167" lon="5.0174101" />
+      <trkpt lat="50.8496773" lon="5.0181914" />
+      <trkpt lat="50.8493798" lon="5.0185058" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563460576</name>
+    <desc>gemeente=Linter, osm_way_id=563460576, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8465433" lon="5.0576538" />
+      <trkpt lat="50.8459590" lon="5.0568411" />
+      <trkpt lat="50.8457744" lon="5.0565568" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563460577</name>
+    <desc>gemeente=Linter, osm_way_id=563460577, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8455920" lon="5.0561835" />
+      <trkpt lat="50.8456101" lon="5.0562537" />
+      <trkpt lat="50.8456813" lon="5.0564119" />
+      <trkpt lat="50.8457744" lon="5.0565568" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563460578</name>
+    <desc>gemeente=Linter, osm_way_id=563460578, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8458119" lon="5.0548242" />
+      <trkpt lat="50.8462004" lon="5.0557468" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563460731</name>
+    <desc>gemeente=Linter, osm_way_id=563460731, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8559361" lon="5.0445769" />
+      <trkpt lat="50.8572724" lon="5.0432396" />
+      <trkpt lat="50.8573502" lon="5.0432986" />
+      <trkpt lat="50.8576923" lon="5.0444090" />
+      <trkpt lat="50.8580614" lon="5.0456804" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563460732</name>
+    <desc>gemeente=Linter, osm_way_id=563460732, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8583560" lon="5.0465816" />
+      <trkpt lat="50.8582849" lon="5.0462598" />
+      <trkpt lat="50.8581968" lon="5.0462383" />
+      <trkpt lat="50.8581562" lon="5.0460720" />
+      <trkpt lat="50.8580614" lon="5.0456804" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563460745</name>
+    <desc>gemeente=Linter, osm_way_id=563460745, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8572927" lon="5.0465870" />
+      <trkpt lat="50.8579598" lon="5.0457609" />
+      <trkpt lat="50.8580614" lon="5.0456804" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563469639</name>
+    <desc>gemeente=Linter, osm_way_id=563469639, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8545700" lon="5.0433201" />
+      <trkpt lat="50.8530234" lon="5.0449331" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563469645</name>
+    <desc>gemeente=Linter, osm_way_id=563469645, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8512816" lon="5.0403535" />
+      <trkpt lat="50.8515153" lon="5.0408497" />
+      <trkpt lat="50.8519311" lon="5.0417147" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563469675</name>
+    <desc>gemeente=Linter, osm_way_id=563469675, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8474069" lon="5.0349153" />
+      <trkpt lat="50.8477385" lon="5.0356139" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563469704</name>
+    <desc>gemeente=Linter, osm_way_id=563469704, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8452884" lon="5.0445302" />
+      <trkpt lat="50.8454315" lon="5.0443862" />
+      <trkpt lat="50.8455940" lon="5.0443970" />
+      <trkpt lat="50.8456142" lon="5.0443864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563487324</name>
+    <desc>gemeente=Linter, osm_way_id=563487324, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8388997" lon="5.0161198" />
+      <trkpt lat="50.8388794" lon="5.0161841" />
+      <trkpt lat="50.8384288" lon="5.0169030" />
+      <trkpt lat="50.8383712" lon="5.0169888" />
+      <trkpt lat="50.8380504" lon="5.0173196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563487512</name>
+    <desc>gemeente=Linter, osm_way_id=563487512, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8380460" lon="5.0300431" />
+      <trkpt lat="50.8391859" lon="5.0289541" />
+      <trkpt lat="50.8392486" lon="5.0289166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Houtekruisweg</name>
+    <desc>gemeente=Linter, osm_way_id=563487513, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8380696" lon="5.0237505" />
+      <trkpt lat="50.8382086" lon="5.0244534" />
+      <trkpt lat="50.8383069" lon="5.0248906" />
+      <trkpt lat="50.8386846" lon="5.0269116" />
+      <trkpt lat="50.8387608" lon="5.0271732" />
+      <trkpt lat="50.8392486" lon="5.0289166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563487701</name>
+    <desc>gemeente=Linter, osm_way_id=563487701, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8351342" lon="5.0369713" />
+      <trkpt lat="50.8351105" lon="5.0367540" />
+      <trkpt lat="50.8350918" lon="5.0365099" />
+      <trkpt lat="50.8350596" lon="5.0362846" />
+      <trkpt lat="50.8350054" lon="5.0359842" />
+      <trkpt lat="50.8349411" lon="5.0356570" />
+      <trkpt lat="50.8347090" lon="5.0348577" />
+      <trkpt lat="50.8344261" lon="5.0339779" />
+      <trkpt lat="50.8341872" lon="5.0331759" />
+      <trkpt lat="50.8340975" lon="5.0328085" />
+      <trkpt lat="50.8339399" lon="5.0325644" />
+      <trkpt lat="50.8336994" lon="5.0317463" />
+      <trkpt lat="50.8337112" lon="5.0315425" />
+      <trkpt lat="50.8336646" lon="5.0313534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563487702</name>
+    <desc>gemeente=Linter, osm_way_id=563487702, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8328315" lon="5.0273182" />
+      <trkpt lat="50.8328820" lon="5.0274990" />
+      <trkpt lat="50.8328939" lon="5.0276184" />
+      <trkpt lat="50.8328922" lon="5.0277404" />
+      <trkpt lat="50.8328583" lon="5.0279604" />
+      <trkpt lat="50.8328515" lon="5.0281106" />
+      <trkpt lat="50.8328583" lon="5.0281830" />
+      <trkpt lat="50.8328862" lon="5.0285800" />
+      <trkpt lat="50.8329099" lon="5.0287664" />
+      <trkpt lat="50.8329455" lon="5.0288174" />
+      <trkpt lat="50.8330057" lon="5.0288777" />
+      <trkpt lat="50.8330870" lon="5.0289743" />
+      <trkpt lat="50.8331674" lon="5.0291030" />
+      <trkpt lat="50.8332318" lon="5.0292572" />
+      <trkpt lat="50.8332462" lon="5.0293230" />
+      <trkpt lat="50.8332725" lon="5.0294611" />
+      <trkpt lat="50.8332945" lon="5.0296502" />
+      <trkpt lat="50.8333343" lon="5.0297816" />
+      <trkpt lat="50.8334080" lon="5.0300217" />
+      <trkpt lat="50.8334224" lon="5.0301236" />
+      <trkpt lat="50.8334376" lon="5.0303127" />
+      <trkpt lat="50.8334622" lon="5.0305796" />
+      <trkpt lat="50.8335029" lon="5.0306949" />
+      <trkpt lat="50.8335444" lon="5.0307915" />
+      <trkpt lat="50.8336045" lon="5.0311428" />
+      <trkpt lat="50.8336646" lon="5.0313534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563487703</name>
+    <desc>gemeente=Linter, osm_way_id=563487703, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8357626" lon="5.0377947" />
+      <trkpt lat="50.8357762" lon="5.0376660" />
+      <trkpt lat="50.8358016" lon="5.0375909" />
+      <trkpt lat="50.8360794" lon="5.0374165" />
+      <trkpt lat="50.8366706" lon="5.0370115" />
+      <trkpt lat="50.8368942" lon="5.0369042" />
+      <trkpt lat="50.8370907" lon="5.0368881" />
+      <trkpt lat="50.8373295" lon="5.0368103" />
+      <trkpt lat="50.8377750" lon="5.0365877" />
+      <trkpt lat="50.8379556" lon="5.0364824" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563487717</name>
+    <desc>gemeente=Linter, osm_way_id=563487717, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8361539" lon="5.0348121" />
+      <trkpt lat="50.8369694" lon="5.0342211" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563487817</name>
+    <desc>gemeente=Linter, osm_way_id=563487817, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8303451" lon="5.0256872" />
+      <trkpt lat="50.8305094" lon="5.0259393" />
+      <trkpt lat="50.8307924" lon="5.0263578" />
+      <trkpt lat="50.8308415" lon="5.0264463" />
+      <trkpt lat="50.8308974" lon="5.0266099" />
+      <trkpt lat="50.8309126" lon="5.0268084" />
+      <trkpt lat="50.8308669" lon="5.0272402" />
+      <trkpt lat="50.8309109" lon="5.0274065" />
+      <trkpt lat="50.8310606" lon="5.0275969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664850482</name>
+    <desc>gemeente=Linter, osm_way_id=664850482, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8401354" lon="5.0460339" />
+      <trkpt lat="50.8401355" lon="5.0460190" />
+      <trkpt lat="50.8401514" lon="5.0459943" />
+      <trkpt lat="50.8402775" lon="5.0458892" />
+      <trkpt lat="50.8403590" lon="5.0458003" />
+      <trkpt lat="50.8403700" lon="5.0457849" />
+      <trkpt lat="50.8403657" lon="5.0457483" />
+      <trkpt lat="50.8403133" lon="5.0454939" />
+      <trkpt lat="50.8402921" lon="5.0453763" />
+      <trkpt lat="50.8402654" lon="5.0452658" />
+      <trkpt lat="50.8403053" lon="5.0451779" />
+      <trkpt lat="50.8403303" lon="5.0450916" />
+      <trkpt lat="50.8403396" lon="5.0450211" />
+      <trkpt lat="50.8403345" lon="5.0448818" />
+      <trkpt lat="50.8403351" lon="5.0448091" />
+      <trkpt lat="50.8403329" lon="5.0447103" />
+      <trkpt lat="50.8403192" lon="5.0446381" />
+      <trkpt lat="50.8402641" lon="5.0445062" />
+      <trkpt lat="50.8402382" lon="5.0444627" />
+      <trkpt lat="50.8402158" lon="5.0443910" />
+      <trkpt lat="50.8402082" lon="5.0442179" />
+      <trkpt lat="50.8402004" lon="5.0441021" />
+      <trkpt lat="50.8401252" lon="5.0438049" />
+      <trkpt lat="50.8400485" lon="5.0435434" />
+      <trkpt lat="50.8400294" lon="5.0434277" />
+      <trkpt lat="50.8400193" lon="5.0433576" />
+      <trkpt lat="50.8398626" lon="5.0429311" />
+      <trkpt lat="50.8394241" lon="5.0414476" />
+      <trkpt lat="50.8392310" lon="5.0407844" />
+      <trkpt lat="50.8391927" lon="5.0406530" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Golden Geet</name>
+    <desc>gemeente=Linter, osm_way_id=664850483, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8404151" lon="5.0553622" />
+      <trkpt lat="50.8402962" lon="5.0554897" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Avonturenpad</name>
+    <desc>gemeente=Linter, osm_way_id=664850484, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8428944" lon="5.0532814" />
+      <trkpt lat="50.8428766" lon="5.0532962" />
+      <trkpt lat="50.8425989" lon="5.0535272" />
+      <trkpt lat="50.8422049" lon="5.0538213" />
+      <trkpt lat="50.8420505" lon="5.0538353" />
+      <trkpt lat="50.8418333" lon="5.0540167" />
+      <trkpt lat="50.8413641" lon="5.0544810" />
+      <trkpt lat="50.8408505" lon="5.0549507" />
+      <trkpt lat="50.8404390" lon="5.0553401" />
+      <trkpt lat="50.8404151" lon="5.0553622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 664850485</name>
+    <desc>gemeente=Linter, osm_way_id=664850485, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8422827" lon="5.0503223" />
+      <trkpt lat="50.8422458" lon="5.0507905" />
+      <trkpt lat="50.8424620" lon="5.0514547" />
+      <trkpt lat="50.8425573" lon="5.0517783" />
+      <trkpt lat="50.8425214" lon="5.0519583" />
+      <trkpt lat="50.8425845" lon="5.0523962" />
+      <trkpt lat="50.8426944" lon="5.0527505" />
+      <trkpt lat="50.8428944" lon="5.0532814" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Avonturenpad</name>
+    <desc>gemeente=Linter, osm_way_id=664850486, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8402803" lon="5.0555014" />
+      <trkpt lat="50.8401844" lon="5.0550742" />
+      <trkpt lat="50.8401514" lon="5.0549703" />
+      <trkpt lat="50.8400290" lon="5.0547417" />
+      <trkpt lat="50.8399589" lon="5.0546274" />
+      <trkpt lat="50.8398843" lon="5.0545340" />
+      <trkpt lat="50.8398212" lon="5.0544092" />
+      <trkpt lat="50.8397762" lon="5.0542874" />
+      <trkpt lat="50.8397216" lon="5.0540427" />
+      <trkpt lat="50.8396692" lon="5.0538092" />
+      <trkpt lat="50.8396362" lon="5.0536757" />
+      <trkpt lat="50.8395845" lon="5.0535521" />
+      <trkpt lat="50.8394773" lon="5.0533857" />
+      <trkpt lat="50.8394239" lon="5.0532748" />
+      <trkpt lat="50.8393803" lon="5.0530813" />
+      <trkpt lat="50.8393311" lon="5.0528414" />
+      <trkpt lat="50.8393159" lon="5.0526915" />
+      <trkpt lat="50.8393338" lon="5.0524829" />
+      <trkpt lat="50.8394668" lon="5.0516499" />
+      <trkpt lat="50.8396107" lon="5.0509201" />
+      <trkpt lat="50.8396398" lon="5.0507153" />
+      <trkpt lat="50.8396433" lon="5.0505365" />
+      <trkpt lat="50.8396348" lon="5.0502898" />
+      <trkpt lat="50.8395958" lon="5.0501128" />
+      <trkpt lat="50.8395575" lon="5.0500161" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 671680284</name>
+    <desc>gemeente=Linter, osm_way_id=671680284, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7967397" lon="5.0619437" />
+      <trkpt lat="50.7964874" lon="5.0620661" />
+      <trkpt lat="50.7959627" lon="5.0623719" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 28</name>
+    <desc>gemeente=Linter, osm_way_id=671680285, highway=path, surface=concrete</desc>
+    <trkseg>
+      <trkpt lat="50.8021023" lon="5.0613708" />
+      <trkpt lat="50.8020478" lon="5.0614458" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 671680287</name>
+    <desc>gemeente=Linter, osm_way_id=671680287, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7994368" lon="5.0641082" />
+      <trkpt lat="50.7993147" lon="5.0642932" />
+      <trkpt lat="50.7992854" lon="5.0642682" />
+      <trkpt lat="50.7990422" lon="5.0638554" />
+      <trkpt lat="50.7990099" lon="5.0637508" />
+      <trkpt lat="50.7990046" lon="5.0634734" />
+      <trkpt lat="50.7990037" lon="5.0633605" />
+      <trkpt lat="50.7989631" lon="5.0632549" />
+      <trkpt lat="50.7987856" lon="5.0630742" />
+      <trkpt lat="50.7987455" lon="5.0630178" />
+      <trkpt lat="50.7987116" lon="5.0630340" />
+      <trkpt lat="50.7984391" lon="5.0628324" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Daelsestraet</name>
+    <desc>gemeente=Linter, osm_way_id=706154547, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8500821" lon="5.0200039" />
+      <trkpt lat="50.8506905" lon="5.0213661" />
+      <trkpt lat="50.8507222" lon="5.0213259" />
+      <trkpt lat="50.8510300" lon="5.0219692" />
+      <trkpt lat="50.8511760" lon="5.0217631" />
+      <trkpt lat="50.8520967" lon="5.0233516" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkeveldstraat</name>
+    <desc>gemeente=Linter, osm_way_id=706154548, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8403374" lon="5.0317282" />
+      <trkpt lat="50.8404145" lon="5.0319084" />
+      <trkpt lat="50.8406564" lon="5.0325346" />
+      <trkpt lat="50.8408098" lon="5.0329229" />
+      <trkpt lat="50.8409306" lon="5.0332924" />
+      <trkpt lat="50.8409629" lon="5.0333921" />
+      <trkpt lat="50.8410429" lon="5.0334909" />
+      <trkpt lat="50.8411459" lon="5.0335400" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 706154549</name>
+    <desc>gemeente=Linter, osm_way_id=706154549, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8428944" lon="5.0532814" />
+      <trkpt lat="50.8429760" lon="5.0532196" />
+      <trkpt lat="50.8430697" lon="5.0531410" />
+      <trkpt lat="50.8431737" lon="5.0530583" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 807600395</name>
+    <desc>gemeente=Linter, osm_way_id=807600395, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8369211" lon="5.0189176" />
+      <trkpt lat="50.8371533" lon="5.0186196" />
+      <trkpt lat="50.8372287" lon="5.0185753" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 807600398</name>
+    <desc>gemeente=Linter, osm_way_id=807600398, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8299758" lon="5.0185901" />
+      <trkpt lat="50.8299427" lon="5.0186531" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 807600399</name>
+    <desc>gemeente=Linter, osm_way_id=807600399, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8301630" lon="5.0184539" />
+      <trkpt lat="50.8300817" lon="5.0184828" />
+      <trkpt lat="50.8300215" lon="5.0185177" />
+      <trkpt lat="50.8299758" lon="5.0185901" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Getestraat</name>
+    <desc>gemeente=Linter, osm_way_id=807600403, highway=unclassified, surface=cobblestone, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8309175" lon="5.0277417" />
+      <trkpt lat="50.8310057" lon="5.0276378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 807613306</name>
+    <desc>gemeente=Linter, osm_way_id=807613306, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8151965" lon="4.9926756" />
+      <trkpt lat="50.8151522" lon="4.9928288" />
+      <trkpt lat="50.8151310" lon="4.9929736" />
+      <trkpt lat="50.8151192" lon="4.9930851" />
+      <trkpt lat="50.8151174" lon="4.9931936" />
+      <trkpt lat="50.8151319" lon="4.9933438" />
+      <trkpt lat="50.8151340" lon="4.9934028" />
+      <trkpt lat="50.8151267" lon="4.9934524" />
+      <trkpt lat="50.8150899" lon="4.9935053" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 810803364</name>
+    <desc>gemeente=Linter, osm_way_id=810803364, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8378684" lon="5.0387431" />
+      <trkpt lat="50.8377818" lon="5.0384840" />
+      <trkpt lat="50.8377614" lon="5.0384572" />
+      <trkpt lat="50.8374675" lon="5.0386450" />
+      <trkpt lat="50.8374675" lon="5.0386919" />
+      <trkpt lat="50.8375176" lon="5.0389454" />
+      <trkpt lat="50.8375780" lon="5.0389924" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 810803366</name>
+    <desc>gemeente=Linter, osm_way_id=810803366, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8389712" lon="5.0375458" />
+      <trkpt lat="50.8392300" lon="5.0384760" />
+      <trkpt lat="50.8394941" lon="5.0392727" />
+      <trkpt lat="50.8396584" lon="5.0397124" />
+      <trkpt lat="50.8399678" lon="5.0403957" />
+      <trkpt lat="50.8401232" lon="5.0408140" />
+      <trkpt lat="50.8401665" lon="5.0408396" />
+      <trkpt lat="50.8402404" lon="5.0408113" />
+      <trkpt lat="50.8404145" lon="5.0406432" />
+      <trkpt lat="50.8405360" lon="5.0405370" />
+      <trkpt lat="50.8406910" lon="5.0404469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 828572243</name>
+    <desc>gemeente=Linter, osm_way_id=828572243, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8438521" lon="5.0569408" />
+      <trkpt lat="50.8439153" lon="5.0570677" />
+      <trkpt lat="50.8439830" lon="5.0572018" />
+      <trkpt lat="50.8440643" lon="5.0573520" />
+      <trkpt lat="50.8441411" lon="5.0575298" />
+      <trkpt lat="50.8443496" lon="5.0579860" />
+      <trkpt lat="50.8444215" lon="5.0582520" />
+      <trkpt lat="50.8445778" lon="5.0589032" />
+      <trkpt lat="50.8445989" lon="5.0589572" />
+      <trkpt lat="50.8446158" lon="5.0589843" />
+      <trkpt lat="50.8446520" lon="5.0589939" />
+      <trkpt lat="50.8446852" lon="5.0589974" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 853831358</name>
+    <desc>gemeente=Linter, osm_way_id=853831358, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7937171" lon="5.0340116" />
+      <trkpt lat="50.7936056" lon="5.0340675" />
+      <trkpt lat="50.7935331" lon="5.0341342" />
+      <trkpt lat="50.7934504" lon="5.0342156" />
+      <trkpt lat="50.7933709" lon="5.0343229" />
+      <trkpt lat="50.7931634" lon="5.0346499" />
+      <trkpt lat="50.7930511" lon="5.0348560" />
+      <trkpt lat="50.7927219" lon="5.0353940" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 853858100</name>
+    <desc>gemeente=Linter, osm_way_id=853858100, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8009808" lon="5.0623664" />
+      <trkpt lat="50.8009418" lon="5.0624137" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 28</name>
+    <desc>gemeente=Linter, osm_way_id=853858101, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8020478" lon="5.0614458" />
+      <trkpt lat="50.8020313" lon="5.0614401" />
+      <trkpt lat="50.8019404" lon="5.0613178" />
+      <trkpt lat="50.8018860" lon="5.0613784" />
+      <trkpt lat="50.8018472" lon="5.0614196" />
+      <trkpt lat="50.8018138" lon="5.0614629" />
+      <trkpt lat="50.8018142" lon="5.0614931" />
+      <trkpt lat="50.8009808" lon="5.0623664" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860220216</name>
+    <desc>gemeente=Linter, osm_way_id=860220216, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8149938" lon="5.0150536" />
+      <trkpt lat="50.8149200" lon="5.0150938" />
+      <trkpt lat="50.8147517" lon="5.0151902" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860231478</name>
+    <desc>gemeente=Linter, osm_way_id=860231478, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8105941" lon="5.0147203" />
+      <trkpt lat="50.8105831" lon="5.0147297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 860231485</name>
+    <desc>gemeente=Linter, osm_way_id=860231485, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8118165" lon="5.0158549" />
+      <trkpt lat="50.8114636" lon="5.0162096" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 864740476</name>
+    <desc>gemeente=Linter, osm_way_id=864740476, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8228702" lon="5.0589638" />
+      <trkpt lat="50.8228996" lon="5.0589104" />
+      <trkpt lat="50.8230199" lon="5.0587582" />
+      <trkpt lat="50.8230471" lon="5.0587052" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hokstraat</name>
+    <desc>gemeente=Linter, osm_way_id=907023098, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8387648" lon="5.0485844" />
+      <trkpt lat="50.8385671" lon="5.0489660" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Eliksemstraat</name>
+    <desc>gemeente=Linter, osm_way_id=934992802, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8008833" lon="5.0156397" />
+      <trkpt lat="50.7993305" lon="5.0160554" />
+      <trkpt lat="50.7993304" lon="5.0161480" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010364448</name>
+    <desc>gemeente=Linter, osm_way_id=1010364448, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8361026" lon="5.0462418" />
+      <trkpt lat="50.8361252" lon="5.0462034" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010364449</name>
+    <desc>gemeente=Linter, osm_way_id=1010364449, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8361252" lon="5.0462034" />
+      <trkpt lat="50.8361361" lon="5.0461940" />
+      <trkpt lat="50.8361874" lon="5.0462256" />
+      <trkpt lat="50.8362327" lon="5.0462570" />
+      <trkpt lat="50.8363259" lon="5.0463576" />
+      <trkpt lat="50.8363597" lon="5.0463952" />
+      <trkpt lat="50.8364148" lon="5.0464569" />
+      <trkpt lat="50.8365173" lon="5.0466017" />
+      <trkpt lat="50.8366079" lon="5.0467586" />
+      <trkpt lat="50.8366426" lon="5.0468216" />
+      <trkpt lat="50.8366799" lon="5.0467841" />
+      <trkpt lat="50.8368366" lon="5.0465548" />
+      <trkpt lat="50.8369916" lon="5.0463281" />
+      <trkpt lat="50.8372160" lon="5.0460049" />
+      <trkpt lat="50.8373532" lon="5.0458158" />
+      <trkpt lat="50.8375273" lon="5.0455490" />
+      <trkpt lat="50.8375520" lon="5.0455599" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010364450</name>
+    <desc>gemeente=Linter, osm_way_id=1010364450, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8379675" lon="5.0450123" />
+      <trkpt lat="50.8379380" lon="5.0451079" />
+      <trkpt lat="50.8378386" lon="5.0452601" />
+      <trkpt lat="50.8377288" lon="5.0454335" />
+      <trkpt lat="50.8376262" lon="5.0455951" />
+      <trkpt lat="50.8375893" lon="5.0456760" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010364451</name>
+    <desc>gemeente=Linter, osm_way_id=1010364451, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8375520" lon="5.0455599" />
+      <trkpt lat="50.8375974" lon="5.0455871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010364452</name>
+    <desc>gemeente=Linter, osm_way_id=1010364452, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8375974" lon="5.0455871" />
+      <trkpt lat="50.8376262" lon="5.0455951" />
+      <trkpt lat="50.8376781" lon="5.0456029" />
+      <trkpt lat="50.8378016" lon="5.0456229" />
+      <trkpt lat="50.8379125" lon="5.0456445" />
+      <trkpt lat="50.8380184" lon="5.0457396" />
+      <trkpt lat="50.8381352" lon="5.0457862" />
+      <trkpt lat="50.8382197" lon="5.0458204" />
+      <trkpt lat="50.8382754" lon="5.0458478" />
+      <trkpt lat="50.8382871" lon="5.0458694" />
+      <trkpt lat="50.8382871" lon="5.0459048" />
+      <trkpt lat="50.8382793" lon="5.0459433" />
+      <trkpt lat="50.8382910" lon="5.0459695" />
+      <trkpt lat="50.8383114" lon="5.0460080" />
+      <trkpt lat="50.8383046" lon="5.0460496" />
+      <trkpt lat="50.8383241" lon="5.0461066" />
+      <trkpt lat="50.8383620" lon="5.0461574" />
+      <trkpt lat="50.8383805" lon="5.0462006" />
+      <trkpt lat="50.8383980" lon="5.0462807" />
+      <trkpt lat="50.8384038" lon="5.0463700" />
+      <trkpt lat="50.8384126" lon="5.0464609" />
+      <trkpt lat="50.8384175" lon="5.0464887" />
+      <trkpt lat="50.8384398" lon="5.0465179" />
+      <trkpt lat="50.8384690" lon="5.0465611" />
+      <trkpt lat="50.8384875" lon="5.0465965" />
+      <trkpt lat="50.8384963" lon="5.0466165" />
+      <trkpt lat="50.8385050" lon="5.0466473" />
+      <trkpt lat="50.8385327" lon="5.0466746" />
+      <trkpt lat="50.8385698" lon="5.0466581" />
+      <trkpt lat="50.8386010" lon="5.0466509" />
+      <trkpt lat="50.8386400" lon="5.0466427" />
+      <trkpt lat="50.8386831" lon="5.0466323" />
+      <trkpt lat="50.8387239" lon="5.0466235" />
+      <trkpt lat="50.8387580" lon="5.0466192" />
+      <trkpt lat="50.8388402" lon="5.0466387" />
+      <trkpt lat="50.8388890" lon="5.0466530" />
+      <trkpt lat="50.8389446" lon="5.0466679" />
+      <trkpt lat="50.8389967" lon="5.0466815" />
+      <trkpt lat="50.8390630" lon="5.0467049" />
+      <trkpt lat="50.8391456" lon="5.0466867" />
+      <trkpt lat="50.8392152" lon="5.0466283" />
+      <trkpt lat="50.8393096" lon="5.0465776" />
+      <trkpt lat="50.8393747" lon="5.0465618" />
+      <trkpt lat="50.8394213" lon="5.0465784" />
+      <trkpt lat="50.8394598" lon="5.0466190" />
+      <trkpt lat="50.8395035" lon="5.0466874" />
+      <trkpt lat="50.8395414" lon="5.0467375" />
+      <trkpt lat="50.8395672" lon="5.0467667" />
+      <trkpt lat="50.8395980" lon="5.0467798" />
+      <trkpt lat="50.8396438" lon="5.0467773" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010364455</name>
+    <desc>gemeente=Linter, osm_way_id=1010364455, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8403756" lon="5.0466756" />
+      <trkpt lat="50.8402154" lon="5.0462487" />
+      <trkpt lat="50.8401694" lon="5.0461220" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1010364456</name>
+    <desc>gemeente=Linter, osm_way_id=1010364456, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8401694" lon="5.0461220" />
+      <trkpt lat="50.8401354" lon="5.0460339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1050081824</name>
+    <desc>gemeente=Linter, osm_way_id=1050081824, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8656775" lon="5.0291668" />
+      <trkpt lat="50.8651834" lon="5.0305635" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1050090219</name>
+    <desc>gemeente=Linter, osm_way_id=1050090219, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8582142" lon="5.0329657" />
+      <trkpt lat="50.8579174" lon="5.0316605" />
+      <trkpt lat="50.8577295" lon="5.0310785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085977898</name>
+    <desc>gemeente=Linter, osm_way_id=1085977898, highway=cycleway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8390009" lon="5.0655570" />
+      <trkpt lat="50.8388976" lon="5.0656453" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1085977909</name>
+    <desc>gemeente=Linter, osm_way_id=1085977909, highway=cycleway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8425177" lon="5.0593985" />
+      <trkpt lat="50.8424340" lon="5.0595648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1104720707</name>
+    <desc>gemeente=Linter, osm_way_id=1104720707, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8448037" lon="5.0599636" />
+      <trkpt lat="50.8448925" lon="5.0599967" />
+      <trkpt lat="50.8449926" lon="5.0599276" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1104720708</name>
+    <desc>gemeente=Linter, osm_way_id=1104720708, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8439582" lon="5.0654092" />
+      <trkpt lat="50.8440355" lon="5.0655060" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Avonturenpad</name>
+    <desc>gemeente=Linter, osm_way_id=1115195306, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8395575" lon="5.0500161" />
+      <trkpt lat="50.8393958" lon="5.0497443" />
+      <trkpt lat="50.8389562" lon="5.0488888" />
+      <trkpt lat="50.8387890" lon="5.0486159" />
+      <trkpt lat="50.8387648" lon="5.0485844" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1115783944</name>
+    <desc>gemeente=Linter, osm_way_id=1115783944, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8410550" lon="5.0137711" />
+      <trkpt lat="50.8411202" lon="5.0140022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1115783945</name>
+    <desc>gemeente=Linter, osm_way_id=1115783945, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8430447" lon="5.0111098" />
+      <trkpt lat="50.8430960" lon="5.0109968" />
+      <trkpt lat="50.8434237" lon="5.0104053" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960119</name>
+    <desc>gemeente=Linter, osm_way_id=1123960119, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8354264" lon="5.0453706" />
+      <trkpt lat="50.8354972" lon="5.0454839" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960120</name>
+    <desc>gemeente=Linter, osm_way_id=1123960120, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8354972" lon="5.0454839" />
+      <trkpt lat="50.8355987" lon="5.0456390" />
+      <trkpt lat="50.8356925" lon="5.0458316" />
+      <trkpt lat="50.8357745" lon="5.0459566" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960121</name>
+    <desc>gemeente=Linter, osm_way_id=1123960121, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8287489" lon="5.0317276" />
+      <trkpt lat="50.8281740" lon="5.0321111" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960122</name>
+    <desc>gemeente=Linter, osm_way_id=1123960122, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8287489" lon="5.0317276" />
+      <trkpt lat="50.8289667" lon="5.0315649" />
+      <trkpt lat="50.8291034" lon="5.0314225" />
+      <trkpt lat="50.8291518" lon="5.0313736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960123</name>
+    <desc>gemeente=Linter, osm_way_id=1123960123, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8395575" lon="5.0500161" />
+      <trkpt lat="50.8395179" lon="5.0497976" />
+      <trkpt lat="50.8395171" lon="5.0496554" />
+      <trkpt lat="50.8395425" lon="5.0494945" />
+      <trkpt lat="50.8395738" lon="5.0494046" />
+      <trkpt lat="50.8395950" lon="5.0493443" />
+      <trkpt lat="50.8395925" lon="5.0492746" />
+      <trkpt lat="50.8395730" lon="5.0492303" />
+      <trkpt lat="50.8393934" lon="5.0489876" />
+      <trkpt lat="50.8393494" lon="5.0489379" />
+      <trkpt lat="50.8393375" lon="5.0489044" />
+      <trkpt lat="50.8393452" lon="5.0488709" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960124</name>
+    <desc>gemeente=Linter, osm_way_id=1123960124, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8393686" lon="5.0533384" />
+      <trkpt lat="50.8394239" lon="5.0532748" />
+      <trkpt lat="50.8394510" lon="5.0532523" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960125</name>
+    <desc>gemeente=Linter, osm_way_id=1123960125, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8402803" lon="5.0555014" />
+      <trkpt lat="50.8403208" lon="5.0556341" />
+      <trkpt lat="50.8403868" lon="5.0558037" />
+      <trkpt lat="50.8404106" lon="5.0558728" />
+      <trkpt lat="50.8404152" lon="5.0559063" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Avonturenpad</name>
+    <desc>gemeente=Linter, osm_way_id=1123960126, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8402962" lon="5.0554897" />
+      <trkpt lat="50.8402803" lon="5.0555014" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960127</name>
+    <desc>gemeente=Linter, osm_way_id=1123960127, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8478037" lon="5.0695663" />
+      <trkpt lat="50.8476305" lon="5.0696674" />
+      <trkpt lat="50.8475823" lon="5.0697143" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1123960135</name>
+    <desc>gemeente=Linter, osm_way_id=1123960135, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8523985" lon="5.0670232" />
+      <trkpt lat="50.8521997" lon="5.0671275" />
+      <trkpt lat="50.8519618" lon="5.0672728" />
+      <trkpt lat="50.8518190" lon="5.0673441" />
+      <trkpt lat="50.8516139" lon="5.0674387" />
+      <trkpt lat="50.8513413" lon="5.0675442" />
+      <trkpt lat="50.8512469" lon="5.0675867" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305102</name>
+    <desc>gemeente=Linter, osm_way_id=1128305102, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8390411" lon="5.0396619" />
+      <trkpt lat="50.8389116" lon="5.0396791" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305103</name>
+    <desc>gemeente=Linter, osm_way_id=1128305103, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8393408" lon="5.0406986" />
+      <trkpt lat="50.8392310" lon="5.0407844" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305104</name>
+    <desc>gemeente=Linter, osm_way_id=1128305104, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8401139" lon="5.0433001" />
+      <trkpt lat="50.8400193" lon="5.0433576" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305105</name>
+    <desc>gemeente=Linter, osm_way_id=1128305105, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8391927" lon="5.0406530" />
+      <trkpt lat="50.8391731" lon="5.0405843" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305106</name>
+    <desc>gemeente=Linter, osm_way_id=1128305106, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8391731" lon="5.0405843" />
+      <trkpt lat="50.8389116" lon="5.0396791" />
+      <trkpt lat="50.8387320" lon="5.0390576" />
+      <trkpt lat="50.8385098" lon="5.0383407" />
+      <trkpt lat="50.8384712" lon="5.0383258" />
+      <trkpt lat="50.8384218" lon="5.0382989" />
+      <trkpt lat="50.8383801" lon="5.0382214" />
+      <trkpt lat="50.8383491" lon="5.0381578" />
+      <trkpt lat="50.8383396" lon="5.0381243" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=1128305107, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8375688" lon="5.0391103" />
+      <trkpt lat="50.8375997" lon="5.0392029" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=1128305108, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8375780" lon="5.0389924" />
+      <trkpt lat="50.8375688" lon="5.0391103" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=1128305109, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8371655" lon="5.0402279" />
+      <trkpt lat="50.8371948" lon="5.0402741" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=1128305110, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8375997" lon="5.0392029" />
+      <trkpt lat="50.8376056" lon="5.0392267" />
+      <trkpt lat="50.8374683" lon="5.0393533" />
+      <trkpt lat="50.8372884" lon="5.0395582" />
+      <trkpt lat="50.8371940" lon="5.0395764" />
+      <trkpt lat="50.8369371" lon="5.0398528" />
+      <trkpt lat="50.8369386" lon="5.0398748" />
+      <trkpt lat="50.8371065" lon="5.0402035" />
+      <trkpt lat="50.8371655" lon="5.0402279" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=1128305111, highway=path, surface=wood, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8382700" lon="5.0422304" />
+      <trkpt lat="50.8382886" lon="5.0422700" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=1128305112, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8382886" lon="5.0422700" />
+      <trkpt lat="50.8383361" lon="5.0423679" />
+      <trkpt lat="50.8383109" lon="5.0423921" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305113</name>
+    <desc>gemeente=Linter, osm_way_id=1128305113, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8286735" lon="5.0477063" />
+      <trkpt lat="50.8291643" lon="5.0492263" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305114</name>
+    <desc>gemeente=Linter, osm_way_id=1128305114, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8274307" lon="5.0490499" />
+      <trkpt lat="50.8274684" lon="5.0491337" />
+      <trkpt lat="50.8277217" lon="5.0500323" />
+      <trkpt lat="50.8277945" lon="5.0502375" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305115</name>
+    <desc>gemeente=Linter, osm_way_id=1128305115, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8191281" lon="5.0503861" />
+      <trkpt lat="50.8192345" lon="5.0505339" />
+      <trkpt lat="50.8203317" lon="5.0525039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305116</name>
+    <desc>gemeente=Linter, osm_way_id=1128305116, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8164531" lon="5.0376701" />
+      <trkpt lat="50.8163944" lon="5.0377786" />
+      <trkpt lat="50.8163562" lon="5.0378903" />
+      <trkpt lat="50.8163096" lon="5.0379865" />
+      <trkpt lat="50.8162139" lon="5.0380643" />
+      <trkpt lat="50.8152928" lon="5.0388649" />
+      <trkpt lat="50.8152505" lon="5.0388636" />
+      <trkpt lat="50.8152098" lon="5.0388367" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walsbergenpad</name>
+    <desc>gemeente=Linter, osm_way_id=1128305117, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8152098" lon="5.0388367" />
+      <trkpt lat="50.8152695" lon="5.0387831" />
+      <trkpt lat="50.8153476" lon="5.0387099" />
+      <trkpt lat="50.8153977" lon="5.0385771" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Walsbergenpad</name>
+    <desc>gemeente=Linter, osm_way_id=1128305118, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8153977" lon="5.0385771" />
+      <trkpt lat="50.8156803" lon="5.0383399" />
+      <trkpt lat="50.8159564" lon="5.0380875" />
+      <trkpt lat="50.8163077" lon="5.0377773" />
+      <trkpt lat="50.8164531" lon="5.0376701" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305119</name>
+    <desc>gemeente=Linter, osm_way_id=1128305119, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.8091821" lon="5.0203260" />
+      <trkpt lat="50.8092657" lon="5.0201240" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1128305131</name>
+    <desc>gemeente=Linter, osm_way_id=1128305131, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8209496" lon="5.0363429" />
+      <trkpt lat="50.8205595" lon="5.0358315" />
+      <trkpt lat="50.8184277" lon="5.0329731" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kamsalamanderpad</name>
+    <desc>gemeente=Linter, osm_way_id=1129219509, highway=path, surface=fine_gravel, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8385197" lon="5.0379899" />
+      <trkpt lat="50.8383526" lon="5.0381155" />
+      <trkpt lat="50.8383396" lon="5.0381243" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1135962790</name>
+    <desc>gemeente=Linter, osm_way_id=1135962790, highway=track, surface=fine_gravel, tracktype=grade2, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8385464" lon="5.0361296" />
+      <trkpt lat="50.8389251" lon="5.0374192" />
+      <trkpt lat="50.8389712" lon="5.0375458" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1136279326</name>
+    <desc>gemeente=Linter, osm_way_id=1136279326, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8428725" lon="5.0587337" />
+      <trkpt lat="50.8425557" lon="5.0582848" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1136279327</name>
+    <desc>gemeente=Linter, osm_way_id=1136279327, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8428766" lon="5.0532962" />
+      <trkpt lat="50.8428673" lon="5.0534669" />
+      <trkpt lat="50.8428809" lon="5.0536385" />
+      <trkpt lat="50.8430045" lon="5.0541455" />
+      <trkpt lat="50.8430909" lon="5.0544123" />
+      <trkpt lat="50.8431324" lon="5.0545746" />
+      <trkpt lat="50.8431696" lon="5.0547945" />
+      <trkpt lat="50.8432069" lon="5.0549139" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Houtekruisweg</name>
+    <desc>gemeente=Linter, osm_way_id=1136279329, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8403374" lon="5.0317282" />
+      <trkpt lat="50.8398872" lon="5.0306533" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grote Steenweg</name>
+    <desc>gemeente=Linter, osm_way_id=1136279339, highway=service, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8393870" lon="5.0194075" />
+      <trkpt lat="50.8394682" lon="5.0193392" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 68</name>
+    <desc>gemeente=Linter, osm_way_id=1136279340, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8394112" lon="5.0191568" />
+      <trkpt lat="50.8395484" lon="5.0190313" />
+      <trkpt lat="50.8397205" lon="5.0188958" />
+      <trkpt lat="50.8398912" lon="5.0187453" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1136279342</name>
+    <desc>gemeente=Linter, osm_way_id=1136279342, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8570766" lon="5.0267819" />
+      <trkpt lat="50.8575989" lon="5.0259583" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keizerrijkweg</name>
+    <desc>gemeente=Linter, osm_way_id=1136279347, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8531553" lon="5.0180805" />
+      <trkpt lat="50.8532868" lon="5.0179448" />
+      <trkpt lat="50.8533358" lon="5.0178865" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1136279348</name>
+    <desc>gemeente=Linter, osm_way_id=1136279348, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8442900" lon="5.0325000" />
+      <trkpt lat="50.8447710" lon="5.0335836" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1136279357</name>
+    <desc>gemeente=Linter, osm_way_id=1136279357, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8555122" lon="5.0518096" />
+      <trkpt lat="50.8557570" lon="5.0515880" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1136279359</name>
+    <desc>gemeente=Linter, osm_way_id=1136279359, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8527675" lon="5.0443460" />
+      <trkpt lat="50.8525156" lon="5.0437320" />
+      <trkpt lat="50.8522315" lon="5.0430429" />
+      <trkpt lat="50.8519207" lon="5.0423045" />
+      <trkpt lat="50.8517618" lon="5.0418855" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1136279360</name>
+    <desc>gemeente=Linter, osm_way_id=1136279360, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8534312" lon="5.0471437" />
+      <trkpt lat="50.8536941" lon="5.0468675" />
+      <trkpt lat="50.8538365" lon="5.0467179" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 64</name>
+    <desc>gemeente=Linter, osm_way_id=1136279362, highway=path, surface=paving_stones</desc>
+    <trkseg>
+      <trkpt lat="50.8448742" lon="5.0438637" />
+      <trkpt lat="50.8449037" lon="5.0438364" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1150646018</name>
+    <desc>gemeente=Linter, osm_way_id=1150646018, highway=track, surface=dirt, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8142434" lon="5.0344552" />
+      <trkpt lat="50.8140449" lon="5.0347141" />
+      <trkpt lat="50.8134848" lon="5.0354996" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1193094546</name>
+    <desc>gemeente=Linter, osm_way_id=1193094546, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8027225" lon="5.0567230" />
+      <trkpt lat="50.8027065" lon="5.0567361" />
+      <trkpt lat="50.8026587" lon="5.0568093" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molensteeg</name>
+    <desc>gemeente=Linter, osm_way_id=1219370065, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8050753" lon="5.0655153" />
+      <trkpt lat="50.8052813" lon="5.0653239" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1227018601</name>
+    <desc>gemeente=Linter, osm_way_id=1227018601, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8015924" lon="5.0713977" />
+      <trkpt lat="50.8012283" lon="5.0718672" />
+      <trkpt lat="50.8011931" lon="5.0718879" />
+      <trkpt lat="50.8011388" lon="5.0718974" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1227018602</name>
+    <desc>gemeente=Linter, osm_way_id=1227018602, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8004505" lon="5.0693002" />
+      <trkpt lat="50.8009939" lon="5.0683282" />
+      <trkpt lat="50.8010457" lon="5.0682749" />
+      <trkpt lat="50.8010990" lon="5.0682462" />
+      <trkpt lat="50.8011176" lon="5.0682438" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1231994102</name>
+    <desc>gemeente=Linter, osm_way_id=1231994102, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8158313" lon="4.9974034" />
+      <trkpt lat="50.8158186" lon="4.9973249" />
+      <trkpt lat="50.8158199" lon="4.9972390" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233588306</name>
+    <desc>gemeente=Linter, osm_way_id=1233588306, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7964033" lon="5.0373974" />
+      <trkpt lat="50.7965230" lon="5.0373334" />
+      <trkpt lat="50.7970520" lon="5.0370008" />
+      <trkpt lat="50.7974368" lon="5.0367674" />
+      <trkpt lat="50.7976131" lon="5.0366333" />
+      <trkpt lat="50.7979573" lon="5.0363168" />
+      <trkpt lat="50.7981641" lon="5.0361237" />
+      <trkpt lat="50.7987659" lon="5.0355792" />
+      <trkpt lat="50.7993483" lon="5.0350481" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233588307</name>
+    <desc>gemeente=Linter, osm_way_id=1233588307, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.7938732" lon="5.0332021" />
+      <trkpt lat="50.7938401" lon="5.0330629" />
+      <trkpt lat="50.7938186" lon="5.0328485" />
+      <trkpt lat="50.7938247" lon="5.0324783" />
+      <trkpt lat="50.7938391" lon="5.0321908" />
+      <trkpt lat="50.7938360" lon="5.0320820" />
+      <trkpt lat="50.7938298" lon="5.0319846" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233588334</name>
+    <desc>gemeente=Linter, osm_way_id=1233588334, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7994676" lon="5.0640628" />
+      <trkpt lat="50.7994368" lon="5.0641082" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233588335</name>
+    <desc>gemeente=Linter, osm_way_id=1233588335, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8000269" lon="5.0632752" />
+      <trkpt lat="50.7994676" lon="5.0640628" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233588336</name>
+    <desc>gemeente=Linter, osm_way_id=1233588336, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8000557" lon="5.0632336" />
+      <trkpt lat="50.8000269" lon="5.0632752" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233588337</name>
+    <desc>gemeente=Linter, osm_way_id=1233588337, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8009418" lon="5.0624137" />
+      <trkpt lat="50.8009055" lon="5.0623146" />
+      <trkpt lat="50.8008188" lon="5.0621679" />
+      <trkpt lat="50.8006424" lon="5.0623852" />
+      <trkpt lat="50.8000557" lon="5.0632336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1233588338</name>
+    <desc>gemeente=Linter, osm_way_id=1233588338, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.7984391" lon="5.0628324" />
+      <trkpt lat="50.7983914" lon="5.0627888" />
+      <trkpt lat="50.7983418" lon="5.0627183" />
+      <trkpt lat="50.7980930" lon="5.0622734" />
+      <trkpt lat="50.7979259" lon="5.0620432" />
+      <trkpt lat="50.7978225" lon="5.0619243" />
+      <trkpt lat="50.7977376" lon="5.0618583" />
+      <trkpt lat="50.7976209" lon="5.0618335" />
+      <trkpt lat="50.7974196" lon="5.0618500" />
+      <trkpt lat="50.7972552" lon="5.0618729" />
+      <trkpt lat="50.7968682" lon="5.0619671" />
+      <trkpt lat="50.7967397" lon="5.0619437" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 28</name>
+    <desc>gemeente=Linter, osm_way_id=1233588341, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8025416" lon="5.0607767" />
+      <trkpt lat="50.8021023" lon="5.0613708" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1240098537</name>
+    <desc>gemeente=Linter, osm_way_id=1240098537, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8431951" lon="5.0286161" />
+      <trkpt lat="50.8433026" lon="5.0282527" />
+      <trkpt lat="50.8434101" lon="5.0279751" />
+      <trkpt lat="50.8434660" lon="5.0278357" />
+      <trkpt lat="50.8434779" lon="5.0277713" />
+      <trkpt lat="50.8434770" lon="5.0276653" />
+      <trkpt lat="50.8434580" lon="5.0261298" />
+      <trkpt lat="50.8434656" lon="5.0260366" />
+      <trkpt lat="50.8434897" lon="5.0259353" />
+      <trkpt lat="50.8435350" lon="5.0258394" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1431653629</name>
+    <desc>gemeente=Linter, osm_way_id=1431653629, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8042003" lon="5.0623184" />
+      <trkpt lat="50.8041837" lon="5.0622588" />
+      <trkpt lat="50.8041477" lon="5.0622256" />
+      <trkpt lat="50.8041022" lon="5.0622135" />
+      <trkpt lat="50.8040558" lon="5.0622139" />
+      <trkpt lat="50.8040286" lon="5.0622008" />
+      <trkpt lat="50.8039216" lon="5.0619041" />
+      <trkpt lat="50.8038687" lon="5.0618783" />
+      <trkpt lat="50.8038303" lon="5.0618941" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenaarsweg</name>
+    <desc>gemeente=Linter, osm_way_id=1447826638, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7917316" lon="5.0549737" />
+      <trkpt lat="50.7916606" lon="5.0549761" />
+      <trkpt lat="50.7914013" lon="5.0552075" />
+      <trkpt lat="50.7912348" lon="5.0553668" />
+      <trkpt lat="50.7910656" lon="5.0555074" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1470100906</name>
+    <desc>gemeente=Linter, osm_way_id=1470100906, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8455576" lon="5.0406359" />
+      <trkpt lat="50.8455262" lon="5.0406728" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1470101935</name>
+    <desc>gemeente=Linter, osm_way_id=1470101935, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8457406" lon="5.0413601" />
+      <trkpt lat="50.8456940" lon="5.0412648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1470101936</name>
+    <desc>gemeente=Linter, osm_way_id=1470101936, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8457543" lon="5.0413896" />
+      <trkpt lat="50.8457406" lon="5.0413601" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1470101937</name>
+    <desc>gemeente=Linter, osm_way_id=1470101937, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8457772" lon="5.0414450" />
+      <trkpt lat="50.8457543" lon="5.0413896" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 28</name>
+    <desc>gemeente=Linter, osm_way_id=1548719936, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8031085" lon="5.0600529" />
+      <trkpt lat="50.8030835" lon="5.0600686" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1550630998</name>
+    <desc>gemeente=Linter, osm_way_id=1550630998, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8468837" lon="5.0782183" />
+      <trkpt lat="50.8467022" lon="5.0779397" />
+      <trkpt lat="50.8465264" lon="5.0775128" />
+      <trkpt lat="50.8464045" lon="5.0771083" />
+      <trkpt lat="50.8463031" lon="5.0769436" />
+      <trkpt lat="50.8461645" lon="5.0766224" />
+      <trkpt lat="50.8465481" lon="5.0760662" />
+      <trkpt lat="50.8464892" lon="5.0756650" />
+      <trkpt lat="50.8472695" lon="5.0743905" />
+      <trkpt lat="50.8475288" lon="5.0738681" />
+      <trkpt lat="50.8476456" lon="5.0732705" />
+      <trkpt lat="50.8477906" lon="5.0727257" />
+      <trkpt lat="50.8480871" lon="5.0721321" />
+      <trkpt lat="50.8482257" lon="5.0718150" />
+      <trkpt lat="50.8483117" lon="5.0716626" />
+      <trkpt lat="50.8483901" lon="5.0715711" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vaarzenpad</name>
+    <desc>gemeente=Linter, osm_way_id=1550891176, highway=path, surface=grass, bicycle=no, foot=permissive, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8409532" lon="5.0211180" />
+      <trkpt lat="50.8410452" lon="5.0213992" />
+      <trkpt lat="50.8412535" lon="5.0222066" />
+      <trkpt lat="50.8414381" lon="5.0229791" />
+      <trkpt lat="50.8415846" lon="5.0235610" />
+      <trkpt lat="50.8417676" lon="5.0243071" />
+      <trkpt lat="50.8418610" lon="5.0246639" />
+      <trkpt lat="50.8419972" lon="5.0251774" />
+      <trkpt lat="50.8420692" lon="5.0254085" />
+      <trkpt lat="50.8421642" lon="5.0256235" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vaarzenpad</name>
+    <desc>gemeente=Linter, osm_way_id=1550891543, highway=path, surface=grass, bicycle=no, foot=permissive, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.8421642" lon="5.0256235" />
+      <trkpt lat="50.8422103" lon="5.0255826" />
+      <trkpt lat="50.8430207" lon="5.0248636" />
+      <trkpt lat="50.8429292" lon="5.0245458" />
+      <trkpt lat="50.8430010" lon="5.0244828" />
+      <trkpt lat="50.8430461" lon="5.0244432" />
+      <trkpt lat="50.8431257" lon="5.0243733" />
+      <trkpt lat="50.8435653" lon="5.0257566" />
+      <trkpt lat="50.8435350" lon="5.0258394" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101277</name>
+    <desc>gemeente=Linter, osm_way_id=1555101277, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8161532" lon="5.0030856" />
+      <trkpt lat="50.8155527" lon="5.0025231" />
+      <trkpt lat="50.8154605" lon="5.0025455" />
+      <trkpt lat="50.8143874" lon="5.0015280" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101278</name>
+    <desc>gemeente=Linter, osm_way_id=1555101278, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8134884" lon="5.0064705" />
+      <trkpt lat="50.8135577" lon="5.0063725" />
+      <trkpt lat="50.8138225" lon="5.0060134" />
+      <trkpt lat="50.8139548" lon="5.0057871" />
+      <trkpt lat="50.8142669" lon="5.0051436" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101279</name>
+    <desc>gemeente=Linter, osm_way_id=1555101279, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8128024" lon="5.0073336" />
+      <trkpt lat="50.8117234" lon="5.0048649" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101280</name>
+    <desc>gemeente=Linter, osm_way_id=1555101280, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8078832" lon="5.0033350" />
+      <trkpt lat="50.8081681" lon="5.0034003" />
+      <trkpt lat="50.8085428" lon="5.0034583" />
+      <trkpt lat="50.8087804" lon="5.0034396" />
+      <trkpt lat="50.8090995" lon="5.0033835" />
+      <trkpt lat="50.8094671" lon="5.0032862" />
+      <trkpt lat="50.8095912" lon="5.0032264" />
+      <trkpt lat="50.8096905" lon="5.0031684" />
+      <trkpt lat="50.8098312" lon="5.0030075" />
+      <trkpt lat="50.8099376" lon="5.0029315" />
+      <trkpt lat="50.8100014" lon="5.0028859" />
+      <trkpt lat="50.8102047" lon="5.0029533" />
+      <trkpt lat="50.8102638" lon="5.0028710" />
+      <trkpt lat="50.8102992" lon="5.0026334" />
+      <trkpt lat="50.8104233" lon="5.0022182" />
+      <trkpt lat="50.8105108" lon="5.0020760" />
+      <trkpt lat="50.8108985" lon="5.0017188" />
+      <trkpt lat="50.8110190" lon="5.0017075" />
+      <trkpt lat="50.8110274" lon="5.0017072" />
+      <trkpt lat="50.8112826" lon="5.0016982" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101281</name>
+    <desc>gemeente=Linter, osm_way_id=1555101281, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8110274" lon="5.0017072" />
+      <trkpt lat="50.8107637" lon="5.0011670" />
+      <trkpt lat="50.8105900" lon="5.0007143" />
+      <trkpt lat="50.8105474" lon="5.0006264" />
+      <trkpt lat="50.8104020" lon="5.0007480" />
+      <trkpt lat="50.8102437" lon="5.0009462" />
+      <trkpt lat="50.8100120" lon="5.0008321" />
+      <trkpt lat="50.8099529" lon="5.0005516" />
+      <trkpt lat="50.8098796" lon="5.0002934" />
+      <trkpt lat="50.8098004" lon="5.0001980" />
+      <trkpt lat="50.8092343" lon="4.9980713" />
+      <trkpt lat="50.8090771" lon="4.9974484" />
+      <trkpt lat="50.8091882" lon="4.9973175" />
+      <trkpt lat="50.8093714" lon="4.9972801" />
+      <trkpt lat="50.8097768" lon="4.9969714" />
+      <trkpt lat="50.8099163" lon="4.9966871" />
+      <trkpt lat="50.8102916" lon="4.9963441" />
+      <trkpt lat="50.8103051" lon="4.9963317" />
+      <trkpt lat="50.8103105" lon="4.9963260" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101282</name>
+    <desc>gemeente=Linter, osm_way_id=1555101282, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8103778" lon="4.9962544" />
+      <trkpt lat="50.8104458" lon="4.9961821" />
+      <trkpt lat="50.8108335" lon="4.9958304" />
+      <trkpt lat="50.8110379" lon="4.9957519" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101283</name>
+    <desc>gemeente=Linter, osm_way_id=1555101283, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8103105" lon="4.9963260" />
+      <trkpt lat="50.8103778" lon="4.9962544" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101284</name>
+    <desc>gemeente=Linter, osm_way_id=1555101284, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8104458" lon="4.9961821" />
+      <trkpt lat="50.8103902" lon="4.9960811" />
+      <trkpt lat="50.8102969" lon="4.9959632" />
+      <trkpt lat="50.8101479" lon="4.9957949" />
+      <trkpt lat="50.8100380" lon="4.9954919" />
+      <trkpt lat="50.8099210" lon="4.9951570" />
+      <trkpt lat="50.8098714" lon="4.9947343" />
+      <trkpt lat="50.8098063" lon="4.9946240" />
+      <trkpt lat="50.8097472" lon="4.9946445" />
+      <trkpt lat="50.8091019" lon="4.9953366" />
+      <trkpt lat="50.8090223" lon="4.9954222" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101285</name>
+    <desc>gemeente=Linter, osm_way_id=1555101285, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8107554" lon="4.9974952" />
+      <trkpt lat="50.8103181" lon="4.9963916" />
+      <trkpt lat="50.8102916" lon="4.9963441" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101286</name>
+    <desc>gemeente=Linter, osm_way_id=1555101286, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8100120" lon="5.0008321" />
+      <trkpt lat="50.8099565" lon="5.0010192" />
+      <trkpt lat="50.8097366" lon="5.0011688" />
+      <trkpt lat="50.8097212" lon="5.0013147" />
+      <trkpt lat="50.8097342" lon="5.0014176" />
+      <trkpt lat="50.8098761" lon="5.0015336" />
+      <trkpt lat="50.8101408" lon="5.0023772" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101287</name>
+    <desc>gemeente=Linter, osm_way_id=1555101287, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8102638" lon="5.0028710" />
+      <trkpt lat="50.8103158" lon="5.0031235" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101288</name>
+    <desc>gemeente=Linter, osm_way_id=1555101288, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8123383" lon="5.0026449" />
+      <trkpt lat="50.8121903" lon="5.0023368" />
+      <trkpt lat="50.8120969" lon="5.0022413" />
+      <trkpt lat="50.8118068" lon="5.0016867" />
+      <trkpt lat="50.8117173" lon="5.0016004" />
+      <trkpt lat="50.8116550" lon="5.0016097" />
+      <trkpt lat="50.8114817" lon="5.0017360" />
+      <trkpt lat="50.8113921" lon="5.0017360" />
+      <trkpt lat="50.8112826" lon="5.0016982" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101289</name>
+    <desc>gemeente=Linter, osm_way_id=1555101289, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8105474" lon="5.0006264" />
+      <trkpt lat="50.8111196" lon="5.0001123" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101290</name>
+    <desc>gemeente=Linter, osm_way_id=1555101290, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8097342" lon="5.0014176" />
+      <trkpt lat="50.8096477" lon="5.0016559" />
+      <trkpt lat="50.8099376" lon="5.0029315" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101291</name>
+    <desc>gemeente=Linter, osm_way_id=1555101291, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8094671" lon="5.0032862" />
+      <trkpt lat="50.8093674" lon="5.0023984" />
+      <trkpt lat="50.8089702" lon="5.0008024" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101292</name>
+    <desc>gemeente=Linter, osm_way_id=1555101292, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8110379" lon="4.9957519" />
+      <trkpt lat="50.8114330" lon="4.9954106" />
+      <trkpt lat="50.8115790" lon="4.9952165" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101293</name>
+    <desc>gemeente=Linter, osm_way_id=1555101293, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8112208" lon="4.9943569" />
+      <trkpt lat="50.8114564" lon="4.9949269" />
+      <trkpt lat="50.8115576" lon="4.9951117" />
+      <trkpt lat="50.8115790" lon="4.9952165" />
+      <trkpt lat="50.8116141" lon="4.9952689" />
+      <trkpt lat="50.8116705" lon="4.9952812" />
+      <trkpt lat="50.8119178" lon="4.9952473" />
+      <trkpt lat="50.8123967" lon="4.9953859" />
+      <trkpt lat="50.8128230" lon="4.9955123" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1555101294</name>
+    <desc>gemeente=Linter, osm_way_id=1555101294, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8123967" lon="4.9953859" />
+      <trkpt lat="50.8117971" lon="4.9962856" />
+      <trkpt lat="50.8115927" lon="4.9966707" />
+    </trkseg>
+  </trk>
+</gpx>

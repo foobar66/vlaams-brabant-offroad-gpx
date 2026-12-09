@@ -1,0 +1,685 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Way 30238150</name>
+    <desc>gemeente=Drogenbos, osm_way_id=30238150, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7869872" lon="4.3193977" />
+      <trkpt lat="50.7869629" lon="4.3193077" />
+      <trkpt lat="50.7869502" lon="4.3192638" />
+      <trkpt lat="50.7868798" lon="4.3189996" />
+      <trkpt lat="50.7868619" lon="4.3189406" />
+      <trkpt lat="50.7867614" lon="4.3188504" />
+      <trkpt lat="50.7867220" lon="4.3187960" />
+      <trkpt lat="50.7866907" lon="4.3187065" />
+      <trkpt lat="50.7866682" lon="4.3186389" />
+      <trkpt lat="50.7865466" lon="4.3181332" />
+      <trkpt lat="50.7864769" lon="4.3178733" />
+      <trkpt lat="50.7864472" lon="4.3177609" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 244299790</name>
+    <desc>gemeente=Drogenbos, osm_way_id=244299790, highway=service, surface=gravel, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7812635" lon="4.3154837" />
+      <trkpt lat="50.7811443" lon="4.3155186" />
+      <trkpt lat="50.7809199" lon="4.3155440" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sentier Steensbroek - Steensbroekpad</name>
+    <desc>gemeente=Drogenbos, osm_way_id=289147199, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7842151" lon="4.3263870" />
+      <trkpt lat="50.7841832" lon="4.3264400" />
+      <trkpt lat="50.7841377" lon="4.3264177" />
+      <trkpt lat="50.7838595" lon="4.3262716" />
+      <trkpt lat="50.7834920" lon="4.3260877" />
+      <trkpt lat="50.7833434" lon="4.3259966" />
+      <trkpt lat="50.7831838" lon="4.3259359" />
+      <trkpt lat="50.7830148" lon="4.3258568" />
+      <trkpt lat="50.7825473" lon="4.3256329" />
+      <trkpt lat="50.7822197" lon="4.3254998" />
+      <trkpt lat="50.7819253" lon="4.3254190" />
+      <trkpt lat="50.7819072" lon="4.3253854" />
+      <trkpt lat="50.7818652" lon="4.3253075" />
+      <trkpt lat="50.7818194" lon="4.3249923" />
+      <trkpt lat="50.7817859" lon="4.3246425" />
+      <trkpt lat="50.7817498" lon="4.3244903" />
+      <trkpt lat="50.7816880" lon="4.3244802" />
+      <trkpt lat="50.7811495" lon="4.3247652" />
+      <trkpt lat="50.7809462" lon="4.3249192" />
+      <trkpt lat="50.7807070" lon="4.3247471" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 453253790</name>
+    <desc>gemeente=Drogenbos, osm_way_id=453253790, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7956579" lon="4.2982540" />
+      <trkpt lat="50.7954270" lon="4.2980485" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 453253791</name>
+    <desc>gemeente=Drogenbos, osm_way_id=453253791, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7955121" lon="4.2987073" />
+      <trkpt lat="50.7956461" lon="4.2982929" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 453253794</name>
+    <desc>gemeente=Drogenbos, osm_way_id=453253794, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7956461" lon="4.2982929" />
+      <trkpt lat="50.7956579" lon="4.2982540" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 479613699</name>
+    <desc>gemeente=Drogenbos, osm_way_id=479613699, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7930695" lon="4.3119232" />
+      <trkpt lat="50.7929364" lon="4.3120235" />
+      <trkpt lat="50.7928974" lon="4.3120362" />
+      <trkpt lat="50.7926496" lon="4.3121171" />
+      <trkpt lat="50.7924068" lon="4.3122684" />
+      <trkpt lat="50.7922622" lon="4.3124108" />
+      <trkpt lat="50.7921818" lon="4.3125177" />
+      <trkpt lat="50.7921362" lon="4.3124951" />
+      <trkpt lat="50.7921019" lon="4.3124811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 479613701</name>
+    <desc>gemeente=Drogenbos, osm_way_id=479613701, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7900818" lon="4.3142387" />
+      <trkpt lat="50.7901426" lon="4.3142469" />
+      <trkpt lat="50.7904214" lon="4.3142647" />
+      <trkpt lat="50.7904385" lon="4.3146808" />
+      <trkpt lat="50.7904562" lon="4.3148019" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 479613702</name>
+    <desc>gemeente=Drogenbos, osm_way_id=479613702, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7900431" lon="4.3136213" />
+      <trkpt lat="50.7901388" lon="4.3136058" />
+      <trkpt lat="50.7904088" lon="4.3135837" />
+      <trkpt lat="50.7904147" lon="4.3138961" />
+      <trkpt lat="50.7904214" lon="4.3142647" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 479614571</name>
+    <desc>gemeente=Drogenbos, osm_way_id=479614571, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7900431" lon="4.3136213" />
+      <trkpt lat="50.7897567" lon="4.3136941" />
+      <trkpt lat="50.7893376" lon="4.3138453" />
+      <trkpt lat="50.7893846" lon="4.3140895" />
+      <trkpt lat="50.7894232" lon="4.3142934" />
+      <trkpt lat="50.7895036" lon="4.3147514" />
+      <trkpt lat="50.7896449" lon="4.3146683" />
+      <trkpt lat="50.7896504" lon="4.3146901" />
+      <trkpt lat="50.7896697" lon="4.3147308" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 522498603</name>
+    <desc>gemeente=Drogenbos, osm_way_id=522498603, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7808243" lon="4.3241993" />
+      <trkpt lat="50.7810054" lon="4.3243452" />
+      <trkpt lat="50.7813359" lon="4.3245408" />
+      <trkpt lat="50.7813957" lon="4.3245424" />
+      <trkpt lat="50.7815799" lon="4.3244277" />
+      <trkpt lat="50.7818955" lon="4.3242215" />
+      <trkpt lat="50.7820464" lon="4.3241285" />
+      <trkpt lat="50.7821062" lon="4.3241657" />
+      <trkpt lat="50.7821719" lon="4.3242122" />
+      <trkpt lat="50.7822454" lon="4.3241998" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 522503410</name>
+    <desc>gemeente=Drogenbos, osm_way_id=522503410, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7845916" lon="4.3213291" />
+      <trkpt lat="50.7844707" lon="4.3211278" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 522560909</name>
+    <desc>gemeente=Drogenbos, osm_way_id=522560909, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7967779" lon="4.3136365" />
+      <trkpt lat="50.7966844" lon="4.3142069" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 522560910</name>
+    <desc>gemeente=Drogenbos, osm_way_id=522560910, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7966844" lon="4.3142069" />
+      <trkpt lat="50.7966267" lon="4.3142766" />
+      <trkpt lat="50.7964427" lon="4.3142973" />
+      <trkpt lat="50.7963628" lon="4.3143528" />
+      <trkpt lat="50.7962599" lon="4.3144117" />
+      <trkpt lat="50.7961614" lon="4.3144532" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 541567241</name>
+    <desc>gemeente=Drogenbos, osm_way_id=541567241, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7921818" lon="4.3125177" />
+      <trkpt lat="50.7921032" lon="4.3126809" />
+      <trkpt lat="50.7920701" lon="4.3128319" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 541567242</name>
+    <desc>gemeente=Drogenbos, osm_way_id=541567242, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7921019" lon="4.3124811" />
+      <trkpt lat="50.7919616" lon="4.3124378" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 541567243</name>
+    <desc>gemeente=Drogenbos, osm_way_id=541567243, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7919616" lon="4.3124378" />
+      <trkpt lat="50.7917027" lon="4.3124328" />
+      <trkpt lat="50.7913070" lon="4.3124690" />
+      <trkpt lat="50.7912657" lon="4.3124759" />
+      <trkpt lat="50.7911682" lon="4.3125071" />
+      <trkpt lat="50.7910142" lon="4.3125688" />
+      <trkpt lat="50.7908701" lon="4.3126363" />
+      <trkpt lat="50.7907848" lon="4.3126714" />
+      <trkpt lat="50.7907430" lon="4.3126837" />
+      <trkpt lat="50.7906991" lon="4.3126883" />
+      <trkpt lat="50.7905385" lon="4.3126774" />
+      <trkpt lat="50.7904290" lon="4.3126613" />
+      <trkpt lat="50.7903646" lon="4.3126448" />
+      <trkpt lat="50.7903037" lon="4.3125923" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 559757840</name>
+    <desc>gemeente=Drogenbos, osm_way_id=559757840, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7804567" lon="4.3150376" />
+      <trkpt lat="50.7804039" lon="4.3148766" />
+      <trkpt lat="50.7804039" lon="4.3147141" />
+      <trkpt lat="50.7804171" lon="4.3146516" />
+      <trkpt lat="50.7804199" lon="4.3141673" />
+      <trkpt lat="50.7804406" lon="4.3141648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 586620435</name>
+    <desc>gemeente=Drogenbos, osm_way_id=586620435, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7942466" lon="4.3137565" />
+      <trkpt lat="50.7942976" lon="4.3137832" />
+      <trkpt lat="50.7943393" lon="4.3137431" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 586620436</name>
+    <desc>gemeente=Drogenbos, osm_way_id=586620436, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7946011" lon="4.3134903" />
+      <trkpt lat="50.7946872" lon="4.3133464" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 710562012</name>
+    <desc>gemeente=Drogenbos, osm_way_id=710562012, highway=path, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7873906" lon="4.3149740" />
+      <trkpt lat="50.7874176" lon="4.3149166" />
+      <trkpt lat="50.7873963" lon="4.3145350" />
+      <trkpt lat="50.7873896" lon="4.3142120" />
+      <trkpt lat="50.7873851" lon="4.3141040" />
+      <trkpt lat="50.7878954" lon="4.3140891" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grote Baan - Grand'Route</name>
+    <desc>gemeente=Drogenbos, osm_way_id=756489893, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7813857" lon="4.3212037" />
+      <trkpt lat="50.7814301" lon="4.3214919" />
+      <trkpt lat="50.7814710" lon="4.3218503" />
+      <trkpt lat="50.7814873" lon="4.3219778" />
+      <trkpt lat="50.7815212" lon="4.3220850" />
+      <trkpt lat="50.7815632" lon="4.3221071" />
+      <trkpt lat="50.7816681" lon="4.3221991" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 808313969</name>
+    <desc>gemeente=Drogenbos, osm_way_id=808313969, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7921362" lon="4.3124951" />
+      <trkpt lat="50.7921042" lon="4.3124424" />
+      <trkpt lat="50.7920773" lon="4.3124282" />
+      <trkpt lat="50.7920611" lon="4.3124247" />
+      <trkpt lat="50.7920477" lon="4.3124008" />
+      <trkpt lat="50.7920365" lon="4.3123495" />
+      <trkpt lat="50.7920124" lon="4.3123203" />
+      <trkpt lat="50.7919834" lon="4.3122725" />
+      <trkpt lat="50.7919520" lon="4.3121513" />
+      <trkpt lat="50.7919218" lon="4.3120442" />
+      <trkpt lat="50.7918771" lon="4.3119336" />
+      <trkpt lat="50.7918413" lon="4.3118124" />
+      <trkpt lat="50.7918094" lon="4.3117027" />
+      <trkpt lat="50.7917803" lon="4.3115912" />
+      <trkpt lat="50.7917535" lon="4.3114753" />
+      <trkpt lat="50.7917132" lon="4.3114488" />
+      <trkpt lat="50.7916819" lon="4.3114222" />
+      <trkpt lat="50.7916494" lon="4.3114284" />
+      <trkpt lat="50.7916310" lon="4.3114567" />
+      <trkpt lat="50.7915818" lon="4.3115328" />
+      <trkpt lat="50.7915432" lon="4.3115656" />
+      <trkpt lat="50.7915381" lon="4.3116248" />
+      <trkpt lat="50.7915449" lon="4.3116974" />
+      <trkpt lat="50.7915286" lon="4.3117585" />
+      <trkpt lat="50.7913793" lon="4.3118770" />
+      <trkpt lat="50.7913301" lon="4.3119151" />
+      <trkpt lat="50.7913133" lon="4.3119593" />
+      <trkpt lat="50.7913032" lon="4.3120115" />
+      <trkpt lat="50.7912920" lon="4.3120274" />
+      <trkpt lat="50.7912671" lon="4.3120631" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 831727178</name>
+    <desc>gemeente=Drogenbos, osm_way_id=831727178, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7904147" lon="4.3138961" />
+      <trkpt lat="50.7908650" lon="4.3139122" />
+      <trkpt lat="50.7908819" lon="4.3132846" />
+      <trkpt lat="50.7904192" lon="4.3132456" />
+      <trkpt lat="50.7904088" lon="4.3135837" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 863758125</name>
+    <desc>gemeente=Drogenbos, osm_way_id=863758125, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7798716" lon="4.3231174" />
+      <trkpt lat="50.7799166" lon="4.3233266" />
+      <trkpt lat="50.7799345" lon="4.3234255" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 865888117</name>
+    <desc>gemeente=Drogenbos, osm_way_id=865888117, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7905075" lon="4.3113801" />
+      <trkpt lat="50.7905609" lon="4.3113908" />
+      <trkpt lat="50.7906287" lon="4.3114646" />
+      <trkpt lat="50.7906610" lon="4.3115732" />
+      <trkpt lat="50.7906660" lon="4.3116966" />
+      <trkpt lat="50.7906482" lon="4.3117999" />
+      <trkpt lat="50.7906143" lon="4.3118615" />
+      <trkpt lat="50.7906135" lon="4.3119447" />
+      <trkpt lat="50.7906643" lon="4.3120171" />
+      <trkpt lat="50.7907432" lon="4.3120144" />
+      <trkpt lat="50.7908229" lon="4.3119970" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Krekelendries</name>
+    <desc>gemeente=Drogenbos, osm_way_id=866085255, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7935291" lon="4.3156774" />
+      <trkpt lat="50.7939011" lon="4.3154772" />
+      <trkpt lat="50.7939138" lon="4.3154316" />
+      <trkpt lat="50.7938964" lon="4.3153431" />
+      <trkpt lat="50.7938672" lon="4.3153296" />
+      <trkpt lat="50.7934965" lon="4.3155282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866085449</name>
+    <desc>gemeente=Drogenbos, osm_way_id=866085449, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7944597" lon="4.3148426" />
+      <trkpt lat="50.7944843" lon="4.3147194" />
+      <trkpt lat="50.7945021" lon="4.3145089" />
+      <trkpt lat="50.7945249" lon="4.3144106" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866085450</name>
+    <desc>gemeente=Drogenbos, osm_way_id=866085450, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7949828" lon="4.3163837" />
+      <trkpt lat="50.7950074" lon="4.3164454" />
+      <trkpt lat="50.7950548" lon="4.3165997" />
+      <trkpt lat="50.7950822" lon="4.3166127" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866085451</name>
+    <desc>gemeente=Drogenbos, osm_way_id=866085451, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7948273" lon="4.3153414" />
+      <trkpt lat="50.7946479" lon="4.3152063" />
+      <trkpt lat="50.7946149" lon="4.3151848" />
+      <trkpt lat="50.7945709" lon="4.3151975" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866085452</name>
+    <desc>gemeente=Drogenbos, osm_way_id=866085452, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7950210" lon="4.3159360" />
+      <trkpt lat="50.7949370" lon="4.3158808" />
+      <trkpt lat="50.7948005" lon="4.3158513" />
+      <trkpt lat="50.7947437" lon="4.3158580" />
+      <trkpt lat="50.7946579" lon="4.3158421" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866085453</name>
+    <desc>gemeente=Drogenbos, osm_way_id=866085453, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7946310" lon="4.3159571" />
+      <trkpt lat="50.7947658" lon="4.3160123" />
+      <trkpt lat="50.7948031" lon="4.3160337" />
+      <trkpt lat="50.7949828" lon="4.3163837" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866416255</name>
+    <desc>gemeente=Drogenbos, osm_way_id=866416255, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7913011" lon="4.3082295" />
+      <trkpt lat="50.7911607" lon="4.3080464" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 866422206</name>
+    <desc>gemeente=Drogenbos, osm_way_id=866422206, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7961614" lon="4.3144532" />
+      <trkpt lat="50.7960984" lon="4.3143952" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909526214</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909526214, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7873338" lon="4.3141702" />
+      <trkpt lat="50.7873704" lon="4.3141132" />
+      <trkpt lat="50.7873851" lon="4.3141040" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909526215</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909526215, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7868152" lon="4.3156354" />
+      <trkpt lat="50.7870525" lon="4.3155913" />
+      <trkpt lat="50.7872870" lon="4.3155515" />
+      <trkpt lat="50.7874266" lon="4.3155356" />
+      <trkpt lat="50.7874249" lon="4.3155131" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909528891</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909528891, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7900818" lon="4.3142387" />
+      <trkpt lat="50.7900707" lon="4.3138073" />
+      <trkpt lat="50.7900431" lon="4.3136213" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909528892</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909528892, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7895025" lon="4.3149754" />
+      <trkpt lat="50.7895298" lon="4.3151800" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909528894</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909528894, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7896284" lon="4.3149252" />
+      <trkpt lat="50.7900823" lon="4.3147613" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909528898</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909528898, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.7896697" lon="4.3147308" />
+      <trkpt lat="50.7896362" lon="4.3148678" />
+      <trkpt lat="50.7896284" lon="4.3149252" />
+      <trkpt lat="50.7895215" lon="4.3149670" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909528900</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909528900, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7896449" lon="4.3146683" />
+      <trkpt lat="50.7897140" lon="4.3146233" />
+      <trkpt lat="50.7898219" lon="4.3145726" />
+      <trkpt lat="50.7899774" lon="4.3145836" />
+      <trkpt lat="50.7900830" lon="4.3145470" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909549314</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909549314, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7900214" lon="4.3121574" />
+      <trkpt lat="50.7900245" lon="4.3122543" />
+      <trkpt lat="50.7900555" lon="4.3124343" />
+      <trkpt lat="50.7901042" lon="4.3125725" />
+      <trkpt lat="50.7901219" lon="4.3126377" />
+      <trkpt lat="50.7901293" lon="4.3126703" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909549315</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909549315, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.7901293" lon="4.3126703" />
+      <trkpt lat="50.7901438" lon="4.3130063" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 909549319</name>
+    <desc>gemeente=Drogenbos, osm_way_id=909549319, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7903037" lon="4.3125923" />
+      <trkpt lat="50.7901755" lon="4.3124859" />
+      <trkpt lat="50.7901263" lon="4.3124426" />
+      <trkpt lat="50.7900978" lon="4.3123911" />
+      <trkpt lat="50.7900214" lon="4.3121574" />
+      <trkpt lat="50.7899864" lon="4.3120421" />
+      <trkpt lat="50.7899542" lon="4.3119347" />
+      <trkpt lat="50.7899102" lon="4.3118098" />
+      <trkpt lat="50.7898615" lon="4.3117162" />
+      <trkpt lat="50.7896927" lon="4.3115105" />
+      <trkpt lat="50.7896255" lon="4.3114291" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 915448205</name>
+    <desc>gemeente=Drogenbos, osm_way_id=915448205, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7975708" lon="4.3021211" />
+      <trkpt lat="50.7977759" lon="4.3019199" />
+      <trkpt lat="50.7978522" lon="4.3016973" />
+      <trkpt lat="50.7977712" lon="4.3013486" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 915448206</name>
+    <desc>gemeente=Drogenbos, osm_way_id=915448206, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7975708" lon="4.3021211" />
+      <trkpt lat="50.7975250" lon="4.3024242" />
+      <trkpt lat="50.7975843" lon="4.3027112" />
+      <trkpt lat="50.7974606" lon="4.3030170" />
+      <trkpt lat="50.7973758" lon="4.3034649" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 915448207</name>
+    <desc>gemeente=Drogenbos, osm_way_id=915448207, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7964842" lon="4.3015965" />
+      <trkpt lat="50.7967655" lon="4.3017000" />
+      <trkpt lat="50.7972859" lon="4.3017778" />
+      <trkpt lat="50.7975708" lon="4.3021211" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119391269</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1119391269, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7893376" lon="4.3138453" />
+      <trkpt lat="50.7892317" lon="4.3138808" />
+      <trkpt lat="50.7891210" lon="4.3138681" />
+      <trkpt lat="50.7890705" lon="4.3138199" />
+      <trkpt lat="50.7890303" lon="4.3138139" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119391270</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1119391270, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7891210" lon="4.3138681" />
+      <trkpt lat="50.7890929" lon="4.3139125" />
+      <trkpt lat="50.7890320" lon="4.3139088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119391271</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1119391271, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7905075" lon="4.3113801" />
+      <trkpt lat="50.7904662" lon="4.3113805" />
+      <trkpt lat="50.7903968" lon="4.3114131" />
+      <trkpt lat="50.7902997" lon="4.3114608" />
+      <trkpt lat="50.7902043" lon="4.3115193" />
+      <trkpt lat="50.7901590" lon="4.3115591" />
+      <trkpt lat="50.7901200" lon="4.3115822" />
+      <trkpt lat="50.7900920" lon="4.3115916" />
+      <trkpt lat="50.7900615" lon="4.3115903" />
+      <trkpt lat="50.7900237" lon="4.3116029" />
+      <trkpt lat="50.7899762" lon="4.3116288" />
+      <trkpt lat="50.7899258" lon="4.3116646" />
+      <trkpt lat="50.7898615" lon="4.3117162" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119391272</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1119391272, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.7908229" lon="4.3119970" />
+      <trkpt lat="50.7908619" lon="4.3120131" />
+      <trkpt lat="50.7908964" lon="4.3120774" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119391273</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1119391273, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7901438" lon="4.3130063" />
+      <trkpt lat="50.7901381" lon="4.3130879" />
+      <trkpt lat="50.7901296" lon="4.3131470" />
+      <trkpt lat="50.7900779" lon="4.3133940" />
+      <trkpt lat="50.7900431" lon="4.3136213" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119391274</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1119391274, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7903037" lon="4.3125923" />
+      <trkpt lat="50.7903194" lon="4.3125141" />
+      <trkpt lat="50.7904212" lon="4.3124221" />
+      <trkpt lat="50.7905274" lon="4.3123495" />
+      <trkpt lat="50.7907031" lon="4.3121885" />
+      <trkpt lat="50.7908964" lon="4.3120774" />
+      <trkpt lat="50.7910141" lon="4.3120097" />
+      <trkpt lat="50.7911729" lon="4.3120062" />
+      <trkpt lat="50.7912671" lon="4.3120631" />
+      <trkpt lat="50.7912867" lon="4.3121511" />
+      <trkpt lat="50.7913002" lon="4.3122739" />
+      <trkpt lat="50.7913073" lon="4.3123845" />
+      <trkpt lat="50.7913070" lon="4.3124690" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119391276</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1119391276, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7948809" lon="4.3136223" />
+      <trkpt lat="50.7948522" lon="4.3135728" />
+      <trkpt lat="50.7946973" lon="4.3133689" />
+      <trkpt lat="50.7946872" lon="4.3133464" />
+      <trkpt lat="50.7946241" lon="4.3132453" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1119391278</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1119391278, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7966844" lon="4.3142069" />
+      <trkpt lat="50.7971324" lon="4.3143409" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1243716301</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1243716301, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7964328" lon="4.2954515" />
+      <trkpt lat="50.7964917" lon="4.2956327" />
+      <trkpt lat="50.7965388" lon="4.2956989" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1487708062</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1487708062, highway=pedestrian, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7894176" lon="4.3118735" />
+      <trkpt lat="50.7893028" lon="4.3117771" />
+      <trkpt lat="50.7892061" lon="4.3117891" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1505109083</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1505109083, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7904192" lon="4.3132456" />
+      <trkpt lat="50.7904275" lon="4.3130610" />
+      <trkpt lat="50.7904293" lon="4.3128191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1505109084</name>
+    <desc>gemeente=Drogenbos, osm_way_id=1505109084, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7904293" lon="4.3128191" />
+      <trkpt lat="50.7904290" lon="4.3126613" />
+    </trkseg>
+  </trk>
+</gpx>

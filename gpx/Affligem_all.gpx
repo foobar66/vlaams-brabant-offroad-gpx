@@ -1,0 +1,3903 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Molenstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=23777785, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9024707" lon="4.1297152" />
+      <trkpt lat="50.9023165" lon="4.1288271" />
+      <trkpt lat="50.9022291" lon="4.1280792" />
+      <trkpt lat="50.9022108" lon="4.1279593" />
+      <trkpt lat="50.9021518" lon="4.1276823" />
+      <trkpt lat="50.9019647" lon="4.1273165" />
+      <trkpt lat="50.9015377" lon="4.1266090" />
+      <trkpt lat="50.9012549" lon="4.1262294" />
+      <trkpt lat="50.9010719" lon="4.1259469" />
+      <trkpt lat="50.9009094" lon="4.1256543" />
+      <trkpt lat="50.9008384" lon="4.1255244" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 26301088</name>
+    <desc>gemeente=Affligem, osm_way_id=26301088, highway=track, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9045227" lon="4.1399322" />
+      <trkpt lat="50.9047244" lon="4.1402506" />
+      <trkpt lat="50.9053938" lon="4.1408052" />
+      <trkpt lat="50.9055873" lon="4.1409616" />
+      <trkpt lat="50.9057864" lon="4.1411712" />
+      <trkpt lat="50.9059558" lon="4.1413443" />
+      <trkpt lat="50.9061526" lon="4.1415739" />
+      <trkpt lat="50.9063709" lon="4.1418432" />
+      <trkpt lat="50.9067932" lon="4.1423642" />
+      <trkpt lat="50.9073456" lon="4.1429288" />
+      <trkpt lat="50.9077539" lon="4.1433336" />
+      <trkpt lat="50.9078339" lon="4.1434826" />
+      <trkpt lat="50.9079150" lon="4.1436593" />
+      <trkpt lat="50.9091451" lon="4.1468555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trommelveldweg</name>
+    <desc>gemeente=Affligem, osm_way_id=26301105, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9062576" lon="4.1379490" />
+      <trkpt lat="50.9058589" lon="4.1382564" />
+      <trkpt lat="50.9047128" lon="4.1391498" />
+      <trkpt lat="50.9044577" lon="4.1393570" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dokkenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=27648870, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8977309" lon="4.1444277" />
+      <trkpt lat="50.8977257" lon="4.1444232" />
+      <trkpt lat="50.8974771" lon="4.1439650" />
+      <trkpt lat="50.8972314" lon="4.1434729" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30640825</name>
+    <desc>gemeente=Affligem, osm_way_id=30640825, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9171081" lon="4.1221418" />
+      <trkpt lat="50.9173616" lon="4.1224426" />
+      <trkpt lat="50.9175835" lon="4.1227087" />
+      <trkpt lat="50.9177134" lon="4.1229919" />
+      <trkpt lat="50.9179515" lon="4.1235584" />
+      <trkpt lat="50.9180495" lon="4.1237974" />
+      <trkpt lat="50.9180921" lon="4.1239018" />
+      <trkpt lat="50.9185265" lon="4.1249889" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koeweidelos</name>
+    <desc>gemeente=Affligem, osm_way_id=30640834, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9182743" lon="4.1284815" />
+      <trkpt lat="50.9183140" lon="4.1281675" />
+      <trkpt lat="50.9183820" lon="4.1277295" />
+      <trkpt lat="50.9184146" lon="4.1275463" />
+      <trkpt lat="50.9184208" lon="4.1273780" />
+      <trkpt lat="50.9184174" lon="4.1272289" />
+      <trkpt lat="50.9184006" lon="4.1269402" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwijnweg</name>
+    <desc>gemeente=Affligem, osm_way_id=30640861, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9175035" lon="4.1195795" />
+      <trkpt lat="50.9175440" lon="4.1195250" />
+      <trkpt lat="50.9178726" lon="4.1191414" />
+      <trkpt lat="50.9181686" lon="4.1188431" />
+      <trkpt lat="50.9183857" lon="4.1186633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30640866</name>
+    <desc>gemeente=Affligem, osm_way_id=30640866, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9152118" lon="4.1186240" />
+      <trkpt lat="50.9151888" lon="4.1184066" />
+      <trkpt lat="50.9151555" lon="4.1180999" />
+      <trkpt lat="50.9151028" lon="4.1175331" />
+      <trkpt lat="50.9151412" lon="4.1172483" />
+      <trkpt lat="50.9152011" lon="4.1168804" />
+      <trkpt lat="50.9152118" lon="4.1167987" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Postweg</name>
+    <desc>gemeente=Affligem, osm_way_id=30640883, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9152118" lon="4.1186240" />
+      <trkpt lat="50.9142502" lon="4.1183228" />
+      <trkpt lat="50.9132739" lon="4.1181412" />
+      <trkpt lat="50.9126808" lon="4.1180653" />
+      <trkpt lat="50.9121356" lon="4.1179820" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kasteelweg</name>
+    <desc>gemeente=Affligem, osm_way_id=30640970, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9059075" lon="4.1170287" />
+      <trkpt lat="50.9060265" lon="4.1170897" />
+      <trkpt lat="50.9067098" lon="4.1169953" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geertruidebaan</name>
+    <desc>gemeente=Affligem, osm_way_id=30640995, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8996264" lon="4.1239161" />
+      <trkpt lat="50.8996479" lon="4.1238057" />
+      <trkpt lat="50.8996762" lon="4.1235467" />
+      <trkpt lat="50.8997010" lon="4.1229010" />
+      <trkpt lat="50.8996864" lon="4.1226071" />
+      <trkpt lat="50.8996518" lon="4.1223646" />
+      <trkpt lat="50.8995925" lon="4.1219010" />
+      <trkpt lat="50.8995296" lon="4.1213648" />
+      <trkpt lat="50.8994568" lon="4.1201793" />
+      <trkpt lat="50.8994267" lon="4.1196852" />
+      <trkpt lat="50.8994071" lon="4.1192310" />
+      <trkpt lat="50.8993809" lon="4.1187173" />
+      <trkpt lat="50.8992482" lon="4.1177887" />
+      <trkpt lat="50.8991334" lon="4.1170525" />
+      <trkpt lat="50.8990306" lon="4.1167263" />
+      <trkpt lat="50.8988796" lon="4.1165039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langeweg</name>
+    <desc>gemeente=Affligem, osm_way_id=30641085, highway=track, tracktype=grade4, smoothness=horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8957523" lon="4.1318552" />
+      <trkpt lat="50.8963593" lon="4.1309331" />
+      <trkpt lat="50.8968219" lon="4.1302876" />
+      <trkpt lat="50.8969680" lon="4.1301193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerlemeers</name>
+    <desc>gemeente=Affligem, osm_way_id=30742729, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8923078" lon="4.1496405" />
+      <trkpt lat="50.8927665" lon="4.1488154" />
+      <trkpt lat="50.8928726" lon="4.1485801" />
+      <trkpt lat="50.8932191" lon="4.1483912" />
+      <trkpt lat="50.8934149" lon="4.1480045" />
+      <trkpt lat="50.8939058" lon="4.1475570" />
+      <trkpt lat="50.8940825" lon="4.1473908" />
+      <trkpt lat="50.8944020" lon="4.1470904" />
+      <trkpt lat="50.8953875" lon="4.1461859" />
+      <trkpt lat="50.8955936" lon="4.1459150" />
+      <trkpt lat="50.8956695" lon="4.1457944" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hauwijkstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=46349153, highway=track, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8883455" lon="4.1370329" />
+      <trkpt lat="50.8878348" lon="4.1385306" />
+      <trkpt lat="50.8876091" lon="4.1392462" />
+      <trkpt lat="50.8873001" lon="4.1402945" />
+      <trkpt lat="50.8872769" lon="4.1404648" />
+      <trkpt lat="50.8872991" lon="4.1406660" />
+      <trkpt lat="50.8873383" lon="4.1407917" />
+      <trkpt lat="50.8873922" lon="4.1409228" />
+      <trkpt lat="50.8881091" lon="4.1419228" />
+      <trkpt lat="50.8883158" lon="4.1421355" />
+      <trkpt lat="50.8883812" lon="4.1421447" />
+      <trkpt lat="50.8885861" lon="4.1420619" />
+      <trkpt lat="50.8886549" lon="4.1420745" />
+      <trkpt lat="50.8887382" lon="4.1421526" />
+      <trkpt lat="50.8892912" lon="4.1430673" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lombeekstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=46461901, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8955096" lon="4.1347166" />
+      <trkpt lat="50.8955508" lon="4.1344712" />
+      <trkpt lat="50.8955889" lon="4.1340960" />
+      <trkpt lat="50.8955889" lon="4.1337212" />
+      <trkpt lat="50.8955886" lon="4.1333385" />
+      <trkpt lat="50.8955887" lon="4.1330255" />
+      <trkpt lat="50.8955903" lon="4.1322495" />
+      <trkpt lat="50.8956525" lon="4.1320352" />
+      <trkpt lat="50.8957523" lon="4.1318552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Asbroeklos</name>
+    <desc>gemeente=Affligem, osm_way_id=46462102, highway=track, surface=unpaved, smoothness=horrible</desc>
+    <trkseg>
+      <trkpt lat="50.8937017" lon="4.1285163" />
+      <trkpt lat="50.8940989" lon="4.1289143" />
+      <trkpt lat="50.8942689" lon="4.1290670" />
+      <trkpt lat="50.8944548" lon="4.1292533" />
+      <trkpt lat="50.8946290" lon="4.1294463" />
+      <trkpt lat="50.8949109" lon="4.1299786" />
+      <trkpt lat="50.8950829" lon="4.1303260" />
+      <trkpt lat="50.8952035" lon="4.1306178" />
+      <trkpt lat="50.8953048" lon="4.1309085" />
+      <trkpt lat="50.8955398" lon="4.1314963" />
+      <trkpt lat="50.8957523" lon="4.1318552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moortelstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=46463537, highway=track, tracktype=grade3, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8976982" lon="4.1327238" />
+      <trkpt lat="50.8973801" lon="4.1318671" />
+      <trkpt lat="50.8972388" lon="4.1313948" />
+      <trkpt lat="50.8970926" lon="4.1308283" />
+      <trkpt lat="50.8969680" lon="4.1301193" />
+      <trkpt lat="50.8969681" lon="4.1301159" />
+      <trkpt lat="50.8968111" lon="4.1284594" />
+      <trkpt lat="50.8967299" lon="4.1274895" />
+      <trkpt lat="50.8967321" lon="4.1273263" />
+      <trkpt lat="50.8966888" lon="4.1271887" />
+      <trkpt lat="50.8965802" lon="4.1268733" />
+      <trkpt lat="50.8964462" lon="4.1263990" />
+      <trkpt lat="50.8962481" lon="4.1257214" />
+      <trkpt lat="50.8962264" lon="4.1256441" />
+      <trkpt lat="50.8962104" lon="4.1254680" />
+      <trkpt lat="50.8962169" lon="4.1251869" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 46464019</name>
+    <desc>gemeente=Affligem, osm_way_id=46464019, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8963568" lon="4.1130797" />
+      <trkpt lat="50.8962904" lon="4.1130019" />
+      <trkpt lat="50.8962184" lon="4.1129091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 46483316</name>
+    <desc>gemeente=Affligem, osm_way_id=46483316, highway=track, bicycle=designated, foot=designated, access=permit</desc>
+    <trkseg>
+      <trkpt lat="50.9062576" lon="4.1379490" />
+      <trkpt lat="50.9064676" lon="4.1380001" />
+      <trkpt lat="50.9069411" lon="4.1380941" />
+      <trkpt lat="50.9073837" lon="4.1382076" />
+      <trkpt lat="50.9075132" lon="4.1383151" />
+      <trkpt lat="50.9078342" lon="4.1386028" />
+      <trkpt lat="50.9079105" lon="4.1386254" />
+      <trkpt lat="50.9083725" lon="4.1385316" />
+      <trkpt lat="50.9095158" lon="4.1382797" />
+      <trkpt lat="50.9096286" lon="4.1382548" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zetselweg</name>
+    <desc>gemeente=Affligem, osm_way_id=46522995, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9067098" lon="4.1169953" />
+      <trkpt lat="50.9067675" lon="4.1169346" />
+      <trkpt lat="50.9068567" lon="4.1167994" />
+      <trkpt lat="50.9070945" lon="4.1164968" />
+      <trkpt lat="50.9073844" lon="4.1161305" />
+      <trkpt lat="50.9075990" lon="4.1158423" />
+      <trkpt lat="50.9078452" lon="4.1154927" />
+      <trkpt lat="50.9079193" lon="4.1153888" />
+      <trkpt lat="50.9080135" lon="4.1152793" />
+      <trkpt lat="50.9084418" lon="4.1148320" />
+      <trkpt lat="50.9090301" lon="4.1142188" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 46609383</name>
+    <desc>gemeente=Affligem, osm_way_id=46609383, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9167033" lon="4.1232984" />
+      <trkpt lat="50.9164959" lon="4.1238674" />
+      <trkpt lat="50.9164580" lon="4.1239018" />
+      <trkpt lat="50.9162956" lon="4.1237644" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleineksterenbergstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=61422707, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9054214" lon="4.1248015" />
+      <trkpt lat="50.9052911" lon="4.1246211" />
+      <trkpt lat="50.9050766" lon="4.1242304" />
+      <trkpt lat="50.9049813" lon="4.1240628" />
+      <trkpt lat="50.9046090" lon="4.1245367" />
+      <trkpt lat="50.9044661" lon="4.1246147" />
+      <trkpt lat="50.9041478" lon="4.1250434" />
+      <trkpt lat="50.9037776" lon="4.1256410" />
+      <trkpt lat="50.9036672" lon="4.1258618" />
+      <trkpt lat="50.9035372" lon="4.1261606" />
+      <trkpt lat="50.9033526" lon="4.1265166" />
+      <trkpt lat="50.9032400" lon="4.1266858" />
+      <trkpt lat="50.9031523" lon="4.1267257" />
+      <trkpt lat="50.9030740" lon="4.1267018" />
+      <trkpt lat="50.9028660" lon="4.1263558" />
+      <trkpt lat="50.9026473" lon="4.1260437" />
+      <trkpt lat="50.9024428" lon="4.1257774" />
+      <trkpt lat="50.9020403" lon="4.1255640" />
+      <trkpt lat="50.9019226" lon="4.1255206" />
+      <trkpt lat="50.9013777" lon="4.1253404" />
+      <trkpt lat="50.9010886" lon="4.1252648" />
+      <trkpt lat="50.9010412" lon="4.1252774" />
+      <trkpt lat="50.9009764" lon="4.1253326" />
+      <trkpt lat="50.9008384" lon="4.1255244" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Haezenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=61422713, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9016944" lon="4.0963675" />
+      <trkpt lat="50.9016179" lon="4.0963895" />
+      <trkpt lat="50.9006264" lon="4.0983740" />
+      <trkpt lat="50.9001247" lon="4.0994206" />
+      <trkpt lat="50.8998751" lon="4.0998745" />
+      <trkpt lat="50.8993658" lon="4.1005402" />
+      <trkpt lat="50.8993207" lon="4.1006929" />
+      <trkpt lat="50.8993457" lon="4.1008404" />
+      <trkpt lat="50.8995175" lon="4.1012242" />
+      <trkpt lat="50.8996456" lon="4.1015804" />
+      <trkpt lat="50.8997836" lon="4.1021893" />
+      <trkpt lat="50.9000410" lon="4.1028377" />
+      <trkpt lat="50.9000847" lon="4.1029749" />
+      <trkpt lat="50.9000811" lon="4.1030826" />
+      <trkpt lat="50.8999754" lon="4.1033174" />
+      <trkpt lat="50.8995760" lon="4.1043413" />
+      <trkpt lat="50.8989471" lon="4.1058868" />
+      <trkpt lat="50.8986044" lon="4.1067112" />
+      <trkpt lat="50.8982978" lon="4.1074264" />
+      <trkpt lat="50.8981850" lon="4.1077191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 61422721</name>
+    <desc>gemeente=Affligem, osm_way_id=61422721, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9045824" lon="4.1271366" />
+      <trkpt lat="50.9047034" lon="4.1273607" />
+      <trkpt lat="50.9050971" lon="4.1281137" />
+      <trkpt lat="50.9052169" lon="4.1283531" />
+      <trkpt lat="50.9052541" lon="4.1285474" />
+      <trkpt lat="50.9052461" lon="4.1286431" />
+      <trkpt lat="50.9051339" lon="4.1306929" />
+      <trkpt lat="50.9051271" lon="4.1308371" />
+      <trkpt lat="50.9050964" lon="4.1318616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 61830098</name>
+    <desc>gemeente=Affligem, osm_way_id=61830098, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8968745" lon="4.1138831" />
+      <trkpt lat="50.8968012" lon="4.1137922" />
+      <trkpt lat="50.8966268" lon="4.1134801" />
+      <trkpt lat="50.8963568" lon="4.1130797" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83599965</name>
+    <desc>gemeente=Affligem, osm_way_id=83599965, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8849898" lon="4.1302078" />
+      <trkpt lat="50.8850387" lon="4.1300653" />
+      <trkpt lat="50.8851362" lon="4.1296137" />
+      <trkpt lat="50.8852846" lon="4.1288466" />
+      <trkpt lat="50.8853909" lon="4.1283405" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 83599966</name>
+    <desc>gemeente=Affligem, osm_way_id=83599966, highway=track, surface=dirt, tracktype=grade3, smoothness=very_bad</desc>
+    <trkseg>
+      <trkpt lat="50.8874909" lon="4.1230504" />
+      <trkpt lat="50.8876619" lon="4.1227129" />
+      <trkpt lat="50.8878668" lon="4.1222039" />
+      <trkpt lat="50.8879126" lon="4.1220560" />
+      <trkpt lat="50.8880671" lon="4.1215976" />
+      <trkpt lat="50.8882500" lon="4.1211297" />
+      <trkpt lat="50.8882979" lon="4.1209265" />
+      <trkpt lat="50.8883290" lon="4.1206239" />
+      <trkpt lat="50.8883231" lon="4.1203006" />
+      <trkpt lat="50.8882956" lon="4.1198494" />
+      <trkpt lat="50.8882583" lon="4.1193229" />
+      <trkpt lat="50.8881989" lon="4.1187728" />
+      <trkpt lat="50.8881375" lon="4.1182769" />
+      <trkpt lat="50.8880774" lon="4.1178018" />
+      <trkpt lat="50.8880295" lon="4.1176723" />
+      <trkpt lat="50.8879032" lon="4.1174802" />
+      <trkpt lat="50.8877802" lon="4.1173067" />
+      <trkpt lat="50.8876171" lon="4.1170599" />
+      <trkpt lat="50.8874415" lon="4.1167822" />
+      <trkpt lat="50.8871324" lon="4.1163196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 30</name>
+    <desc>gemeente=Affligem, osm_way_id=83599967, highway=path, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8853909" lon="4.1283405" />
+      <trkpt lat="50.8857696" lon="4.1274232" />
+      <trkpt lat="50.8857894" lon="4.1273880" />
+      <trkpt lat="50.8859951" lon="4.1270225" />
+      <trkpt lat="50.8861590" lon="4.1266869" />
+      <trkpt lat="50.8862478" lon="4.1264595" />
+      <trkpt lat="50.8864156" lon="4.1261975" />
+      <trkpt lat="50.8865552" lon="4.1260263" />
+      <trkpt lat="50.8866446" lon="4.1257664" />
+      <trkpt lat="50.8867533" lon="4.1255391" />
+      <trkpt lat="50.8868396" lon="4.1252849" />
+      <trkpt lat="50.8869924" lon="4.1250539" />
+      <trkpt lat="50.8871037" lon="4.1248384" />
+      <trkpt lat="50.8871568" lon="4.1242939" />
+      <trkpt lat="50.8871387" lon="4.1238829" />
+      <trkpt lat="50.8871702" lon="4.1235683" />
+      <trkpt lat="50.8872615" lon="4.1233090" />
+      <trkpt lat="50.8874909" lon="4.1230504" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Weimeersweg</name>
+    <desc>gemeente=Affligem, osm_way_id=107733693, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9229772" lon="4.1072284" />
+      <trkpt lat="50.9228293" lon="4.1072800" />
+      <trkpt lat="50.9224170" lon="4.1074374" />
+      <trkpt lat="50.9220643" lon="4.1075644" />
+      <trkpt lat="50.9214220" lon="4.1078043" />
+      <trkpt lat="50.9213059" lon="4.1078579" />
+      <trkpt lat="50.9211027" lon="4.1079033" />
+      <trkpt lat="50.9202733" lon="4.1080099" />
+      <trkpt lat="50.9201859" lon="4.1080004" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluisdreef</name>
+    <desc>gemeente=Affligem, osm_way_id=107733699, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9305941" lon="4.1008187" />
+      <trkpt lat="50.9305441" lon="4.1007121" />
+      <trkpt lat="50.9302146" lon="4.1000101" />
+      <trkpt lat="50.9301493" lon="4.0998737" />
+      <trkpt lat="50.9293702" lon="4.0982472" />
+      <trkpt lat="50.9277203" lon="4.0948251" />
+      <trkpt lat="50.9272898" lon="4.0939692" />
+      <trkpt lat="50.9271563" lon="4.0936608" />
+      <trkpt lat="50.9271179" lon="4.0935720" />
+      <trkpt lat="50.9261620" lon="4.0916215" />
+      <trkpt lat="50.9256238" lon="4.0905285" />
+      <trkpt lat="50.9252152" lon="4.0896203" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moretteweg</name>
+    <desc>gemeente=Affligem, osm_way_id=107734754, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9170933" lon="4.1010616" />
+      <trkpt lat="50.9170157" lon="4.1010619" />
+      <trkpt lat="50.9168034" lon="4.1010885" />
+      <trkpt lat="50.9164750" lon="4.1011188" />
+      <trkpt lat="50.9160462" lon="4.1013317" />
+      <trkpt lat="50.9159989" lon="4.1013443" />
+      <trkpt lat="50.9159468" lon="4.1013279" />
+      <trkpt lat="50.9157512" lon="4.1012333" />
+      <trkpt lat="50.9152845" lon="4.1012797" />
+      <trkpt lat="50.9150368" lon="4.1012679" />
+      <trkpt lat="50.9147600" lon="4.1011194" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 21</name>
+    <desc>gemeente=Affligem, osm_way_id=107734756, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9196605" lon="4.0997818" />
+      <trkpt lat="50.9197177" lon="4.0997847" />
+      <trkpt lat="50.9197486" lon="4.0997916" />
+      <trkpt lat="50.9197716" lon="4.0998026" />
+      <trkpt lat="50.9198115" lon="4.0998338" />
+      <trkpt lat="50.9198670" lon="4.0998913" />
+      <trkpt lat="50.9199199" lon="4.0999896" />
+      <trkpt lat="50.9200091" lon="4.1002176" />
+      <trkpt lat="50.9200767" lon="4.1004161" />
+      <trkpt lat="50.9201613" lon="4.1006210" />
+      <trkpt lat="50.9202044" lon="4.1006877" />
+      <trkpt lat="50.9203464" lon="4.1008332" />
+      <trkpt lat="50.9204588" lon="4.1009472" />
+      <trkpt lat="50.9206460" lon="4.1011250" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 19</name>
+    <desc>gemeente=Affligem, osm_way_id=107734758, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9195088" lon="4.0999835" />
+      <trkpt lat="50.9193237" lon="4.1000247" />
+      <trkpt lat="50.9191716" lon="4.1000397" />
+      <trkpt lat="50.9190795" lon="4.1000217" />
+      <trkpt lat="50.9190013" lon="4.1000245" />
+      <trkpt lat="50.9187628" lon="4.1002230" />
+      <trkpt lat="50.9182076" lon="4.1007324" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pelinkvijverlos</name>
+    <desc>gemeente=Affligem, osm_way_id=110681329, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9009052" lon="4.1395400" />
+      <trkpt lat="50.9008794" lon="4.1396361" />
+      <trkpt lat="50.9007397" lon="4.1397848" />
+      <trkpt lat="50.8998798" lon="4.1405796" />
+      <trkpt lat="50.8994077" lon="4.1409754" />
+      <trkpt lat="50.8992179" lon="4.1411434" />
+      <trkpt lat="50.8987639" lon="4.1415705" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Marktweg</name>
+    <desc>gemeente=Affligem, osm_way_id=115848632, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8974963" lon="4.0933351" />
+      <trkpt lat="50.8977451" lon="4.0935876" />
+      <trkpt lat="50.8979405" lon="4.0937746" />
+      <trkpt lat="50.8979582" lon="4.0937915" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 115848635</name>
+    <desc>gemeente=Affligem, osm_way_id=115848635, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9048290" lon="4.0996281" />
+      <trkpt lat="50.9055306" lon="4.0985764" />
+      <trkpt lat="50.9057168" lon="4.0982875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 115848639</name>
+    <desc>gemeente=Affligem, osm_way_id=115848639, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9028131" lon="4.0866997" />
+      <trkpt lat="50.9028368" lon="4.0867909" />
+      <trkpt lat="50.9028435" lon="4.0869035" />
+      <trkpt lat="50.9028232" lon="4.0870377" />
+      <trkpt lat="50.9025424" lon="4.0878477" />
+      <trkpt lat="50.9019808" lon="4.0895858" />
+      <trkpt lat="50.9018215" lon="4.0899910" />
+      <trkpt lat="50.9017484" lon="4.0901168" />
+      <trkpt lat="50.9016687" lon="4.0902055" />
+      <trkpt lat="50.9015684" lon="4.0902670" />
+      <trkpt lat="50.9014684" lon="4.0903069" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Marktweg</name>
+    <desc>gemeente=Affligem, osm_way_id=115848646, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8970557" lon="4.0928645" />
+      <trkpt lat="50.8972803" lon="4.0922971" />
+      <trkpt lat="50.8975061" lon="4.0917253" />
+      <trkpt lat="50.8975632" lon="4.0916006" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 134680304</name>
+    <desc>gemeente=Affligem, osm_way_id=134680304, highway=path, surface=grass, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9130595" lon="4.1496669" />
+      <trkpt lat="50.9131134" lon="4.1495274" />
+      <trkpt lat="50.9131743" lon="4.1492699" />
+      <trkpt lat="50.9133840" lon="4.1489695" />
+      <trkpt lat="50.9141145" lon="4.1483150" />
+      <trkpt lat="50.9146462" lon="4.1477813" />
+      <trkpt lat="50.9149152" lon="4.1475412" />
+      <trkpt lat="50.9149727" lon="4.1474886" />
+      <trkpt lat="50.9150219" lon="4.1474435" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 141700412</name>
+    <desc>gemeente=Affligem, osm_way_id=141700412, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9032409" lon="4.1004914" />
+      <trkpt lat="50.9037348" lon="4.1009078" />
+      <trkpt lat="50.9037729" lon="4.1009239" />
+      <trkpt lat="50.9038275" lon="4.1009181" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 141700449</name>
+    <desc>gemeente=Affligem, osm_way_id=141700449, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9029787" lon="4.1064137" />
+      <trkpt lat="50.9029334" lon="4.1071992" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rabauwweg</name>
+    <desc>gemeente=Affligem, osm_way_id=143986165, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9008028" lon="4.1318282" />
+      <trkpt lat="50.9017540" lon="4.1306664" />
+      <trkpt lat="50.9021093" lon="4.1301848" />
+      <trkpt lat="50.9024707" lon="4.1297152" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blakmeers</name>
+    <desc>gemeente=Affligem, osm_way_id=145309817, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9033391" lon="4.1157416" />
+      <trkpt lat="50.9031616" lon="4.1155742" />
+      <trkpt lat="50.9026898" lon="4.1151470" />
+      <trkpt lat="50.9022465" lon="4.1147276" />
+      <trkpt lat="50.9021251" lon="4.1147071" />
+      <trkpt lat="50.9013225" lon="4.1149422" />
+      <trkpt lat="50.9003245" lon="4.1152165" />
+      <trkpt lat="50.8999066" lon="4.1153112" />
+      <trkpt lat="50.8997209" lon="4.1154532" />
+      <trkpt lat="50.8993716" lon="4.1157736" />
+      <trkpt lat="50.8991386" lon="4.1161058" />
+      <trkpt lat="50.8989325" lon="4.1164036" />
+      <trkpt lat="50.8988796" lon="4.1165039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146213741</name>
+    <desc>gemeente=Affligem, osm_way_id=146213741, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9130913" lon="4.1070302" />
+      <trkpt lat="50.9130246" lon="4.1070033" />
+      <trkpt lat="50.9127274" lon="4.1068804" />
+      <trkpt lat="50.9124332" lon="4.1067702" />
+      <trkpt lat="50.9123728" lon="4.1067273" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwarteberg</name>
+    <desc>gemeente=Affligem, osm_way_id=146213761, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9008575" lon="4.0955053" />
+      <trkpt lat="50.9009675" lon="4.0955428" />
+      <trkpt lat="50.9010779" lon="4.0956590" />
+      <trkpt lat="50.9013904" lon="4.0961141" />
+      <trkpt lat="50.9015781" lon="4.0963207" />
+      <trkpt lat="50.9016179" lon="4.0963895" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146213780</name>
+    <desc>gemeente=Affligem, osm_way_id=146213780, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9169238" lon="4.1092385" />
+      <trkpt lat="50.9169923" lon="4.1091040" />
+      <trkpt lat="50.9170449" lon="4.1088553" />
+      <trkpt lat="50.9170241" lon="4.1086219" />
+      <trkpt lat="50.9170193" lon="4.1085593" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146213783</name>
+    <desc>gemeente=Affligem, osm_way_id=146213783, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9181366" lon="4.1111967" />
+      <trkpt lat="50.9182013" lon="4.1110318" />
+      <trkpt lat="50.9183166" lon="4.1109672" />
+      <trkpt lat="50.9183266" lon="4.1109534" />
+      <trkpt lat="50.9183310" lon="4.1109194" />
+      <trkpt lat="50.9182917" lon="4.1105031" />
+      <trkpt lat="50.9183985" lon="4.1103113" />
+      <trkpt lat="50.9184923" lon="4.1101498" />
+      <trkpt lat="50.9187019" lon="4.1101228" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146213809</name>
+    <desc>gemeente=Affligem, osm_way_id=146213809, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9183985" lon="4.1103113" />
+      <trkpt lat="50.9183143" lon="4.1101927" />
+      <trkpt lat="50.9183114" lon="4.1096410" />
+      <trkpt lat="50.9182635" lon="4.1095711" />
+      <trkpt lat="50.9182585" lon="4.1090175" />
+      <trkpt lat="50.9182207" lon="4.1089178" />
+      <trkpt lat="50.9182112" lon="4.1088196" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146213813</name>
+    <desc>gemeente=Affligem, osm_way_id=146213813, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9185703" lon="4.1085656" />
+      <trkpt lat="50.9182112" lon="4.1088196" />
+      <trkpt lat="50.9179032" lon="4.1089220" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapruintje</name>
+    <desc>gemeente=Affligem, osm_way_id=146213814, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9112202" lon="4.1071730" />
+      <trkpt lat="50.9110283" lon="4.1075385" />
+      <trkpt lat="50.9103924" lon="4.1087991" />
+      <trkpt lat="50.9102349" lon="4.1091267" />
+      <trkpt lat="50.9097822" lon="4.1101525" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146213818</name>
+    <desc>gemeente=Affligem, osm_way_id=146213818, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9193935" lon="4.1099114" />
+      <trkpt lat="50.9193601" lon="4.1099283" />
+      <trkpt lat="50.9193630" lon="4.1102090" />
+      <trkpt lat="50.9194817" lon="4.1104650" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146213822</name>
+    <desc>gemeente=Affligem, osm_way_id=146213822, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9180271" lon="4.1077064" />
+      <trkpt lat="50.9180851" lon="4.1077289" />
+      <trkpt lat="50.9185747" lon="4.1081132" />
+      <trkpt lat="50.9185703" lon="4.1085656" />
+      <trkpt lat="50.9187028" lon="4.1087515" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146414128</name>
+    <desc>gemeente=Affligem, osm_way_id=146414128, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9038176" lon="4.1463678" />
+      <trkpt lat="50.9036715" lon="4.1455505" />
+      <trkpt lat="50.9036157" lon="4.1452287" />
+      <trkpt lat="50.9035791" lon="4.1449167" />
+      <trkpt lat="50.9035639" lon="4.1448014" />
+      <trkpt lat="50.9035368" lon="4.1447424" />
+      <trkpt lat="50.9034973" lon="4.1447110" />
+      <trkpt lat="50.9034573" lon="4.1446941" />
+      <trkpt lat="50.9028211" lon="4.1446678" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lombeekstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=146984746, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8952889" lon="4.1362231" />
+      <trkpt lat="50.8953224" lon="4.1360811" />
+      <trkpt lat="50.8954651" lon="4.1350377" />
+      <trkpt lat="50.8955096" lon="4.1347166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hauwijkstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=146984754, highway=track, surface=dirt, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8897543" lon="4.1420894" />
+      <trkpt lat="50.8888004" lon="4.1403183" />
+      <trkpt lat="50.8878688" lon="4.1385745" />
+      <trkpt lat="50.8878348" lon="4.1385306" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147171790</name>
+    <desc>gemeente=Affligem, osm_way_id=147171790, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8989903" lon="4.1394851" />
+      <trkpt lat="50.8990119" lon="4.1396162" />
+      <trkpt lat="50.8991353" lon="4.1403719" />
+      <trkpt lat="50.8992048" lon="4.1405680" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147171792</name>
+    <desc>gemeente=Affligem, osm_way_id=147171792, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8987561" lon="4.1390531" />
+      <trkpt lat="50.8988353" lon="4.1394440" />
+      <trkpt lat="50.8990119" lon="4.1396162" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147171793</name>
+    <desc>gemeente=Affligem, osm_way_id=147171793, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9016221" lon="4.1438867" />
+      <trkpt lat="50.9019384" lon="4.1437070" />
+      <trkpt lat="50.9026950" lon="4.1431536" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147171800</name>
+    <desc>gemeente=Affligem, osm_way_id=147171800, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8992407" lon="4.1405356" />
+      <trkpt lat="50.8994077" lon="4.1409754" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 147196264</name>
+    <desc>gemeente=Affligem, osm_way_id=147196264, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8863100" lon="4.1420679" />
+      <trkpt lat="50.8864802" lon="4.1414113" />
+      <trkpt lat="50.8867814" lon="4.1402418" />
+      <trkpt lat="50.8869814" lon="4.1394136" />
+      <trkpt lat="50.8871572" lon="4.1385737" />
+      <trkpt lat="50.8873179" lon="4.1377553" />
+      <trkpt lat="50.8874582" lon="4.1370343" />
+      <trkpt lat="50.8875352" lon="4.1365822" />
+      <trkpt lat="50.8875794" lon="4.1364971" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trommelveldweg</name>
+    <desc>gemeente=Affligem, osm_way_id=148214769, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9044686" lon="4.1398405" />
+      <trkpt lat="50.9035708" lon="4.1417840" />
+      <trkpt lat="50.9032494" lon="4.1417706" />
+      <trkpt lat="50.9030451" lon="4.1425301" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Achterdaalstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=161197335, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8952288" lon="4.0858000" />
+      <trkpt lat="50.8952384" lon="4.0853780" />
+      <trkpt lat="50.8952698" lon="4.0844739" />
+      <trkpt lat="50.8952817" lon="4.0837670" />
+      <trkpt lat="50.8952668" lon="4.0832614" />
+      <trkpt lat="50.8952356" lon="4.0825590" />
+      <trkpt lat="50.8952173" lon="4.0822431" />
+      <trkpt lat="50.8952214" lon="4.0820878" />
+      <trkpt lat="50.8952373" lon="4.0819234" />
+      <trkpt lat="50.8953138" lon="4.0814613" />
+      <trkpt lat="50.8954077" lon="4.0809407" />
+      <trkpt lat="50.8956087" lon="4.0804511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163546362</name>
+    <desc>gemeente=Affligem, osm_way_id=163546362, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8929128" lon="4.1041627" />
+      <trkpt lat="50.8932550" lon="4.1041445" />
+      <trkpt lat="50.8938020" lon="4.1041513" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163546366</name>
+    <desc>gemeente=Affligem, osm_way_id=163546366, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8954929" lon="4.1044712" />
+      <trkpt lat="50.8955531" lon="4.1044452" />
+      <trkpt lat="50.8967279" lon="4.1041297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163546368</name>
+    <desc>gemeente=Affligem, osm_way_id=163546368, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8936476" lon="4.1025996" />
+      <trkpt lat="50.8936543" lon="4.1028249" />
+      <trkpt lat="50.8936442" lon="4.1028892" />
+      <trkpt lat="50.8936036" lon="4.1029322" />
+      <trkpt lat="50.8935560" lon="4.1029453" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163546671</name>
+    <desc>gemeente=Affligem, osm_way_id=163546671, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8957768" lon="4.0993216" />
+      <trkpt lat="50.8954781" lon="4.0993005" />
+      <trkpt lat="50.8951214" lon="4.0993010" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163548344</name>
+    <desc>gemeente=Affligem, osm_way_id=163548344, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8900843" lon="4.0960563" />
+      <trkpt lat="50.8898724" lon="4.0965134" />
+      <trkpt lat="50.8896580" lon="4.0969697" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163548476</name>
+    <desc>gemeente=Affligem, osm_way_id=163548476, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8923998" lon="4.0971795" />
+      <trkpt lat="50.8920403" lon="4.0970849" />
+      <trkpt lat="50.8917406" lon="4.0970006" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163548477</name>
+    <desc>gemeente=Affligem, osm_way_id=163548477, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8916648" lon="4.0986264" />
+      <trkpt lat="50.8916606" lon="4.0981669" />
+      <trkpt lat="50.8916816" lon="4.0979808" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapelleweg</name>
+    <desc>gemeente=Affligem, osm_way_id=163548507, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8899790" lon="4.1029114" />
+      <trkpt lat="50.8904674" lon="4.1030286" />
+      <trkpt lat="50.8909557" lon="4.1031590" />
+      <trkpt lat="50.8912467" lon="4.1032009" />
+      <trkpt lat="50.8913198" lon="4.1031401" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapelleweg</name>
+    <desc>gemeente=Affligem, osm_way_id=163548695, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8913198" lon="4.1031401" />
+      <trkpt lat="50.8913470" lon="4.1031445" />
+      <trkpt lat="50.8919658" lon="4.1028946" />
+      <trkpt lat="50.8925769" lon="4.1027922" />
+      <trkpt lat="50.8928025" lon="4.1027612" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 163549247</name>
+    <desc>gemeente=Affligem, osm_way_id=163549247, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8913470" lon="4.1031445" />
+      <trkpt lat="50.8913977" lon="4.1030271" />
+      <trkpt lat="50.8916924" lon="4.1022446" />
+      <trkpt lat="50.8918568" lon="4.1017128" />
+      <trkpt lat="50.8922735" lon="4.1016612" />
+      <trkpt lat="50.8927129" lon="4.1015777" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langeweg</name>
+    <desc>gemeente=Affligem, osm_way_id=163549297, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8925374" lon="4.1005066" />
+      <trkpt lat="50.8921909" lon="4.1005343" />
+      <trkpt lat="50.8919145" lon="4.1005507" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164055005</name>
+    <desc>gemeente=Affligem, osm_way_id=164055005, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8917091" lon="4.1407698" />
+      <trkpt lat="50.8916422" lon="4.1405615" />
+      <trkpt lat="50.8916261" lon="4.1403716" />
+      <trkpt lat="50.8916119" lon="4.1402061" />
+      <trkpt lat="50.8916079" lon="4.1398950" />
+      <trkpt lat="50.8916303" lon="4.1396076" />
+      <trkpt lat="50.8916381" lon="4.1395401" />
+      <trkpt lat="50.8919001" lon="4.1391814" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164055006</name>
+    <desc>gemeente=Affligem, osm_way_id=164055006, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8896002" lon="4.1361173" />
+      <trkpt lat="50.8900303" lon="4.1366240" />
+      <trkpt lat="50.8901967" lon="4.1368146" />
+      <trkpt lat="50.8906906" lon="4.1373436" />
+      <trkpt lat="50.8907958" lon="4.1374800" />
+      <trkpt lat="50.8909067" lon="4.1376584" />
+      <trkpt lat="50.8912417" lon="4.1382971" />
+      <trkpt lat="50.8913191" lon="4.1383940" />
+      <trkpt lat="50.8915759" lon="4.1386285" />
+      <trkpt lat="50.8917032" lon="4.1387969" />
+      <trkpt lat="50.8919001" lon="4.1391814" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rabauwstichel</name>
+    <desc>gemeente=Affligem, osm_way_id=164055968, highway=footway, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8998072" lon="4.1332963" />
+      <trkpt lat="50.8997244" lon="4.1333574" />
+      <trkpt lat="50.8993514" lon="4.1339090" />
+      <trkpt lat="50.8992689" lon="4.1340254" />
+      <trkpt lat="50.8991445" lon="4.1342093" />
+      <trkpt lat="50.8985797" lon="4.1350320" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 164055969</name>
+    <desc>gemeente=Affligem, osm_way_id=164055969, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8998072" lon="4.1332963" />
+      <trkpt lat="50.8998388" lon="4.1333055" />
+      <trkpt lat="50.8998869" lon="4.1332684" />
+      <trkpt lat="50.9000894" lon="4.1330104" />
+      <trkpt lat="50.9001644" lon="4.1328124" />
+      <trkpt lat="50.9002096" lon="4.1327054" />
+      <trkpt lat="50.9002531" lon="4.1326328" />
+      <trkpt lat="50.9005280" lon="4.1322211" />
+      <trkpt lat="50.9008028" lon="4.1318282" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Belleweg</name>
+    <desc>gemeente=Affligem, osm_way_id=166913629, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8998388" lon="4.1333055" />
+      <trkpt lat="50.8999302" lon="4.1335820" />
+      <trkpt lat="50.9002641" lon="4.1341162" />
+      <trkpt lat="50.9004467" lon="4.1343413" />
+      <trkpt lat="50.9005310" lon="4.1344695" />
+      <trkpt lat="50.9006228" lon="4.1346174" />
+      <trkpt lat="50.9009587" lon="4.1352188" />
+      <trkpt lat="50.9013115" lon="4.1358125" />
+      <trkpt lat="50.9015862" lon="4.1363026" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 167737380</name>
+    <desc>gemeente=Affligem, osm_way_id=167737380, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8917091" lon="4.1407698" />
+      <trkpt lat="50.8907407" lon="4.1417382" />
+      <trkpt lat="50.8899769" lon="4.1425001" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langeweg</name>
+    <desc>gemeente=Affligem, osm_way_id=167737383, highway=footway, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8970714" lon="4.1357161" />
+      <trkpt lat="50.8969934" lon="4.1357618" />
+      <trkpt lat="50.8969532" lon="4.1357968" />
+      <trkpt lat="50.8969383" lon="4.1358146" />
+      <trkpt lat="50.8967082" lon="4.1365987" />
+      <trkpt lat="50.8966853" lon="4.1366257" />
+      <trkpt lat="50.8966542" lon="4.1366354" />
+      <trkpt lat="50.8962453" lon="4.1365155" />
+      <trkpt lat="50.8959529" lon="4.1364297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 167789264</name>
+    <desc>gemeente=Affligem, osm_way_id=167789264, highway=footway, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8967321" lon="4.1273263" />
+      <trkpt lat="50.8981034" lon="4.1301956" />
+      <trkpt lat="50.8987444" lon="4.1314191" />
+      <trkpt lat="50.8998072" lon="4.1332963" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 167789265</name>
+    <desc>gemeente=Affligem, osm_way_id=167789265, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8953372" lon="4.1380616" />
+      <trkpt lat="50.8949553" lon="4.1386405" />
+      <trkpt lat="50.8944156" lon="4.1394505" />
+      <trkpt lat="50.8943105" lon="4.1397550" />
+      <trkpt lat="50.8942346" lon="4.1399896" />
+      <trkpt lat="50.8940654" lon="4.1402578" />
+      <trkpt lat="50.8934979" lon="4.1410696" />
+      <trkpt lat="50.8934963" lon="4.1410915" />
+      <trkpt lat="50.8936710" lon="4.1416192" />
+      <trkpt lat="50.8937792" lon="4.1419205" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 167789266</name>
+    <desc>gemeente=Affligem, osm_way_id=167789266, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8989167" lon="4.1230317" />
+      <trkpt lat="50.8988943" lon="4.1230601" />
+      <trkpt lat="50.8980808" lon="4.1239674" />
+      <trkpt lat="50.8980200" lon="4.1240547" />
+      <trkpt lat="50.8979592" lon="4.1241303" />
+      <trkpt lat="50.8978106" lon="4.1242853" />
+      <trkpt lat="50.8974016" lon="4.1245654" />
+      <trkpt lat="50.8968483" lon="4.1249867" />
+      <trkpt lat="50.8965759" lon="4.1250989" />
+      <trkpt lat="50.8962988" lon="4.1251700" />
+      <trkpt lat="50.8962169" lon="4.1251869" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 168003227</name>
+    <desc>gemeente=Affligem, osm_way_id=168003227, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9109074" lon="4.1016961" />
+      <trkpt lat="50.9106381" lon="4.1015644" />
+      <trkpt lat="50.9102186" lon="4.1013284" />
+      <trkpt lat="50.9100030" lon="4.1010648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 168003230</name>
+    <desc>gemeente=Affligem, osm_way_id=168003230, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8934326" lon="4.1211988" />
+      <trkpt lat="50.8933964" lon="4.1213594" />
+      <trkpt lat="50.8932322" lon="4.1217025" />
+      <trkpt lat="50.8926840" lon="4.1219600" />
+      <trkpt lat="50.8925184" lon="4.1219008" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 168042211</name>
+    <desc>gemeente=Affligem, osm_way_id=168042211, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9071380" lon="4.1343121" />
+      <trkpt lat="50.9071668" lon="4.1344282" />
+      <trkpt lat="50.9073156" lon="4.1347000" />
+      <trkpt lat="50.9073594" lon="4.1348000" />
+      <trkpt lat="50.9079122" lon="4.1342421" />
+      <trkpt lat="50.9079414" lon="4.1342126" />
+      <trkpt lat="50.9079919" lon="4.1341255" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Grobbestraat</name>
+    <desc>gemeente=Affligem, osm_way_id=169460758, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9138096" lon="4.0987552" />
+      <trkpt lat="50.9137825" lon="4.1006352" />
+      <trkpt lat="50.9137977" lon="4.1006964" />
+      <trkpt lat="50.9138320" lon="4.1007314" />
+      <trkpt lat="50.9140455" lon="4.1009488" />
+      <trkpt lat="50.9142857" lon="4.1012192" />
+      <trkpt lat="50.9143212" lon="4.1012592" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Asserenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=169856716, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9220376" lon="4.0974851" />
+      <trkpt lat="50.9223063" lon="4.0978886" />
+      <trkpt lat="50.9223642" lon="4.0979558" />
+      <trkpt lat="50.9223975" lon="4.0979705" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169978280</name>
+    <desc>gemeente=Affligem, osm_way_id=169978280, highway=track, surface=compacted, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8883504" lon="4.0953651" />
+      <trkpt lat="50.8883566" lon="4.0954581" />
+      <trkpt lat="50.8883790" lon="4.0955382" />
+      <trkpt lat="50.8885387" lon="4.0957119" />
+      <trkpt lat="50.8887348" lon="4.0958947" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Portugeseswegje</name>
+    <desc>gemeente=Affligem, osm_way_id=169979592, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8878865" lon="4.1004807" />
+      <trkpt lat="50.8874773" lon="4.1002479" />
+      <trkpt lat="50.8870773" lon="4.1000290" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blokweg</name>
+    <desc>gemeente=Affligem, osm_way_id=170097887, highway=track, surface=dirt, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9240285" lon="4.1108207" />
+      <trkpt lat="50.9248647" lon="4.1112915" />
+      <trkpt lat="50.9249021" lon="4.1113134" />
+      <trkpt lat="50.9255462" lon="4.1116914" />
+      <trkpt lat="50.9256162" lon="4.1117778" />
+      <trkpt lat="50.9256477" lon="4.1119034" />
+      <trkpt lat="50.9256489" lon="4.1122567" />
+      <trkpt lat="50.9256327" lon="4.1126150" />
+      <trkpt lat="50.9256131" lon="4.1130392" />
+      <trkpt lat="50.9256089" lon="4.1131366" />
+      <trkpt lat="50.9255796" lon="4.1134648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Marktweg</name>
+    <desc>gemeente=Affligem, osm_way_id=170107929, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9014684" lon="4.0903069" />
+      <trkpt lat="50.9002070" lon="4.0904718" />
+      <trkpt lat="50.8995568" lon="4.0906272" />
+      <trkpt lat="50.8975632" lon="4.0916006" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluizenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=170113535, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9224329" lon="4.0949562" />
+      <trkpt lat="50.9224458" lon="4.0946096" />
+      <trkpt lat="50.9224527" lon="4.0944448" />
+      <trkpt lat="50.9224688" lon="4.0943803" />
+      <trkpt lat="50.9225060" lon="4.0943103" />
+      <trkpt lat="50.9231836" lon="4.0933818" />
+      <trkpt lat="50.9233824" lon="4.0930017" />
+      <trkpt lat="50.9235813" lon="4.0926178" />
+      <trkpt lat="50.9239245" lon="4.0919084" />
+      <trkpt lat="50.9241143" lon="4.0915162" />
+      <trkpt lat="50.9242055" lon="4.0912941" />
+      <trkpt lat="50.9242693" lon="4.0910199" />
+      <trkpt lat="50.9243054" lon="4.0908146" />
+      <trkpt lat="50.9243372" lon="4.0907354" />
+      <trkpt lat="50.9251701" lon="4.0896084" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Portugeseswegje</name>
+    <desc>gemeente=Affligem, osm_way_id=170790117, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8898757" lon="4.0994432" />
+      <trkpt lat="50.8901098" lon="4.0996009" />
+      <trkpt lat="50.8903044" lon="4.0997383" />
+      <trkpt lat="50.8903465" lon="4.0997707" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 170791989</name>
+    <desc>gemeente=Affligem, osm_way_id=170791989, highway=path, surface=grass, smoothness=horrible, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8877820" lon="4.1006946" />
+      <trkpt lat="50.8879203" lon="4.1008186" />
+      <trkpt lat="50.8880016" lon="4.1008911" />
+      <trkpt lat="50.8881961" lon="4.1010654" />
+      <trkpt lat="50.8884263" lon="4.1012702" />
+      <trkpt lat="50.8884799" lon="4.1013080" />
+      <trkpt lat="50.8884973" lon="4.1013202" />
+      <trkpt lat="50.8885475" lon="4.1013383" />
+      <trkpt lat="50.8886185" lon="4.1014249" />
+      <trkpt lat="50.8887934" lon="4.1016645" />
+      <trkpt lat="50.8889660" lon="4.1019434" />
+      <trkpt lat="50.8890175" lon="4.1019775" />
+      <trkpt lat="50.8892080" lon="4.1020417" />
+      <trkpt lat="50.8894225" lon="4.1021118" />
+      <trkpt lat="50.8896293" lon="4.1021973" />
+      <trkpt lat="50.8899287" lon="4.1023611" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langeweg</name>
+    <desc>gemeente=Affligem, osm_way_id=171017020, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8954511" lon="4.1381754" />
+      <trkpt lat="50.8959529" lon="4.1364297" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bocht</name>
+    <desc>gemeente=Affligem, osm_way_id=171018266, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8930496" lon="4.1465383" />
+      <trkpt lat="50.8930823" lon="4.1465742" />
+      <trkpt lat="50.8928726" lon="4.1485801" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oudebaan</name>
+    <desc>gemeente=Affligem, osm_way_id=173130481, highway=track, surface=fine_gravel, tracktype=grade2, smoothness=good</desc>
+    <trkseg>
+      <trkpt lat="50.9101839" lon="4.1229665" />
+      <trkpt lat="50.9101837" lon="4.1230319" />
+      <trkpt lat="50.9101523" lon="4.1239563" />
+      <trkpt lat="50.9101064" lon="4.1246350" />
+      <trkpt lat="50.9100064" lon="4.1256435" />
+      <trkpt lat="50.9099457" lon="4.1263560" />
+      <trkpt lat="50.9099299" lon="4.1265409" />
+      <trkpt lat="50.9098015" lon="4.1276769" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groenstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=173130482, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9068143" lon="4.1200022" />
+      <trkpt lat="50.9068795" lon="4.1202212" />
+      <trkpt lat="50.9069480" lon="4.1204693" />
+      <trkpt lat="50.9070094" lon="4.1206931" />
+      <trkpt lat="50.9070860" lon="4.1209160" />
+      <trkpt lat="50.9072616" lon="4.1213653" />
+      <trkpt lat="50.9074143" lon="4.1216280" />
+      <trkpt lat="50.9077137" lon="4.1221745" />
+      <trkpt lat="50.9080025" lon="4.1226989" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=176525557, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8948269" lon="4.1359019" />
+      <trkpt lat="50.8944820" lon="4.1353506" />
+      <trkpt lat="50.8937460" lon="4.1349372" />
+      <trkpt lat="50.8937236" lon="4.1349246" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199634761</name>
+    <desc>gemeente=Affligem, osm_way_id=199634761, highway=footway, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8993619" lon="4.1427535" />
+      <trkpt lat="50.8998956" lon="4.1418486" />
+      <trkpt lat="50.9000210" lon="4.1416231" />
+      <trkpt lat="50.9001992" lon="4.1415080" />
+      <trkpt lat="50.9006543" lon="4.1411237" />
+      <trkpt lat="50.9008996" lon="4.1409071" />
+      <trkpt lat="50.9011601" lon="4.1406389" />
+      <trkpt lat="50.9013191" lon="4.1404753" />
+      <trkpt lat="50.9013434" lon="4.1404335" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 199634763</name>
+    <desc>gemeente=Affligem, osm_way_id=199634763, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9013904" lon="4.1403524" />
+      <trkpt lat="50.9015339" lon="4.1401052" />
+      <trkpt lat="50.9017183" lon="4.1397618" />
+      <trkpt lat="50.9018993" lon="4.1394722" />
+      <trkpt lat="50.9021141" lon="4.1393112" />
+      <trkpt lat="50.9022651" lon="4.1391661" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 200058736</name>
+    <desc>gemeente=Affligem, osm_way_id=200058736, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8878695" lon="4.1477309" />
+      <trkpt lat="50.8879388" lon="4.1476799" />
+      <trkpt lat="50.8880031" lon="4.1476451" />
+      <trkpt lat="50.8880454" lon="4.1476799" />
+      <trkpt lat="50.8881317" lon="4.1477980" />
+      <trkpt lat="50.8882310" lon="4.1478982" />
+      <trkpt lat="50.8883868" lon="4.1479339" />
+      <trkpt lat="50.8884298" lon="4.1479581" />
+      <trkpt lat="50.8885028" lon="4.1480317" />
+      <trkpt lat="50.8887470" lon="4.1481484" />
+      <trkpt lat="50.8890658" lon="4.1482672" />
+      <trkpt lat="50.8892971" lon="4.1483664" />
+      <trkpt lat="50.8893245" lon="4.1483973" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 221034248</name>
+    <desc>gemeente=Affligem, osm_way_id=221034248, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9158386" lon="4.1281235" />
+      <trkpt lat="50.9158108" lon="4.1280908" />
+      <trkpt lat="50.9153744" lon="4.1285364" />
+      <trkpt lat="50.9152981" lon="4.1286433" />
+      <trkpt lat="50.9152447" lon="4.1287176" />
+      <trkpt lat="50.9152287" lon="4.1287170" />
+      <trkpt lat="50.9151990" lon="4.1287721" />
+      <trkpt lat="50.9151602" lon="4.1287907" />
+      <trkpt lat="50.9150901" lon="4.1287963" />
+      <trkpt lat="50.9150114" lon="4.1288351" />
+      <trkpt lat="50.9149103" lon="4.1288466" />
+      <trkpt lat="50.9148389" lon="4.1288827" />
+      <trkpt lat="50.9146773" lon="4.1290060" />
+      <trkpt lat="50.9144162" lon="4.1290309" />
+      <trkpt lat="50.9140577" lon="4.1287392" />
+      <trkpt lat="50.9138125" lon="4.1286019" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 221034251</name>
+    <desc>gemeente=Affligem, osm_way_id=221034251, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9133132" lon="4.1314466" />
+      <trkpt lat="50.9133375" lon="4.1311345" />
+      <trkpt lat="50.9133810" lon="4.1309853" />
+      <trkpt lat="50.9134282" lon="4.1308703" />
+      <trkpt lat="50.9135467" lon="4.1306857" />
+      <trkpt lat="50.9136062" lon="4.1305916" />
+      <trkpt lat="50.9136705" lon="4.1304663" />
+      <trkpt lat="50.9137776" lon="4.1302162" />
+      <trkpt lat="50.9137810" lon="4.1299187" />
+      <trkpt lat="50.9137704" lon="4.1295681" />
+      <trkpt lat="50.9137873" lon="4.1288546" />
+      <trkpt lat="50.9138125" lon="4.1286019" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 221034252</name>
+    <desc>gemeente=Affligem, osm_way_id=221034252, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9137337" lon="4.1276596" />
+      <trkpt lat="50.9138888" lon="4.1275618" />
+      <trkpt lat="50.9149810" lon="4.1268823" />
+      <trkpt lat="50.9150234" lon="4.1267281" />
+      <trkpt lat="50.9150950" lon="4.1265276" />
+      <trkpt lat="50.9149883" lon="4.1260044" />
+      <trkpt lat="50.9149291" lon="4.1257797" />
+      <trkpt lat="50.9148752" lon="4.1256773" />
+      <trkpt lat="50.9148626" lon="4.1256320" />
+      <trkpt lat="50.9148803" lon="4.1255651" />
+      <trkpt lat="50.9149394" lon="4.1255325" />
+      <trkpt lat="50.9151208" lon="4.1254608" />
+      <trkpt lat="50.9154498" lon="4.1252774" />
+      <trkpt lat="50.9156443" lon="4.1251315" />
+      <trkpt lat="50.9156897" lon="4.1251945" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koeweidelos</name>
+    <desc>gemeente=Affligem, osm_way_id=221034254, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9190426" lon="4.1243132" />
+      <trkpt lat="50.9191365" lon="4.1242163" />
+      <trkpt lat="50.9191681" lon="4.1241822" />
+      <trkpt lat="50.9192183" lon="4.1240803" />
+      <trkpt lat="50.9192358" lon="4.1238746" />
+      <trkpt lat="50.9192327" lon="4.1236573" />
+      <trkpt lat="50.9192452" lon="4.1234400" />
+      <trkpt lat="50.9192964" lon="4.1233660" />
+      <trkpt lat="50.9193439" lon="4.1233271" />
+      <trkpt lat="50.9193883" lon="4.1233227" />
+      <trkpt lat="50.9194738" lon="4.1233183" />
+      <trkpt lat="50.9195699" lon="4.1233384" />
+      <trkpt lat="50.9197735" lon="4.1233559" />
+      <trkpt lat="50.9198435" lon="4.1233341" />
+      <trkpt lat="50.9200047" lon="4.1232214" />
+      <trkpt lat="50.9202380" lon="4.1230451" />
+      <trkpt lat="50.9203470" lon="4.1229647" />
+      <trkpt lat="50.9205605" lon="4.1228216" />
+      <trkpt lat="50.9207976" lon="4.1226658" />
+      <trkpt lat="50.9210108" lon="4.1225222" />
+      <trkpt lat="50.9211096" lon="4.1224132" />
+      <trkpt lat="50.9211872" lon="4.1223112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 221095947</name>
+    <desc>gemeente=Affligem, osm_way_id=221095947, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8931340" lon="4.0833089" />
+      <trkpt lat="50.8936281" lon="4.0819418" />
+      <trkpt lat="50.8938357" lon="4.0813354" />
+      <trkpt lat="50.8941078" lon="4.0806265" />
+      <trkpt lat="50.8942280" lon="4.0802779" />
+      <trkpt lat="50.8943355" lon="4.0800322" />
+      <trkpt lat="50.8943430" lon="4.0800150" />
+      <trkpt lat="50.8943616" lon="4.0799158" />
+      <trkpt lat="50.8943192" lon="4.0797190" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 221095949</name>
+    <desc>gemeente=Affligem, osm_way_id=221095949, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8931340" lon="4.0833089" />
+      <trkpt lat="50.8929405" lon="4.0838345" />
+      <trkpt lat="50.8928432" lon="4.0840661" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 247875910</name>
+    <desc>gemeente=Affligem, osm_way_id=247875910, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9210935" lon="4.1135854" />
+      <trkpt lat="50.9210657" lon="4.1135430" />
+      <trkpt lat="50.9209880" lon="4.1135048" />
+      <trkpt lat="50.9208341" lon="4.1134743" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 247876515</name>
+    <desc>gemeente=Affligem, osm_way_id=247876515, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9087261" lon="4.1106728" />
+      <trkpt lat="50.9082153" lon="4.1103295" />
+      <trkpt lat="50.9081375" lon="4.1101900" />
+      <trkpt lat="50.9080731" lon="4.1099647" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 250829948</name>
+    <desc>gemeente=Affligem, osm_way_id=250829948, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9274657" lon="4.1012624" />
+      <trkpt lat="50.9274999" lon="4.1013215" />
+      <trkpt lat="50.9276137" lon="4.1015179" />
+      <trkpt lat="50.9276973" lon="4.1017082" />
+      <trkpt lat="50.9277747" lon="4.1019238" />
+      <trkpt lat="50.9279373" lon="4.1022683" />
+      <trkpt lat="50.9285589" lon="4.1035471" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 250829955</name>
+    <desc>gemeente=Affligem, osm_way_id=250829955, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9247440" lon="4.1038120" />
+      <trkpt lat="50.9247358" lon="4.1037072" />
+      <trkpt lat="50.9247207" lon="4.1035453" />
+      <trkpt lat="50.9246792" lon="4.1032560" />
+      <trkpt lat="50.9243903" lon="4.1015924" />
+      <trkpt lat="50.9243142" lon="4.1011472" />
+      <trkpt lat="50.9242581" lon="4.1008845" />
+      <trkpt lat="50.9242280" lon="4.1006536" />
+      <trkpt lat="50.9242283" lon="4.1005759" />
+      <trkpt lat="50.9241975" lon="4.1005008" />
+      <trkpt lat="50.9241079" lon="4.1003506" />
+      <trkpt lat="50.9240116" lon="4.1000260" />
+      <trkpt lat="50.9237427" lon="4.0990497" />
+      <trkpt lat="50.9236937" lon="4.0989907" />
+      <trkpt lat="50.9233944" lon="4.0989236" />
+      <trkpt lat="50.9232321" lon="4.0988834" />
+      <trkpt lat="50.9230816" lon="4.0988137" />
+      <trkpt lat="50.9229109" lon="4.0987332" />
+      <trkpt lat="50.9226894" lon="4.0985562" />
+      <trkpt lat="50.9225474" lon="4.0983496" />
+      <trkpt lat="50.9224510" lon="4.0981404" />
+      <trkpt lat="50.9223975" lon="4.0979705" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Asserenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=250829961, highway=track, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9236176" lon="4.0971786" />
+      <trkpt lat="50.9240374" lon="4.0976325" />
+      <trkpt lat="50.9240859" lon="4.0976630" />
+      <trkpt lat="50.9243128" lon="4.0977644" />
+      <trkpt lat="50.9243683" lon="4.0978025" />
+      <trkpt lat="50.9244359" lon="4.0979017" />
+      <trkpt lat="50.9245864" lon="4.0981109" />
+      <trkpt lat="50.9246671" lon="4.0981781" />
+      <trkpt lat="50.9248194" lon="4.0982317" />
+      <trkpt lat="50.9249577" lon="4.0982854" />
+      <trkpt lat="50.9250901" lon="4.0983285" />
+      <trkpt lat="50.9252982" lon="4.0983979" />
+      <trkpt lat="50.9254573" lon="4.0984921" />
+      <trkpt lat="50.9257023" lon="4.0986879" />
+      <trkpt lat="50.9258645" lon="4.0988141" />
+      <trkpt lat="50.9259952" lon="4.0989352" />
+      <trkpt lat="50.9262044" lon="4.0991033" />
+      <trkpt lat="50.9264225" lon="4.0992643" />
+      <trkpt lat="50.9265222" lon="4.0993608" />
+      <trkpt lat="50.9266524" lon="4.0995995" />
+      <trkpt lat="50.9268316" lon="4.0999590" />
+      <trkpt lat="50.9270751" lon="4.1004578" />
+      <trkpt lat="50.9274657" lon="4.1012624" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trafserdweg</name>
+    <desc>gemeente=Affligem, osm_way_id=250829963, highway=footway, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9276839" lon="4.1053475" />
+      <trkpt lat="50.9276330" lon="4.1051973" />
+      <trkpt lat="50.9280032" lon="4.1041539" />
+      <trkpt lat="50.9280353" lon="4.1040842" />
+      <trkpt lat="50.9284067" lon="4.1037250" />
+      <trkpt lat="50.9285525" lon="4.1035911" />
+      <trkpt lat="50.9285589" lon="4.1035471" />
+      <trkpt lat="50.9285915" lon="4.1035102" />
+      <trkpt lat="50.9292522" lon="4.1028117" />
+      <trkpt lat="50.9293427" lon="4.1027177" />
+      <trkpt lat="50.9293950" lon="4.1027688" />
+      <trkpt lat="50.9297251" lon="4.1031047" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluisterkouterlos</name>
+    <desc>gemeente=Affligem, osm_way_id=250829965, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9255281" lon="4.0925614" />
+      <trkpt lat="50.9252617" lon="4.0940736" />
+      <trkpt lat="50.9251433" lon="4.0947081" />
+      <trkpt lat="50.9251047" lon="4.0948045" />
+      <trkpt lat="50.9250750" lon="4.0948520" />
+      <trkpt lat="50.9250238" lon="4.0949216" />
+      <trkpt lat="50.9249515" lon="4.0949756" />
+      <trkpt lat="50.9239471" lon="4.0955360" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Romeinse Weg</name>
+    <desc>gemeente=Affligem, osm_way_id=253529532, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9137538" lon="4.0973866" />
+      <trkpt lat="50.9137113" lon="4.0973995" />
+      <trkpt lat="50.9136739" lon="4.0974140" />
+      <trkpt lat="50.9136185" lon="4.0974719" />
+      <trkpt lat="50.9135794" lon="4.0975289" />
+      <trkpt lat="50.9134991" lon="4.0976472" />
+      <trkpt lat="50.9132822" lon="4.0978816" />
+      <trkpt lat="50.9129300" lon="4.0983352" />
+      <trkpt lat="50.9126949" lon="4.0986272" />
+      <trkpt lat="50.9126348" lon="4.0986552" />
+      <trkpt lat="50.9125863" lon="4.0986648" />
+      <trkpt lat="50.9125251" lon="4.0986626" />
+      <trkpt lat="50.9124387" lon="4.0986541" />
+      <trkpt lat="50.9123541" lon="4.0986143" />
+      <trkpt lat="50.9121554" lon="4.0985569" />
+      <trkpt lat="50.9121160" lon="4.0985355" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 253946330</name>
+    <desc>gemeente=Affligem, osm_way_id=253946330, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9178980" lon="4.1088615" />
+      <trkpt lat="50.9175368" lon="4.1088465" />
+      <trkpt lat="50.9173710" lon="4.1088733" />
+      <trkpt lat="50.9170449" lon="4.1088553" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 253975649</name>
+    <desc>gemeente=Affligem, osm_way_id=253975649, highway=path, surface=grass, tracktype=grade3, access=unknown</desc>
+    <trkseg>
+      <trkpt lat="50.9185748" lon="4.1163648" />
+      <trkpt lat="50.9184248" lon="4.1155322" />
+      <trkpt lat="50.9181784" lon="4.1156442" />
+      <trkpt lat="50.9178215" lon="4.1158131" />
+      <trkpt lat="50.9174645" lon="4.1159709" />
+      <trkpt lat="50.9171420" lon="4.1160958" />
+      <trkpt lat="50.9168638" lon="4.1162714" />
+      <trkpt lat="50.9165747" lon="4.1164597" />
+      <trkpt lat="50.9164187" lon="4.1165673" />
+      <trkpt lat="50.9162710" lon="4.1166518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldekenslos</name>
+    <desc>gemeente=Affligem, osm_way_id=254184091, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9169089" lon="4.1201668" />
+      <trkpt lat="50.9169802" lon="4.1204578" />
+      <trkpt lat="50.9170388" lon="4.1207465" />
+      <trkpt lat="50.9170871" lon="4.1210264" />
+      <trkpt lat="50.9171158" lon="4.1211790" />
+      <trkpt lat="50.9171600" lon="4.1213011" />
+      <trkpt lat="50.9171981" lon="4.1213953" />
+      <trkpt lat="50.9172669" lon="4.1215500" />
+      <trkpt lat="50.9172805" lon="4.1216358" />
+      <trkpt lat="50.9172709" lon="4.1217346" />
+      <trkpt lat="50.9171081" lon="4.1221418" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 254479969</name>
+    <desc>gemeente=Affligem, osm_way_id=254479969, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8991966" lon="4.1475327" />
+      <trkpt lat="50.8995027" lon="4.1480308" />
+      <trkpt lat="50.9007556" lon="4.1497400" />
+      <trkpt lat="50.9010903" lon="4.1502023" />
+      <trkpt lat="50.9012743" lon="4.1505713" />
+      <trkpt lat="50.9015561" lon="4.1513590" />
+      <trkpt lat="50.9016879" lon="4.1517771" />
+      <trkpt lat="50.9017648" lon="4.1520991" />
+      <trkpt lat="50.9022843" lon="4.1544706" />
+      <trkpt lat="50.9024215" lon="4.1551029" />
+      <trkpt lat="50.9026647" lon="4.1560518" />
+      <trkpt lat="50.9028192" lon="4.1567007" />
+      <trkpt lat="50.9028281" lon="4.1567669" />
+      <trkpt lat="50.9028203" lon="4.1568143" />
+      <trkpt lat="50.9027828" lon="4.1568739" />
+      <trkpt lat="50.9026630" lon="4.1570456" />
+      <trkpt lat="50.9026583" lon="4.1571200" />
+      <trkpt lat="50.9030877" lon="4.1578922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hekelgemkouterweg</name>
+    <desc>gemeente=Affligem, osm_way_id=272563852, highway=path, surface=ground, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9078366" lon="4.1021878" />
+      <trkpt lat="50.9078630" lon="4.1019353" />
+      <trkpt lat="50.9079269" lon="4.1011700" />
+      <trkpt lat="50.9079082" lon="4.1008020" />
+      <trkpt lat="50.9080109" lon="4.0994016" />
+      <trkpt lat="50.9080930" lon="4.0978514" />
+      <trkpt lat="50.9080919" lon="4.0976708" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 278056823</name>
+    <desc>gemeente=Affligem, osm_way_id=278056823, highway=footway, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8970714" lon="4.1357161" />
+      <trkpt lat="50.8970205" lon="4.1356731" />
+      <trkpt lat="50.8969769" lon="4.1356247" />
+      <trkpt lat="50.8969285" lon="4.1355839" />
+      <trkpt lat="50.8962003" lon="4.1353041" />
+      <trkpt lat="50.8954651" lon="4.1350377" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Noenweideweg</name>
+    <desc>gemeente=Affligem, osm_way_id=338318777, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9186397" lon="4.0972383" />
+      <trkpt lat="50.9189054" lon="4.0967653" />
+      <trkpt lat="50.9189545" lon="4.0966822" />
+      <trkpt lat="50.9190415" lon="4.0965671" />
+      <trkpt lat="50.9191240" lon="4.0965134" />
+      <trkpt lat="50.9192176" lon="4.0965121" />
+      <trkpt lat="50.9196312" lon="4.0965099" />
+      <trkpt lat="50.9200203" lon="4.0964785" />
+      <trkpt lat="50.9201756" lon="4.0964442" />
+      <trkpt lat="50.9202348" lon="4.0964252" />
+      <trkpt lat="50.9203269" lon="4.0964159" />
+      <trkpt lat="50.9206769" lon="4.0963480" />
+      <trkpt lat="50.9206923" lon="4.0963264" />
+      <trkpt lat="50.9207483" lon="4.0960141" />
+      <trkpt lat="50.9207892" lon="4.0960276" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370307772</name>
+    <desc>gemeente=Affligem, osm_way_id=370307772, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8901776" lon="4.0901748" />
+      <trkpt lat="50.8902859" lon="4.0899753" />
+      <trkpt lat="50.8903346" lon="4.0898508" />
+      <trkpt lat="50.8904023" lon="4.0896512" />
+      <trkpt lat="50.8905115" lon="4.0893113" />
+      <trkpt lat="50.8905450" lon="4.0892172" />
+      <trkpt lat="50.8906091" lon="4.0890671" />
+      <trkpt lat="50.8907452" lon="4.0887859" />
+      <trkpt lat="50.8907824" lon="4.0886979" />
+      <trkpt lat="50.8908129" lon="4.0885863" />
+      <trkpt lat="50.8908393" lon="4.0885241" />
+      <trkpt lat="50.8908600" lon="4.0884670" />
+      <trkpt lat="50.8908844" lon="4.0884060" />
+      <trkpt lat="50.8909028" lon="4.0883495" />
+      <trkpt lat="50.8909483" lon="4.0882322" />
+      <trkpt lat="50.8909692" lon="4.0881979" />
+      <trkpt lat="50.8910520" lon="4.0880525" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Denderweg</name>
+    <desc>gemeente=Affligem, osm_way_id=370308016, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8924884" lon="4.0930034" />
+      <trkpt lat="50.8929302" lon="4.0940703" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384057567</name>
+    <desc>gemeente=Affligem, osm_way_id=384057567, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9214616" lon="4.0943755" />
+      <trkpt lat="50.9218065" lon="4.0943896" />
+      <trkpt lat="50.9219714" lon="4.0943954" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384058684</name>
+    <desc>gemeente=Affligem, osm_way_id=384058684, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9185363" lon="4.0957222" />
+      <trkpt lat="50.9186260" lon="4.0956016" />
+      <trkpt lat="50.9187457" lon="4.0954652" />
+      <trkpt lat="50.9188666" lon="4.0951745" />
+      <trkpt lat="50.9190149" lon="4.0948345" />
+      <trkpt lat="50.9191258" lon="4.0945003" />
+      <trkpt lat="50.9191894" lon="4.0943303" />
+      <trkpt lat="50.9192579" lon="4.0941800" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blockweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384061766, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9203840" lon="4.1043661" />
+      <trkpt lat="50.9204456" lon="4.1044052" />
+      <trkpt lat="50.9206612" lon="4.1046755" />
+      <trkpt lat="50.9209178" lon="4.1049849" />
+      <trkpt lat="50.9211231" lon="4.1051998" />
+      <trkpt lat="50.9211248" lon="4.1052623" />
+      <trkpt lat="50.9210431" lon="4.1055086" />
+      <trkpt lat="50.9210462" lon="4.1055679" />
+      <trkpt lat="50.9211575" lon="4.1057099" />
+      <trkpt lat="50.9212114" lon="4.1057665" />
+      <trkpt lat="50.9215584" lon="4.1061345" />
+      <trkpt lat="50.9218047" lon="4.1064146" />
+      <trkpt lat="50.9220278" lon="4.1066785" />
+      <trkpt lat="50.9224170" lon="4.1074374" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384064493</name>
+    <desc>gemeente=Affligem, osm_way_id=384064493, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9170816" lon="4.0989240" />
+      <trkpt lat="50.9167506" lon="4.0994935" />
+      <trkpt lat="50.9166356" lon="4.0996901" />
+      <trkpt lat="50.9165730" lon="4.0997983" />
+      <trkpt lat="50.9164872" lon="4.1000138" />
+      <trkpt lat="50.9164283" lon="4.1001699" />
+      <trkpt lat="50.9163436" lon="4.1004231" />
+      <trkpt lat="50.9162690" lon="4.1006450" />
+      <trkpt lat="50.9162013" lon="4.1008552" />
+      <trkpt lat="50.9160462" lon="4.1013317" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384065288</name>
+    <desc>gemeente=Affligem, osm_way_id=384065288, highway=path, access=unknown</desc>
+    <trkseg>
+      <trkpt lat="50.9170321" lon="4.1011126" />
+      <trkpt lat="50.9170796" lon="4.1012589" />
+      <trkpt lat="50.9172079" lon="4.1014811" />
+      <trkpt lat="50.9172613" lon="4.1015821" />
+      <trkpt lat="50.9166084" lon="4.1026144" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384065289</name>
+    <desc>gemeente=Affligem, osm_way_id=384065289, highway=path, access=unknown</desc>
+    <trkseg>
+      <trkpt lat="50.9166084" lon="4.1026144" />
+      <trkpt lat="50.9163466" lon="4.1023704" />
+      <trkpt lat="50.9160355" lon="4.1021558" />
+      <trkpt lat="50.9155283" lon="4.1018194" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pasterije</name>
+    <desc>gemeente=Affligem, osm_way_id=384071716, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9069091" lon="4.1125701" />
+      <trkpt lat="50.9069498" lon="4.1125689" />
+      <trkpt lat="50.9070131" lon="4.1125400" />
+      <trkpt lat="50.9071289" lon="4.1124757" />
+      <trkpt lat="50.9072637" lon="4.1123919" />
+      <trkpt lat="50.9073593" lon="4.1123175" />
+      <trkpt lat="50.9073828" lon="4.1122862" />
+      <trkpt lat="50.9074069" lon="4.1122401" />
+      <trkpt lat="50.9074170" lon="4.1121801" />
+      <trkpt lat="50.9074216" lon="4.1121532" />
+      <trkpt lat="50.9074324" lon="4.1121155" />
+      <trkpt lat="50.9074472" lon="4.1120920" />
+      <trkpt lat="50.9075773" lon="4.1119596" />
+      <trkpt lat="50.9076359" lon="4.1118831" />
+      <trkpt lat="50.9076665" lon="4.1118222" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384214722</name>
+    <desc>gemeente=Affligem, osm_way_id=384214722, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9055656" lon="4.1056811" />
+      <trkpt lat="50.9055809" lon="4.1056572" />
+      <trkpt lat="50.9056116" lon="4.1052897" />
+      <trkpt lat="50.9056933" lon="4.1045167" />
+      <trkpt lat="50.9057070" lon="4.1044158" />
+      <trkpt lat="50.9057827" lon="4.1039621" />
+      <trkpt lat="50.9058220" lon="4.1037509" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sint Anneweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384216472, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8979405" lon="4.0937746" />
+      <trkpt lat="50.8978523" lon="4.0940139" />
+      <trkpt lat="50.8978147" lon="4.0940926" />
+      <trkpt lat="50.8976924" lon="4.0942355" />
+      <trkpt lat="50.8975619" lon="4.0943142" />
+      <trkpt lat="50.8973578" lon="4.0942690" />
+      <trkpt lat="50.8969864" lon="4.0941582" />
+      <trkpt lat="50.8966445" lon="4.0940577" />
+      <trkpt lat="50.8965949" lon="4.0940489" />
+      <trkpt lat="50.8965769" lon="4.0940383" />
+      <trkpt lat="50.8965603" lon="4.0939519" />
+      <trkpt lat="50.8965497" lon="4.0939087" />
+      <trkpt lat="50.8964588" lon="4.0938102" />
+      <trkpt lat="50.8963150" lon="4.0936518" />
+      <trkpt lat="50.8958955" lon="4.0932029" />
+      <trkpt lat="50.8958381" lon="4.0931434" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Terelst</name>
+    <desc>gemeente=Affligem, osm_way_id=384217033, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8965949" lon="4.0940489" />
+      <trkpt lat="50.8965570" lon="4.0941960" />
+      <trkpt lat="50.8964161" lon="4.0947794" />
+      <trkpt lat="50.8963798" lon="4.0948586" />
+      <trkpt lat="50.8963147" lon="4.0949138" />
+      <trkpt lat="50.8962163" lon="4.0949738" />
+      <trkpt lat="50.8961542" lon="4.0950290" />
+      <trkpt lat="50.8961118" lon="4.0951539" />
+      <trkpt lat="50.8959907" lon="4.0956220" />
+      <trkpt lat="50.8959262" lon="4.0958499" />
+      <trkpt lat="50.8959180" lon="4.0958789" />
+      <trkpt lat="50.8958907" lon="4.0959845" />
+      <trkpt lat="50.8958832" lon="4.0961285" />
+      <trkpt lat="50.8958841" lon="4.0962324" />
+      <trkpt lat="50.8960220" lon="4.0967104" />
+      <trkpt lat="50.8961736" lon="4.0972088" />
+      <trkpt lat="50.8962536" lon="4.0974654" />
+      <trkpt lat="50.8964237" lon="4.0975324" />
+      <trkpt lat="50.8967706" lon="4.0981762" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384218728</name>
+    <desc>gemeente=Affligem, osm_way_id=384218728, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8975632" lon="4.0916006" />
+      <trkpt lat="50.8975983" lon="4.0914769" />
+      <trkpt lat="50.8978029" lon="4.0908083" />
+      <trkpt lat="50.8978915" lon="4.0905416" />
+      <trkpt lat="50.8980434" lon="4.0902025" />
+      <trkpt lat="50.8980785" lon="4.0901411" />
+      <trkpt lat="50.8982706" lon="4.0898047" />
+      <trkpt lat="50.8985008" lon="4.0894633" />
+      <trkpt lat="50.8988590" lon="4.0888274" />
+      <trkpt lat="50.8990399" lon="4.0885724" />
+      <trkpt lat="50.8991507" lon="4.0883964" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sint-Anneweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384218843, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8979582" lon="4.0937915" />
+      <trkpt lat="50.8981544" lon="4.0939256" />
+      <trkpt lat="50.8983236" lon="4.0939846" />
+      <trkpt lat="50.8984962" lon="4.0939846" />
+      <trkpt lat="50.8986818" lon="4.0939818" />
+      <trkpt lat="50.8988255" lon="4.0940194" />
+      <trkpt lat="50.8993149" lon="4.0941312" />
+      <trkpt lat="50.8998399" lon="4.0943163" />
+      <trkpt lat="50.8999284" lon="4.0943730" />
+      <trkpt lat="50.8998390" lon="4.0945969" />
+      <trkpt lat="50.8997852" lon="4.0947624" />
+      <trkpt lat="50.8997683" lon="4.0948268" />
+      <trkpt lat="50.8997920" lon="4.0948804" />
+      <trkpt lat="50.8998282" lon="4.0949389" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vuystweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384220753, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8983438" lon="4.0867941" />
+      <trkpt lat="50.8982615" lon="4.0869516" />
+      <trkpt lat="50.8980545" lon="4.0878176" />
+      <trkpt lat="50.8979498" lon="4.0884542" />
+      <trkpt lat="50.8979572" lon="4.0888417" />
+      <trkpt lat="50.8978600" lon="4.0890474" />
+      <trkpt lat="50.8977378" lon="4.0892174" />
+      <trkpt lat="50.8975757" lon="4.0892807" />
+      <trkpt lat="50.8973245" lon="4.0893012" />
+      <trkpt lat="50.8971680" lon="4.0892877" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Terelst</name>
+    <desc>gemeente=Affligem, osm_way_id=384310443, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8971680" lon="4.0892877" />
+      <trkpt lat="50.8971268" lon="4.0894651" />
+      <trkpt lat="50.8970955" lon="4.0895438" />
+      <trkpt lat="50.8970606" lon="4.0895700" />
+      <trkpt lat="50.8969577" lon="4.0896108" />
+      <trkpt lat="50.8967444" lon="4.0895555" />
+      <trkpt lat="50.8967065" lon="4.0898114" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Terelst</name>
+    <desc>gemeente=Affligem, osm_way_id=384310444, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8967065" lon="4.0898114" />
+      <trkpt lat="50.8966888" lon="4.0899443" />
+      <trkpt lat="50.8966892" lon="4.0904911" />
+      <trkpt lat="50.8966414" lon="4.0909225" />
+      <trkpt lat="50.8965550" lon="4.0912665" />
+      <trkpt lat="50.8964741" lon="4.0914676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vuystweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384311213, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8967065" lon="4.0898114" />
+      <trkpt lat="50.8965251" lon="4.0898077" />
+      <trkpt lat="50.8959175" lon="4.0893589" />
+      <trkpt lat="50.8958848" lon="4.0893347" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Krommaertweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384311433, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8953357" lon="4.0922324" />
+      <trkpt lat="50.8953545" lon="4.0921398" />
+      <trkpt lat="50.8953912" lon="4.0919942" />
+      <trkpt lat="50.8954807" lon="4.0913938" />
+      <trkpt lat="50.8955863" lon="4.0906443" />
+      <trkpt lat="50.8957974" lon="4.0896436" />
+      <trkpt lat="50.8958848" lon="4.0893347" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vuystweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384311434, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8958848" lon="4.0893347" />
+      <trkpt lat="50.8959168" lon="4.0891451" />
+      <trkpt lat="50.8953154" lon="4.0888067" />
+      <trkpt lat="50.8951456" lon="4.0887085" />
+      <trkpt lat="50.8950225" lon="4.0886285" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Witteboomstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=384311765, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8992320" lon="4.0844187" />
+      <trkpt lat="50.8988462" lon="4.0837882" />
+      <trkpt lat="50.8987111" lon="4.0835651" />
+      <trkpt lat="50.8985578" lon="4.0833596" />
+      <trkpt lat="50.8985299" lon="4.0833044" />
+      <trkpt lat="50.8983432" lon="4.0831895" />
+      <trkpt lat="50.8980437" lon="4.0831144" />
+      <trkpt lat="50.8975387" lon="4.0830642" />
+      <trkpt lat="50.8974088" lon="4.0830321" />
+      <trkpt lat="50.8969651" lon="4.0826659" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384311810</name>
+    <desc>gemeente=Affligem, osm_way_id=384311810, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8993394" lon="4.0821938" />
+      <trkpt lat="50.8988712" lon="4.0814465" />
+      <trkpt lat="50.8984755" lon="4.0808081" />
+      <trkpt lat="50.8982010" lon="4.0803619" />
+      <trkpt lat="50.8981732" lon="4.0803354" />
+      <trkpt lat="50.8977069" lon="4.0802634" />
+      <trkpt lat="50.8972897" lon="4.0801943" />
+      <trkpt lat="50.8969660" lon="4.0799277" />
+      <trkpt lat="50.8967356" lon="4.0798981" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384311991, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8923911" lon="4.0927812" />
+      <trkpt lat="50.8925278" lon="4.0925698" />
+      <trkpt lat="50.8927390" lon="4.0922569" />
+      <trkpt lat="50.8929479" lon="4.0919221" />
+      <trkpt lat="50.8931131" lon="4.0915910" />
+      <trkpt lat="50.8932692" lon="4.0912308" />
+      <trkpt lat="50.8933931" lon="4.0909542" />
+      <trkpt lat="50.8934242" lon="4.0908777" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384312386, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8921195" lon="4.0948920" />
+      <trkpt lat="50.8923511" lon="4.0941381" />
+      <trkpt lat="50.8921423" lon="4.0938434" />
+      <trkpt lat="50.8923741" lon="4.0935377" />
+      <trkpt lat="50.8922617" lon="4.0932608" />
+      <trkpt lat="50.8924801" lon="4.0929845" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Portugeseswegje</name>
+    <desc>gemeente=Affligem, osm_way_id=384314356, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8864723" lon="4.1016527" />
+      <trkpt lat="50.8865328" lon="4.1016596" />
+      <trkpt lat="50.8868687" lon="4.1016419" />
+      <trkpt lat="50.8869077" lon="4.1022560" />
+      <trkpt lat="50.8869355" lon="4.1028122" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Steenbergweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384315066, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8896141" lon="4.1081989" />
+      <trkpt lat="50.8902367" lon="4.1082303" />
+      <trkpt lat="50.8902765" lon="4.1082258" />
+      <trkpt lat="50.8902917" lon="4.1082174" />
+      <trkpt lat="50.8902917" lon="4.1081658" />
+      <trkpt lat="50.8903856" lon="4.1081706" />
+      <trkpt lat="50.8904157" lon="4.1081293" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Esseneweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384315503, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8891313" lon="4.1063834" />
+      <trkpt lat="50.8890172" lon="4.1066258" />
+      <trkpt lat="50.8887399" lon="4.1074433" />
+      <trkpt lat="50.8886702" lon="4.1079354" />
+      <trkpt lat="50.8886633" lon="4.1079845" />
+      <trkpt lat="50.8885922" lon="4.1087082" />
+      <trkpt lat="50.8885460" lon="4.1092143" />
+      <trkpt lat="50.8885274" lon="4.1093827" />
+      <trkpt lat="50.8885047" lon="4.1095881" />
+      <trkpt lat="50.8883940" lon="4.1106049" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384315578</name>
+    <desc>gemeente=Affligem, osm_way_id=384315578, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8886702" lon="4.1079354" />
+      <trkpt lat="50.8881026" lon="4.1079900" />
+      <trkpt lat="50.8877151" lon="4.1079283" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384315610</name>
+    <desc>gemeente=Affligem, osm_way_id=384315610, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8885274" lon="4.1093827" />
+      <trkpt lat="50.8878324" lon="4.1096100" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Okaaiweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384315710, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8895493" lon="4.1099577" />
+      <trkpt lat="50.8885047" lon="4.1095881" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Portugeesstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=384316669, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8866700" lon="4.1099274" />
+      <trkpt lat="50.8867733" lon="4.1101093" />
+      <trkpt lat="50.8868374" lon="4.1102065" />
+      <trkpt lat="50.8870508" lon="4.1103814" />
+      <trkpt lat="50.8871981" lon="4.1105161" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384316855</name>
+    <desc>gemeente=Affligem, osm_way_id=384316855, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8871981" lon="4.1105161" />
+      <trkpt lat="50.8870987" lon="4.1106335" />
+      <trkpt lat="50.8869251" lon="4.1107572" />
+      <trkpt lat="50.8868296" lon="4.1108419" />
+      <trkpt lat="50.8867957" lon="4.1108679" />
+      <trkpt lat="50.8867412" lon="4.1108858" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384327778</name>
+    <desc>gemeente=Affligem, osm_way_id=384327778, highway=track, surface=earth, tracktype=grade5, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8916096" lon="4.1295902" />
+      <trkpt lat="50.8911607" lon="4.1313221" />
+      <trkpt lat="50.8906817" lon="4.1334416" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kuyperjansweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384328576, highway=track, surface=grass, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8937331" lon="4.1348633" />
+      <trkpt lat="50.8936105" lon="4.1348286" />
+      <trkpt lat="50.8931141" lon="4.1346099" />
+      <trkpt lat="50.8925754" lon="4.1343884" />
+      <trkpt lat="50.8922518" lon="4.1342223" />
+      <trkpt lat="50.8920054" lon="4.1340590" />
+      <trkpt lat="50.8916708" lon="4.1338958" />
+      <trkpt lat="50.8911174" lon="4.1336480" />
+      <trkpt lat="50.8907717" lon="4.1334906" />
+      <trkpt lat="50.8906817" lon="4.1334416" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384329636</name>
+    <desc>gemeente=Affligem, osm_way_id=384329636, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8974004" lon="4.1357640" />
+      <trkpt lat="50.8973591" lon="4.1351078" />
+      <trkpt lat="50.8973402" lon="4.1348140" />
+      <trkpt lat="50.8972955" lon="4.1343291" />
+      <trkpt lat="50.8972866" lon="4.1342531" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleinkapelleveld</name>
+    <desc>gemeente=Affligem, osm_way_id=384330347, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8952096" lon="4.1420126" />
+      <trkpt lat="50.8952325" lon="4.1419335" />
+      <trkpt lat="50.8952289" lon="4.1418635" />
+      <trkpt lat="50.8954550" lon="4.1417003" />
+      <trkpt lat="50.8956774" lon="4.1415400" />
+      <trkpt lat="50.8959698" lon="4.1413126" />
+      <trkpt lat="50.8962713" lon="4.1410911" />
+      <trkpt lat="50.8964860" lon="4.1409194" />
+      <trkpt lat="50.8965436" lon="4.1408771" />
+      <trkpt lat="50.8967391" lon="4.1407333" />
+      <trkpt lat="50.8968828" lon="4.1406334" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boonhofweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384330542, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8968622" lon="4.1384554" />
+      <trkpt lat="50.8969497" lon="4.1386678" />
+      <trkpt lat="50.8971170" lon="4.1390059" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dokkenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384331165, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8980449" lon="4.1447396" />
+      <trkpt lat="50.8981010" lon="4.1449487" />
+      <trkpt lat="50.8982505" lon="4.1454477" />
+      <trkpt lat="50.8983655" lon="4.1458123" />
+      <trkpt lat="50.8984682" lon="4.1461237" />
+      <trkpt lat="50.8987237" lon="4.1465431" />
+      <trkpt lat="50.8988074" lon="4.1466564" />
+      <trkpt lat="50.8989436" lon="4.1468669" />
+      <trkpt lat="50.8990195" lon="4.1470315" />
+      <trkpt lat="50.8991612" lon="4.1473430" />
+      <trkpt lat="50.8992219" lon="4.1475171" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Montillos</name>
+    <desc>gemeente=Affligem, osm_way_id=384331711, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9008921" lon="4.1461496" />
+      <trkpt lat="50.9004406" lon="4.1448804" />
+      <trkpt lat="50.9003881" lon="4.1447778" />
+      <trkpt lat="50.9001403" lon="4.1442947" />
+      <trkpt lat="50.9000444" lon="4.1441195" />
+      <trkpt lat="50.8999522" lon="4.1439344" />
+      <trkpt lat="50.8996963" lon="4.1435891" />
+      <trkpt lat="50.8994856" lon="4.1433303" />
+      <trkpt lat="50.8994526" lon="4.1432954" />
+      <trkpt lat="50.8994249" lon="4.1431923" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pilleweyweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384331967, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8993932" lon="4.1432435" />
+      <trkpt lat="50.8994223" lon="4.1434026" />
+      <trkpt lat="50.8994152" lon="4.1434840" />
+      <trkpt lat="50.8993975" lon="4.1435880" />
+      <trkpt lat="50.8993739" lon="4.1436832" />
+      <trkpt lat="50.8993295" lon="4.1437987" />
+      <trkpt lat="50.8993021" lon="4.1438776" />
+      <trkpt lat="50.8993020" lon="4.1438944" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Brukersveldweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384403356, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9057967" lon="4.1358448" />
+      <trkpt lat="50.9063992" lon="4.1355289" />
+      <trkpt lat="50.9067633" lon="4.1353431" />
+      <trkpt lat="50.9073594" lon="4.1348000" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lange Gillekensweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384430096, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9099688" lon="4.1398622" />
+      <trkpt lat="50.9104091" lon="4.1396194" />
+      <trkpt lat="50.9110585" lon="4.1392761" />
+      <trkpt lat="50.9115776" lon="4.1389929" />
+      <trkpt lat="50.9117820" lon="4.1388464" />
+      <trkpt lat="50.9122588" lon="4.1385199" />
+      <trkpt lat="50.9130645" lon="4.1379555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Semelerweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384430286, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9132526" lon="4.1388915" />
+      <trkpt lat="50.9137072" lon="4.1385934" />
+      <trkpt lat="50.9141068" lon="4.1383390" />
+      <trkpt lat="50.9142673" lon="4.1382381" />
+      <trkpt lat="50.9146123" lon="4.1380581" />
+      <trkpt lat="50.9149325" lon="4.1379107" />
+      <trkpt lat="50.9150297" lon="4.1377999" />
+      <trkpt lat="50.9150970" lon="4.1377169" />
+      <trkpt lat="50.9151843" lon="4.1377011" />
+      <trkpt lat="50.9152491" lon="4.1377446" />
+      <trkpt lat="50.9153663" lon="4.1377841" />
+      <trkpt lat="50.9160943" lon="4.1381005" />
+      <trkpt lat="50.9166577" lon="4.1383456" />
+      <trkpt lat="50.9167881" lon="4.1383944" />
+      <trkpt lat="50.9169108" lon="4.1384269" />
+      <trkpt lat="50.9170566" lon="4.1384840" />
+      <trkpt lat="50.9170923" lon="4.1385254" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384430484</name>
+    <desc>gemeente=Affligem, osm_way_id=384430484, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9124582" lon="4.1349616" />
+      <trkpt lat="50.9134618" lon="4.1345521" />
+      <trkpt lat="50.9134769" lon="4.1345666" />
+      <trkpt lat="50.9137978" lon="4.1359853" />
+      <trkpt lat="50.9140838" lon="4.1373633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384430694</name>
+    <desc>gemeente=Affligem, osm_way_id=384430694, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9123185" lon="4.1342558" />
+      <trkpt lat="50.9121864" lon="4.1343443" />
+      <trkpt lat="50.9121490" lon="4.1341545" />
+      <trkpt lat="50.9120093" lon="4.1335179" />
+      <trkpt lat="50.9119620" lon="4.1333162" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraatweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384432330, highway=track, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9180248" lon="4.1330893" />
+      <trkpt lat="50.9180237" lon="4.1329651" />
+      <trkpt lat="50.9180112" lon="4.1326566" />
+      <trkpt lat="50.9179863" lon="4.1323996" />
+      <trkpt lat="50.9179539" lon="4.1321189" />
+      <trkpt lat="50.9179339" lon="4.1317590" />
+      <trkpt lat="50.9179589" lon="4.1313834" />
+      <trkpt lat="50.9181932" lon="4.1305411" />
+      <trkpt lat="50.9181932" lon="4.1303117" />
+      <trkpt lat="50.9181535" lon="4.1297754" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Domentweg</name>
+    <desc>gemeente=Affligem, osm_way_id=384432780, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9181374" lon="4.1331792" />
+      <trkpt lat="50.9181631" lon="4.1331165" />
+      <trkpt lat="50.9182830" lon="4.1329295" />
+      <trkpt lat="50.9185746" lon="4.1325103" />
+      <trkpt lat="50.9186918" lon="4.1323245" />
+      <trkpt lat="50.9189810" lon="4.1316878" />
+      <trkpt lat="50.9194272" lon="4.1307665" />
+      <trkpt lat="50.9198088" lon="4.1307972" />
+      <trkpt lat="50.9201095" lon="4.1308326" />
+      <trkpt lat="50.9203123" lon="4.1308564" />
+      <trkpt lat="50.9204646" lon="4.1308743" />
+      <trkpt lat="50.9205840" lon="4.1308884" />
+      <trkpt lat="50.9206275" lon="4.1308935" />
+      <trkpt lat="50.9206872" lon="4.1308990" />
+      <trkpt lat="50.9211046" lon="4.1309371" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 31</name>
+    <desc>gemeente=Affligem, osm_way_id=384554536, highway=track, surface=grass, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8843314" lon="4.1305127" />
+      <trkpt lat="50.8843140" lon="4.1304090" />
+      <trkpt lat="50.8842741" lon="4.1299049" />
+      <trkpt lat="50.8842518" lon="4.1296974" />
+      <trkpt lat="50.8842394" lon="4.1294929" />
+      <trkpt lat="50.8842318" lon="4.1292487" />
+      <trkpt lat="50.8842206" lon="4.1290364" />
+      <trkpt lat="50.8841995" lon="4.1288919" />
+      <trkpt lat="50.8841492" lon="4.1286649" />
+      <trkpt lat="50.8840980" lon="4.1284323" />
+      <trkpt lat="50.8840683" lon="4.1282593" />
+      <trkpt lat="50.8840677" lon="4.1281074" />
+      <trkpt lat="50.8843025" lon="4.1272210" />
+      <trkpt lat="50.8845238" lon="4.1264572" />
+      <trkpt lat="50.8857894" lon="4.1273880" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 384554538</name>
+    <desc>gemeente=Affligem, osm_way_id=384554538, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8840683" lon="4.1282593" />
+      <trkpt lat="50.8840116" lon="4.1282865" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 385304379</name>
+    <desc>gemeente=Affligem, osm_way_id=385304379, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8919117" lon="4.1503173" />
+      <trkpt lat="50.8919649" lon="4.1503749" />
+      <trkpt lat="50.8920844" lon="4.1504856" />
+      <trkpt lat="50.8921227" lon="4.1505269" />
+      <trkpt lat="50.8921904" lon="4.1505752" />
+      <trkpt lat="50.8923222" lon="4.1507939" />
+      <trkpt lat="50.8928032" lon="4.1516089" />
+      <trkpt lat="50.8930418" lon="4.1519710" />
+      <trkpt lat="50.8930804" lon="4.1520288" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 385321194</name>
+    <desc>gemeente=Affligem, osm_way_id=385321194, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8854015" lon="4.1457103" />
+      <trkpt lat="50.8853856" lon="4.1457235" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 385321195</name>
+    <desc>gemeente=Affligem, osm_way_id=385321195, highway=path, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8863100" lon="4.1420679" />
+      <trkpt lat="50.8861520" lon="4.1428006" />
+      <trkpt lat="50.8857901" lon="4.1442219" />
+      <trkpt lat="50.8854487" lon="4.1456777" />
+      <trkpt lat="50.8854015" lon="4.1457103" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kapruintje</name>
+    <desc>gemeente=Affligem, osm_way_id=424572655, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9116344" lon="4.1061233" />
+      <trkpt lat="50.9112987" lon="4.1069754" />
+      <trkpt lat="50.9112202" lon="4.1071730" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477017973</name>
+    <desc>gemeente=Affligem, osm_way_id=477017973, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9207949" lon="4.1058449" />
+      <trkpt lat="50.9208254" lon="4.1058336" />
+      <trkpt lat="50.9210740" lon="4.1057416" />
+      <trkpt lat="50.9211575" lon="4.1057099" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478036013</name>
+    <desc>gemeente=Affligem, osm_way_id=478036013, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9075861" lon="4.1413173" />
+      <trkpt lat="50.9074914" lon="4.1412851" />
+      <trkpt lat="50.9071870" lon="4.1412958" />
+      <trkpt lat="50.9063709" lon="4.1418432" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478441928</name>
+    <desc>gemeente=Affligem, osm_way_id=478441928, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9202578" lon="4.1319858" />
+      <trkpt lat="50.9206146" lon="4.1317873" />
+      <trkpt lat="50.9206450" lon="4.1317068" />
+      <trkpt lat="50.9206873" lon="4.1315084" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478442186</name>
+    <desc>gemeente=Affligem, osm_way_id=478442186, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9099299" lon="4.1265409" />
+      <trkpt lat="50.9084541" lon="4.1266697" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478442429</name>
+    <desc>gemeente=Affligem, osm_way_id=478442429, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8895150" lon="4.1274543" />
+      <trkpt lat="50.8896109" lon="4.1274609" />
+      <trkpt lat="50.8900060" lon="4.1275763" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478442430</name>
+    <desc>gemeente=Affligem, osm_way_id=478442430, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8913516" lon="4.1180581" />
+      <trkpt lat="50.8912817" lon="4.1181724" />
+      <trkpt lat="50.8912242" lon="4.1188537" />
+      <trkpt lat="50.8909501" lon="4.1208117" />
+      <trkpt lat="50.8908114" lon="4.1217880" />
+      <trkpt lat="50.8908046" lon="4.1221099" />
+      <trkpt lat="50.8908283" lon="4.1223406" />
+      <trkpt lat="50.8911464" lon="4.1229950" />
+      <trkpt lat="50.8911058" lon="4.1233115" />
+      <trkpt lat="50.8900060" lon="4.1275763" />
+      <trkpt lat="50.8896642" lon="4.1289335" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478442521</name>
+    <desc>gemeente=Affligem, osm_way_id=478442521, highway=track, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8881689" lon="4.1344588" />
+      <trkpt lat="50.8882552" lon="4.1345219" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478442522</name>
+    <desc>gemeente=Affligem, osm_way_id=478442522, highway=track, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8862036" lon="4.1368621" />
+      <trkpt lat="50.8863694" lon="4.1367629" />
+      <trkpt lat="50.8864202" lon="4.1366985" />
+      <trkpt lat="50.8864659" lon="4.1366154" />
+      <trkpt lat="50.8865217" lon="4.1364115" />
+      <trkpt lat="50.8865539" lon="4.1362077" />
+      <trkpt lat="50.8866469" lon="4.1357892" />
+      <trkpt lat="50.8867019" lon="4.1356310" />
+      <trkpt lat="50.8867831" lon="4.1354325" />
+      <trkpt lat="50.8871182" lon="4.1347673" />
+      <trkpt lat="50.8873280" lon="4.1341316" />
+      <trkpt lat="50.8873845" lon="4.1340455" />
+      <trkpt lat="50.8874824" lon="4.1339734" />
+      <trkpt lat="50.8875975" lon="4.1340512" />
+      <trkpt lat="50.8881689" lon="4.1344588" />
+      <trkpt lat="50.8881859" lon="4.1344374" />
+      <trkpt lat="50.8882045" lon="4.1343824" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 559260226</name>
+    <desc>gemeente=Affligem, osm_way_id=559260226, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8890519" lon="4.0933143" />
+      <trkpt lat="50.8889403" lon="4.0932348" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Witteboomstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=559264408, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8966294" lon="4.0823832" />
+      <trkpt lat="50.8969651" lon="4.0826659" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565890866</name>
+    <desc>gemeente=Affligem, osm_way_id=565890866, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8846628" lon="4.1052030" />
+      <trkpt lat="50.8846539" lon="4.1050918" />
+      <trkpt lat="50.8847543" lon="4.1047937" />
+      <trkpt lat="50.8855378" lon="4.1028196" />
+      <trkpt lat="50.8861419" lon="4.1013202" />
+      <trkpt lat="50.8865074" lon="4.1004002" />
+      <trkpt lat="50.8866681" lon="4.1000006" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565890868</name>
+    <desc>gemeente=Affligem, osm_way_id=565890868, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8872527" lon="4.0984506" />
+      <trkpt lat="50.8866681" lon="4.1000006" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565890870</name>
+    <desc>gemeente=Affligem, osm_way_id=565890870, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8962536" lon="4.0974654" />
+      <trkpt lat="50.8961923" lon="4.0975467" />
+      <trkpt lat="50.8961006" lon="4.0976027" />
+      <trkpt lat="50.8960312" lon="4.0975812" />
+      <trkpt lat="50.8959622" lon="4.0975249" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 565894578</name>
+    <desc>gemeente=Affligem, osm_way_id=565894578, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8875006" lon="4.1068241" />
+      <trkpt lat="50.8875142" lon="4.1061616" />
+      <trkpt lat="50.8875190" lon="4.1058997" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 592451065</name>
+    <desc>gemeente=Affligem, osm_way_id=592451065, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9279723" lon="4.1101795" />
+      <trkpt lat="50.9276883" lon="4.1100454" />
+      <trkpt lat="50.9274854" lon="4.1098148" />
+      <trkpt lat="50.9273017" lon="4.1097149" />
+      <trkpt lat="50.9272632" lon="4.1096644" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 592451242</name>
+    <desc>gemeente=Affligem, osm_way_id=592451242, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9278303" lon="4.1013390" />
+      <trkpt lat="50.9274999" lon="4.1013215" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 602549537</name>
+    <desc>gemeente=Affligem, osm_way_id=602549537, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.8923783" lon="4.1229789" />
+      <trkpt lat="50.8922179" lon="4.1228798" />
+      <trkpt lat="50.8918857" lon="4.1227137" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 625293766</name>
+    <desc>gemeente=Affligem, osm_way_id=625293766, highway=track, surface=dirt, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8931618" lon="4.1299389" />
+      <trkpt lat="50.8916096" lon="4.1295902" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kuyperjansweg</name>
+    <desc>gemeente=Affligem, osm_way_id=625293767, highway=track, surface=grass, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8906817" lon="4.1334416" />
+      <trkpt lat="50.8905713" lon="4.1338433" />
+      <trkpt lat="50.8900399" lon="4.1334119" />
+      <trkpt lat="50.8891876" lon="4.1350971" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 625294513</name>
+    <desc>gemeente=Affligem, osm_way_id=625294513, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8928758" lon="4.1431390" />
+      <trkpt lat="50.8925067" lon="4.1423319" />
+      <trkpt lat="50.8924230" lon="4.1422400" />
+      <trkpt lat="50.8923224" lon="4.1421572" />
+      <trkpt lat="50.8922398" lon="4.1419959" />
+      <trkpt lat="50.8921709" lon="4.1418524" />
+      <trkpt lat="50.8920379" lon="4.1415530" />
+      <trkpt lat="50.8919094" lon="4.1412498" />
+      <trkpt lat="50.8917091" lon="4.1407698" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 625294514</name>
+    <desc>gemeente=Affligem, osm_way_id=625294514, highway=path, surface=ground, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8919001" lon="4.1391814" />
+      <trkpt lat="50.8921887" lon="4.1388001" />
+      <trkpt lat="50.8924870" lon="4.1384300" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Domentseweg</name>
+    <desc>gemeente=Affligem, osm_way_id=638700754, highway=unclassified, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9162989" lon="4.1457012" />
+      <trkpt lat="50.9161436" lon="4.1461250" />
+      <trkpt lat="50.9159098" lon="4.1465558" />
+      <trkpt lat="50.9156899" lon="4.1468445" />
+      <trkpt lat="50.9154548" lon="4.1470710" />
+      <trkpt lat="50.9150219" lon="4.1474435" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Domentseweg</name>
+    <desc>gemeente=Affligem, osm_way_id=638700757, highway=unclassified, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9164572" lon="4.1428804" />
+      <trkpt lat="50.9166574" lon="4.1439108" />
+      <trkpt lat="50.9166616" lon="4.1440130" />
+      <trkpt lat="50.9166490" lon="4.1441173" />
+      <trkpt lat="50.9166294" lon="4.1441906" />
+      <trkpt lat="50.9165496" lon="4.1443172" />
+      <trkpt lat="50.9164110" lon="4.1444993" />
+      <trkpt lat="50.9163480" lon="4.1446148" />
+      <trkpt lat="50.9163354" lon="4.1447281" />
+      <trkpt lat="50.9163452" lon="4.1449724" />
+      <trkpt lat="50.9163634" lon="4.1452144" />
+      <trkpt lat="50.9163606" lon="4.1454276" />
+      <trkpt lat="50.9162989" lon="4.1457012" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651217753</name>
+    <desc>gemeente=Affligem, osm_way_id=651217753, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9123602" lon="4.0999935" />
+      <trkpt lat="50.9125675" lon="4.1000988" />
+      <trkpt lat="50.9126060" lon="4.1001204" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 652320511</name>
+    <desc>gemeente=Affligem, osm_way_id=652320511, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9167891" lon="4.1230512" />
+      <trkpt lat="50.9167293" lon="4.1232253" />
+      <trkpt lat="50.9167033" lon="4.1232984" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 652320512</name>
+    <desc>gemeente=Affligem, osm_way_id=652320512, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9171081" lon="4.1221418" />
+      <trkpt lat="50.9169017" lon="4.1227430" />
+      <trkpt lat="50.9167891" lon="4.1230512" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 652320513</name>
+    <desc>gemeente=Affligem, osm_way_id=652320513, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9168909" lon="4.1201338" />
+      <trkpt lat="50.9165265" lon="4.1208856" />
+      <trkpt lat="50.9163083" lon="4.1212437" />
+      <trkpt lat="50.9161494" lon="4.1213898" />
+      <trkpt lat="50.9159448" lon="4.1219303" />
+      <trkpt lat="50.9158729" lon="4.1219410" />
+      <trkpt lat="50.9156243" lon="4.1222280" />
+      <trkpt lat="50.9156607" lon="4.1222857" />
+      <trkpt lat="50.9156801" lon="4.1223541" />
+      <trkpt lat="50.9157393" lon="4.1224238" />
+      <trkpt lat="50.9159777" lon="4.1226223" />
+      <trkpt lat="50.9164580" lon="4.1230997" />
+      <trkpt lat="50.9167033" lon="4.1232984" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 652320514</name>
+    <desc>gemeente=Affligem, osm_way_id=652320514, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9185004" lon="4.1182959" />
+      <trkpt lat="50.9185074" lon="4.1184944" />
+      <trkpt lat="50.9183857" lon="4.1186633" />
+      <trkpt lat="50.9187712" lon="4.1195029" />
+      <trkpt lat="50.9193227" lon="4.1205917" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 652774124</name>
+    <desc>gemeente=Affligem, osm_way_id=652774124, highway=path, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9190426" lon="4.1243132" />
+      <trkpt lat="50.9191365" lon="4.1246340" />
+      <trkpt lat="50.9192785" lon="4.1248324" />
+      <trkpt lat="50.9193681" lon="4.1248888" />
+      <trkpt lat="50.9194814" lon="4.1249639" />
+      <trkpt lat="50.9195744" lon="4.1250202" />
+      <trkpt lat="50.9197198" lon="4.1250873" />
+      <trkpt lat="50.9197841" lon="4.1251248" />
+      <trkpt lat="50.9198416" lon="4.1252160" />
+      <trkpt lat="50.9198906" lon="4.1253233" />
+      <trkpt lat="50.9199819" lon="4.1254306" />
+      <trkpt lat="50.9200681" lon="4.1253850" />
+      <trkpt lat="50.9201848" lon="4.1252241" />
+      <trkpt lat="50.9203099" lon="4.1249773" />
+      <trkpt lat="50.9203336" lon="4.1248378" />
+      <trkpt lat="50.9203759" lon="4.1245884" />
+      <trkpt lat="50.9205128" lon="4.1240895" />
+      <trkpt lat="50.9207377" lon="4.1234216" />
+      <trkpt lat="50.9208662" lon="4.1231802" />
+      <trkpt lat="50.9209880" lon="4.1230085" />
+      <trkpt lat="50.9211368" lon="4.1227242" />
+      <trkpt lat="50.9211909" lon="4.1225955" />
+      <trkpt lat="50.9212247" lon="4.1224614" />
+      <trkpt lat="50.9211872" lon="4.1223112" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Den Dam</name>
+    <desc>gemeente=Affligem, osm_way_id=653782551, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9009759" lon="4.1396289" />
+      <trkpt lat="50.9009979" lon="4.1396503" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Den Dam</name>
+    <desc>gemeente=Affligem, osm_way_id=653782553, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9010067" lon="4.1396660" />
+      <trkpt lat="50.9013904" lon="4.1403524" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Den Dam</name>
+    <desc>gemeente=Affligem, osm_way_id=653782554, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.9009449" lon="4.1395391" />
+      <trkpt lat="50.9009669" lon="4.1396029" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lombeekstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=657401356, highway=track, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8948269" lon="4.1359019" />
+      <trkpt lat="50.8948882" lon="4.1359675" />
+      <trkpt lat="50.8952242" lon="4.1361818" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=657401357, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9027916" lon="4.1318172" />
+      <trkpt lat="50.9027317" lon="4.1315728" />
+      <trkpt lat="50.9026241" lon="4.1307411" />
+      <trkpt lat="50.9025149" lon="4.1299671" />
+      <trkpt lat="50.9024707" lon="4.1297152" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=657401358, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9006859" lon="4.1252773" />
+      <trkpt lat="50.9005842" lon="4.1251377" />
+      <trkpt lat="50.9001060" lon="4.1245589" />
+      <trkpt lat="50.8998667" lon="4.1242457" />
+      <trkpt lat="50.8996264" lon="4.1239161" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Geertruidebaan</name>
+    <desc>gemeente=Affligem, osm_way_id=657401359, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8988796" lon="4.1165039" />
+      <trkpt lat="50.8986679" lon="4.1164087" />
+      <trkpt lat="50.8985100" lon="4.1163138" />
+      <trkpt lat="50.8983687" lon="4.1161602" />
+      <trkpt lat="50.8982238" lon="4.1159703" />
+      <trkpt lat="50.8980430" lon="4.1157127" />
+      <trkpt lat="50.8979421" lon="4.1155766" />
+      <trkpt lat="50.8979100" lon="4.1155333" />
+      <trkpt lat="50.8976799" lon="4.1152679" />
+      <trkpt lat="50.8975961" lon="4.1151550" />
+      <trkpt lat="50.8974857" lon="4.1149350" />
+      <trkpt lat="50.8972358" lon="4.1144610" />
+      <trkpt lat="50.8971492" lon="4.1143239" />
+      <trkpt lat="50.8968745" lon="4.1138831" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaapschuur</name>
+    <desc>gemeente=Affligem, osm_way_id=658223147, highway=unclassified, surface=ground, bicycle=yes, foot=yes, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9135157" lon="4.1264352" />
+      <trkpt lat="50.9133544" lon="4.1265676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=662334546, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9008384" lon="4.1255244" />
+      <trkpt lat="50.9006859" lon="4.1252773" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lombeekstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=663145531, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8952242" lon="4.1361818" />
+      <trkpt lat="50.8952889" lon="4.1362231" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Donkerstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=677241708, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9099689" lon="4.1011035" />
+      <trkpt lat="50.9098972" lon="4.1009862" />
+      <trkpt lat="50.9096182" lon="4.1005705" />
+      <trkpt lat="50.9094066" lon="4.1002175" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Donkerstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=677241711, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9071210" lon="4.0955535" />
+      <trkpt lat="50.9070127" lon="4.0952638" />
+      <trkpt lat="50.9064800" lon="4.0940997" />
+      <trkpt lat="50.9061022" lon="4.0933497" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 677241713</name>
+    <desc>gemeente=Affligem, osm_way_id=677241713, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9020609" lon="4.0853318" />
+      <trkpt lat="50.9021110" lon="4.0854643" />
+      <trkpt lat="50.9024560" lon="4.0860316" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Donkerstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=677241714, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9024560" lon="4.0860316" />
+      <trkpt lat="50.9026031" lon="4.0862886" />
+      <trkpt lat="50.9028131" lon="4.0866997" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Romeinse Weg</name>
+    <desc>gemeente=Affligem, osm_way_id=677249873, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9121160" lon="4.0985355" />
+      <trkpt lat="50.9120544" lon="4.0985515" />
+      <trkpt lat="50.9119846" lon="4.0985770" />
+      <trkpt lat="50.9118632" lon="4.0986418" />
+      <trkpt lat="50.9115561" lon="4.0990032" />
+      <trkpt lat="50.9113005" lon="4.0993092" />
+      <trkpt lat="50.9111672" lon="4.0995071" />
+      <trkpt lat="50.9110929" lon="4.0996251" />
+      <trkpt lat="50.9109908" lon="4.0997816" />
+      <trkpt lat="50.9108908" lon="4.0999276" />
+      <trkpt lat="50.9108249" lon="4.1000227" />
+      <trkpt lat="50.9106820" lon="4.1001803" />
+      <trkpt lat="50.9104606" lon="4.1004217" />
+      <trkpt lat="50.9102502" lon="4.1007147" />
+      <trkpt lat="50.9100030" lon="4.1010648" />
+      <trkpt lat="50.9099689" lon="4.1011035" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 687790762</name>
+    <desc>gemeente=Affligem, osm_way_id=687790762, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9227235" lon="4.1224146" />
+      <trkpt lat="50.9232266" lon="4.1232647" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Querrensveldbaan</name>
+    <desc>gemeente=Affligem, osm_way_id=687790764, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9221380" lon="4.1253297" />
+      <trkpt lat="50.9228935" lon="4.1255110" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koeweidelos</name>
+    <desc>gemeente=Affligem, osm_way_id=768585342, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9184006" lon="4.1269402" />
+      <trkpt lat="50.9183728" lon="4.1264369" />
+      <trkpt lat="50.9183304" lon="4.1256853" />
+      <trkpt lat="50.9183244" lon="4.1255093" />
+      <trkpt lat="50.9183346" lon="4.1253491" />
+      <trkpt lat="50.9183585" lon="4.1252545" />
+      <trkpt lat="50.9184493" lon="4.1251120" />
+      <trkpt lat="50.9185265" lon="4.1249889" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koeweidelos</name>
+    <desc>gemeente=Affligem, osm_way_id=768586039, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9185265" lon="4.1249889" />
+      <trkpt lat="50.9187207" lon="4.1246962" />
+      <trkpt lat="50.9188054" lon="4.1245840" />
+      <trkpt lat="50.9189140" lon="4.1244506" />
+      <trkpt lat="50.9190426" lon="4.1243132" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koeweidelos</name>
+    <desc>gemeente=Affligem, osm_way_id=768586040, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9211872" lon="4.1223112" />
+      <trkpt lat="50.9212397" lon="4.1222439" />
+      <trkpt lat="50.9212972" lon="4.1221725" />
+      <trkpt lat="50.9213601" lon="4.1221184" />
+      <trkpt lat="50.9214813" lon="4.1220693" />
+      <trkpt lat="50.9215617" lon="4.1220408" />
+      <trkpt lat="50.9216546" lon="4.1220108" />
+      <trkpt lat="50.9220506" lon="4.1218907" />
+      <trkpt lat="50.9222764" lon="4.1218143" />
+      <trkpt lat="50.9223749" lon="4.1217667" />
+      <trkpt lat="50.9224163" lon="4.1217566" />
+      <trkpt lat="50.9224553" lon="4.1217606" />
+      <trkpt lat="50.9224917" lon="4.1217771" />
+      <trkpt lat="50.9225571" lon="4.1218504" />
+      <trkpt lat="50.9228214" lon="4.1221589" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 768586779</name>
+    <desc>gemeente=Affligem, osm_way_id=768586779, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9138125" lon="4.1286019" />
+      <trkpt lat="50.9138235" lon="4.1282468" />
+      <trkpt lat="50.9137897" lon="4.1278713" />
+      <trkpt lat="50.9137337" lon="4.1276596" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 768586780</name>
+    <desc>gemeente=Affligem, osm_way_id=768586780, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9137337" lon="4.1276596" />
+      <trkpt lat="50.9137163" lon="4.1275940" />
+      <trkpt lat="50.9135529" lon="4.1272651" />
+      <trkpt lat="50.9134320" lon="4.1268877" />
+      <trkpt lat="50.9133544" lon="4.1265676" />
+      <trkpt lat="50.9130591" lon="4.1253500" />
+      <trkpt lat="50.9125453" lon="4.1229660" />
+      <trkpt lat="50.9125422" lon="4.1228859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwijnweg</name>
+    <desc>gemeente=Affligem, osm_way_id=768587653, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9169089" lon="4.1201668" />
+      <trkpt lat="50.9175035" lon="4.1195795" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 768587654</name>
+    <desc>gemeente=Affligem, osm_way_id=768587654, highway=footway, smoothness=horrible</desc>
+    <trkseg>
+      <trkpt lat="50.9214813" lon="4.1220693" />
+      <trkpt lat="50.9207160" lon="4.1210601" />
+      <trkpt lat="50.9201677" lon="4.1203377" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zwijnweg</name>
+    <desc>gemeente=Affligem, osm_way_id=768587655, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9185004" lon="4.1182959" />
+      <trkpt lat="50.9183411" lon="4.1178510" />
+      <trkpt lat="50.9182062" lon="4.1174859" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trafserdweg</name>
+    <desc>gemeente=Affligem, osm_way_id=768602428, highway=footway, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9297251" lon="4.1031047" />
+      <trkpt lat="50.9297667" lon="4.1031470" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluisdreef</name>
+    <desc>gemeente=Affligem, osm_way_id=770884531, highway=track, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9306242" lon="4.1008827" />
+      <trkpt lat="50.9305941" lon="4.1008187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Asserenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=770884568, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9223975" lon="4.0979705" />
+      <trkpt lat="50.9224196" lon="4.0979803" />
+      <trkpt lat="50.9229962" lon="4.0976342" />
+      <trkpt lat="50.9235738" lon="4.0972346" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluisterkouterlos</name>
+    <desc>gemeente=Affligem, osm_way_id=770884569, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9239471" lon="4.0955360" />
+      <trkpt lat="50.9239145" lon="4.0955101" />
+      <trkpt lat="50.9230742" lon="4.0951967" />
+      <trkpt lat="50.9224329" lon="4.0949562" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 770887874</name>
+    <desc>gemeente=Affligem, osm_way_id=770887874, highway=path, surface=grass, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9162710" lon="4.1166518" />
+      <trkpt lat="50.9161539" lon="4.1166692" />
+      <trkpt lat="50.9160575" lon="4.1166831" />
+      <trkpt lat="50.9155856" lon="4.1167542" />
+      <trkpt lat="50.9152118" lon="4.1167987" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 790277449</name>
+    <desc>gemeente=Affligem, osm_way_id=790277449, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9079269" lon="4.1011700" />
+      <trkpt lat="50.9074339" lon="4.1003063" />
+      <trkpt lat="50.9069679" lon="4.0994024" />
+      <trkpt lat="50.9061552" lon="4.0978508" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 791775672</name>
+    <desc>gemeente=Affligem, osm_way_id=791775672, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8957834" lon="4.1424384" />
+      <trkpt lat="50.8957064" lon="4.1425163" />
+      <trkpt lat="50.8956573" lon="4.1425109" />
+      <trkpt lat="50.8955897" lon="4.1424626" />
+      <trkpt lat="50.8954814" lon="4.1423097" />
+      <trkpt lat="50.8953596" lon="4.1421032" />
+      <trkpt lat="50.8952987" lon="4.1420522" />
+      <trkpt lat="50.8952513" lon="4.1420066" />
+      <trkpt lat="50.8952096" lon="4.1420126" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813146140</name>
+    <desc>gemeente=Affligem, osm_way_id=813146140, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8901776" lon="4.0901748" />
+      <trkpt lat="50.8890519" lon="4.0933143" />
+      <trkpt lat="50.8883504" lon="4.0953651" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 813146141</name>
+    <desc>gemeente=Affligem, osm_way_id=813146141, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8897529" lon="4.0898129" />
+      <trkpt lat="50.8901776" lon="4.0901748" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hofveldbaan</name>
+    <desc>gemeente=Affligem, osm_way_id=866752179, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9049010" lon="4.1364960" />
+      <trkpt lat="50.9047032" lon="4.1359180" />
+      <trkpt lat="50.9045298" lon="4.1353843" />
+      <trkpt lat="50.9044799" lon="4.1352274" />
+      <trkpt lat="50.9043953" lon="4.1350007" />
+      <trkpt lat="50.9043065" lon="4.1347003" />
+      <trkpt lat="50.9042701" lon="4.1346104" />
+      <trkpt lat="50.9042135" lon="4.1345045" />
+      <trkpt lat="50.9039285" lon="4.1341805" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 872943086</name>
+    <desc>gemeente=Affligem, osm_way_id=872943086, highway=track, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8850974" lon="4.1376530" />
+      <trkpt lat="50.8854583" lon="4.1374576" />
+      <trkpt lat="50.8859862" lon="4.1370606" />
+      <trkpt lat="50.8862036" lon="4.1368621" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bollebeekweg / Voetweg nr. 29</name>
+    <desc>gemeente=Affligem, osm_way_id=885799281, highway=path, surface=grass, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8885717" lon="4.1304758" />
+      <trkpt lat="50.8883832" lon="4.1309339" />
+      <trkpt lat="50.8880381" lon="4.1318217" />
+      <trkpt lat="50.8876929" lon="4.1325888" />
+      <trkpt lat="50.8875345" lon="4.1328844" />
+      <trkpt lat="50.8874357" lon="4.1332567" />
+      <trkpt lat="50.8873494" lon="4.1336000" />
+      <trkpt lat="50.8872591" lon="4.1337840" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg nr 29</name>
+    <desc>gemeente=Affligem, osm_way_id=888898026, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8883940" lon="4.1106049" />
+      <trkpt lat="50.8883864" lon="4.1106833" />
+      <trkpt lat="50.8883788" lon="4.1107831" />
+      <trkpt lat="50.8883693" lon="4.1109622" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg nr 29</name>
+    <desc>gemeente=Affligem, osm_way_id=888898027, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8889992" lon="4.1149237" />
+      <trkpt lat="50.8891979" lon="4.1153027" />
+      <trkpt lat="50.8891880" lon="4.1154930" />
+      <trkpt lat="50.8892306" lon="4.1156936" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg nr 32</name>
+    <desc>gemeente=Affligem, osm_way_id=888898028, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8871981" lon="4.1105161" />
+      <trkpt lat="50.8873214" lon="4.1104916" />
+      <trkpt lat="50.8873876" lon="4.1105905" />
+      <trkpt lat="50.8875098" lon="4.1108608" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bollebeekweg / Voetweg nr. 29</name>
+    <desc>gemeente=Affligem, osm_way_id=888929702, highway=path, surface=grass, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8891480" lon="4.1230133" />
+      <trkpt lat="50.8892235" lon="4.1241607" />
+      <trkpt lat="50.8892752" lon="4.1258198" />
+      <trkpt lat="50.8894171" lon="4.1268042" />
+      <trkpt lat="50.8894306" lon="4.1269025" />
+      <trkpt lat="50.8894628" lon="4.1273692" />
+      <trkpt lat="50.8894663" lon="4.1274526" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 888929703</name>
+    <desc>gemeente=Affligem, osm_way_id=888929703, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8879481" lon="4.1221019" />
+      <trkpt lat="50.8879722" lon="4.1221331" />
+      <trkpt lat="50.8880514" lon="4.1221798" />
+      <trkpt lat="50.8881474" lon="4.1221799" />
+      <trkpt lat="50.8882432" lon="4.1221331" />
+      <trkpt lat="50.8883256" lon="4.1220998" />
+      <trkpt lat="50.8884686" lon="4.1220998" />
+      <trkpt lat="50.8886456" lon="4.1221159" />
+      <trkpt lat="50.8887749" lon="4.1221199" />
+      <trkpt lat="50.8890859" lon="4.1221120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 888929704</name>
+    <desc>gemeente=Affligem, osm_way_id=888929704, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8879164" lon="4.1220610" />
+      <trkpt lat="50.8879481" lon="4.1221019" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 888929705</name>
+    <desc>gemeente=Affligem, osm_way_id=888929705, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8879126" lon="4.1220560" />
+      <trkpt lat="50.8879164" lon="4.1220610" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Voetweg nr. 29</name>
+    <desc>gemeente=Affligem, osm_way_id=888929706, highway=path, surface=grass, tracktype=grade5, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.8855835" lon="4.1370687" />
+      <trkpt lat="50.8848009" lon="4.1375556" />
+      <trkpt lat="50.8845206" lon="4.1379627" />
+      <trkpt lat="50.8842860" lon="4.1382019" />
+      <trkpt lat="50.8840390" lon="4.1384299" />
+      <trkpt lat="50.8838968" lon="4.1385694" />
+      <trkpt lat="50.8838291" lon="4.1387491" />
+      <trkpt lat="50.8837902" lon="4.1389395" />
+      <trkpt lat="50.8837811" lon="4.1389851" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=903580696, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8996264" lon="4.1239161" />
+      <trkpt lat="50.8989167" lon="4.1230317" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moortelstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=903580697, highway=track, tracktype=grade3, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8962169" lon="4.1251869" />
+      <trkpt lat="50.8962041" lon="4.1250190" />
+      <trkpt lat="50.8960510" lon="4.1245860" />
+      <trkpt lat="50.8958096" lon="4.1239962" />
+      <trkpt lat="50.8955985" lon="4.1231808" />
+      <trkpt lat="50.8954306" lon="4.1225542" />
+      <trkpt lat="50.8952624" lon="4.1217213" />
+      <trkpt lat="50.8950325" lon="4.1203091" />
+      <trkpt lat="50.8949598" lon="4.1197688" />
+      <trkpt lat="50.8949310" lon="4.1195849" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blokweg</name>
+    <desc>gemeente=Affligem, osm_way_id=939515120, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9242521" lon="4.1096331" />
+      <trkpt lat="50.9241543" lon="4.1100914" />
+      <trkpt lat="50.9240431" lon="4.1105313" />
+      <trkpt lat="50.9240112" lon="4.1106325" />
+      <trkpt lat="50.9239988" lon="4.1107276" />
+      <trkpt lat="50.9240092" lon="4.1107750" />
+      <trkpt lat="50.9240285" lon="4.1108207" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Langeweg</name>
+    <desc>gemeente=Affligem, osm_way_id=939515121, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9229772" lon="4.1072284" />
+      <trkpt lat="50.9229808" lon="4.1072518" />
+      <trkpt lat="50.9229959" lon="4.1072878" />
+      <trkpt lat="50.9231481" lon="4.1076112" />
+      <trkpt lat="50.9234067" lon="4.1081551" />
+      <trkpt lat="50.9236076" lon="4.1084987" />
+      <trkpt lat="50.9238775" lon="4.1086921" />
+      <trkpt lat="50.9242997" lon="4.1088496" />
+      <trkpt lat="50.9243256" lon="4.1090342" />
+      <trkpt lat="50.9243110" lon="4.1092133" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 939520249</name>
+    <desc>gemeente=Affligem, osm_way_id=939520249, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9195541" lon="4.1167027" />
+      <trkpt lat="50.9198551" lon="4.1176683" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006746469</name>
+    <desc>gemeente=Affligem, osm_way_id=1006746469, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8943344" lon="4.1170782" />
+      <trkpt lat="50.8939486" lon="4.1170675" />
+      <trkpt lat="50.8938234" lon="4.1169119" />
+      <trkpt lat="50.8938133" lon="4.1166812" />
+      <trkpt lat="50.8938979" lon="4.1161931" />
+      <trkpt lat="50.8939249" lon="4.1158497" />
+      <trkpt lat="50.8939588" lon="4.1156244" />
+      <trkpt lat="50.8951363" lon="4.1117781" />
+      <trkpt lat="50.8952344" lon="4.1116816" />
+      <trkpt lat="50.8954235" lon="4.1117188" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006746470</name>
+    <desc>gemeente=Affligem, osm_way_id=1006746470, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8947066" lon="4.1162413" />
+      <trkpt lat="50.8945340" lon="4.1163647" />
+      <trkpt lat="50.8944020" lon="4.1167027" />
+      <trkpt lat="50.8943344" lon="4.1170782" />
+      <trkpt lat="50.8943783" lon="4.1172445" />
+      <trkpt lat="50.8945441" lon="4.1175610" />
+      <trkpt lat="50.8953968" lon="4.1182101" />
+      <trkpt lat="50.8952183" lon="4.1195015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006746471</name>
+    <desc>gemeente=Affligem, osm_way_id=1006746471, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8971492" lon="4.1143239" />
+      <trkpt lat="50.8971799" lon="4.1144590" />
+      <trkpt lat="50.8975140" lon="4.1151175" />
+      <trkpt lat="50.8976992" lon="4.1154098" />
+      <trkpt lat="50.8977407" lon="4.1154675" />
+      <trkpt lat="50.8977229" lon="4.1155212" />
+      <trkpt lat="50.8976840" lon="4.1155453" />
+      <trkpt lat="50.8976358" lon="4.1155131" />
+      <trkpt lat="50.8975648" lon="4.1154219" />
+      <trkpt lat="50.8974582" lon="4.1153844" />
+      <trkpt lat="50.8974032" lon="4.1154273" />
+      <trkpt lat="50.8971317" lon="4.1157760" />
+      <trkpt lat="50.8971097" lon="4.1158377" />
+      <trkpt lat="50.8970945" lon="4.1159289" />
+      <trkpt lat="50.8970522" lon="4.1159771" />
+      <trkpt lat="50.8969600" lon="4.1159570" />
+      <trkpt lat="50.8968965" lon="4.1159503" />
+      <trkpt lat="50.8966013" lon="4.1163097" />
+      <trkpt lat="50.8965599" lon="4.1163567" />
+      <trkpt lat="50.8964854" lon="4.1163915" />
+      <trkpt lat="50.8964085" lon="4.1163929" />
+      <trkpt lat="50.8963205" lon="4.1163687" />
+      <trkpt lat="50.8960194" lon="4.1163540" />
+      <trkpt lat="50.8948487" lon="4.1163593" />
+      <trkpt lat="50.8947539" lon="4.1163272" />
+      <trkpt lat="50.8947066" lon="4.1162413" />
+      <trkpt lat="50.8947252" lon="4.1161957" />
+      <trkpt lat="50.8953088" lon="4.1154206" />
+      <trkpt lat="50.8959618" lon="4.1145717" />
+      <trkpt lat="50.8965387" lon="4.1139118" />
+      <trkpt lat="50.8966208" lon="4.1138582" />
+      <trkpt lat="50.8967341" lon="4.1138461" />
+      <trkpt lat="50.8968382" lon="4.1139266" />
+      <trkpt lat="50.8968745" lon="4.1138831" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006746473</name>
+    <desc>gemeente=Affligem, osm_way_id=1006746473, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8959103" lon="4.1123988" />
+      <trkpt lat="50.8959610" lon="4.1126069" />
+      <trkpt lat="50.8959957" lon="4.1126861" />
+      <trkpt lat="50.8962184" lon="4.1129091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006746474</name>
+    <desc>gemeente=Affligem, osm_way_id=1006746474, highway=path, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8958020" lon="4.1106014" />
+      <trkpt lat="50.8954235" lon="4.1117188" />
+      <trkpt lat="50.8953689" lon="4.1118801" />
+      <trkpt lat="50.8958341" lon="4.1123280" />
+      <trkpt lat="50.8959103" lon="4.1123988" />
+      <trkpt lat="50.8963552" lon="4.1128121" />
+      <trkpt lat="50.8964119" lon="4.1129382" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1006757101</name>
+    <desc>gemeente=Affligem, osm_way_id=1006757101, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8966013" lon="4.1163097" />
+      <trkpt lat="50.8968010" lon="4.1165364" />
+      <trkpt lat="50.8970378" lon="4.1163754" />
+      <trkpt lat="50.8973423" lon="4.1160107" />
+      <trkpt lat="50.8979421" lon="4.1155766" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1062935950</name>
+    <desc>gemeente=Affligem, osm_way_id=1062935950, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8937081" lon="4.1468448" />
+      <trkpt lat="50.8939930" lon="4.1471518" />
+      <trkpt lat="50.8939923" lon="4.1472126" />
+      <trkpt lat="50.8940825" lon="4.1473908" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1068479605</name>
+    <desc>gemeente=Affligem, osm_way_id=1068479605, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8922398" lon="4.1419959" />
+      <trkpt lat="50.8921408" lon="4.1420641" />
+      <trkpt lat="50.8915749" lon="4.1424213" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1068481080</name>
+    <desc>gemeente=Affligem, osm_way_id=1068481080, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8912949" lon="4.1426329" />
+      <trkpt lat="50.8914565" lon="4.1429964" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1068481081</name>
+    <desc>gemeente=Affligem, osm_way_id=1068481081, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8915749" lon="4.1424213" />
+      <trkpt lat="50.8913486" lon="4.1425706" />
+      <trkpt lat="50.8912949" lon="4.1426329" />
+      <trkpt lat="50.8911964" lon="4.1427433" />
+      <trkpt lat="50.8903589" lon="4.1436810" />
+      <trkpt lat="50.8903270" lon="4.1437086" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1213810797</name>
+    <desc>gemeente=Affligem, osm_way_id=1213810797, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8932093" lon="4.1088451" />
+      <trkpt lat="50.8932693" lon="4.1087808" />
+      <trkpt lat="50.8934538" lon="4.1085635" />
+      <trkpt lat="50.8934876" lon="4.1085367" />
+      <trkpt lat="50.8937444" lon="4.1083665" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trommelveldweg</name>
+    <desc>gemeente=Affligem, osm_way_id=1215525866, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9044577" lon="4.1393570" />
+      <trkpt lat="50.9042442" lon="4.1395301" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dokkenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=1218464533, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8980718" lon="4.1447210" />
+      <trkpt lat="50.8978024" lon="4.1444892" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Dokkenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=1218464534, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8978024" lon="4.1444892" />
+      <trkpt lat="50.8977309" lon="4.1444277" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234864619</name>
+    <desc>gemeente=Affligem, osm_way_id=1234864619, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8995474" lon="4.1347538" />
+      <trkpt lat="50.8995947" lon="4.1348100" />
+      <trkpt lat="50.8996172" lon="4.1348864" />
+      <trkpt lat="50.8996618" lon="4.1349686" />
+      <trkpt lat="50.8996603" lon="4.1351060" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234864620</name>
+    <desc>gemeente=Affligem, osm_way_id=1234864620, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8994824" lon="4.1352014" />
+      <trkpt lat="50.8995080" lon="4.1351808" />
+      <trkpt lat="50.8995511" lon="4.1351873" />
+      <trkpt lat="50.8995967" lon="4.1351613" />
+      <trkpt lat="50.8996603" lon="4.1351060" />
+      <trkpt lat="50.8998262" lon="4.1352022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1234864621</name>
+    <desc>gemeente=Affligem, osm_way_id=1234864621, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8996478" lon="4.1356977" />
+      <trkpt lat="50.8996932" lon="4.1356766" />
+      <trkpt lat="50.8998045" lon="4.1355301" />
+      <trkpt lat="50.8998111" lon="4.1355177" />
+      <trkpt lat="50.8998180" lon="4.1354964" />
+      <trkpt lat="50.8998237" lon="4.1354648" />
+      <trkpt lat="50.8998256" lon="4.1354154" />
+      <trkpt lat="50.8998262" lon="4.1352022" />
+      <trkpt lat="50.8998267" lon="4.1351013" />
+      <trkpt lat="50.8998269" lon="4.1350927" />
+      <trkpt lat="50.8998323" lon="4.1350726" />
+      <trkpt lat="50.8999905" lon="4.1348188" />
+      <trkpt lat="50.9000580" lon="4.1347802" />
+      <trkpt lat="50.9001289" lon="4.1347029" />
+      <trkpt lat="50.9001882" lon="4.1346520" />
+      <trkpt lat="50.9002464" lon="4.1346230" />
+      <trkpt lat="50.9003674" lon="4.1346345" />
+      <trkpt lat="50.9003992" lon="4.1346587" />
+      <trkpt lat="50.9004159" lon="4.1346826" />
+      <trkpt lat="50.9004225" lon="4.1347091" />
+      <trkpt lat="50.9004276" lon="4.1347585" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Mollenhoekstraat</name>
+    <desc>gemeente=Affligem, osm_way_id=1258809392, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8910779" lon="4.0922812" />
+      <trkpt lat="50.8911324" lon="4.0922054" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1270193597</name>
+    <desc>gemeente=Affligem, osm_way_id=1270193597, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9171612" lon="4.1297379" />
+      <trkpt lat="50.9171446" lon="4.1296875" />
+      <trkpt lat="50.9171044" lon="4.1296288" />
+      <trkpt lat="50.9171037" lon="4.1295966" />
+      <trkpt lat="50.9172020" lon="4.1290760" />
+      <trkpt lat="50.9171654" lon="4.1290594" />
+      <trkpt lat="50.9167737" lon="4.1288814" />
+      <trkpt lat="50.9166688" lon="4.1283396" />
+      <trkpt lat="50.9164998" lon="4.1282291" />
+      <trkpt lat="50.9163345" lon="4.1282469" />
+      <trkpt lat="50.9162018" lon="4.1284172" />
+      <trkpt lat="50.9161443" lon="4.1284735" />
+      <trkpt lat="50.9160839" lon="4.1284743" />
+      <trkpt lat="50.9160339" lon="4.1284200" />
+      <trkpt lat="50.9159780" lon="4.1283524" />
+      <trkpt lat="50.9159436" lon="4.1282469" />
+      <trkpt lat="50.9159092" lon="4.1282065" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1270193598</name>
+    <desc>gemeente=Affligem, osm_way_id=1270193598, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9159092" lon="4.1282065" />
+      <trkpt lat="50.9158386" lon="4.1281235" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1270196065</name>
+    <desc>gemeente=Affligem, osm_way_id=1270196065, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9157149" lon="4.1252294" />
+      <trkpt lat="50.9157661" lon="4.1253004" />
+      <trkpt lat="50.9158089" lon="4.1252862" />
+      <trkpt lat="50.9166554" lon="4.1246041" />
+      <trkpt lat="50.9168808" lon="4.1239711" />
+      <trkpt lat="50.9170879" lon="4.1233526" />
+      <trkpt lat="50.9167891" lon="4.1230512" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1270196066</name>
+    <desc>gemeente=Affligem, osm_way_id=1270196066, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9156897" lon="4.1251945" />
+      <trkpt lat="50.9157149" lon="4.1252294" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Asserenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=1282387017, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9235738" lon="4.0972346" />
+      <trkpt lat="50.9236176" lon="4.0971786" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1282387018</name>
+    <desc>gemeente=Affligem, osm_way_id=1282387018, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9236176" lon="4.0971786" />
+      <trkpt lat="50.9239485" lon="4.0956155" />
+      <trkpt lat="50.9239471" lon="4.0955360" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Blokweg</name>
+    <desc>gemeente=Affligem, osm_way_id=1283698109, highway=path, surface=dirt, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9243110" lon="4.1092133" />
+      <trkpt lat="50.9242521" lon="4.1096331" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1283705422</name>
+    <desc>gemeente=Affligem, osm_way_id=1283705422, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9206462" lon="4.1110020" />
+      <trkpt lat="50.9207055" lon="4.1109591" />
+      <trkpt lat="50.9214124" lon="4.1098356" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1283766226</name>
+    <desc>gemeente=Affligem, osm_way_id=1283766226, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9204676" lon="4.1308009" />
+      <trkpt lat="50.9204646" lon="4.1308743" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1283766227</name>
+    <desc>gemeente=Affligem, osm_way_id=1283766227, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9203144" lon="4.1307877" />
+      <trkpt lat="50.9203123" lon="4.1308564" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1283766228</name>
+    <desc>gemeente=Affligem, osm_way_id=1283766228, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9201135" lon="4.1307702" />
+      <trkpt lat="50.9201095" lon="4.1308326" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1283766229</name>
+    <desc>gemeente=Affligem, osm_way_id=1283766229, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9205858" lon="4.1308112" />
+      <trkpt lat="50.9205840" lon="4.1308884" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1283766230</name>
+    <desc>gemeente=Affligem, osm_way_id=1283766230, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9206886" lon="4.1308201" />
+      <trkpt lat="50.9206872" lon="4.1308990" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1283769438</name>
+    <desc>gemeente=Affligem, osm_way_id=1283769438, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9253937" lon="4.0893650" />
+      <trkpt lat="50.9254134" lon="4.0895856" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1283775625</name>
+    <desc>gemeente=Affligem, osm_way_id=1283775625, highway=service, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9230742" lon="4.0951967" />
+      <trkpt lat="50.9230660" lon="4.0952610" />
+      <trkpt lat="50.9230587" lon="4.0953167" />
+      <trkpt lat="50.9229825" lon="4.0956309" />
+      <trkpt lat="50.9228401" lon="4.0961605" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1302345786</name>
+    <desc>gemeente=Affligem, osm_way_id=1302345786, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9252152" lon="4.0896203" />
+      <trkpt lat="50.9251701" lon="4.0896084" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluisdreef</name>
+    <desc>gemeente=Affligem, osm_way_id=1302345787, highway=track, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9252152" lon="4.0896203" />
+      <trkpt lat="50.9251826" lon="4.0895274" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kluizenweg</name>
+    <desc>gemeente=Affligem, osm_way_id=1302345788, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9251701" lon="4.0896084" />
+      <trkpt lat="50.9251774" lon="4.0895833" />
+      <trkpt lat="50.9251826" lon="4.0895274" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Postweg</name>
+    <desc>gemeente=Affligem, osm_way_id=1447027028, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9152564" lon="4.1190264" />
+      <trkpt lat="50.9152390" lon="4.1188705" />
+      <trkpt lat="50.9152118" lon="4.1186240" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1447037168</name>
+    <desc>gemeente=Affligem, osm_way_id=1447037168, highway=path, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9170157" lon="4.1010619" />
+      <trkpt lat="50.9170321" lon="4.1011126" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Romeinse Weg</name>
+    <desc>gemeente=Affligem, osm_way_id=1447556373, highway=track, surface=compacted, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9136919" lon="4.0949227" />
+      <trkpt lat="50.9136320" lon="4.0944005" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Steenpoelweg</name>
+    <desc>gemeente=Affligem, osm_way_id=1469454798, highway=unclassified, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9165505" lon="4.0939700" />
+      <trkpt lat="50.9169519" lon="4.0946376" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1474968087</name>
+    <desc>gemeente=Affligem, osm_way_id=1474968087, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8975625" lon="4.1104250" />
+      <trkpt lat="50.8974439" lon="4.1102704" />
+      <trkpt lat="50.8973843" lon="4.1101787" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1474968088</name>
+    <desc>gemeente=Affligem, osm_way_id=1474968088, highway=path, access=unknown</desc>
+    <trkseg>
+      <trkpt lat="50.8978009" lon="4.1099122" />
+      <trkpt lat="50.8977649" lon="4.1098326" />
+      <trkpt lat="50.8977399" lon="4.1097716" />
+      <trkpt lat="50.8976728" lon="4.1096763" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1474968089</name>
+    <desc>gemeente=Affligem, osm_way_id=1474968089, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8966324" lon="4.1124009" />
+      <trkpt lat="50.8964791" lon="4.1127656" />
+      <trkpt lat="50.8964119" lon="4.1129382" />
+      <trkpt lat="50.8963568" lon="4.1130797" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1510354337</name>
+    <desc>gemeente=Affligem, osm_way_id=1510354337, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9306536" lon="4.0973067" />
+      <trkpt lat="50.9306799" lon="4.0973695" />
+      <trkpt lat="50.9306527" lon="4.0980197" />
+      <trkpt lat="50.9306316" lon="4.0980532" />
+      <trkpt lat="50.9305148" lon="4.0980377" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1529371070</name>
+    <desc>gemeente=Affligem, osm_way_id=1529371070, highway=footway, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8959529" lon="4.1364297" />
+      <trkpt lat="50.8952889" lon="4.1362231" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576826964</name>
+    <desc>gemeente=Affligem, osm_way_id=1576826964, highway=path, surface=dirt, tracktype=grade4, bicycle=no, foot=yes, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9266220" lon="4.0894107" />
+      <trkpt lat="50.9266125" lon="4.0892222" />
+      <trkpt lat="50.9266173" lon="4.0891508" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576826965</name>
+    <desc>gemeente=Affligem, osm_way_id=1576826965, highway=path, surface=dirt, tracktype=grade4, bicycle=no, foot=yes, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9267473" lon="4.0903307" />
+      <trkpt lat="50.9267027" lon="4.0902289" />
+      <trkpt lat="50.9266374" lon="4.0897172" />
+      <trkpt lat="50.9266220" lon="4.0894107" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576827429</name>
+    <desc>gemeente=Affligem, osm_way_id=1576827429, highway=path, surface=dirt, tracktype=grade4, bicycle=no, foot=yes, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9277090" lon="4.0918021" />
+      <trkpt lat="50.9275260" lon="4.0915972" />
+      <trkpt lat="50.9274726" lon="4.0913649" />
+      <trkpt lat="50.9273164" lon="4.0911198" />
+      <trkpt lat="50.9271712" lon="4.0909778" />
+      <trkpt lat="50.9269046" lon="4.0906899" />
+      <trkpt lat="50.9267473" lon="4.0903307" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576827430</name>
+    <desc>gemeente=Affligem, osm_way_id=1576827430, highway=path, surface=dirt, tracktype=grade4, bicycle=no, foot=yes, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9285527" lon="4.0922682" />
+      <trkpt lat="50.9282425" lon="4.0923063" />
+      <trkpt lat="50.9281316" lon="4.0922809" />
+      <trkpt lat="50.9280286" lon="4.0922170" />
+      <trkpt lat="50.9279392" lon="4.0920809" />
+      <trkpt lat="50.9277090" lon="4.0918021" />
+    </trkseg>
+  </trk>
+</gpx>

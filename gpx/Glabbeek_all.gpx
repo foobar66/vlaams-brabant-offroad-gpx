@@ -1,0 +1,3950 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Way 30764799</name>
+    <desc>gemeente=Glabbeek, osm_way_id=30764799, highway=track, surface=grass, tracktype=grade4, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8360201" lon="4.9516395" />
+      <trkpt lat="50.8362464" lon="4.9517852" />
+      <trkpt lat="50.8367880" lon="4.9520576" />
+      <trkpt lat="50.8369429" lon="4.9521225" />
+      <trkpt lat="50.8373356" lon="4.9522625" />
+      <trkpt lat="50.8379441" lon="4.9524544" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30764801</name>
+    <desc>gemeente=Glabbeek, osm_way_id=30764801, highway=track, surface=gravel, tracktype=grade3, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8548275" lon="4.9742577" />
+      <trkpt lat="50.8549496" lon="4.9742472" />
+      <trkpt lat="50.8554016" lon="4.9743607" />
+      <trkpt lat="50.8562227" lon="4.9745836" />
+      <trkpt lat="50.8567890" lon="4.9747432" />
+      <trkpt lat="50.8569166" lon="4.9747596" />
+      <trkpt lat="50.8571100" lon="4.9747277" />
+      <trkpt lat="50.8573586" lon="4.9746360" />
+      <trkpt lat="50.8578506" lon="4.9744628" />
+      <trkpt lat="50.8582598" lon="4.9743222" />
+      <trkpt lat="50.8583131" lon="4.9743192" />
+      <trkpt lat="50.8583628" lon="4.9743307" />
+      <trkpt lat="50.8584171" lon="4.9743735" />
+      <trkpt lat="50.8584624" lon="4.9744388" />
+      <trkpt lat="50.8585058" lon="4.9745085" />
+      <trkpt lat="50.8588355" lon="4.9750905" />
+      <trkpt lat="50.8590176" lon="4.9753860" />
+      <trkpt lat="50.8591739" lon="4.9756105" />
+      <trkpt lat="50.8597599" lon="4.9765992" />
+      <trkpt lat="50.8604826" lon="4.9779053" />
+      <trkpt lat="50.8605856" lon="4.9780226" />
+      <trkpt lat="50.8606833" lon="4.9779983" />
+      <trkpt lat="50.8616614" lon="4.9773040" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=30767834, highway=track, surface=fine_gravel, tracktype=grade3, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8398694" lon="4.9630390" />
+      <trkpt lat="50.8401445" lon="4.9628216" />
+      <trkpt lat="50.8404789" lon="4.9625014" />
+      <trkpt lat="50.8406287" lon="4.9623491" />
+      <trkpt lat="50.8407643" lon="4.9621930" />
+      <trkpt lat="50.8409855" lon="4.9618982" />
+      <trkpt lat="50.8411822" lon="4.9616045" />
+      <trkpt lat="50.8412264" lon="4.9615483" />
+      <trkpt lat="50.8412778" lon="4.9615219" />
+      <trkpt lat="50.8413147" lon="4.9615203" />
+      <trkpt lat="50.8413440" lon="4.9615502" />
+      <trkpt lat="50.8414219" lon="4.9617137" />
+      <trkpt lat="50.8415821" lon="4.9620547" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 47</name>
+    <desc>gemeente=Glabbeek, osm_way_id=30767837, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8511241" lon="4.9744769" />
+      <trkpt lat="50.8514122" lon="4.9743144" />
+      <trkpt lat="50.8516063" lon="4.9742103" />
+      <trkpt lat="50.8527192" lon="4.9738666" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 42</name>
+    <desc>gemeente=Glabbeek, osm_way_id=30925141, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8382859" lon="4.9487419" />
+      <trkpt lat="50.8385452" lon="4.9490119" />
+      <trkpt lat="50.8386965" lon="4.9491915" />
+      <trkpt lat="50.8387998" lon="4.9493582" />
+      <trkpt lat="50.8389076" lon="4.9495006" />
+      <trkpt lat="50.8390367" lon="4.9496447" />
+      <trkpt lat="50.8391869" lon="4.9497721" />
+      <trkpt lat="50.8393400" lon="4.9498787" />
+      <trkpt lat="50.8394307" lon="4.9499494" />
+      <trkpt lat="50.8396476" lon="4.9501637" />
+      <trkpt lat="50.8400313" lon="4.9505714" />
+      <trkpt lat="50.8403749" lon="4.9508932" />
+      <trkpt lat="50.8404325" lon="4.9509478" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tramstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=31512559, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8893601" lon="4.9402259" />
+      <trkpt lat="50.8893046" lon="4.9405446" />
+      <trkpt lat="50.8891789" lon="4.9411210" />
+      <trkpt lat="50.8891654" lon="4.9411779" />
+      <trkpt lat="50.8889766" lon="4.9419770" />
+      <trkpt lat="50.8888271" lon="4.9426552" />
+      <trkpt lat="50.8887444" lon="4.9430303" />
+      <trkpt lat="50.8884140" lon="4.9445104" />
+      <trkpt lat="50.8882504" lon="4.9452357" />
+      <trkpt lat="50.8880753" lon="4.9459761" />
+      <trkpt lat="50.8880220" lon="4.9462230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 34</name>
+    <desc>gemeente=Glabbeek, osm_way_id=78636013, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8803890" lon="4.9642834" />
+      <trkpt lat="50.8803784" lon="4.9643435" />
+      <trkpt lat="50.8803404" lon="4.9644511" />
+      <trkpt lat="50.8798695" lon="4.9651916" />
+      <trkpt lat="50.8798532" lon="4.9652409" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 73</name>
+    <desc>gemeente=Glabbeek, osm_way_id=78636034, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8716129" lon="4.9588247" />
+      <trkpt lat="50.8722267" lon="4.9575504" />
+      <trkpt lat="50.8726114" lon="4.9566022" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 78656654</name>
+    <desc>gemeente=Glabbeek, osm_way_id=78656654, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8813482" lon="4.9663816" />
+      <trkpt lat="50.8822065" lon="4.9653282" />
+      <trkpt lat="50.8822334" lon="4.9652173" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 58</name>
+    <desc>gemeente=Glabbeek, osm_way_id=81197004, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8862760" lon="4.9759877" />
+      <trkpt lat="50.8863781" lon="4.9762279" />
+      <trkpt lat="50.8867485" lon="4.9771402" />
+      <trkpt lat="50.8869620" lon="4.9777001" />
+      <trkpt lat="50.8870921" lon="4.9780554" />
+      <trkpt lat="50.8871353" lon="4.9781961" />
+      <trkpt lat="50.8871319" lon="4.9783096" />
+      <trkpt lat="50.8870941" lon="4.9783910" />
+      <trkpt lat="50.8870035" lon="4.9785168" />
+      <trkpt lat="50.8869851" lon="4.9785903" />
+      <trkpt lat="50.8870020" lon="4.9786973" />
+      <trkpt lat="50.8870544" lon="4.9788734" />
+      <trkpt lat="50.8871420" lon="4.9791317" />
+      <trkpt lat="50.8872099" lon="4.9793812" />
+      <trkpt lat="50.8872149" lon="4.9794995" />
+      <trkpt lat="50.8871954" lon="4.9796542" />
+      <trkpt lat="50.8871986" lon="4.9797654" />
+      <trkpt lat="50.8872481" lon="4.9799216" />
+      <trkpt lat="50.8876595" lon="4.9808752" />
+      <trkpt lat="50.8879327" lon="4.9815205" />
+      <trkpt lat="50.8881037" lon="4.9819476" />
+      <trkpt lat="50.8881292" lon="4.9820670" />
+      <trkpt lat="50.8881217" lon="4.9822429" />
+      <trkpt lat="50.8881417" lon="4.9823572" />
+      <trkpt lat="50.8882509" lon="4.9826524" />
+      <trkpt lat="50.8884666" lon="4.9831062" />
+      <trkpt lat="50.8887092" lon="4.9835396" />
+      <trkpt lat="50.8889351" lon="4.9839140" />
+      <trkpt lat="50.8890686" lon="4.9841643" />
+      <trkpt lat="50.8892278" lon="4.9845387" />
+      <trkpt lat="50.8893255" lon="4.9847763" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 85594479</name>
+    <desc>gemeente=Glabbeek, osm_way_id=85594479, highway=track, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8979843" lon="4.9700840" />
+      <trkpt lat="50.8988716" lon="4.9700088" />
+      <trkpt lat="50.8988977" lon="4.9703859" />
+      <trkpt lat="50.8984762" lon="4.9704406" />
+      <trkpt lat="50.8979795" lon="4.9704407" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 85594496</name>
+    <desc>gemeente=Glabbeek, osm_way_id=85594496, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8984762" lon="4.9704406" />
+      <trkpt lat="50.8984322" lon="4.9711921" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 85594504</name>
+    <desc>gemeente=Glabbeek, osm_way_id=85594504, highway=track, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8979439" lon="4.9675276" />
+      <trkpt lat="50.8979978" lon="4.9685975" />
+      <trkpt lat="50.8979843" lon="4.9700840" />
+      <trkpt lat="50.8979795" lon="4.9704407" />
+      <trkpt lat="50.8979574" lon="4.9714851" />
+      <trkpt lat="50.8978984" lon="4.9715993" />
+      <trkpt lat="50.8973780" lon="4.9717183" />
+      <trkpt lat="50.8973358" lon="4.9717889" />
+      <trkpt lat="50.8973237" lon="4.9719046" />
+      <trkpt lat="50.8973047" lon="4.9719986" />
+      <trkpt lat="50.8972925" lon="4.9720671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 85599357</name>
+    <desc>gemeente=Glabbeek, osm_way_id=85599357, highway=track, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8973237" lon="4.9719046" />
+      <trkpt lat="50.8966578" lon="4.9715536" />
+      <trkpt lat="50.8966214" lon="4.9684941" />
+      <trkpt lat="50.8979978" lon="4.9685975" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 96303337</name>
+    <desc>gemeente=Glabbeek, osm_way_id=96303337, highway=track, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8631066" lon="4.9663923" />
+      <trkpt lat="50.8631442" lon="4.9666734" />
+      <trkpt lat="50.8631846" lon="4.9669146" />
+      <trkpt lat="50.8633269" lon="4.9673438" />
+      <trkpt lat="50.8634641" lon="4.9676327" />
+      <trkpt lat="50.8635126" lon="4.9676918" />
+      <trkpt lat="50.8635864" lon="4.9677398" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekjesweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=96303341, highway=track, surface=compacted, tracktype=grade1, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8638778" lon="4.9577167" />
+      <trkpt lat="50.8636629" lon="4.9576891" />
+      <trkpt lat="50.8634149" lon="4.9576234" />
+      <trkpt lat="50.8631696" lon="4.9575410" />
+      <trkpt lat="50.8624088" lon="4.9573651" />
+      <trkpt lat="50.8620891" lon="4.9572439" />
+      <trkpt lat="50.8619752" lon="4.9571748" />
+      <trkpt lat="50.8618665" lon="4.9570879" />
+      <trkpt lat="50.8616603" lon="4.9568854" />
+      <trkpt lat="50.8615653" lon="4.9568455" />
+      <trkpt lat="50.8614587" lon="4.9568228" />
+      <trkpt lat="50.8613150" lon="4.9568524" />
+      <trkpt lat="50.8610176" lon="4.9569582" />
+      <trkpt lat="50.8607865" lon="4.9571187" />
+      <trkpt lat="50.8605563" lon="4.9572914" />
+      <trkpt lat="50.8596218" lon="4.9575984" />
+      <trkpt lat="50.8595280" lon="4.9576425" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 96303348</name>
+    <desc>gemeente=Glabbeek, osm_way_id=96303348, highway=track, surface=compacted, tracktype=grade1, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8632117" lon="4.9615073" />
+      <trkpt lat="50.8632050" lon="4.9616682" />
+      <trkpt lat="50.8632320" lon="4.9618291" />
+      <trkpt lat="50.8632862" lon="4.9620544" />
+      <trkpt lat="50.8636113" lon="4.9632024" />
+      <trkpt lat="50.8636057" lon="4.9632397" />
+      <trkpt lat="50.8635843" lon="4.9633002" />
+      <trkpt lat="50.8633137" lon="4.9635637" />
+      <trkpt lat="50.8632902" lon="4.9636255" />
+      <trkpt lat="50.8632862" lon="4.9636960" />
+      <trkpt lat="50.8633452" lon="4.9639325" />
+      <trkpt lat="50.8634006" lon="4.9641317" />
+      <trkpt lat="50.8638415" lon="4.9654662" />
+      <trkpt lat="50.8639666" lon="4.9658205" />
+      <trkpt lat="50.8640921" lon="4.9661421" />
+      <trkpt lat="50.8642756" lon="4.9665858" />
+      <trkpt lat="50.8642880" lon="4.9666688" />
+      <trkpt lat="50.8642726" lon="4.9667340" />
+      <trkpt lat="50.8636384" lon="4.9676334" />
+      <trkpt lat="50.8635864" lon="4.9677398" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kaalveldstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=96303359, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8638778" lon="4.9577167" />
+      <trkpt lat="50.8639205" lon="4.9578486" />
+      <trkpt lat="50.8639739" lon="4.9580929" />
+      <trkpt lat="50.8640174" lon="4.9584190" />
+      <trkpt lat="50.8640495" lon="4.9586874" />
+      <trkpt lat="50.8640761" lon="4.9588355" />
+      <trkpt lat="50.8641532" lon="4.9590591" />
+      <trkpt lat="50.8642977" lon="4.9593617" />
+      <trkpt lat="50.8643243" lon="4.9594657" />
+      <trkpt lat="50.8643420" lon="4.9595593" />
+      <trkpt lat="50.8643661" lon="4.9598417" />
+      <trkpt lat="50.8643958" lon="4.9602547" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Ruiterij</name>
+    <desc>gemeente=Glabbeek, osm_way_id=96303361, highway=track, surface=cobblestone, tracktype=grade1, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8635864" lon="4.9677398" />
+      <trkpt lat="50.8637638" lon="4.9679237" />
+      <trkpt lat="50.8638505" lon="4.9680554" />
+      <trkpt lat="50.8639092" lon="4.9681806" />
+      <trkpt lat="50.8640717" lon="4.9685175" />
+      <trkpt lat="50.8641736" lon="4.9687122" />
+      <trkpt lat="50.8642717" lon="4.9688586" />
+      <trkpt lat="50.8643850" lon="4.9689694" />
+      <trkpt lat="50.8644465" lon="4.9690287" />
+      <trkpt lat="50.8644711" lon="4.9690939" />
+      <trkpt lat="50.8644989" lon="4.9691872" />
+      <trkpt lat="50.8645895" lon="4.9695785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 96304796</name>
+    <desc>gemeente=Glabbeek, osm_way_id=96304796, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8751945" lon="4.9703017" />
+      <trkpt lat="50.8752112" lon="4.9703777" />
+      <trkpt lat="50.8752439" lon="4.9704766" />
+      <trkpt lat="50.8753573" lon="4.9708195" />
+      <trkpt lat="50.8753521" lon="4.9708886" />
+      <trkpt lat="50.8753403" lon="4.9709306" />
+      <trkpt lat="50.8751173" lon="4.9712098" />
+      <trkpt lat="50.8749080" lon="4.9714671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 58</name>
+    <desc>gemeente=Glabbeek, osm_way_id=97537227, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8775068" lon="4.9629579" />
+      <trkpt lat="50.8774918" lon="4.9630118" />
+      <trkpt lat="50.8770852" lon="4.9643414" />
+      <trkpt lat="50.8770176" lon="4.9644527" />
+      <trkpt lat="50.8768228" lon="4.9646424" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tafelbosstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=97554253, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8770768" lon="4.9505730" />
+      <trkpt lat="50.8772705" lon="4.9504110" />
+      <trkpt lat="50.8774073" lon="4.9502754" />
+      <trkpt lat="50.8777739" lon="4.9498495" />
+      <trkpt lat="50.8779333" lon="4.9496987" />
+      <trkpt lat="50.8780159" lon="4.9496439" />
+      <trkpt lat="50.8781668" lon="4.9495537" />
+      <trkpt lat="50.8784967" lon="4.9493818" />
+      <trkpt lat="50.8790464" lon="4.9491306" />
+      <trkpt lat="50.8803116" lon="4.9484884" />
+      <trkpt lat="50.8813133" lon="4.9480697" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 44</name>
+    <desc>gemeente=Glabbeek, osm_way_id=97592267, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8370310" lon="4.9431824" />
+      <trkpt lat="50.8370933" lon="4.9431002" />
+      <trkpt lat="50.8376160" lon="4.9428265" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtwg37</name>
+    <desc>gemeente=Glabbeek, osm_way_id=113712284, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8667933" lon="4.9364788" />
+      <trkpt lat="50.8669528" lon="4.9365520" />
+      <trkpt lat="50.8670394" lon="4.9365643" />
+      <trkpt lat="50.8671086" lon="4.9365220" />
+      <trkpt lat="50.8671465" lon="4.9364416" />
+      <trkpt lat="50.8672751" lon="4.9359659" />
+      <trkpt lat="50.8673427" lon="4.9357612" />
+      <trkpt lat="50.8674604" lon="4.9355017" />
+      <trkpt lat="50.8676432" lon="4.9351047" />
+      <trkpt lat="50.8677730" lon="4.9348341" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=113719319, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8440495" lon="4.9373715" />
+      <trkpt lat="50.8441181" lon="4.9372548" />
+      <trkpt lat="50.8441896" lon="4.9371787" />
+      <trkpt lat="50.8442637" lon="4.9371207" />
+      <trkpt lat="50.8447722" lon="4.9368061" />
+      <trkpt lat="50.8448297" lon="4.9367452" />
+      <trkpt lat="50.8448968" lon="4.9366534" />
+      <trkpt lat="50.8452291" lon="4.9360853" />
+      <trkpt lat="50.8453995" lon="4.9358167" />
+      <trkpt lat="50.8455697" lon="4.9355669" />
+      <trkpt lat="50.8456583" lon="4.9354685" />
+      <trkpt lat="50.8458049" lon="4.9353021" />
+      <trkpt lat="50.8465721" lon="4.9345566" />
+      <trkpt lat="50.8466619" lon="4.9344398" />
+      <trkpt lat="50.8469227" lon="4.9340790" />
+      <trkpt lat="50.8471178" lon="4.9338119" />
+      <trkpt lat="50.8473373" lon="4.9335154" />
+      <trkpt lat="50.8477364" lon="4.9329583" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koestraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=113719326, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8396373" lon="4.9303930" />
+      <trkpt lat="50.8397715" lon="4.9303937" />
+      <trkpt lat="50.8402475" lon="4.9303903" />
+      <trkpt lat="50.8407266" lon="4.9303753" />
+      <trkpt lat="50.8411993" lon="4.9303746" />
+      <trkpt lat="50.8428377" lon="4.9303950" />
+      <trkpt lat="50.8429365" lon="4.9303779" />
+      <trkpt lat="50.8430557" lon="4.9303494" />
+      <trkpt lat="50.8431609" lon="4.9303021" />
+      <trkpt lat="50.8432848" lon="4.9302113" />
+      <trkpt lat="50.8437146" lon="4.9298412" />
+      <trkpt lat="50.8441558" lon="4.9294858" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 113726755</name>
+    <desc>gemeente=Glabbeek, osm_way_id=113726755, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8670778" lon="4.9103930" />
+      <trkpt lat="50.8669688" lon="4.9103294" />
+      <trkpt lat="50.8667741" lon="4.9102917" />
+      <trkpt lat="50.8666765" lon="4.9103261" />
+      <trkpt lat="50.8663076" lon="4.9105381" />
+      <trkpt lat="50.8659702" lon="4.9107086" />
+      <trkpt lat="50.8658745" lon="4.9107429" />
+      <trkpt lat="50.8657838" lon="4.9107511" />
+      <trkpt lat="50.8657070" lon="4.9107393" />
+      <trkpt lat="50.8656333" lon="4.9107031" />
+      <trkpt lat="50.8647995" lon="4.9101537" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 113728225</name>
+    <desc>gemeente=Glabbeek, osm_way_id=113728225, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8828125" lon="4.9127375" />
+      <trkpt lat="50.8829848" lon="4.9128440" />
+      <trkpt lat="50.8832989" lon="4.9129821" />
+      <trkpt lat="50.8838137" lon="4.9131698" />
+      <trkpt lat="50.8840883" lon="4.9133601" />
+      <trkpt lat="50.8841673" lon="4.9134331" />
+      <trkpt lat="50.8842862" lon="4.9136664" />
+      <trkpt lat="50.8843254" lon="4.9137411" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlaasstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=129722406, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8442675" lon="4.9541462" />
+      <trkpt lat="50.8436180" lon="4.9537491" />
+      <trkpt lat="50.8435369" lon="4.9536499" />
+      <trkpt lat="50.8431267" lon="4.9529917" />
+      <trkpt lat="50.8430138" lon="4.9528438" />
+      <trkpt lat="50.8428447" lon="4.9526800" />
+      <trkpt lat="50.8426882" lon="4.9525621" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135661825</name>
+    <desc>gemeente=Glabbeek, osm_way_id=135661825, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8453700" lon="4.9496999" />
+      <trkpt lat="50.8455111" lon="4.9496822" />
+      <trkpt lat="50.8456023" lon="4.9497052" />
+      <trkpt lat="50.8456651" lon="4.9497407" />
+      <trkpt lat="50.8457312" lon="4.9497928" />
+      <trkpt lat="50.8457968" lon="4.9498664" />
+      <trkpt lat="50.8461360" lon="4.9503516" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Halensestraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=144294497, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8587365" lon="4.9356073" />
+      <trkpt lat="50.8587589" lon="4.9357696" />
+      <trkpt lat="50.8588088" lon="4.9363158" />
+      <trkpt lat="50.8589274" lon="4.9371846" />
+      <trkpt lat="50.8590050" lon="4.9376496" />
+      <trkpt lat="50.8590734" lon="4.9379619" />
+      <trkpt lat="50.8594965" lon="4.9388901" />
+      <trkpt lat="50.8595201" lon="4.9399308" />
+      <trkpt lat="50.8595476" lon="4.9412620" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 144294502</name>
+    <desc>gemeente=Glabbeek, osm_way_id=144294502, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8634453" lon="4.9388332" />
+      <trkpt lat="50.8634186" lon="4.9389117" />
+      <trkpt lat="50.8633740" lon="4.9390786" />
+      <trkpt lat="50.8632855" lon="4.9395449" />
+      <trkpt lat="50.8632291" lon="4.9398003" />
+      <trkpt lat="50.8631810" lon="4.9399638" />
+      <trkpt lat="50.8630985" lon="4.9401629" />
+      <trkpt lat="50.8628796" lon="4.9405968" />
+      <trkpt lat="50.8625829" lon="4.9411171" />
+      <trkpt lat="50.8622555" lon="4.9416436" />
+      <trkpt lat="50.8620398" lon="4.9419762" />
+      <trkpt lat="50.8618011" lon="4.9422711" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rode</name>
+    <desc>gemeente=Glabbeek, osm_way_id=144294508, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8800095" lon="4.9419787" />
+      <trkpt lat="50.8800651" lon="4.9420493" />
+      <trkpt lat="50.8801850" lon="4.9420701" />
+      <trkpt lat="50.8807355" lon="4.9420360" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 37</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145428569, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8677730" lon="4.9348341" />
+      <trkpt lat="50.8679448" lon="4.9345204" />
+      <trkpt lat="50.8680964" lon="4.9343289" />
+      <trkpt lat="50.8683071" lon="4.9341143" />
+      <trkpt lat="50.8689333" lon="4.9334599" />
+      <trkpt lat="50.8695356" lon="4.9328645" />
+      <trkpt lat="50.8698786" lon="4.9325690" />
+      <trkpt lat="50.8702198" lon="4.9323249" />
+      <trkpt lat="50.8715943" lon="4.9313869" />
+      <trkpt lat="50.8718728" lon="4.9311608" />
+      <trkpt lat="50.8722138" lon="4.9308259" />
+      <trkpt lat="50.8724095" lon="4.9305970" />
+      <trkpt lat="50.8726045" lon="4.9303331" />
+      <trkpt lat="50.8729832" lon="4.9297981" />
+      <trkpt lat="50.8733628" lon="4.9292772" />
+      <trkpt lat="50.8734931" lon="4.9290773" />
+      <trkpt lat="50.8736249" lon="4.9288569" />
+      <trkpt lat="50.8739145" lon="4.9283567" />
+      <trkpt lat="50.8740697" lon="4.9280557" />
+      <trkpt lat="50.8743123" lon="4.9275324" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145438407, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8509478" lon="4.9562190" />
+      <trkpt lat="50.8510380" lon="4.9560800" />
+      <trkpt lat="50.8514998" lon="4.9556797" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 145438518</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145438518, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8696790" lon="4.9550875" />
+      <trkpt lat="50.8700737" lon="4.9548460" />
+      <trkpt lat="50.8700142" lon="4.9546319" />
+      <trkpt lat="50.8699795" lon="4.9544821" />
+      <trkpt lat="50.8701680" lon="4.9543343" />
+      <trkpt lat="50.8701955" lon="4.9542752" />
+      <trkpt lat="50.8701948" lon="4.9542166" />
+      <trkpt lat="50.8699069" lon="4.9532194" />
+      <trkpt lat="50.8698729" lon="4.9531989" />
+      <trkpt lat="50.8698437" lon="4.9531860" />
+      <trkpt lat="50.8696686" lon="4.9533042" />
+      <trkpt lat="50.8696313" lon="4.9533324" />
+      <trkpt lat="50.8696051" lon="4.9533019" />
+      <trkpt lat="50.8694241" lon="4.9527542" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 92</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145438520, highway=track, surface=compacted, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8474221" lon="4.9577577" />
+      <trkpt lat="50.8476103" lon="4.9573536" />
+      <trkpt lat="50.8476357" lon="4.9573322" />
+      <trkpt lat="50.8476830" lon="4.9573162" />
+      <trkpt lat="50.8477894" lon="4.9573081" />
+      <trkpt lat="50.8486863" lon="4.9571206" />
+      <trkpt lat="50.8487358" lon="4.9571208" />
+      <trkpt lat="50.8487782" lon="4.9571520" />
+      <trkpt lat="50.8495083" lon="4.9579691" />
+      <trkpt lat="50.8498247" lon="4.9583377" />
+      <trkpt lat="50.8498582" lon="4.9583461" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Craenenbroekstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145438521, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8694898" lon="4.9496290" />
+      <trkpt lat="50.8692965" lon="4.9491262" />
+      <trkpt lat="50.8692328" lon="4.9489810" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 145438528</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145438528, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8692552" lon="4.9762105" />
+      <trkpt lat="50.8693836" lon="4.9760368" />
+      <trkpt lat="50.8697797" lon="4.9758958" />
+      <trkpt lat="50.8698914" lon="4.9758303" />
+      <trkpt lat="50.8701423" lon="4.9754848" />
+      <trkpt lat="50.8702671" lon="4.9752194" />
+      <trkpt lat="50.8705634" lon="4.9746877" />
+      <trkpt lat="50.8707290" lon="4.9744695" />
+      <trkpt lat="50.8708135" lon="4.9743622" />
+      <trkpt lat="50.8709375" lon="4.9743685" />
+      <trkpt lat="50.8711518" lon="4.9743152" />
+      <trkpt lat="50.8712244" lon="4.9742760" />
+      <trkpt lat="50.8712641" lon="4.9742737" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 145438529</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145438529, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8641103" lon="4.9481502" />
+      <trkpt lat="50.8637043" lon="4.9480891" />
+      <trkpt lat="50.8636456" lon="4.9480740" />
+      <trkpt lat="50.8636187" lon="4.9480467" />
+      <trkpt lat="50.8635907" lon="4.9479931" />
+      <trkpt lat="50.8635321" lon="4.9476561" />
+      <trkpt lat="50.8634896" lon="4.9474633" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 31</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145438530, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8692328" lon="4.9489810" />
+      <trkpt lat="50.8691465" lon="4.9490115" />
+      <trkpt lat="50.8690364" lon="4.9490281" />
+      <trkpt lat="50.8688637" lon="4.9490121" />
+      <trkpt lat="50.8681160" lon="4.9488388" />
+      <trkpt lat="50.8677348" lon="4.9487690" />
+      <trkpt lat="50.8673779" lon="4.9487346" />
+      <trkpt lat="50.8666645" lon="4.9487008" />
+      <trkpt lat="50.8659511" lon="4.9486802" />
+      <trkpt lat="50.8652420" lon="4.9486914" />
+      <trkpt lat="50.8651838" lon="4.9486812" />
+      <trkpt lat="50.8651200" lon="4.9486566" />
+      <trkpt lat="50.8646654" lon="4.9484079" />
+      <trkpt lat="50.8643849" lon="4.9482358" />
+      <trkpt lat="50.8642293" lon="4.9481819" />
+      <trkpt lat="50.8641103" lon="4.9481502" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Craenenbroekstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=145438531, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8705775" lon="4.9510626" />
+      <trkpt lat="50.8703189" lon="4.9507605" />
+      <trkpt lat="50.8700755" lon="4.9504579" />
+      <trkpt lat="50.8698188" lon="4.9501730" />
+      <trkpt lat="50.8696767" lon="4.9500170" />
+      <trkpt lat="50.8695982" lon="4.9498716" />
+      <trkpt lat="50.8694898" lon="4.9496290" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 146372810</name>
+    <desc>gemeente=Glabbeek, osm_way_id=146372810, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8809397" lon="4.9572943" />
+      <trkpt lat="50.8805342" lon="4.9573121" />
+      <trkpt lat="50.8804850" lon="4.9573277" />
+      <trkpt lat="50.8804445" lon="4.9573527" />
+      <trkpt lat="50.8804258" lon="4.9573855" />
+      <trkpt lat="50.8804288" lon="4.9574480" />
+      <trkpt lat="50.8804613" lon="4.9575152" />
+      <trkpt lat="50.8810083" lon="4.9584572" />
+      <trkpt lat="50.8810251" lon="4.9585228" />
+      <trkpt lat="50.8810192" lon="4.9585869" />
+      <trkpt lat="50.8809729" lon="4.9586884" />
+      <trkpt lat="50.8809272" lon="4.9587744" />
+      <trkpt lat="50.8809239" lon="4.9588404" />
+      <trkpt lat="50.8809327" lon="4.9589195" />
+      <trkpt lat="50.8809679" lon="4.9589870" />
+      <trkpt lat="50.8817141" lon="4.9605035" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 34</name>
+    <desc>gemeente=Glabbeek, osm_way_id=146372814, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8847357" lon="4.9597577" />
+      <trkpt lat="50.8843490" lon="4.9599329" />
+      <trkpt lat="50.8840534" lon="4.9600748" />
+      <trkpt lat="50.8837416" lon="4.9602386" />
+      <trkpt lat="50.8833688" lon="4.9604173" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Torenstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=148681491, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8660109" lon="4.9241429" />
+      <trkpt lat="50.8660351" lon="4.9242538" />
+      <trkpt lat="50.8663392" lon="4.9249597" />
+      <trkpt lat="50.8665113" lon="4.9253708" />
+      <trkpt lat="50.8665935" lon="4.9256208" />
+      <trkpt lat="50.8666271" lon="4.9257512" />
+      <trkpt lat="50.8666296" lon="4.9258790" />
+      <trkpt lat="50.8666002" lon="4.9260172" />
+      <trkpt lat="50.8665096" lon="4.9261981" />
+      <trkpt lat="50.8664357" lon="4.9262991" />
+      <trkpt lat="50.8664021" lon="4.9264002" />
+      <trkpt lat="50.8664105" lon="4.9265119" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 153183438</name>
+    <desc>gemeente=Glabbeek, osm_way_id=153183438, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8739107" lon="4.9663036" />
+      <trkpt lat="50.8738741" lon="4.9663444" />
+      <trkpt lat="50.8736023" lon="4.9666474" />
+      <trkpt lat="50.8728717" lon="4.9675354" />
+      <trkpt lat="50.8727974" lon="4.9676249" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 93</name>
+    <desc>gemeente=Glabbeek, osm_way_id=157281379, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8507183" lon="4.9567083" />
+      <trkpt lat="50.8504318" lon="4.9572979" />
+      <trkpt lat="50.8499056" lon="4.9583112" />
+      <trkpt lat="50.8498582" lon="4.9583461" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 93</name>
+    <desc>gemeente=Glabbeek, osm_way_id=157281380, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8498582" lon="4.9583461" />
+      <trkpt lat="50.8498829" lon="4.9583955" />
+      <trkpt lat="50.8499362" lon="4.9584664" />
+      <trkpt lat="50.8499367" lon="4.9584815" />
+      <trkpt lat="50.8496472" lon="4.9589449" />
+      <trkpt lat="50.8494617" lon="4.9594651" />
+      <trkpt lat="50.8494283" lon="4.9595569" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 99</name>
+    <desc>gemeente=Glabbeek, osm_way_id=157281778, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8440323" lon="4.9520125" />
+      <trkpt lat="50.8439841" lon="4.9520446" />
+      <trkpt lat="50.8430559" lon="4.9523711" />
+      <trkpt lat="50.8426874" lon="4.9525077" />
+      <trkpt lat="50.8426571" lon="4.9525383" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 174513256</name>
+    <desc>gemeente=Glabbeek, osm_way_id=174513256, highway=service, surface=pebblestone, access=customers</desc>
+    <trkseg>
+      <trkpt lat="50.8619465" lon="4.9217481" />
+      <trkpt lat="50.8618102" lon="4.9214727" />
+      <trkpt lat="50.8616642" lon="4.9212471" />
+      <trkpt lat="50.8614616" lon="4.9207619" />
+      <trkpt lat="50.8619705" lon="4.9200837" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meenselsevoetweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=176662162, highway=path, surface=paved</desc>
+    <trkseg>
+      <trkpt lat="50.8781661" lon="4.9239501" />
+      <trkpt lat="50.8781377" lon="4.9239072" />
+      <trkpt lat="50.8778757" lon="4.9233286" />
+      <trkpt lat="50.8777511" lon="4.9230496" />
+      <trkpt lat="50.8776776" lon="4.9227721" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Peerdsbosweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=176665675, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8728377" lon="4.9146397" />
+      <trkpt lat="50.8722468" lon="4.9135192" />
+      <trkpt lat="50.8720191" lon="4.9130803" />
+      <trkpt lat="50.8718964" lon="4.9128144" />
+      <trkpt lat="50.8717630" lon="4.9125324" />
+      <trkpt lat="50.8717139" lon="4.9124121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 51</name>
+    <desc>gemeente=Glabbeek, osm_way_id=176771789, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8681623" lon="4.9245885" />
+      <trkpt lat="50.8683595" lon="4.9253176" />
+      <trkpt lat="50.8677213" lon="4.9265580" />
+      <trkpt lat="50.8677246" lon="4.9265645" />
+      <trkpt lat="50.8666985" lon="4.9277885" />
+      <trkpt lat="50.8666742" lon="4.9278086" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 54</name>
+    <desc>gemeente=Glabbeek, osm_way_id=176778231, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8737664" lon="4.9508612" />
+      <trkpt lat="50.8737468" lon="4.9509834" />
+      <trkpt lat="50.8736791" lon="4.9512317" />
+      <trkpt lat="50.8736228" lon="4.9514117" />
+      <trkpt lat="50.8735490" lon="4.9516760" />
+      <trkpt lat="50.8735301" lon="4.9517978" />
+      <trkpt lat="50.8734891" lon="4.9522578" />
+      <trkpt lat="50.8734903" lon="4.9523755" />
+      <trkpt lat="50.8735925" lon="4.9529670" />
+      <trkpt lat="50.8736107" lon="4.9530653" />
+      <trkpt lat="50.8736889" lon="4.9534606" />
+      <trkpt lat="50.8736863" lon="4.9534922" />
+      <trkpt lat="50.8736745" lon="4.9535137" />
+      <trkpt lat="50.8733849" lon="4.9536836" />
+      <trkpt lat="50.8736072" lon="4.9545254" />
+      <trkpt lat="50.8737223" lon="4.9549580" />
+      <trkpt lat="50.8738317" lon="4.9553955" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurweg 3</name>
+    <desc>gemeente=Glabbeek, osm_way_id=177281910, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8648426" lon="4.9339872" />
+      <trkpt lat="50.8649360" lon="4.9339888" />
+      <trkpt lat="50.8652457" lon="4.9340923" />
+      <trkpt lat="50.8655105" lon="4.9341753" />
+      <trkpt lat="50.8656494" lon="4.9342078" />
+      <trkpt lat="50.8657059" lon="4.9342337" />
+      <trkpt lat="50.8657905" lon="4.9342893" />
+      <trkpt lat="50.8658703" lon="4.9343660" />
+      <trkpt lat="50.8659487" lon="4.9344798" />
+      <trkpt lat="50.8660226" lon="4.9346035" />
+      <trkpt lat="50.8660839" lon="4.9347196" />
+      <trkpt lat="50.8661242" lon="4.9348102" />
+      <trkpt lat="50.8661675" lon="4.9349649" />
+      <trkpt lat="50.8662445" lon="4.9353040" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 177294534</name>
+    <desc>gemeente=Glabbeek, osm_way_id=177294534, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8754739" lon="4.9307197" />
+      <trkpt lat="50.8753701" lon="4.9304240" />
+      <trkpt lat="50.8752103" lon="4.9300389" />
+      <trkpt lat="50.8751367" lon="4.9298015" />
+      <trkpt lat="50.8750448" lon="4.9288758" />
+      <trkpt lat="50.8749798" lon="4.9280594" />
+      <trkpt lat="50.8749048" lon="4.9274558" />
+      <trkpt lat="50.8747414" lon="4.9269541" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 177295072</name>
+    <desc>gemeente=Glabbeek, osm_way_id=177295072, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8764170" lon="4.9308269" />
+      <trkpt lat="50.8767549" lon="4.9306339" />
+      <trkpt lat="50.8772153" lon="4.9304354" />
+      <trkpt lat="50.8772579" lon="4.9304600" />
+      <trkpt lat="50.8774677" lon="4.9308089" />
+      <trkpt lat="50.8775389" lon="4.9309274" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 99</name>
+    <desc>gemeente=Glabbeek, osm_way_id=185127685, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8418044" lon="4.9544220" />
+      <trkpt lat="50.8422277" lon="4.9534559" />
+      <trkpt lat="50.8424051" lon="4.9531362" />
+      <trkpt lat="50.8425269" lon="4.9528754" />
+      <trkpt lat="50.8426571" lon="4.9525383" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 98</name>
+    <desc>gemeente=Glabbeek, osm_way_id=191984741, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8463460" lon="4.9484724" />
+      <trkpt lat="50.8453973" lon="4.9496462" />
+      <trkpt lat="50.8453700" lon="4.9496999" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 193360925</name>
+    <desc>gemeente=Glabbeek, osm_way_id=193360925, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8464766" lon="4.9571440" />
+      <trkpt lat="50.8468031" lon="4.9561448" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 27</name>
+    <desc>gemeente=Glabbeek, osm_way_id=208053914, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8833688" lon="4.9604173" />
+      <trkpt lat="50.8832319" lon="4.9595444" />
+      <trkpt lat="50.8831307" lon="4.9590792" />
+      <trkpt lat="50.8826851" lon="4.9573413" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 34</name>
+    <desc>gemeente=Glabbeek, osm_way_id=208053915, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8833688" lon="4.9604173" />
+      <trkpt lat="50.8833182" lon="4.9604424" />
+      <trkpt lat="50.8824480" lon="4.9612070" />
+      <trkpt lat="50.8824877" lon="4.9614652" />
+      <trkpt lat="50.8817044" lon="4.9624739" />
+      <trkpt lat="50.8811135" lon="4.9631619" />
+      <trkpt lat="50.8804934" lon="4.9642653" />
+      <trkpt lat="50.8804609" lon="4.9643188" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tafelbosstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=208059058, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8817374" lon="4.9478729" />
+      <trkpt lat="50.8818732" lon="4.9478056" />
+      <trkpt lat="50.8819992" lon="4.9477087" />
+      <trkpt lat="50.8821550" lon="4.9475647" />
+      <trkpt lat="50.8824128" lon="4.9473182" />
+      <trkpt lat="50.8824872" lon="4.9472081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 208594540</name>
+    <desc>gemeente=Glabbeek, osm_way_id=208594540, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8494203" lon="4.9247593" />
+      <trkpt lat="50.8494738" lon="4.9247536" />
+      <trkpt lat="50.8500891" lon="4.9247757" />
+      <trkpt lat="50.8504224" lon="4.9262752" />
+      <trkpt lat="50.8505822" lon="4.9269413" />
+      <trkpt lat="50.8508820" lon="4.9278279" />
+      <trkpt lat="50.8509416" lon="4.9278224" />
+      <trkpt lat="50.8527974" lon="4.9278541" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 242371009</name>
+    <desc>gemeente=Glabbeek, osm_way_id=242371009, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8890863" lon="4.9472371" />
+      <trkpt lat="50.8887878" lon="4.9463528" />
+      <trkpt lat="50.8886961" lon="4.9460740" />
+      <trkpt lat="50.8886566" lon="4.9460128" />
+      <trkpt lat="50.8886159" lon="4.9459896" />
+      <trkpt lat="50.8885054" lon="4.9460411" />
+      <trkpt lat="50.8881198" lon="4.9462243" />
+      <trkpt lat="50.8880220" lon="4.9462230" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 242382423</name>
+    <desc>gemeente=Glabbeek, osm_way_id=242382423, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8738353" lon="4.9720866" />
+      <trkpt lat="50.8740053" lon="4.9719162" />
+      <trkpt lat="50.8744901" lon="4.9713752" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hulststraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=243797953, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8906941" lon="4.9736737" />
+      <trkpt lat="50.8905643" lon="4.9737393" />
+      <trkpt lat="50.8901433" lon="4.9739667" />
+      <trkpt lat="50.8894013" lon="4.9743971" />
+      <trkpt lat="50.8880370" lon="4.9751399" />
+      <trkpt lat="50.8875193" lon="4.9753954" />
+      <trkpt lat="50.8868103" lon="4.9757015" />
+      <trkpt lat="50.8865131" lon="4.9758541" />
+      <trkpt lat="50.8862760" lon="4.9759877" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hulststraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=243797993, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8847379" lon="4.9691255" />
+      <trkpt lat="50.8847670" lon="4.9691556" />
+      <trkpt lat="50.8852578" lon="4.9694311" />
+      <trkpt lat="50.8856783" lon="4.9696019" />
+      <trkpt lat="50.8858069" lon="4.9696597" />
+      <trkpt lat="50.8858816" lon="4.9696873" />
+      <trkpt lat="50.8861093" lon="4.9697258" />
+      <trkpt lat="50.8864950" lon="4.9697809" />
+      <trkpt lat="50.8870493" lon="4.9698553" />
+      <trkpt lat="50.8875115" lon="4.9699269" />
+      <trkpt lat="50.8877461" lon="4.9699957" />
+      <trkpt lat="50.8879007" lon="4.9700729" />
+      <trkpt lat="50.8880258" lon="4.9701885" />
+      <trkpt lat="50.8882048" lon="4.9703841" />
+      <trkpt lat="50.8884028" lon="4.9706705" />
+      <trkpt lat="50.8887489" lon="4.9711897" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 264084580</name>
+    <desc>gemeente=Glabbeek, osm_way_id=264084580, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8832931" lon="4.9423464" />
+      <trkpt lat="50.8831416" lon="4.9415659" />
+      <trkpt lat="50.8827531" lon="4.9408821" />
+      <trkpt lat="50.8827304" lon="4.9408097" />
+      <trkpt lat="50.8827225" lon="4.9407097" />
+      <trkpt lat="50.8827344" lon="4.9405394" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Berkendreef</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276728045, highway=residential, surface=cobblestone, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8381801" lon="4.9450645" />
+      <trkpt lat="50.8380075" lon="4.9447482" />
+      <trkpt lat="50.8379973" lon="4.9447086" />
+      <trkpt lat="50.8379937" lon="4.9446659" />
+      <trkpt lat="50.8380099" lon="4.9445722" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlaasstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276728049, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8426571" lon="4.9525383" />
+      <trkpt lat="50.8423878" lon="4.9523412" />
+      <trkpt lat="50.8417705" lon="4.9517700" />
+      <trkpt lat="50.8416510" lon="4.9516109" />
+      <trkpt lat="50.8415565" lon="4.9514376" />
+      <trkpt lat="50.8411031" lon="4.9504785" />
+      <trkpt lat="50.8408525" lon="4.9499313" />
+      <trkpt lat="50.8407237" lon="4.9497167" />
+      <trkpt lat="50.8406528" lon="4.9496172" />
+      <trkpt lat="50.8405914" lon="4.9495785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276768787</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276768787, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8483128" lon="4.9349317" />
+      <trkpt lat="50.8483771" lon="4.9349025" />
+      <trkpt lat="50.8489710" lon="4.9343885" />
+      <trkpt lat="50.8499290" lon="4.9335744" />
+      <trkpt lat="50.8502391" lon="4.9332726" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276768788</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276768788, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8441558" lon="4.9294858" />
+      <trkpt lat="50.8442290" lon="4.9295179" />
+      <trkpt lat="50.8443689" lon="4.9296395" />
+      <trkpt lat="50.8446084" lon="4.9299243" />
+      <trkpt lat="50.8447041" lon="4.9300309" />
+      <trkpt lat="50.8450966" lon="4.9304084" />
+      <trkpt lat="50.8451544" lon="4.9304856" />
+      <trkpt lat="50.8456216" lon="4.9311750" />
+      <trkpt lat="50.8457471" lon="4.9313873" />
+      <trkpt lat="50.8458150" lon="4.9315189" />
+      <trkpt lat="50.8458409" lon="4.9315178" />
+      <trkpt lat="50.8463788" lon="4.9308372" />
+      <trkpt lat="50.8464960" lon="4.9307015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boeslinter</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799393, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8497284" lon="4.9618018" />
+      <trkpt lat="50.8503619" lon="4.9608476" />
+      <trkpt lat="50.8504959" lon="4.9605582" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 47</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799437, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8535399" lon="4.9721989" />
+      <trkpt lat="50.8535381" lon="4.9723228" />
+      <trkpt lat="50.8535288" lon="4.9724231" />
+      <trkpt lat="50.8535150" lon="4.9725036" />
+      <trkpt lat="50.8534751" lon="4.9726898" />
+      <trkpt lat="50.8534081" lon="4.9728793" />
+      <trkpt lat="50.8532797" lon="4.9731171" />
+      <trkpt lat="50.8531303" lon="4.9733496" />
+      <trkpt lat="50.8529469" lon="4.9736270" />
+      <trkpt lat="50.8528229" lon="4.9737782" />
+      <trkpt lat="50.8527192" lon="4.9738666" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaffelbergstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799438, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8524840" lon="4.9697055" />
+      <trkpt lat="50.8526405" lon="4.9699325" />
+      <trkpt lat="50.8527844" lon="4.9701556" />
+      <trkpt lat="50.8529113" lon="4.9704449" />
+      <trkpt lat="50.8530712" lon="4.9708172" />
+      <trkpt lat="50.8531999" lon="4.9711337" />
+      <trkpt lat="50.8532970" lon="4.9714096" />
+      <trkpt lat="50.8534990" lon="4.9720445" />
+      <trkpt lat="50.8535399" lon="4.9721989" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276799441</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799441, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8477394" lon="4.9684282" />
+      <trkpt lat="50.8478241" lon="4.9684658" />
+      <trkpt lat="50.8480102" lon="4.9690285" />
+      <trkpt lat="50.8481214" lon="4.9696204" />
+      <trkpt lat="50.8483787" lon="4.9704435" />
+      <trkpt lat="50.8484489" lon="4.9709956" />
+      <trkpt lat="50.8484672" lon="4.9710219" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276799447</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799447, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8461360" lon="4.9503516" />
+      <trkpt lat="50.8464585" lon="4.9508938" />
+      <trkpt lat="50.8465003" lon="4.9509808" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276799448</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799448, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8522554" lon="4.9602662" />
+      <trkpt lat="50.8520858" lon="4.9596842" />
+      <trkpt lat="50.8520616" lon="4.9596314" />
+      <trkpt lat="50.8519986" lon="4.9594018" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276799451</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799451, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8525850" lon="4.9619081" />
+      <trkpt lat="50.8525788" lon="4.9616773" />
+      <trkpt lat="50.8520056" lon="4.9604687" />
+      <trkpt lat="50.8522554" lon="4.9602662" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276799453</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799453, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8504637" lon="4.9643348" />
+      <trkpt lat="50.8499137" lon="4.9641807" />
+      <trkpt lat="50.8495682" lon="4.9640845" />
+      <trkpt lat="50.8490630" lon="4.9636643" />
+      <trkpt lat="50.8490442" lon="4.9636174" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 276799455</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799455, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8535399" lon="4.9721989" />
+      <trkpt lat="50.8536357" lon="4.9723074" />
+      <trkpt lat="50.8537458" lon="4.9724698" />
+      <trkpt lat="50.8539523" lon="4.9728067" />
+      <trkpt lat="50.8548275" lon="4.9742577" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 98</name>
+    <desc>gemeente=Glabbeek, osm_way_id=276799456, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8453700" lon="4.9496999" />
+      <trkpt lat="50.8452908" lon="4.9497787" />
+      <trkpt lat="50.8450700" lon="4.9500243" />
+      <trkpt lat="50.8442598" lon="4.9507600" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 310978423</name>
+    <desc>gemeente=Glabbeek, osm_way_id=310978423, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8505433" lon="4.9389549" />
+      <trkpt lat="50.8505001" lon="4.9388737" />
+      <trkpt lat="50.8503959" lon="4.9386918" />
+      <trkpt lat="50.8503848" lon="4.9385815" />
+      <trkpt lat="50.8504148" lon="4.9380788" />
+      <trkpt lat="50.8503896" lon="4.9379530" />
+      <trkpt lat="50.8503445" lon="4.9378484" />
+      <trkpt lat="50.8502943" lon="4.9377054" />
+      <trkpt lat="50.8503028" lon="4.9376460" />
+      <trkpt lat="50.8503637" lon="4.9375005" />
+      <trkpt lat="50.8505361" lon="4.9373354" />
+      <trkpt lat="50.8507017" lon="4.9371499" />
+      <trkpt lat="50.8507575" lon="4.9370712" />
+      <trkpt lat="50.8510633" lon="4.9367504" />
+      <trkpt lat="50.8511721" lon="4.9365563" />
+      <trkpt lat="50.8512609" lon="4.9364665" />
+      <trkpt lat="50.8513493" lon="4.9364182" />
+      <trkpt lat="50.8512968" lon="4.9355812" />
+      <trkpt lat="50.8510840" lon="4.9351300" />
+      <trkpt lat="50.8509560" lon="4.9348731" />
+      <trkpt lat="50.8509731" lon="4.9346947" />
+      <trkpt lat="50.8510831" lon="4.9345134" />
+      <trkpt lat="50.8511661" lon="4.9343021" />
+      <trkpt lat="50.8512358" lon="4.9340526" />
+      <trkpt lat="50.8512875" lon="4.9339169" />
+      <trkpt lat="50.8513393" lon="4.9338283" />
+      <trkpt lat="50.8513817" lon="4.9336993" />
+      <trkpt lat="50.8514645" lon="4.9335667" />
+      <trkpt lat="50.8514020" lon="4.9333520" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zuurbemde</name>
+    <desc>gemeente=Glabbeek, osm_way_id=332911493, highway=unclassified, surface=cobblestone, smoothness=bad</desc>
+    <trkseg>
+      <trkpt lat="50.8728900" lon="4.9698900" />
+      <trkpt lat="50.8720306" lon="4.9709506" />
+      <trkpt lat="50.8707640" lon="4.9725177" />
+      <trkpt lat="50.8704537" lon="4.9729015" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 73</name>
+    <desc>gemeente=Glabbeek, osm_way_id=332914702, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8646170" lon="4.9699006" />
+      <trkpt lat="50.8647221" lon="4.9698179" />
+      <trkpt lat="50.8651038" lon="4.9692456" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=340131858, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8415821" lon="4.9620547" />
+      <trkpt lat="50.8416727" lon="4.9622202" />
+      <trkpt lat="50.8417024" lon="4.9622370" />
+      <trkpt lat="50.8417317" lon="4.9622387" />
+      <trkpt lat="50.8417632" lon="4.9622314" />
+      <trkpt lat="50.8417944" lon="4.9622144" />
+      <trkpt lat="50.8418820" lon="4.9621365" />
+      <trkpt lat="50.8420865" lon="4.9619426" />
+      <trkpt lat="50.8422184" lon="4.9618125" />
+      <trkpt lat="50.8426501" lon="4.9613761" />
+      <trkpt lat="50.8429012" lon="4.9611097" />
+      <trkpt lat="50.8433645" lon="4.9605894" />
+      <trkpt lat="50.8435625" lon="4.9603260" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=340138567, highway=unclassified, surface=cobblestone, smoothness=bad, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8514998" lon="4.9556797" />
+      <trkpt lat="50.8525934" lon="4.9546910" />
+      <trkpt lat="50.8528543" lon="4.9544852" />
+      <trkpt lat="50.8531117" lon="4.9543071" />
+      <trkpt lat="50.8536799" lon="4.9539250" />
+      <trkpt lat="50.8542259" lon="4.9535547" />
+      <trkpt lat="50.8547766" lon="4.9531604" />
+      <trkpt lat="50.8548339" lon="4.9531344" />
+      <trkpt lat="50.8548755" lon="4.9531375" />
+      <trkpt lat="50.8549894" lon="4.9532055" />
+      <trkpt lat="50.8550693" lon="4.9532406" />
+      <trkpt lat="50.8551167" lon="4.9532289" />
+      <trkpt lat="50.8551645" lon="4.9531965" />
+      <trkpt lat="50.8554211" lon="4.9527989" />
+      <trkpt lat="50.8554323" lon="4.9527720" />
+      <trkpt lat="50.8554571" lon="4.9527128" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 35</name>
+    <desc>gemeente=Glabbeek, osm_way_id=340138568, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8610416" lon="4.9526627" />
+      <trkpt lat="50.8605567" lon="4.9516678" />
+      <trkpt lat="50.8602989" lon="4.9511900" />
+      <trkpt lat="50.8600379" lon="4.9506506" />
+      <trkpt lat="50.8598092" lon="4.9501034" />
+      <trkpt lat="50.8595855" lon="4.9495588" />
+      <trkpt lat="50.8594557" lon="4.9492891" />
+      <trkpt lat="50.8593475" lon="4.9490008" />
+      <trkpt lat="50.8592643" lon="4.9487241" />
+      <trkpt lat="50.8591898" lon="4.9485698" />
+      <trkpt lat="50.8591103" lon="4.9484619" />
+      <trkpt lat="50.8590307" lon="4.9483701" />
+      <trkpt lat="50.8588814" lon="4.9481890" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kasseiweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253978, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8726911" lon="4.9607215" />
+      <trkpt lat="50.8726870" lon="4.9608008" />
+      <trkpt lat="50.8726877" lon="4.9608354" />
+      <trkpt lat="50.8727027" lon="4.9609064" />
+      <trkpt lat="50.8728252" lon="4.9611629" />
+      <trkpt lat="50.8729580" lon="4.9615097" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kasseiweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253979, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8735313" lon="4.9636992" />
+      <trkpt lat="50.8736529" lon="4.9640096" />
+      <trkpt lat="50.8737259" lon="4.9642249" />
+      <trkpt lat="50.8737453" lon="4.9644812" />
+      <trkpt lat="50.8739107" lon="4.9663036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389253985</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253985, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8587088" lon="4.9630906" />
+      <trkpt lat="50.8586043" lon="4.9628031" />
+      <trkpt lat="50.8585264" lon="4.9626422" />
+      <trkpt lat="50.8583814" lon="4.9623407" />
+      <trkpt lat="50.8581339" lon="4.9618642" />
+      <trkpt lat="50.8580017" lon="4.9616283" />
+      <trkpt lat="50.8578213" lon="4.9613081" />
+      <trkpt lat="50.8577453" lon="4.9611034" />
+      <trkpt lat="50.8576931" lon="4.9609082" />
+      <trkpt lat="50.8576358" lon="4.9606328" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 46</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253986, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8476814" lon="4.9594348" />
+      <trkpt lat="50.8474007" lon="4.9593024" />
+      <trkpt lat="50.8473108" lon="4.9592814" />
+      <trkpt lat="50.8472068" lon="4.9592693" />
+      <trkpt lat="50.8470980" lon="4.9592969" />
+      <trkpt lat="50.8470264" lon="4.9593183" />
+      <trkpt lat="50.8469483" lon="4.9594222" />
+      <trkpt lat="50.8468348" lon="4.9595741" />
+      <trkpt lat="50.8467323" lon="4.9597170" />
+      <trkpt lat="50.8466091" lon="4.9598455" />
+      <trkpt lat="50.8465294" lon="4.9599254" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389253987</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253987, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8937849" lon="4.9592742" />
+      <trkpt lat="50.8937884" lon="4.9579069" />
+      <trkpt lat="50.8938010" lon="4.9578650" />
+      <trkpt lat="50.8938553" lon="4.9578672" />
+      <trkpt lat="50.8941535" lon="4.9578627" />
+      <trkpt lat="50.8947179" lon="4.9578318" />
+      <trkpt lat="50.8947778" lon="4.9578848" />
+      <trkpt lat="50.8954119" lon="4.9578760" />
+      <trkpt lat="50.8954593" lon="4.9579003" />
+      <trkpt lat="50.8954829" lon="4.9579644" />
+      <trkpt lat="50.8954363" lon="4.9593195" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 37</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253988, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8548675" lon="4.9592702" />
+      <trkpt lat="50.8548685" lon="4.9594045" />
+      <trkpt lat="50.8548409" lon="4.9595826" />
+      <trkpt lat="50.8546160" lon="4.9604512" />
+      <trkpt lat="50.8546101" lon="4.9605231" />
+      <trkpt lat="50.8546170" lon="4.9605715" />
+      <trkpt lat="50.8546624" lon="4.9606746" />
+      <trkpt lat="50.8548754" lon="4.9610449" />
+      <trkpt lat="50.8550697" lon="4.9614104" />
+      <trkpt lat="50.8553577" lon="4.9619853" />
+      <trkpt lat="50.8561506" lon="4.9634741" />
+      <trkpt lat="50.8567364" lon="4.9645474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389253989</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253989, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8749542" lon="4.9788605" />
+      <trkpt lat="50.8748751" lon="4.9789783" />
+      <trkpt lat="50.8747134" lon="4.9792455" />
+      <trkpt lat="50.8743358" lon="4.9798079" />
+      <trkpt lat="50.8739977" lon="4.9802812" />
+      <trkpt lat="50.8733924" lon="4.9811529" />
+      <trkpt lat="50.8731890" lon="4.9814421" />
+      <trkpt lat="50.8731450" lon="4.9815262" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389253992</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253992, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8435944" lon="4.9605064" />
+      <trkpt lat="50.8437019" lon="4.9608111" />
+      <trkpt lat="50.8438596" lon="4.9612027" />
+      <trkpt lat="50.8442017" lon="4.9620264" />
+      <trkpt lat="50.8443844" lon="4.9623990" />
+      <trkpt lat="50.8445887" lon="4.9627398" />
+      <trkpt lat="50.8450361" lon="4.9634188" />
+      <trkpt lat="50.8454695" lon="4.9640489" />
+      <trkpt lat="50.8459060" lon="4.9647819" />
+      <trkpt lat="50.8460831" lon="4.9651641" />
+      <trkpt lat="50.8461342" lon="4.9653168" />
+      <trkpt lat="50.8462354" lon="4.9656428" />
+      <trkpt lat="50.8463564" lon="4.9660101" />
+      <trkpt lat="50.8463783" lon="4.9660605" />
+      <trkpt lat="50.8464075" lon="4.9661033" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389253996</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253996, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8781668" lon="4.9495537" />
+      <trkpt lat="50.8779869" lon="4.9486102" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389253997</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389253997, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8512358" lon="4.9644891" />
+      <trkpt lat="50.8504637" lon="4.9643348" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 37</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254001, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8854111" lon="4.9575211" />
+      <trkpt lat="50.8851481" lon="4.9566356" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254002</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254002, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8921846" lon="4.9592773" />
+      <trkpt lat="50.8926871" lon="4.9592586" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254003</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254003, highway=track, surface=cobblestone, tracktype=grade1, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8509478" lon="4.9562190" />
+      <trkpt lat="50.8507183" lon="4.9567083" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254005</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254005, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8564307" lon="4.9590617" />
+      <trkpt lat="50.8565889" lon="4.9597709" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254006</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254006, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8882307" lon="4.9414418" />
+      <trkpt lat="50.8884663" lon="4.9421938" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254008</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254008, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8523413" lon="4.9695115" />
+      <trkpt lat="50.8521398" lon="4.9700318" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 46</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254010, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8465294" lon="4.9599254" />
+      <trkpt lat="50.8462220" lon="4.9600989" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tafelbosstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254012, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8815186" lon="4.9479729" />
+      <trkpt lat="50.8817374" lon="4.9478729" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254016</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254016, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8917601" lon="4.9516458" />
+      <trkpt lat="50.8924613" lon="4.9507208" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254023</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254023, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8791513" lon="4.9539424" />
+      <trkpt lat="50.8791434" lon="4.9537455" />
+      <trkpt lat="50.8789163" lon="4.9519719" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254024</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254024, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8869665" lon="4.9434642" />
+      <trkpt lat="50.8866835" lon="4.9420878" />
+      <trkpt lat="50.8866642" lon="4.9419498" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254025</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254025, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8893306" lon="4.9478111" />
+      <trkpt lat="50.8892057" lon="4.9475578" />
+      <trkpt lat="50.8890863" lon="4.9472371" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254026</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254026, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8497928" lon="4.9663516" />
+      <trkpt lat="50.8498533" lon="4.9661660" />
+      <trkpt lat="50.8502537" lon="4.9649405" />
+      <trkpt lat="50.8503299" lon="4.9647434" />
+      <trkpt lat="50.8504637" lon="4.9643348" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 34</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254029, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8798798" lon="4.9652562" />
+      <trkpt lat="50.8794077" lon="4.9665010" />
+      <trkpt lat="50.8793251" lon="4.9667568" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254030</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254030, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8800286" lon="4.9546516" />
+      <trkpt lat="50.8796917" lon="4.9560018" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254031</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254031, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8926871" lon="4.9592586" />
+      <trkpt lat="50.8931680" lon="4.9592508" />
+      <trkpt lat="50.8937849" lon="4.9592742" />
+      <trkpt lat="50.8954363" lon="4.9593195" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254032, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8462220" lon="4.9600989" />
+      <trkpt lat="50.8461690" lon="4.9600657" />
+      <trkpt lat="50.8460679" lon="4.9600392" />
+      <trkpt lat="50.8459832" lon="4.9600114" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254034</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254034, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8911321" lon="4.9596492" />
+      <trkpt lat="50.8912789" lon="4.9595757" />
+      <trkpt lat="50.8921412" lon="4.9593242" />
+      <trkpt lat="50.8921846" lon="4.9592773" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254036</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254036, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8919586" lon="4.9571138" />
+      <trkpt lat="50.8928129" lon="4.9571469" />
+      <trkpt lat="50.8928032" lon="4.9577567" />
+      <trkpt lat="50.8926722" lon="4.9577567" />
+      <trkpt lat="50.8926871" lon="4.9592586" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 67</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254037, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8473219" lon="4.9672057" />
+      <trkpt lat="50.8470014" lon="4.9678631" />
+      <trkpt lat="50.8466542" lon="4.9685692" />
+      <trkpt lat="50.8465605" lon="4.9687442" />
+      <trkpt lat="50.8464076" lon="4.9689738" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254044</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254044, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8906723" lon="4.9395957" />
+      <trkpt lat="50.8905135" lon="4.9391627" />
+      <trkpt lat="50.8904758" lon="4.9391141" />
+      <trkpt lat="50.8904354" lon="4.9391251" />
+      <trkpt lat="50.8902361" lon="4.9393394" />
+      <trkpt lat="50.8900338" lon="4.9395365" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254045</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254045, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8946283" lon="4.9554046" />
+      <trkpt lat="50.8946282" lon="4.9565821" />
+      <trkpt lat="50.8946380" lon="4.9567544" />
+      <trkpt lat="50.8946910" lon="4.9572471" />
+      <trkpt lat="50.8947021" lon="4.9576249" />
+      <trkpt lat="50.8947179" lon="4.9578318" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 45</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254048, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8767746" lon="4.9764688" />
+      <trkpt lat="50.8766997" lon="4.9766412" />
+      <trkpt lat="50.8765834" lon="4.9768818" />
+      <trkpt lat="50.8764957" lon="4.9770333" />
+      <trkpt lat="50.8762870" lon="4.9773820" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 48</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254050, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8673368" lon="4.9689415" />
+      <trkpt lat="50.8675017" lon="4.9693194" />
+      <trkpt lat="50.8675951" lon="4.9694940" />
+      <trkpt lat="50.8676983" lon="4.9696508" />
+      <trkpt lat="50.8678378" lon="4.9697966" />
+      <trkpt lat="50.8680009" lon="4.9699535" />
+      <trkpt lat="50.8680957" lon="4.9700353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254052</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254052, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8684131" lon="4.9471000" />
+      <trkpt lat="50.8686383" lon="4.9474403" />
+      <trkpt lat="50.8687045" lon="4.9475463" />
+      <trkpt lat="50.8688084" lon="4.9477717" />
+      <trkpt lat="50.8689345" lon="4.9481152" />
+      <trkpt lat="50.8692141" lon="4.9488509" />
+      <trkpt lat="50.8692328" lon="4.9489810" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254054</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254054, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8893994" lon="4.9570138" />
+      <trkpt lat="50.8892834" lon="4.9560341" />
+      <trkpt lat="50.8892558" lon="4.9556592" />
+      <trkpt lat="50.8892154" lon="4.9549140" />
+      <trkpt lat="50.8892001" lon="4.9548372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389254056</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389254056, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8530712" lon="4.9708172" />
+      <trkpt lat="50.8529154" lon="4.9709922" />
+      <trkpt lat="50.8527389" lon="4.9712312" />
+      <trkpt lat="50.8524972" lon="4.9715859" />
+      <trkpt lat="50.8523345" lon="4.9718296" />
+      <trkpt lat="50.8522428" lon="4.9719467" />
+      <trkpt lat="50.8521294" lon="4.9720483" />
+      <trkpt lat="50.8519311" lon="4.9722029" />
+      <trkpt lat="50.8515899" lon="4.9724607" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256878</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256878, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8880099" lon="4.9462748" />
+      <trkpt lat="50.8879532" lon="4.9462900" />
+      <trkpt lat="50.8878362" lon="4.9463894" />
+      <trkpt lat="50.8877748" lon="4.9464225" />
+      <trkpt lat="50.8877191" lon="4.9464247" />
+      <trkpt lat="50.8876870" lon="4.9463894" />
+      <trkpt lat="50.8875574" lon="4.9459100" />
+      <trkpt lat="50.8873930" lon="4.9453731" />
+      <trkpt lat="50.8871825" lon="4.9446153" />
+      <trkpt lat="50.8871045" lon="4.9443855" />
+      <trkpt lat="50.8870515" lon="4.9440961" />
+      <trkpt lat="50.8870222" lon="4.9438995" />
+      <trkpt lat="50.8869665" lon="4.9434642" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 25</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256879, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8804258" lon="4.9573855" />
+      <trkpt lat="50.8803671" lon="4.9574336" />
+      <trkpt lat="50.8798486" lon="4.9581560" />
+      <trkpt lat="50.8796757" lon="4.9584035" />
+      <trkpt lat="50.8795349" lon="4.9586222" />
+      <trkpt lat="50.8794595" lon="4.9586582" />
+      <trkpt lat="50.8793590" lon="4.9586816" />
+      <trkpt lat="50.8792713" lon="4.9586582" />
+      <trkpt lat="50.8791076" lon="4.9585785" />
+      <trkpt lat="50.8790081" lon="4.9585285" />
+      <trkpt lat="50.8788523" lon="4.9585098" />
+      <trkpt lat="50.8785014" lon="4.9584661" />
+      <trkpt lat="50.8784423" lon="4.9584707" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256882</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256882, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8809397" lon="4.9572943" />
+      <trkpt lat="50.8804692" lon="4.9561973" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256887</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256887, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8881647" lon="4.9404160" />
+      <trkpt lat="50.8882307" lon="4.9414418" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256902</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256902, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.8954363" lon="4.9593195" />
+      <trkpt lat="50.8967143" lon="4.9594632" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tafelbosstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256903, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8813133" lon="4.9480697" />
+      <trkpt lat="50.8815186" lon="4.9479729" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256905</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256905, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8812922" lon="4.9572824" />
+      <trkpt lat="50.8810420" lon="4.9572908" />
+      <trkpt lat="50.8809397" lon="4.9572943" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256906</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256906, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8967143" lon="4.9594632" />
+      <trkpt lat="50.8976332" lon="4.9595088" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256916</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256916, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8971352" lon="4.9579393" />
+      <trkpt lat="50.8970978" lon="4.9579881" />
+      <trkpt lat="50.8966958" lon="4.9579647" />
+      <trkpt lat="50.8962179" lon="4.9579038" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256928</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256928, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8902425" lon="4.9605390" />
+      <trkpt lat="50.8911833" lon="4.9602022" />
+      <trkpt lat="50.8912109" lon="4.9601709" />
+      <trkpt lat="50.8912169" lon="4.9601288" />
+      <trkpt lat="50.8911321" lon="4.9596492" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256934</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256934, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8931385" lon="4.9536128" />
+      <trkpt lat="50.8931762" lon="4.9534714" />
+      <trkpt lat="50.8931831" lon="4.9532770" />
+      <trkpt lat="50.8931567" lon="4.9526274" />
+      <trkpt lat="50.8931427" lon="4.9523424" />
+      <trkpt lat="50.8931371" lon="4.9521215" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256937</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256937, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8917287" lon="4.9551188" />
+      <trkpt lat="50.8917301" lon="4.9551895" />
+      <trkpt lat="50.8918471" lon="4.9565394" />
+      <trkpt lat="50.8919586" lon="4.9571138" />
+      <trkpt lat="50.8920632" lon="4.9580108" />
+      <trkpt lat="50.8921942" lon="4.9592104" />
+      <trkpt lat="50.8921846" lon="4.9592773" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256941</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256941, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8917833" lon="4.9537908" />
+      <trkpt lat="50.8918078" lon="4.9547010" />
+      <trkpt lat="50.8918165" lon="4.9550238" />
+      <trkpt lat="50.8917956" lon="4.9550812" />
+      <trkpt lat="50.8917649" lon="4.9550834" />
+      <trkpt lat="50.8917287" lon="4.9551188" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 389256943</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389256943, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8655870" lon="4.9724073" />
+      <trkpt lat="50.8656430" lon="4.9725198" />
+      <trkpt lat="50.8656904" lon="4.9726248" />
+      <trkpt lat="50.8658222" lon="4.9727408" />
+      <trkpt lat="50.8659165" lon="4.9727864" />
+      <trkpt lat="50.8662953" lon="4.9729916" />
+      <trkpt lat="50.8663897" lon="4.9730829" />
+      <trkpt lat="50.8665133" lon="4.9735167" />
+      <trkpt lat="50.8667632" lon="4.9739233" />
+      <trkpt lat="50.8668597" lon="4.9739876" />
+      <trkpt lat="50.8669693" lon="4.9742675" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tramstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=389265291, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8880220" lon="4.9462230" />
+      <trkpt lat="50.8880099" lon="4.9462748" />
+      <trkpt lat="50.8879575" lon="4.9465343" />
+      <trkpt lat="50.8878409" lon="4.9469703" />
+      <trkpt lat="50.8877836" lon="4.9471678" />
+      <trkpt lat="50.8876995" lon="4.9474229" />
+      <trkpt lat="50.8875420" lon="4.9477755" />
+      <trkpt lat="50.8873366" lon="4.9481396" />
+      <trkpt lat="50.8871282" lon="4.9484294" />
+      <trkpt lat="50.8869754" lon="4.9485722" />
+      <trkpt lat="50.8867884" lon="4.9487469" />
+      <trkpt lat="50.8862293" lon="4.9492348" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 46</name>
+    <desc>gemeente=Glabbeek, osm_way_id=399039475, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8881624" lon="4.9554753" />
+      <trkpt lat="50.8886753" lon="4.9551797" />
+      <trkpt lat="50.8891531" lon="4.9549064" />
+      <trkpt lat="50.8892001" lon="4.9548372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meenselsevoetweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724765, highway=residential, surface=paving_stones</desc>
+    <trkseg>
+      <trkpt lat="50.8784869" lon="4.9246619" />
+      <trkpt lat="50.8784532" lon="4.9245746" />
+      <trkpt lat="50.8781661" lon="4.9239501" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724769</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724769, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8774045" lon="4.9133225" />
+      <trkpt lat="50.8773266" lon="4.9138053" />
+      <trkpt lat="50.8771565" lon="4.9145241" />
+      <trkpt lat="50.8771185" lon="4.9147669" />
+      <trkpt lat="50.8769763" lon="4.9153315" />
+      <trkpt lat="50.8768409" lon="4.9159444" />
+      <trkpt lat="50.8766750" lon="4.9165023" />
+      <trkpt lat="50.8765464" lon="4.9168362" />
+      <trkpt lat="50.8764821" lon="4.9170280" />
+      <trkpt lat="50.8764282" lon="4.9172656" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724770</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724770, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8755352" lon="4.9163816" />
+      <trkpt lat="50.8756426" lon="4.9164701" />
+      <trkpt lat="50.8757603" lon="4.9165867" />
+      <trkpt lat="50.8758280" lon="4.9166981" />
+      <trkpt lat="50.8758686" lon="4.9168107" />
+      <trkpt lat="50.8759100" lon="4.9169931" />
+      <trkpt lat="50.8759405" lon="4.9170669" />
+      <trkpt lat="50.8759989" lon="4.9171487" />
+      <trkpt lat="50.8760894" lon="4.9172050" />
+      <trkpt lat="50.8761399" lon="4.9172194" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 21</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724771, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8664105" lon="4.9265119" />
+      <trkpt lat="50.8664264" lon="4.9265871" />
+      <trkpt lat="50.8665772" lon="4.9271649" />
+      <trkpt lat="50.8666357" lon="4.9274122" />
+      <trkpt lat="50.8666746" lon="4.9276637" />
+      <trkpt lat="50.8666742" lon="4.9278086" />
+      <trkpt lat="50.8666572" lon="4.9279003" />
+      <trkpt lat="50.8664267" lon="4.9284625" />
+      <trkpt lat="50.8661691" lon="4.9290250" />
+      <trkpt lat="50.8656970" lon="4.9300050" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724772</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724772, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8662445" lon="4.9353040" />
+      <trkpt lat="50.8663130" lon="4.9355811" />
+      <trkpt lat="50.8663409" lon="4.9356517" />
+      <trkpt lat="50.8663739" lon="4.9357045" />
+      <trkpt lat="50.8664619" lon="4.9357527" />
+      <trkpt lat="50.8666499" lon="4.9357742" />
+      <trkpt lat="50.8667247" lon="4.9358007" />
+      <trkpt lat="50.8667689" lon="4.9358477" />
+      <trkpt lat="50.8667943" lon="4.9359282" />
+      <trkpt lat="50.8668087" lon="4.9360529" />
+      <trkpt lat="50.8668011" lon="4.9363694" />
+      <trkpt lat="50.8667933" lon="4.9364788" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Varentstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724773, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8667933" lon="4.9364788" />
+      <trkpt lat="50.8664531" lon="4.9378632" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724775</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724775, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8784147" lon="4.9221811" />
+      <trkpt lat="50.8780298" lon="4.9217889" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724776</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724776, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8646647" lon="4.9298395" />
+      <trkpt lat="50.8642613" lon="4.9292765" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724777</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724777, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8787157" lon="4.9212946" />
+      <trkpt lat="50.8794260" lon="4.9218519" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724778</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724778, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8636812" lon="4.9345726" />
+      <trkpt lat="50.8637827" lon="4.9341151" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 37</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724781, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8743123" lon="4.9275324" />
+      <trkpt lat="50.8744883" lon="4.9271479" />
+      <trkpt lat="50.8745336" lon="4.9270185" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heinkensbergstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724784, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8656970" lon="4.9300050" />
+      <trkpt lat="50.8656698" lon="4.9300323" />
+      <trkpt lat="50.8656445" lon="4.9300377" />
+      <trkpt lat="50.8652654" lon="4.9296298" />
+      <trkpt lat="50.8652239" lon="4.9296294" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724785, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8630783" lon="4.9334125" />
+      <trkpt lat="50.8627441" lon="4.9339084" />
+      <trkpt lat="50.8623886" lon="4.9344744" />
+      <trkpt lat="50.8621693" lon="4.9348606" />
+      <trkpt lat="50.8620610" lon="4.9350189" />
+      <trkpt lat="50.8619340" lon="4.9351812" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 3</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724787, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8637827" lon="4.9341151" />
+      <trkpt lat="50.8642863" lon="4.9341555" />
+      <trkpt lat="50.8644356" lon="4.9341636" />
+      <trkpt lat="50.8645237" lon="4.9341535" />
+      <trkpt lat="50.8646405" lon="4.9340852" />
+      <trkpt lat="50.8647424" lon="4.9340271" />
+      <trkpt lat="50.8648426" lon="4.9339872" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724790</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724790, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8691646" lon="4.9155997" />
+      <trkpt lat="50.8695814" lon="4.9163118" />
+      <trkpt lat="50.8697473" lon="4.9165626" />
+      <trkpt lat="50.8697854" lon="4.9166779" />
+      <trkpt lat="50.8698133" lon="4.9168429" />
+      <trkpt lat="50.8698209" lon="4.9169475" />
+      <trkpt lat="50.8698125" lon="4.9171554" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 404724791</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724791, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8760894" lon="4.9172050" />
+      <trkpt lat="50.8760327" lon="4.9172211" />
+      <trkpt lat="50.8759786" lon="4.9172680" />
+      <trkpt lat="50.8759041" lon="4.9173726" />
+      <trkpt lat="50.8757340" lon="4.9176677" />
+      <trkpt lat="50.8756799" lon="4.9177750" />
+      <trkpt lat="50.8756452" lon="4.9178849" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 57</name>
+    <desc>gemeente=Glabbeek, osm_way_id=404724792, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8642613" lon="4.9292765" />
+      <trkpt lat="50.8642046" lon="4.9292390" />
+      <trkpt lat="50.8633345" lon="4.9280924" />
+      <trkpt lat="50.8628356" lon="4.9274981" />
+      <trkpt lat="50.8625237" lon="4.9271261" />
+      <trkpt lat="50.8623767" lon="4.9268970" />
+      <trkpt lat="50.8623168" lon="4.9268089" />
+      <trkpt lat="50.8618247" lon="4.9260609" />
+      <trkpt lat="50.8610441" lon="4.9248097" />
+      <trkpt lat="50.8608838" lon="4.9245691" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 21</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405163831, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8843696" lon="4.9482989" />
+      <trkpt lat="50.8844307" lon="4.9482129" />
+      <trkpt lat="50.8844536" lon="4.9481512" />
+      <trkpt lat="50.8844798" lon="4.9479702" />
+      <trkpt lat="50.8844866" lon="4.9478736" />
+      <trkpt lat="50.8845027" lon="4.9477167" />
+      <trkpt lat="50.8845331" lon="4.9476389" />
+      <trkpt lat="50.8847717" lon="4.9472929" />
+      <trkpt lat="50.8848275" lon="4.9472460" />
+      <trkpt lat="50.8849079" lon="4.9472245" />
+      <trkpt lat="50.8858699" lon="4.9470877" />
+      <trkpt lat="50.8861927" lon="4.9470341" />
+      <trkpt lat="50.8867680" lon="4.9468571" />
+      <trkpt lat="50.8877191" lon="4.9464247" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405163832</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405163832, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8939516" lon="4.9454945" />
+      <trkpt lat="50.8938822" lon="4.9448106" />
+      <trkpt lat="50.8938763" lon="4.9446697" />
+      <trkpt lat="50.8938873" lon="4.9445329" />
+      <trkpt lat="50.8938958" lon="4.9444002" />
+      <trkpt lat="50.8938949" lon="4.9442728" />
+      <trkpt lat="50.8938636" lon="4.9440797" />
+      <trkpt lat="50.8937427" lon="4.9434882" />
+      <trkpt lat="50.8936099" lon="4.9429196" />
+      <trkpt lat="50.8935041" lon="4.9424811" />
+      <trkpt lat="50.8934500" lon="4.9423188" />
+      <trkpt lat="50.8931344" lon="4.9415611" />
+      <trkpt lat="50.8930135" lon="4.9412553" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405163834</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405163834, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8914929" lon="4.9672209" />
+      <trkpt lat="50.8923714" lon="4.9674538" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405163839</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405163839, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8914178" lon="4.9654895" />
+      <trkpt lat="50.8919138" lon="4.9654193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405163847</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405163847, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8894136" lon="4.9600038" />
+      <trkpt lat="50.8898293" lon="4.9597062" />
+      <trkpt lat="50.8909485" lon="4.9589257" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kasseiweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405521492, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8729732" lon="4.9690845" />
+      <trkpt lat="50.8730673" lon="4.9690591" />
+      <trkpt lat="50.8733262" lon="4.9689008" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tramstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405521495, highway=unclassified, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8893601" lon="4.9402259" />
+      <trkpt lat="50.8895805" lon="4.9393275" />
+      <trkpt lat="50.8897232" lon="4.9386745" />
+      <trkpt lat="50.8898904" lon="4.9379326" />
+      <trkpt lat="50.8900614" lon="4.9371741" />
+      <trkpt lat="50.8901853" lon="4.9366017" />
+      <trkpt lat="50.8903160" lon="4.9360319" />
+      <trkpt lat="50.8904375" lon="4.9354922" />
+      <trkpt lat="50.8905561" lon="4.9349697" />
+      <trkpt lat="50.8906004" lon="4.9347899" />
+      <trkpt lat="50.8906392" lon="4.9346567" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 73</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405521512, highway=service, surface=paving_stones</desc>
+    <trkseg>
+      <trkpt lat="50.8704671" lon="4.9596932" />
+      <trkpt lat="50.8704420" lon="4.9597740" />
+      <trkpt lat="50.8703912" lon="4.9598491" />
+      <trkpt lat="50.8700273" lon="4.9602755" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405521513</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405521513, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8751690" lon="4.9368230" />
+      <trkpt lat="50.8750869" lon="4.9367653" />
+      <trkpt lat="50.8740722" lon="4.9363201" />
+      <trkpt lat="50.8740020" lon="4.9362624" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 21</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405521515, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8791589" lon="4.9421230" />
+      <trkpt lat="50.8791369" lon="4.9419634" />
+      <trkpt lat="50.8790404" lon="4.9416053" />
+      <trkpt lat="50.8789414" lon="4.9413009" />
+      <trkpt lat="50.8787891" lon="4.9408302" />
+      <trkpt lat="50.8785268" lon="4.9400577" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405521518</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405521518, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8851455" lon="4.9338052" />
+      <trkpt lat="50.8848813" lon="4.9331738" />
+      <trkpt lat="50.8846596" lon="4.9326682" />
+      <trkpt lat="50.8844692" lon="4.9322592" />
+      <trkpt lat="50.8839260" lon="4.9311716" />
+      <trkpt lat="50.8838220" lon="4.9309033" />
+      <trkpt lat="50.8836400" lon="4.9304420" />
+      <trkpt lat="50.8835309" lon="4.9301309" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405521519</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405521519, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8703293" lon="4.9431941" />
+      <trkpt lat="50.8705296" lon="4.9426085" />
+      <trkpt lat="50.8706921" lon="4.9421364" />
+      <trkpt lat="50.8710340" lon="4.9411561" />
+      <trkpt lat="50.8711051" lon="4.9409361" />
+      <trkpt lat="50.8711719" lon="4.9407041" />
+      <trkpt lat="50.8712193" lon="4.9404922" />
+      <trkpt lat="50.8712507" lon="4.9402844" />
+      <trkpt lat="50.8713091" lon="4.9397721" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405521520</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405521520, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8829420" lon="4.9378704" />
+      <trkpt lat="50.8828396" lon="4.9377926" />
+      <trkpt lat="50.8827449" lon="4.9376732" />
+      <trkpt lat="50.8826814" lon="4.9376035" />
+      <trkpt lat="50.8826433" lon="4.9375914" />
+      <trkpt lat="50.8826146" lon="4.9376075" />
+      <trkpt lat="50.8825629" lon="4.9376840" />
+      <trkpt lat="50.8823463" lon="4.9380139" />
+      <trkpt lat="50.8820730" lon="4.9384591" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 17</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405726774, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8587365" lon="4.9356073" />
+      <trkpt lat="50.8586442" lon="4.9356864" />
+      <trkpt lat="50.8585020" lon="4.9358312" />
+      <trkpt lat="50.8584453" lon="4.9358969" />
+      <trkpt lat="50.8583902" lon="4.9360176" />
+      <trkpt lat="50.8583623" lon="4.9361155" />
+      <trkpt lat="50.8582887" lon="4.9364521" />
+      <trkpt lat="50.8582616" lon="4.9365393" />
+      <trkpt lat="50.8582091" lon="4.9366211" />
+      <trkpt lat="50.8580880" lon="4.9366962" />
+      <trkpt lat="50.8577358" lon="4.9369108" />
+      <trkpt lat="50.8576766" lon="4.9369349" />
+      <trkpt lat="50.8576461" lon="4.9369188" />
+      <trkpt lat="50.8576224" lon="4.9368384" />
+      <trkpt lat="50.8573820" lon="4.9358486" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 35</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405813157, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8588814" lon="4.9481890" />
+      <trkpt lat="50.8587848" lon="4.9480851" />
+      <trkpt lat="50.8587399" lon="4.9480019" />
+      <trkpt lat="50.8587009" lon="4.9478504" />
+      <trkpt lat="50.8586552" lon="4.9472898" />
+      <trkpt lat="50.8586307" lon="4.9470337" />
+      <trkpt lat="50.8586171" lon="4.9468003" />
+      <trkpt lat="50.8586095" lon="4.9464516" />
+      <trkpt lat="50.8585892" lon="4.9462706" />
+      <trkpt lat="50.8585308" lon="4.9459970" />
+      <trkpt lat="50.8584461" lon="4.9457502" />
+      <trkpt lat="50.8583462" lon="4.9455558" />
+      <trkpt lat="50.8582311" lon="4.9453734" />
+      <trkpt lat="50.8581084" lon="4.9451239" />
+      <trkpt lat="50.8580474" lon="4.9449818" />
+      <trkpt lat="50.8579915" lon="4.9448141" />
+      <trkpt lat="50.8579433" lon="4.9446103" />
+      <trkpt lat="50.8578976" lon="4.9443810" />
+      <trkpt lat="50.8578451" lon="4.9441945" />
+      <trkpt lat="50.8578061" lon="4.9440779" />
+      <trkpt lat="50.8575382" lon="4.9433260" />
+      <trkpt lat="50.8574992" lon="4.9431905" />
+      <trkpt lat="50.8574916" lon="4.9430805" />
+      <trkpt lat="50.8575043" lon="4.9425575" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 40</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405813158, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8415239" lon="4.9542112" />
+      <trkpt lat="50.8417098" lon="4.9543544" />
+      <trkpt lat="50.8418044" lon="4.9544220" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405813159</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405813159, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8569339" lon="4.9503986" />
+      <trkpt lat="50.8568495" lon="4.9502765" />
+      <trkpt lat="50.8567894" lon="4.9501906" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405813160</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405813160, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8590176" lon="4.9753860" />
+      <trkpt lat="50.8591073" lon="4.9752827" />
+      <trkpt lat="50.8599081" lon="4.9741562" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 29</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405813162, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8537313" lon="4.9473986" />
+      <trkpt lat="50.8537213" lon="4.9473260" />
+      <trkpt lat="50.8536671" lon="4.9470954" />
+      <trkpt lat="50.8536273" lon="4.9469411" />
+      <trkpt lat="50.8536061" lon="4.9468245" />
+      <trkpt lat="50.8536120" lon="4.9467198" />
+      <trkpt lat="50.8536561" lon="4.9465804" />
+      <trkpt lat="50.8537382" lon="4.9463417" />
+      <trkpt lat="50.8538610" lon="4.9459527" />
+      <trkpt lat="50.8538626" lon="4.9458790" />
+      <trkpt lat="50.8538339" lon="4.9458280" />
+      <trkpt lat="50.8537704" lon="4.9458012" />
+      <trkpt lat="50.8536857" lon="4.9457502" />
+      <trkpt lat="50.8536112" lon="4.9456631" />
+      <trkpt lat="50.8535189" lon="4.9455369" />
+      <trkpt lat="50.8534935" lon="4.9455021" />
+      <trkpt lat="50.8534055" lon="4.9453117" />
+      <trkpt lat="50.8533597" lon="4.9451896" />
+      <trkpt lat="50.8533005" lon="4.9450676" />
+      <trkpt lat="50.8531701" lon="4.9448463" />
+      <trkpt lat="50.8530499" lon="4.9446921" />
+      <trkpt lat="50.8529610" lon="4.9445553" />
+      <trkpt lat="50.8529051" lon="4.9444279" />
+      <trkpt lat="50.8528670" lon="4.9441972" />
+      <trkpt lat="50.8528619" lon="4.9440269" />
+      <trkpt lat="50.8528746" lon="4.9439076" />
+      <trkpt lat="50.8529178" lon="4.9437413" />
+      <trkpt lat="50.8530202" lon="4.9434274" />
+      <trkpt lat="50.8530829" lon="4.9431834" />
+      <trkpt lat="50.8531244" lon="4.9430264" />
+      <trkpt lat="50.8532073" lon="4.9428481" />
+      <trkpt lat="50.8532886" lon="4.9427341" />
+      <trkpt lat="50.8533953" lon="4.9426442" />
+      <trkpt lat="50.8538271" lon="4.9423546" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 83</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405813163, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8570036" lon="4.9502752" />
+      <trkpt lat="50.8569672" lon="4.9501732" />
+      <trkpt lat="50.8569553" lon="4.9500082" />
+      <trkpt lat="50.8569198" lon="4.9497279" />
+      <trkpt lat="50.8568740" lon="4.9494785" />
+      <trkpt lat="50.8568385" lon="4.9493524" />
+      <trkpt lat="50.8567708" lon="4.9492237" />
+      <trkpt lat="50.8566946" lon="4.9490869" />
+      <trkpt lat="50.8566582" lon="4.9489005" />
+      <trkpt lat="50.8564838" lon="4.9478196" />
+      <trkpt lat="50.8564304" lon="4.9476600" />
+      <trkpt lat="50.8563712" lon="4.9475326" />
+      <trkpt lat="50.8562230" lon="4.9473515" />
+      <trkpt lat="50.8561688" lon="4.9472496" />
+      <trkpt lat="50.8561037" lon="4.9470659" />
+      <trkpt lat="50.8559106" lon="4.9464194" />
+      <trkpt lat="50.8558133" lon="4.9461190" />
+      <trkpt lat="50.8557726" lon="4.9459675" />
+      <trkpt lat="50.8557506" lon="4.9458200" />
+      <trkpt lat="50.8557303" lon="4.9455652" />
+      <trkpt lat="50.8557108" lon="4.9454270" />
+      <trkpt lat="50.8556770" lon="4.9452433" />
+      <trkpt lat="50.8556346" lon="4.9450059" />
+      <trkpt lat="50.8556253" lon="4.9447846" />
+      <trkpt lat="50.8556262" lon="4.9444172" />
+      <trkpt lat="50.8556346" lon="4.9440564" />
+      <trkpt lat="50.8556533" lon="4.9438137" />
+      <trkpt lat="50.8556702" lon="4.9436460" />
+      <trkpt lat="50.8556694" lon="4.9436313" />
+      <trkpt lat="50.8556634" lon="4.9435146" />
+      <trkpt lat="50.8556126" lon="4.9433322" />
+      <trkpt lat="50.8555661" lon="4.9431767" />
+      <trkpt lat="50.8555398" lon="4.9429956" />
+      <trkpt lat="50.8555170" lon="4.9427529" />
+      <trkpt lat="50.8554721" lon="4.9424806" />
+      <trkpt lat="50.8554272" lon="4.9422848" />
+      <trkpt lat="50.8553790" lon="4.9421373" />
+      <trkpt lat="50.8553409" lon="4.9420381" />
+      <trkpt lat="50.8553172" lon="4.9419375" />
+      <trkpt lat="50.8553163" lon="4.9418382" />
+      <trkpt lat="50.8553290" lon="4.9417028" />
+      <trkpt lat="50.8553544" lon="4.9415137" />
+      <trkpt lat="50.8553476" lon="4.9413970" />
+      <trkpt lat="50.8553265" lon="4.9412991" />
+      <trkpt lat="50.8552943" lon="4.9412119" />
+      <trkpt lat="50.8552477" lon="4.9411328" />
+      <trkpt lat="50.8551918" lon="4.9410390" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405813164</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405813164, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8540687" lon="4.9643350" />
+      <trkpt lat="50.8538855" lon="4.9645941" />
+      <trkpt lat="50.8536992" lon="4.9649374" />
+      <trkpt lat="50.8534859" lon="4.9653572" />
+      <trkpt lat="50.8533936" lon="4.9655570" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 49</name>
+    <desc>gemeente=Glabbeek, osm_way_id=405813166, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8504463" lon="4.9764616" />
+      <trkpt lat="50.8503938" lon="4.9765742" />
+      <trkpt lat="50.8501458" lon="4.9770114" />
+      <trkpt lat="50.8500518" lon="4.9771924" />
+      <trkpt lat="50.8499358" lon="4.9775264" />
+      <trkpt lat="50.8498054" lon="4.9778053" />
+      <trkpt lat="50.8492643" lon="4.9787548" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Driesstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=435758941, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8600352" lon="4.9177896" />
+      <trkpt lat="50.8600545" lon="4.9179851" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tiensesteenweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=453518562, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8822334" lon="4.9652173" />
+      <trkpt lat="50.8822517" lon="4.9651418" />
+      <trkpt lat="50.8822685" lon="4.9650822" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 477265355</name>
+    <desc>gemeente=Glabbeek, osm_way_id=477265355, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8770768" lon="4.9505730" />
+      <trkpt lat="50.8771483" lon="4.9506015" />
+      <trkpt lat="50.8775638" lon="4.9506336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 478509171</name>
+    <desc>gemeente=Glabbeek, osm_way_id=478509171, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8869754" lon="4.9485722" />
+      <trkpt lat="50.8873226" lon="4.9500181" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tafelbosstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=481069819, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8769536" lon="4.9505908" />
+      <trkpt lat="50.8770768" lon="4.9505730" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Moutsbornstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721700, highway=track, surface=fine_gravel, tracktype=grade2, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8376737" lon="4.9350336" />
+      <trkpt lat="50.8377414" lon="4.9352668" />
+      <trkpt lat="50.8378152" lon="4.9355737" />
+      <trkpt lat="50.8378867" lon="4.9359171" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 485721703</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721703, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8522135" lon="4.9471446" />
+      <trkpt lat="50.8521665" lon="4.9472215" />
+      <trkpt lat="50.8521323" lon="4.9472322" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 45</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721705, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8418044" lon="4.9544220" />
+      <trkpt lat="50.8417755" lon="4.9545117" />
+      <trkpt lat="50.8415790" lon="4.9550642" />
+      <trkpt lat="50.8412377" lon="4.9557415" />
+      <trkpt lat="50.8410226" lon="4.9561277" />
+      <trkpt lat="50.8409388" lon="4.9562283" />
+      <trkpt lat="50.8405204" lon="4.9565877" />
+      <trkpt lat="50.8396134" lon="4.9573723" />
+      <trkpt lat="50.8395719" lon="4.9574447" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 40</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721707, highway=track, surface=grass, tracktype=grade5, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8379441" lon="4.9524544" />
+      <trkpt lat="50.8382372" lon="4.9525390" />
+      <trkpt lat="50.8385438" lon="4.9526333" />
+      <trkpt lat="50.8387352" lon="4.9526907" />
+      <trkpt lat="50.8388822" lon="4.9527414" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 40</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721708, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8388822" lon="4.9527414" />
+      <trkpt lat="50.8393303" lon="4.9529261" />
+      <trkpt lat="50.8398203" lon="4.9531444" />
+      <trkpt lat="50.8401018" lon="4.9533245" />
+      <trkpt lat="50.8405281" lon="4.9535830" />
+      <trkpt lat="50.8408072" lon="4.9537488" />
+      <trkpt lat="50.8412626" lon="4.9540209" />
+      <trkpt lat="50.8413951" lon="4.9541118" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 41</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721715, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8435173" lon="4.9595999" />
+      <trkpt lat="50.8435284" lon="4.9597714" />
+      <trkpt lat="50.8435486" lon="4.9601917" />
+      <trkpt lat="50.8435625" lon="4.9603260" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 41</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721716, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8418044" lon="4.9544220" />
+      <trkpt lat="50.8419080" lon="4.9546909" />
+      <trkpt lat="50.8421860" lon="4.9555088" />
+      <trkpt lat="50.8424155" lon="4.9561432" />
+      <trkpt lat="50.8427130" lon="4.9569544" />
+      <trkpt lat="50.8431720" lon="4.9581079" />
+      <trkpt lat="50.8432525" lon="4.9583167" />
+      <trkpt lat="50.8433355" lon="4.9585394" />
+      <trkpt lat="50.8433949" lon="4.9587554" />
+      <trkpt lat="50.8434520" lon="4.9590092" />
+      <trkpt lat="50.8434999" lon="4.9593843" />
+      <trkpt lat="50.8435173" lon="4.9595999" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 42</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721717, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8365310" lon="4.9469788" />
+      <trkpt lat="50.8382859" lon="4.9487419" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 485721719</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721719, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8502391" lon="4.9332726" />
+      <trkpt lat="50.8501870" lon="4.9331345" />
+      <trkpt lat="50.8501040" lon="4.9330138" />
+      <trkpt lat="50.8500676" lon="4.9329226" />
+      <trkpt lat="50.8500786" lon="4.9328515" />
+      <trkpt lat="50.8501269" lon="4.9327831" />
+      <trkpt lat="50.8504699" lon="4.9323935" />
+      <trkpt lat="50.8507490" lon="4.9320442" />
+      <trkpt lat="50.8508042" lon="4.9319596" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 485721720</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721720, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8502391" lon="4.9332726" />
+      <trkpt lat="50.8503985" lon="4.9331630" />
+      <trkpt lat="50.8505704" lon="4.9332207" />
+      <trkpt lat="50.8507261" lon="4.9332734" />
+      <trkpt lat="50.8510223" lon="4.9333011" />
+      <trkpt lat="50.8514020" lon="4.9333520" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 485721721</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485721721, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8477364" lon="4.9329583" />
+      <trkpt lat="50.8478336" lon="4.9331393" />
+      <trkpt lat="50.8479245" lon="4.9333472" />
+      <trkpt lat="50.8480561" lon="4.9337977" />
+      <trkpt lat="50.8481247" lon="4.9340842" />
+      <trkpt lat="50.8481936" lon="4.9343765" />
+      <trkpt lat="50.8482586" lon="4.9346935" />
+      <trkpt lat="50.8483128" lon="4.9349317" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 485729243</name>
+    <desc>gemeente=Glabbeek, osm_way_id=485729243, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8477364" lon="4.9329583" />
+      <trkpt lat="50.8471493" lon="4.9319084" />
+      <trkpt lat="50.8467290" lon="4.9311401" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 564026828</name>
+    <desc>gemeente=Glabbeek, osm_way_id=564026828, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8736340" lon="4.9504283" />
+      <trkpt lat="50.8731688" lon="4.9507956" />
+      <trkpt lat="50.8731317" lon="4.9508395" />
+      <trkpt lat="50.8731143" lon="4.9508876" />
+      <trkpt lat="50.8731049" lon="4.9509534" />
+      <trkpt lat="50.8731045" lon="4.9510178" />
+      <trkpt lat="50.8732346" lon="4.9514177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588867748</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588867748, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8755718" lon="4.9594742" />
+      <trkpt lat="50.8750573" lon="4.9595976" />
+      <trkpt lat="50.8742922" lon="4.9599892" />
+      <trkpt lat="50.8739944" lon="4.9597639" />
+      <trkpt lat="50.8739334" lon="4.9597532" />
+      <trkpt lat="50.8733142" lon="4.9609472" />
+      <trkpt lat="50.8732922" lon="4.9610041" />
+      <trkpt lat="50.8732661" lon="4.9610608" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588867768</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588867768, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8752553" lon="4.9570227" />
+      <trkpt lat="50.8748072" lon="4.9548975" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588868663</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588868663, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8660963" lon="4.9651819" />
+      <trkpt lat="50.8661233" lon="4.9661958" />
+      <trkpt lat="50.8648571" lon="4.9687654" />
+      <trkpt lat="50.8651038" lon="4.9692456" />
+      <trkpt lat="50.8656976" lon="4.9706275" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 48</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588868666, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8683765" lon="4.9702661" />
+      <trkpt lat="50.8682393" lon="4.9702004" />
+      <trkpt lat="50.8680957" lon="4.9700353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 40</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588868669, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8687319" lon="4.9617903" />
+      <trkpt lat="50.8689706" lon="4.9614926" />
+      <trkpt lat="50.8690899" lon="4.9613518" />
+      <trkpt lat="50.8692287" lon="4.9612123" />
+      <trkpt lat="50.8693997" lon="4.9610675" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588868670</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588868670, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8684729" lon="4.9639133" />
+      <trkpt lat="50.8684865" lon="4.9638408" />
+      <trkpt lat="50.8692347" lon="4.9629959" />
+      <trkpt lat="50.8696308" lon="4.9625185" />
+      <trkpt lat="50.8696917" lon="4.9624702" />
+      <trkpt lat="50.8700196" lon="4.9622616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588868888</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588868888, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8664297" lon="4.9633822" />
+      <trkpt lat="50.8661927" lon="4.9600321" />
+      <trkpt lat="50.8660489" lon="4.9579936" />
+      <trkpt lat="50.8660340" lon="4.9577194" />
+      <trkpt lat="50.8660343" lon="4.9577171" />
+      <trkpt lat="50.8660438" lon="4.9576358" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588869154</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588869154, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8616761" lon="4.9649513" />
+      <trkpt lat="50.8616879" lon="4.9647528" />
+      <trkpt lat="50.8620722" lon="4.9639079" />
+      <trkpt lat="50.8618860" lon="4.9628913" />
+      <trkpt lat="50.8617607" lon="4.9624997" />
+      <trkpt lat="50.8616591" lon="4.9622717" />
+      <trkpt lat="50.8615135" lon="4.9618721" />
+      <trkpt lat="50.8613273" lon="4.9612793" />
+      <trkpt lat="50.8612630" lon="4.9611935" />
+      <trkpt lat="50.8604452" lon="4.9604747" />
+      <trkpt lat="50.8600964" lon="4.9593767" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588869630</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588869630, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8760965" lon="4.9652503" />
+      <trkpt lat="50.8750742" lon="4.9661878" />
+      <trkpt lat="50.8750590" lon="4.9662521" />
+      <trkpt lat="50.8750843" lon="4.9663514" />
+      <trkpt lat="50.8750607" lon="4.9664050" />
+      <trkpt lat="50.8747442" lon="4.9665606" />
+      <trkpt lat="50.8746917" lon="4.9666706" />
+      <trkpt lat="50.8746866" lon="4.9667644" />
+      <trkpt lat="50.8746968" lon="4.9668878" />
+      <trkpt lat="50.8747509" lon="4.9671024" />
+      <trkpt lat="50.8749100" lon="4.9675316" />
+      <trkpt lat="50.8749083" lon="4.9676120" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 58</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588869631, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8762014" lon="4.9655373" />
+      <trkpt lat="50.8763977" lon="4.9651833" />
+      <trkpt lat="50.8767497" lon="4.9646991" />
+      <trkpt lat="50.8768228" lon="4.9646424" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588869632</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588869632, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8755066" lon="4.9640568" />
+      <trkpt lat="50.8757537" lon="4.9643612" />
+      <trkpt lat="50.8758519" lon="4.9645154" />
+      <trkpt lat="50.8759704" lon="4.9647823" />
+      <trkpt lat="50.8760965" lon="4.9652503" />
+      <trkpt lat="50.8761709" lon="4.9654770" />
+      <trkpt lat="50.8762014" lon="4.9655373" />
+      <trkpt lat="50.8764739" lon="4.9661207" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 42</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588869677, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8749083" lon="4.9676120" />
+      <trkpt lat="50.8764739" lon="4.9661207" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 588877182</name>
+    <desc>gemeente=Glabbeek, osm_way_id=588877182, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8747218" lon="4.9213045" />
+      <trkpt lat="50.8749963" lon="4.9207377" />
+      <trkpt lat="50.8750200" lon="4.9205232" />
+      <trkpt lat="50.8749016" lon="4.9197775" />
+      <trkpt lat="50.8756452" lon="4.9178849" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fit-o-meter</name>
+    <desc>gemeente=Glabbeek, osm_way_id=608446967, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8788414" lon="4.9341051" />
+      <trkpt lat="50.8789858" lon="4.9339091" />
+      <trkpt lat="50.8795185" lon="4.9331859" />
+      <trkpt lat="50.8797496" lon="4.9329555" />
+      <trkpt lat="50.8799935" lon="4.9328584" />
+      <trkpt lat="50.8800876" lon="4.9327873" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 627778713</name>
+    <desc>gemeente=Glabbeek, osm_way_id=627778713, highway=track, surface=dirt, tracktype=grade5, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8807844" lon="4.9071416" />
+      <trkpt lat="50.8809570" lon="4.9077344" />
+      <trkpt lat="50.8810044" lon="4.9084452" />
+      <trkpt lat="50.8810704" lon="4.9089709" />
+      <trkpt lat="50.8811677" lon="4.9093772" />
+      <trkpt lat="50.8803056" lon="4.9112030" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 778060103</name>
+    <desc>gemeente=Glabbeek, osm_way_id=778060103, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8548275" lon="4.9742577" />
+      <trkpt lat="50.8549970" lon="4.9745508" />
+      <trkpt lat="50.8554057" lon="4.9752141" />
+      <trkpt lat="50.8558401" lon="4.9759600" />
+      <trkpt lat="50.8589515" lon="4.9813913" />
+      <trkpt lat="50.8590078" lon="4.9814200" />
+      <trkpt lat="50.8592669" lon="4.9810955" />
+      <trkpt lat="50.8596241" lon="4.9804759" />
+      <trkpt lat="50.8598831" lon="4.9795747" />
+      <trkpt lat="50.8599864" lon="4.9794352" />
+      <trkpt lat="50.8602167" lon="4.9793628" />
+      <trkpt lat="50.8604080" lon="4.9794003" />
+      <trkpt lat="50.8605079" lon="4.9793923" />
+      <trkpt lat="50.8605502" lon="4.9793306" />
+      <trkpt lat="50.8605434" lon="4.9792474" />
+      <trkpt lat="50.8604926" lon="4.9791831" />
+      <trkpt lat="50.8604063" lon="4.9791482" />
+      <trkpt lat="50.8603166" lon="4.9790812" />
+      <trkpt lat="50.8602217" lon="4.9788666" />
+      <trkpt lat="50.8601845" lon="4.9786171" />
+      <trkpt lat="50.8601913" lon="4.9784374" />
+      <trkpt lat="50.8602505" lon="4.9783167" />
+      <trkpt lat="50.8604960" lon="4.9781558" />
+      <trkpt lat="50.8605856" lon="4.9780226" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 58</name>
+    <desc>gemeente=Glabbeek, osm_way_id=804976334, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8794831" lon="4.9816373" />
+      <trkpt lat="50.8797788" lon="4.9813996" />
+      <trkpt lat="50.8800140" lon="4.9812177" />
+      <trkpt lat="50.8804999" lon="4.9808412" />
+      <trkpt lat="50.8809505" lon="4.9805241" />
+      <trkpt lat="50.8813142" lon="4.9802710" />
+      <trkpt lat="50.8817307" lon="4.9799729" />
+      <trkpt lat="50.8821183" lon="4.9797052" />
+      <trkpt lat="50.8824223" lon="4.9795063" />
+      <trkpt lat="50.8829646" lon="4.9791325" />
+      <trkpt lat="50.8834745" lon="4.9787588" />
+      <trkpt lat="50.8838017" lon="4.9785149" />
+      <trkpt lat="50.8839943" lon="4.9783558" />
+      <trkpt lat="50.8841777" lon="4.9781688" />
+      <trkpt lat="50.8844225" lon="4.9779092" />
+      <trkpt lat="50.8846607" lon="4.9776156" />
+      <trkpt lat="50.8849619" lon="4.9772225" />
+      <trkpt lat="50.8853284" lon="4.9768412" />
+      <trkpt lat="50.8856645" lon="4.9765154" />
+      <trkpt lat="50.8859434" lon="4.9762632" />
+      <trkpt lat="50.8861131" lon="4.9761093" />
+      <trkpt lat="50.8862760" lon="4.9759877" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 28</name>
+    <desc>gemeente=Glabbeek, osm_way_id=896254119, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8489991" lon="4.9400187" />
+      <trkpt lat="50.8492020" lon="4.9398488" />
+      <trkpt lat="50.8502491" lon="4.9391624" />
+      <trkpt lat="50.8505433" lon="4.9389549" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 896254120</name>
+    <desc>gemeente=Glabbeek, osm_way_id=896254120, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8484002" lon="4.9411666" />
+      <trkpt lat="50.8488543" lon="4.9403477" />
+      <trkpt lat="50.8489530" lon="4.9401001" />
+      <trkpt lat="50.8489991" lon="4.9400187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 896265238</name>
+    <desc>gemeente=Glabbeek, osm_way_id=896265238, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8514020" lon="4.9333520" />
+      <trkpt lat="50.8515000" lon="4.9333454" />
+      <trkpt lat="50.8515943" lon="4.9333329" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 934550766</name>
+    <desc>gemeente=Glabbeek, osm_way_id=934550766, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8694361" lon="4.9776596" />
+      <trkpt lat="50.8694336" lon="4.9774517" />
+      <trkpt lat="50.8692550" lon="4.9772277" />
+      <trkpt lat="50.8691974" lon="4.9771178" />
+      <trkpt lat="50.8692973" lon="4.9770480" />
+      <trkpt lat="50.8694124" lon="4.9769327" />
+      <trkpt lat="50.8694406" lon="4.9767202" />
+      <trkpt lat="50.8692552" lon="4.9762105" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Baakstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=934991406, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8496666" lon="4.9921572" />
+      <trkpt lat="50.8496390" lon="4.9919075" />
+      <trkpt lat="50.8494358" lon="4.9905208" />
+      <trkpt lat="50.8493697" lon="4.9903062" />
+      <trkpt lat="50.8491327" lon="4.9896464" />
+      <trkpt lat="50.8491005" lon="4.9895096" />
+      <trkpt lat="50.8490480" lon="4.9892467" />
+      <trkpt lat="50.8490361" lon="4.9891260" />
+      <trkpt lat="50.8490564" lon="4.9885815" />
+      <trkpt lat="50.8490395" lon="4.9879110" />
+      <trkpt lat="50.8490463" lon="4.9878359" />
+      <trkpt lat="50.8490954" lon="4.9877769" />
+      <trkpt lat="50.8492749" lon="4.9876830" />
+      <trkpt lat="50.8496898" lon="4.9874899" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 934991407</name>
+    <desc>gemeente=Glabbeek, osm_way_id=934991407, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8496610" lon="4.9871412" />
+      <trkpt lat="50.8496898" lon="4.9874899" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 934991408</name>
+    <desc>gemeente=Glabbeek, osm_way_id=934991408, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8509548" lon="4.9882302" />
+      <trkpt lat="50.8507177" lon="4.9884635" />
+      <trkpt lat="50.8506550" lon="4.9884662" />
+      <trkpt lat="50.8506008" lon="4.9884233" />
+      <trkpt lat="50.8505399" lon="4.9883509" />
+      <trkpt lat="50.8504738" lon="4.9882436" />
+      <trkpt lat="50.8503892" lon="4.9881470" />
+      <trkpt lat="50.8503367" lon="4.9880719" />
+      <trkpt lat="50.8501792" lon="4.9879083" />
+      <trkpt lat="50.8500911" lon="4.9877930" />
+      <trkpt lat="50.8500115" lon="4.9877098" />
+      <trkpt lat="50.8499370" lon="4.9876428" />
+      <trkpt lat="50.8498151" lon="4.9875596" />
+      <trkpt lat="50.8496898" lon="4.9874899" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 972594765</name>
+    <desc>gemeente=Glabbeek, osm_way_id=972594765, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8743085" lon="4.9480474" />
+      <trkpt lat="50.8743537" lon="4.9480395" />
+      <trkpt lat="50.8744492" lon="4.9480497" />
+      <trkpt lat="50.8745025" lon="4.9480609" />
+      <trkpt lat="50.8745166" lon="4.9480761" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1117426004</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1117426004, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8703104" lon="4.9795344" />
+      <trkpt lat="50.8703536" lon="4.9796287" />
+      <trkpt lat="50.8706247" lon="4.9799650" />
+      <trkpt lat="50.8707720" lon="4.9801891" />
+      <trkpt lat="50.8708811" lon="4.9803713" />
+      <trkpt lat="50.8709400" lon="4.9805067" />
+      <trkpt lat="50.8709636" lon="4.9806141" />
+      <trkpt lat="50.8713968" lon="4.9813707" />
+      <trkpt lat="50.8721310" lon="4.9826333" />
+      <trkpt lat="50.8723045" lon="4.9829491" />
+      <trkpt lat="50.8723723" lon="4.9831172" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 81</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1117426138, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8761231" lon="4.9776160" />
+      <trkpt lat="50.8759712" lon="4.9777723" />
+      <trkpt lat="50.8753118" lon="4.9784097" />
+      <trkpt lat="50.8751915" lon="4.9785409" />
+      <trkpt lat="50.8750495" lon="4.9787252" />
+      <trkpt lat="50.8749542" lon="4.9788605" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1117426752</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1117426752, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8669693" lon="4.9742675" />
+      <trkpt lat="50.8671069" lon="4.9743068" />
+      <trkpt lat="50.8671695" lon="4.9744141" />
+      <trkpt lat="50.8675187" lon="4.9745563" />
+      <trkpt lat="50.8677230" lon="4.9746367" />
+      <trkpt lat="50.8678568" lon="4.9746206" />
+      <trkpt lat="50.8679787" lon="4.9745563" />
+      <trkpt lat="50.8680430" lon="4.9745133" />
+      <trkpt lat="50.8681073" lon="4.9745777" />
+      <trkpt lat="50.8681401" lon="4.9746773" />
+      <trkpt lat="50.8682563" lon="4.9750310" />
+      <trkpt lat="50.8684251" lon="4.9753332" />
+      <trkpt lat="50.8690284" lon="4.9759700" />
+      <trkpt lat="50.8691855" lon="4.9761601" />
+      <trkpt lat="50.8692552" lon="4.9762105" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 47</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1117432284, highway=track, surface=gravel, tracktype=grade3, access=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8527192" lon="4.9738666" />
+      <trkpt lat="50.8527600" lon="4.9738806" />
+      <trkpt lat="50.8528723" lon="4.9738856" />
+      <trkpt lat="50.8530110" lon="4.9738873" />
+      <trkpt lat="50.8531373" lon="4.9739065" />
+      <trkpt lat="50.8537490" lon="4.9740557" />
+      <trkpt lat="50.8546986" lon="4.9742413" />
+      <trkpt lat="50.8548275" lon="4.9742577" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kasseiweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1117845978, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8739107" lon="4.9663036" />
+      <trkpt lat="50.8739472" lon="4.9666146" />
+      <trkpt lat="50.8740986" lon="4.9682518" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1139294074</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1139294074, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8730047" lon="4.9193928" />
+      <trkpt lat="50.8714047" lon="4.9226019" />
+      <trkpt lat="50.8713988" lon="4.9226207" />
+      <trkpt lat="50.8714148" lon="4.9226958" />
+      <trkpt lat="50.8719384" lon="4.9233722" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 44</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1139295808, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8388150" lon="4.9427667" />
+      <trkpt lat="50.8387523" lon="4.9427801" />
+      <trkpt lat="50.8381917" lon="4.9427077" />
+      <trkpt lat="50.8379478" lon="4.9426970" />
+      <trkpt lat="50.8377513" lon="4.9427372" />
+      <trkpt lat="50.8376160" lon="4.9428265" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1184430340</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1184430340, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8738272" lon="4.9551552" />
+      <trkpt lat="50.8737536" lon="4.9548447" />
+      <trkpt lat="50.8736842" lon="4.9545845" />
+      <trkpt lat="50.8736305" lon="4.9543726" />
+      <trkpt lat="50.8736220" lon="4.9543110" />
+      <trkpt lat="50.8736313" lon="4.9542305" />
+      <trkpt lat="50.8736630" lon="4.9541554" />
+      <trkpt lat="50.8737130" lon="4.9541125" />
+      <trkpt lat="50.8741361" lon="4.9539354" />
+      <trkpt lat="50.8741831" lon="4.9539341" />
+      <trkpt lat="50.8742212" lon="4.9539770" />
+      <trkpt lat="50.8742394" lon="4.9540307" />
+      <trkpt lat="50.8744395" lon="4.9551147" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1184436792</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1184436792, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8736107" lon="4.9530653" />
+      <trkpt lat="50.8735640" lon="4.9530684" />
+      <trkpt lat="50.8735056" lon="4.9529849" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1184594725</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1184594725, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8789858" lon="4.9339091" />
+      <trkpt lat="50.8789378" lon="4.9336856" />
+      <trkpt lat="50.8789496" lon="4.9334708" />
+      <trkpt lat="50.8790580" lon="4.9331366" />
+      <trkpt lat="50.8793608" lon="4.9325783" />
+      <trkpt lat="50.8795905" lon="4.9322310" />
+      <trkpt lat="50.8797260" lon="4.9321171" />
+      <trkpt lat="50.8798969" lon="4.9321301" />
+      <trkpt lat="50.8800006" lon="4.9323131" />
+      <trkpt lat="50.8800866" lon="4.9326492" />
+      <trkpt lat="50.8800876" lon="4.9327873" />
+      <trkpt lat="50.8800889" lon="4.9329573" />
+      <trkpt lat="50.8799640" lon="4.9331908" />
+      <trkpt lat="50.8795257" lon="4.9339153" />
+      <trkpt lat="50.8793290" lon="4.9341225" />
+      <trkpt lat="50.8791629" lon="4.9341692" />
+      <trkpt lat="50.8790309" lon="4.9340478" />
+      <trkpt lat="50.8789858" lon="4.9339091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1184594726</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1184594726, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8833656" lon="4.9363123" />
+      <trkpt lat="50.8830922" lon="4.9356638" />
+      <trkpt lat="50.8827975" lon="4.9350510" />
+      <trkpt lat="50.8826449" lon="4.9346746" />
+      <trkpt lat="50.8820725" lon="4.9351730" />
+      <trkpt lat="50.8813750" lon="4.9332590" />
+      <trkpt lat="50.8811029" lon="4.9334924" />
+      <trkpt lat="50.8808024" lon="4.9327044" />
+      <trkpt lat="50.8808566" lon="4.9325494" />
+      <trkpt lat="50.8810004" lon="4.9323925" />
+      <trkpt lat="50.8802958" lon="4.9307979" />
+      <trkpt lat="50.8798868" lon="4.9295882" />
+      <trkpt lat="50.8797329" lon="4.9300070" />
+      <trkpt lat="50.8794686" lon="4.9303569" />
+      <trkpt lat="50.8790815" lon="4.9308275" />
+      <trkpt lat="50.8788265" lon="4.9310246" />
+      <trkpt lat="50.8786446" lon="4.9312193" />
+      <trkpt lat="50.8783804" lon="4.9313843" />
+      <trkpt lat="50.8782591" lon="4.9315470" />
+      <trkpt lat="50.8778597" lon="4.9321321" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Finse piste</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1184594735, highway=path, surface=woodchips</desc>
+    <trkseg>
+      <trkpt lat="50.8764449" lon="4.9308708" />
+      <trkpt lat="50.8764170" lon="4.9308269" />
+      <trkpt lat="50.8761605" lon="4.9296992" />
+      <trkpt lat="50.8769866" lon="4.9294125" />
+      <trkpt lat="50.8772418" lon="4.9302647" />
+      <trkpt lat="50.8772153" lon="4.9304354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Finse piste</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1184594736, highway=path, surface=woodchips</desc>
+    <trkseg>
+      <trkpt lat="50.8774677" lon="4.9308089" />
+      <trkpt lat="50.8774349" lon="4.9309120" />
+      <trkpt lat="50.8771860" lon="4.9315102" />
+      <trkpt lat="50.8771430" lon="4.9316227" />
+      <trkpt lat="50.8765031" lon="4.9309954" />
+      <trkpt lat="50.8764760" lon="4.9309330" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1184594737</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1184594737, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8764760" lon="4.9309330" />
+      <trkpt lat="50.8764449" lon="4.9308708" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1191692960</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1191692960, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8470818" lon="4.9546173" />
+      <trkpt lat="50.8466849" lon="4.9559269" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1192831832</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1192831832, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.8431422" lon="4.9466670" />
+      <trkpt lat="50.8430519" lon="4.9467277" />
+      <trkpt lat="50.8424426" lon="4.9464410" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Berkendreef</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1193705990, highway=unclassified, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.8383415" lon="4.9453343" />
+      <trkpt lat="50.8383740" lon="4.9453447" />
+      <trkpt lat="50.8384513" lon="4.9454121" />
+      <trkpt lat="50.8385156" lon="4.9454751" />
+      <trkpt lat="50.8385463" lon="4.9455217" />
+      <trkpt lat="50.8387727" lon="4.9459069" />
+      <trkpt lat="50.8390043" lon="4.9464045" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 74</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1193709234, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8396314" lon="4.9433126" />
+      <trkpt lat="50.8385289" lon="4.9448170" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1281304110</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1281304110, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8688013" lon="4.9389298" />
+      <trkpt lat="50.8688337" lon="4.9388102" />
+      <trkpt lat="50.8688826" lon="4.9387357" />
+      <trkpt lat="50.8689238" lon="4.9386861" />
+      <trkpt lat="50.8689581" lon="4.9386675" />
+      <trkpt lat="50.8690011" lon="4.9386644" />
+      <trkpt lat="50.8690433" lon="4.9386892" />
+      <trkpt lat="50.8692010" lon="4.9388040" />
+      <trkpt lat="50.8692294" lon="4.9388351" />
+      <trkpt lat="50.8692529" lon="4.9388723" />
+      <trkpt lat="50.8692764" lon="4.9389391" />
+      <trkpt lat="50.8692813" lon="4.9390027" />
+      <trkpt lat="50.8692793" lon="4.9390601" />
+      <trkpt lat="50.8692676" lon="4.9391315" />
+      <trkpt lat="50.8692519" lon="4.9391858" />
+      <trkpt lat="50.8689537" lon="4.9400483" />
+      <trkpt lat="50.8686240" lon="4.9410234" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 30</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1284206508, highway=track, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8740141" lon="4.9429484" />
+      <trkpt lat="50.8751664" lon="4.9439067" />
+      <trkpt lat="50.8763994" lon="4.9449272" />
+      <trkpt lat="50.8765365" lon="4.9450372" />
+      <trkpt lat="50.8766321" lon="4.9449997" />
+      <trkpt lat="50.8774183" lon="4.9442889" />
+      <trkpt lat="50.8777644" lon="4.9441239" />
+      <trkpt lat="50.8779141" lon="4.9439308" />
+      <trkpt lat="50.8780529" lon="4.9437658" />
+      <trkpt lat="50.8780631" lon="4.9436639" />
+      <trkpt lat="50.8780470" lon="4.9435996" />
+      <trkpt lat="50.8780368" lon="4.9435003" />
+      <trkpt lat="50.8777975" lon="4.9427664" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1284206728</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1284206728, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8669190" lon="4.9193563" />
+      <trkpt lat="50.8669816" lon="4.9196541" />
+      <trkpt lat="50.8669427" lon="4.9200511" />
+      <trkpt lat="50.8673286" lon="4.9207136" />
+      <trkpt lat="50.8674742" lon="4.9209577" />
+      <trkpt lat="50.8677044" lon="4.9214914" />
+      <trkpt lat="50.8681953" lon="4.9223256" />
+      <trkpt lat="50.8681073" lon="4.9225321" />
+      <trkpt lat="50.8680328" lon="4.9226609" />
+      <trkpt lat="50.8680057" lon="4.9227843" />
+      <trkpt lat="50.8680125" lon="4.9232188" />
+      <trkpt lat="50.8680464" lon="4.9234655" />
+      <trkpt lat="50.8677580" lon="4.9238353" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1284206834</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1284206834, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8754739" lon="4.9307197" />
+      <trkpt lat="50.8754787" lon="4.9307504" />
+      <trkpt lat="50.8755515" lon="4.9309623" />
+      <trkpt lat="50.8757427" lon="4.9311447" />
+      <trkpt lat="50.8759171" lon="4.9311179" />
+      <trkpt lat="50.8762200" lon="4.9308979" />
+      <trkpt lat="50.8764170" lon="4.9308269" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1301686701</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1301686701, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8732462" lon="4.9530985" />
+      <trkpt lat="50.8732510" lon="4.9529760" />
+      <trkpt lat="50.8732919" lon="4.9527901" />
+      <trkpt lat="50.8733042" lon="4.9526763" />
+      <trkpt lat="50.8733187" lon="4.9526511" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1301828204</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1301828204, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8701149" lon="4.9624452" />
+      <trkpt lat="50.8698931" lon="4.9626768" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1304880773</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1304880773, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8497256" lon="4.9828367" />
+      <trkpt lat="50.8497948" lon="4.9830079" />
+      <trkpt lat="50.8499709" lon="4.9830615" />
+      <trkpt lat="50.8506279" lon="4.9823642" />
+      <trkpt lat="50.8508752" lon="4.9826753" />
+      <trkpt lat="50.8508718" lon="4.9828631" />
+      <trkpt lat="50.8511326" lon="4.9833566" />
+      <trkpt lat="50.8519014" lon="4.9853253" />
+      <trkpt lat="50.8521689" lon="4.9861836" />
+      <trkpt lat="50.8530867" lon="4.9876106" />
+      <trkpt lat="50.8533610" lon="4.9879432" />
+      <trkpt lat="50.8534863" lon="4.9882114" />
+      <trkpt lat="50.8529715" lon="4.9890321" />
+      <trkpt lat="50.8528632" lon="4.9890751" />
+      <trkpt lat="50.8526193" lon="4.9891072" />
+      <trkpt lat="50.8524263" lon="4.9893111" />
+      <trkpt lat="50.8523078" lon="4.9892414" />
+      <trkpt lat="50.8521452" lon="4.9890536" />
+      <trkpt lat="50.8521283" lon="4.9887264" />
+      <trkpt lat="50.8518878" lon="4.9887103" />
+      <trkpt lat="50.8517117" lon="4.9884957" />
+      <trkpt lat="50.8515864" lon="4.9882382" />
+      <trkpt lat="50.8514272" lon="4.9878359" />
+      <trkpt lat="50.8509548" lon="4.9882302" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1304880976</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1304880976, highway=path, surface=unpaved, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8555206" lon="4.9875672" />
+      <trkpt lat="50.8552664" lon="4.9876562" />
+      <trkpt lat="50.8551893" lon="4.9876682" />
+      <trkpt lat="50.8551305" lon="4.9876736" />
+      <trkpt lat="50.8550907" lon="4.9876548" />
+      <trkpt lat="50.8550636" lon="4.9876314" />
+      <trkpt lat="50.8550285" lon="4.9875576" />
+      <trkpt lat="50.8549717" lon="4.9874282" />
+      <trkpt lat="50.8548477" lon="4.9872190" />
+      <trkpt lat="50.8547139" lon="4.9870366" />
+      <trkpt lat="50.8545802" lon="4.9868864" />
+      <trkpt lat="50.8544041" lon="4.9868220" />
+      <trkpt lat="50.8534863" lon="4.9882114" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1374807246</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1374807246, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.8703377" lon="4.9586017" />
+      <trkpt lat="50.8703755" lon="4.9587026" />
+      <trkpt lat="50.8703966" lon="4.9587519" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1374820625</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1374820625, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8753995" lon="4.9796115" />
+      <trkpt lat="50.8749542" lon="4.9788605" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 67</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1429361044, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8490442" lon="4.9636174" />
+      <trkpt lat="50.8490444" lon="4.9635603" />
+      <trkpt lat="50.8496427" lon="4.9619993" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 38</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1429363318, highway=track, surface=compacted, tracktype=grade1, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8646223" lon="4.9611233" />
+      <trkpt lat="50.8645767" lon="4.9611759" />
+      <trkpt lat="50.8639331" lon="4.9613109" />
+      <trkpt lat="50.8635060" lon="4.9613714" />
+      <trkpt lat="50.8634013" lon="4.9614000" />
+      <trkpt lat="50.8632895" lon="4.9614505" />
+      <trkpt lat="50.8632328" lon="4.9614836" />
+      <trkpt lat="50.8632117" lon="4.9615073" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 42</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1429365632, highway=track, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8749083" lon="4.9676120" />
+      <trkpt lat="50.8741135" lon="4.9683467" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1429366558</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1429366558, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8751141" lon="4.9812127" />
+      <trkpt lat="50.8750911" lon="4.9811894" />
+      <trkpt lat="50.8751385" lon="4.9810781" />
+      <trkpt lat="50.8751929" lon="4.9809063" />
+      <trkpt lat="50.8751946" lon="4.9807502" />
+      <trkpt lat="50.8749833" lon="4.9803101" />
+      <trkpt lat="50.8753995" lon="4.9796115" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 47</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1429367258, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8712641" lon="4.9742737" />
+      <trkpt lat="50.8718109" lon="4.9738347" />
+      <trkpt lat="50.8725160" lon="4.9732022" />
+      <trkpt lat="50.8727325" lon="4.9730194" />
+      <trkpt lat="50.8729555" lon="4.9728935" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1430215950</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1430215950, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8843046" lon="4.9212969" />
+      <trkpt lat="50.8841651" lon="4.9213393" />
+      <trkpt lat="50.8840890" lon="4.9213907" />
+      <trkpt lat="50.8839494" lon="4.9214905" />
+      <trkpt lat="50.8838540" lon="4.9215538" />
+      <trkpt lat="50.8837600" lon="4.9215375" />
+      <trkpt lat="50.8835176" lon="4.9214712" />
+      <trkpt lat="50.8832469" lon="4.9213848" />
+      <trkpt lat="50.8829180" lon="4.9212887" />
+      <trkpt lat="50.8826149" lon="4.9212075" />
+      <trkpt lat="50.8825722" lon="4.9211954" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 43</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1430295132, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.8791419" lon="4.9196886" />
+      <trkpt lat="50.8791829" lon="4.9196924" />
+      <trkpt lat="50.8792098" lon="4.9196950" />
+      <trkpt lat="50.8792609" lon="4.9196473" />
+      <trkpt lat="50.8792678" lon="4.9196531" />
+      <trkpt lat="50.8793914" lon="4.9198655" />
+      <trkpt lat="50.8803045" lon="4.9202870" />
+      <trkpt lat="50.8803206" lon="4.9196656" />
+      <trkpt lat="50.8811755" lon="4.9199330" />
+      <trkpt lat="50.8820887" lon="4.9202441" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441928688</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441928688, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8431720" lon="4.9581079" />
+      <trkpt lat="50.8430595" lon="4.9582458" />
+      <trkpt lat="50.8427149" lon="4.9588144" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441928689</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441928689, highway=track, surface=cobblestone, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.8435625" lon="4.9603260" />
+      <trkpt lat="50.8435719" lon="4.9604083" />
+      <trkpt lat="50.8435944" lon="4.9605064" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 67</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441928691, highway=unclassified, surface=concrete</desc>
+    <trkseg>
+      <trkpt lat="50.8473934" lon="4.9670554" />
+      <trkpt lat="50.8473219" lon="4.9672057" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 67</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441928692, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8496427" lon="4.9619993" />
+      <trkpt lat="50.8496585" lon="4.9619351" />
+      <trkpt lat="50.8497284" lon="4.9618018" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kaalveldstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981284, highway=track, surface=cobblestone, tracktype=grade1, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8643958" lon="4.9602547" />
+      <trkpt lat="50.8644035" lon="4.9603486" />
+      <trkpt lat="50.8644273" lon="4.9605421" />
+      <trkpt lat="50.8644600" lon="4.9606775" />
+      <trkpt lat="50.8645758" lon="4.9609758" />
+      <trkpt lat="50.8646223" lon="4.9611233" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441981285</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981285, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8652854" lon="4.9718283" />
+      <trkpt lat="50.8655133" lon="4.9721884" />
+      <trkpt lat="50.8655870" lon="4.9724073" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441981286</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981286, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8669693" lon="4.9742675" />
+      <trkpt lat="50.8670510" lon="4.9745187" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441981287</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981287, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8671695" lon="4.9744141" />
+      <trkpt lat="50.8672778" lon="4.9746689" />
+      <trkpt lat="50.8673625" lon="4.9748245" />
+      <trkpt lat="50.8674674" lon="4.9752000" />
+      <trkpt lat="50.8675453" lon="4.9754038" />
+      <trkpt lat="50.8676418" lon="4.9756131" />
+      <trkpt lat="50.8678449" lon="4.9758705" />
+      <trkpt lat="50.8679296" lon="4.9759564" />
+      <trkpt lat="50.8681902" lon="4.9761522" />
+      <trkpt lat="50.8683054" lon="4.9762541" />
+      <trkpt lat="50.8683714" lon="4.9763507" />
+      <trkpt lat="50.8684374" lon="4.9765089" />
+      <trkpt lat="50.8685051" lon="4.9767342" />
+      <trkpt lat="50.8686287" lon="4.9770346" />
+      <trkpt lat="50.8687319" lon="4.9771553" />
+      <trkpt lat="50.8688420" lon="4.9772063" />
+      <trkpt lat="50.8690705" lon="4.9771768" />
+      <trkpt lat="50.8691974" lon="4.9771178" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441981288</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981288, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8701668" lon="4.9791368" />
+      <trkpt lat="50.8694956" lon="4.9779088" />
+      <trkpt lat="50.8694361" lon="4.9776596" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441981289</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981289, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8701668" lon="4.9791368" />
+      <trkpt lat="50.8702062" lon="4.9792411" />
+      <trkpt lat="50.8703104" lon="4.9795344" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441981290</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981290, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8723723" lon="4.9831172" />
+      <trkpt lat="50.8724761" lon="4.9831460" />
+      <trkpt lat="50.8728746" lon="4.9836988" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1441981291</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981291, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8728746" lon="4.9836988" />
+      <trkpt lat="50.8737485" lon="4.9832013" />
+      <trkpt lat="50.8738075" lon="4.9831359" />
+      <trkpt lat="50.8738369" lon="4.9829911" />
+      <trkpt lat="50.8738094" lon="4.9828699" />
+      <trkpt lat="50.8737536" lon="4.9827191" />
+      <trkpt lat="50.8736944" lon="4.9825689" />
+      <trkpt lat="50.8736334" lon="4.9824201" />
+      <trkpt lat="50.8734337" lon="4.9820727" />
+      <trkpt lat="50.8733203" lon="4.9818541" />
+      <trkpt lat="50.8731985" lon="4.9816288" />
+      <trkpt lat="50.8731450" lon="4.9815262" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 45</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981292, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8762870" lon="4.9773820" />
+      <trkpt lat="50.8761231" lon="4.9776160" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kasseiweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441981293, highway=unclassified, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8723820" lon="4.9603729" />
+      <trkpt lat="50.8724186" lon="4.9604720" />
+      <trkpt lat="50.8724206" lon="4.9605107" />
+      <trkpt lat="50.8724093" lon="4.9605926" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vlaasstraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1441991671, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8426882" lon="4.9525621" />
+      <trkpt lat="50.8426571" lon="4.9525383" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 94</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1458338523, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8521323" lon="4.9472322" />
+      <trkpt lat="50.8512572" lon="4.9475286" />
+      <trkpt lat="50.8512047" lon="4.9475554" />
+      <trkpt lat="50.8511402" lon="4.9476215" />
+      <trkpt lat="50.8505424" lon="4.9484047" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 49</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1458338529, highway=unclassified, surface=concrete</desc>
+    <trkseg>
+      <trkpt lat="50.8505370" lon="4.9762778" />
+      <trkpt lat="50.8504988" lon="4.9763153" />
+      <trkpt lat="50.8504463" lon="4.9764616" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1458338530</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1458338530, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8528264" lon="4.9795628" />
+      <trkpt lat="50.8523399" lon="4.9800266" />
+      <trkpt lat="50.8520851" lon="4.9802949" />
+      <trkpt lat="50.8519141" lon="4.9804732" />
+      <trkpt lat="50.8518844" lon="4.9805135" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1458338535</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1458338535, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8551430" lon="4.9846462" />
+      <trkpt lat="50.8552549" lon="4.9846561" />
+      <trkpt lat="50.8553734" lon="4.9846360" />
+      <trkpt lat="50.8555089" lon="4.9845716" />
+      <trkpt lat="50.8559559" lon="4.9842726" />
+      <trkpt lat="50.8563953" lon="4.9838971" />
+      <trkpt lat="50.8566010" lon="4.9836771" />
+      <trkpt lat="50.8567365" lon="4.9834813" />
+      <trkpt lat="50.8567416" lon="4.9834518" />
+      <trkpt lat="50.8567178" lon="4.9833754" />
+      <trkpt lat="50.8566857" lon="4.9833110" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1460301706</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1460301706, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8782362" lon="4.9786225" />
+      <trkpt lat="50.8788534" lon="4.9779707" />
+      <trkpt lat="50.8791056" lon="4.9776649" />
+      <trkpt lat="50.8792833" lon="4.9774866" />
+      <trkpt lat="50.8805314" lon="4.9763104" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koestraat</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1462644368, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8393017" lon="4.9303688" />
+      <trkpt lat="50.8396373" lon="4.9303930" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lindeboomweg</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1462644370, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8312324" lon="4.9353192" />
+      <trkpt lat="50.8311704" lon="4.9352644" />
+      <trkpt lat="50.8303397" lon="4.9338354" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1568328476</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1568328476, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8696735" lon="4.9840011" />
+      <trkpt lat="50.8697179" lon="4.9839006" />
+      <trkpt lat="50.8703806" lon="4.9827823" />
+      <trkpt lat="50.8709621" lon="4.9832404" />
+      <trkpt lat="50.8716587" lon="4.9839918" />
+      <trkpt lat="50.8718834" lon="4.9842411" />
+      <trkpt lat="50.8731802" lon="4.9864345" />
+      <trkpt lat="50.8734420" lon="4.9868624" />
+      <trkpt lat="50.8735213" lon="4.9869561" />
+      <trkpt lat="50.8736000" lon="4.9870111" />
+      <trkpt lat="50.8741603" lon="4.9872729" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734901</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734901, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8731450" lon="4.9815262" />
+      <trkpt lat="50.8730719" lon="4.9816561" />
+      <trkpt lat="50.8728620" lon="4.9818841" />
+      <trkpt lat="50.8727774" lon="4.9819002" />
+      <trkpt lat="50.8726962" lon="4.9818841" />
+      <trkpt lat="50.8726454" lon="4.9819350" />
+      <trkpt lat="50.8726200" lon="4.9820477" />
+      <trkpt lat="50.8725861" lon="4.9821576" />
+      <trkpt lat="50.8721310" lon="4.9826333" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734902</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734902, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8817131" lon="4.9724112" />
+      <trkpt lat="50.8817422" lon="4.9724896" />
+      <trkpt lat="50.8818048" lon="4.9726063" />
+      <trkpt lat="50.8826239" lon="4.9737328" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734903</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734903, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.8854405" lon="4.9734190" />
+      <trkpt lat="50.8850505" lon="4.9716528" />
+      <trkpt lat="50.8849743" lon="4.9713604" />
+      <trkpt lat="50.8848609" lon="4.9708468" />
+      <trkpt lat="50.8848373" lon="4.9706496" />
+      <trkpt lat="50.8847467" lon="4.9692334" />
+      <trkpt lat="50.8847379" lon="4.9691255" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734904</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734904, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8862760" lon="4.9759877" />
+      <trkpt lat="50.8862358" lon="4.9758598" />
+      <trkpt lat="50.8856030" lon="4.9739568" />
+      <trkpt lat="50.8854913" lon="4.9736001" />
+      <trkpt lat="50.8854405" lon="4.9734190" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734906</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734906, highway=path, surface=wood</desc>
+    <trkseg>
+      <trkpt lat="50.8751639" lon="4.9812323" />
+      <trkpt lat="50.8751141" lon="4.9812127" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734907</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734907, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8755291" lon="4.9817486" />
+      <trkpt lat="50.8754860" lon="4.9815345" />
+      <trkpt lat="50.8754007" lon="4.9813757" />
+      <trkpt lat="50.8753393" lon="4.9812504" />
+      <trkpt lat="50.8751639" lon="4.9812323" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734910</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734910, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8775126" lon="4.9752320" />
+      <trkpt lat="50.8778871" lon="4.9753274" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734914</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734914, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.8744901" lon="4.9713752" />
+      <trkpt lat="50.8748336" lon="4.9708783" />
+      <trkpt lat="50.8752439" lon="4.9704766" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734915</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734915, highway=path, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.8736264" lon="4.9723150" />
+      <trkpt lat="50.8736792" lon="4.9722586" />
+      <trkpt lat="50.8738353" lon="4.9720866" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734925</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734925, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8892001" lon="4.9548372" />
+      <trkpt lat="50.8891385" lon="4.9546100" />
+      <trkpt lat="50.8890835" lon="4.9543230" />
+      <trkpt lat="50.8890548" lon="4.9540897" />
+      <trkpt lat="50.8890531" lon="4.9539368" />
+      <trkpt lat="50.8890336" lon="4.9536780" />
+      <trkpt lat="50.8890032" lon="4.9533212" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734926</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734926, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8892001" lon="4.9548372" />
+      <trkpt lat="50.8892400" lon="4.9547696" />
+      <trkpt lat="50.8897045" lon="4.9544464" />
+      <trkpt lat="50.8902468" lon="4.9541379" />
+      <trkpt lat="50.8904862" lon="4.9540494" />
+      <trkpt lat="50.8905166" lon="4.9540749" />
+      <trkpt lat="50.8906173" lon="4.9551505" />
+      <trkpt lat="50.8906351" lon="4.9551974" />
+      <trkpt lat="50.8906655" lon="4.9552055" />
+      <trkpt lat="50.8916587" lon="4.9551129" />
+      <trkpt lat="50.8917287" lon="4.9551188" />
+      <trkpt lat="50.8918287" lon="4.9551532" />
+      <trkpt lat="50.8929674" lon="4.9552672" />
+      <trkpt lat="50.8930722" lon="4.9553208" />
+      <trkpt lat="50.8932584" lon="4.9553449" />
+      <trkpt lat="50.8941914" lon="4.9553919" />
+      <trkpt lat="50.8942498" lon="4.9553785" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734927</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734927, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8917346" lon="4.9516124" />
+      <trkpt lat="50.8917298" lon="4.9516597" />
+      <trkpt lat="50.8917301" lon="4.9520809" />
+      <trkpt lat="50.8917482" lon="4.9526863" />
+      <trkpt lat="50.8917833" lon="4.9537908" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734931</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734931, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.8893135" lon="4.9581311" />
+      <trkpt lat="50.8894410" lon="4.9577026" />
+      <trkpt lat="50.8894558" lon="4.9576073" />
+      <trkpt lat="50.8893994" lon="4.9570138" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 46</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734932, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.8873710" lon="4.9559812" />
+      <trkpt lat="50.8881624" lon="4.9554753" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1576734938</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1576734938, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.8770461" lon="4.9538227" />
+      <trkpt lat="50.8769018" lon="4.9521194" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1579479380</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1579479380, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.8352824" lon="4.9511566" />
+      <trkpt lat="50.8355252" lon="4.9513413" />
+      <trkpt lat="50.8360201" lon="4.9516395" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 40</name>
+    <desc>gemeente=Glabbeek, osm_way_id=1579479381, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8413951" lon="4.9541118" />
+      <trkpt lat="50.8415239" lon="4.9542112" />
+    </trkseg>
+  </trk>
+</gpx>

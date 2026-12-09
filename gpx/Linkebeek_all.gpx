@@ -1,0 +1,1344 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx version="1.1" creator="overpass_to_gpx.py" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>Schavei</name>
+    <desc>gemeente=Linkebeek, osm_way_id=16430764, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7655930" lon="4.3448862" />
+      <trkpt lat="50.7656376" lon="4.3449283" />
+      <trkpt lat="50.7657900" lon="4.3450273" />
+      <trkpt lat="50.7661314" lon="4.3452926" />
+      <trkpt lat="50.7661732" lon="4.3453245" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 23093943</name>
+    <desc>gemeente=Linkebeek, osm_way_id=23093943, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7704307" lon="4.3276628" />
+      <trkpt lat="50.7704258" lon="4.3274208" />
+      <trkpt lat="50.7704211" lon="4.3262496" />
+      <trkpt lat="50.7704072" lon="4.3261419" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleindalstraat - Rue Kleindal</name>
+    <desc>gemeente=Linkebeek, osm_way_id=23114150, highway=track, surface=mud, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7724183" lon="4.3493116" />
+      <trkpt lat="50.7726174" lon="4.3496552" />
+      <trkpt lat="50.7731969" lon="4.3505811" />
+      <trkpt lat="50.7732979" lon="4.3507237" />
+      <trkpt lat="50.7734483" lon="4.3508899" />
+      <trkpt lat="50.7735121" lon="4.3509845" />
+      <trkpt lat="50.7735482" lon="4.3510780" />
+      <trkpt lat="50.7735636" lon="4.3511917" />
+      <trkpt lat="50.7735601" lon="4.3513088" />
+      <trkpt lat="50.7735288" lon="4.3514472" />
+      <trkpt lat="50.7734626" lon="4.3516291" />
+      <trkpt lat="50.7732305" lon="4.3521730" />
+      <trkpt lat="50.7731810" lon="4.3523081" />
+      <trkpt lat="50.7731593" lon="4.3524043" />
+      <trkpt lat="50.7731462" lon="4.3525076" />
+      <trkpt lat="50.7731400" lon="4.3526165" />
+      <trkpt lat="50.7731406" lon="4.3526950" />
+      <trkpt lat="50.7731568" lon="4.3529078" />
+      <trkpt lat="50.7733194" lon="4.3544757" />
+      <trkpt lat="50.7733222" lon="4.3545947" />
+      <trkpt lat="50.7733055" lon="4.3547092" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Commandant Romain Marissaldreef</name>
+    <desc>gemeente=Linkebeek, osm_way_id=23114176, highway=residential, surface=cobblestone</desc>
+    <trkseg>
+      <trkpt lat="50.7712012" lon="4.3445384" />
+      <trkpt lat="50.7712563" lon="4.3444919" />
+      <trkpt lat="50.7712903" lon="4.3444194" />
+      <trkpt lat="50.7713101" lon="4.3443650" />
+      <trkpt lat="50.7713633" lon="4.3442712" />
+      <trkpt lat="50.7714208" lon="4.3441977" />
+      <trkpt lat="50.7714826" lon="4.3441432" />
+      <trkpt lat="50.7715469" lon="4.3441035" />
+      <trkpt lat="50.7716033" lon="4.3440834" />
+      <trkpt lat="50.7716590" lon="4.3440823" />
+      <trkpt lat="50.7716984" lon="4.3440873" />
+      <trkpt lat="50.7717336" lon="4.3440961" />
+      <trkpt lat="50.7717702" lon="4.3441173" />
+      <trkpt lat="50.7718266" lon="4.3441644" />
+      <trkpt lat="50.7719530" lon="4.3443135" />
+      <trkpt lat="50.7720182" lon="4.3443885" />
+      <trkpt lat="50.7722168" lon="4.3445885" />
+      <trkpt lat="50.7723603" lon="4.3447343" />
+      <trkpt lat="50.7724833" lon="4.3448594" />
+      <trkpt lat="50.7725737" lon="4.3449662" />
+      <trkpt lat="50.7726467" lon="4.3450364" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 23114180</name>
+    <desc>gemeente=Linkebeek, osm_way_id=23114180, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7732979" lon="4.3507237" />
+      <trkpt lat="50.7734255" lon="4.3506930" />
+      <trkpt lat="50.7735279" lon="4.3506501" />
+      <trkpt lat="50.7736227" lon="4.3505989" />
+      <trkpt lat="50.7737152" lon="4.3505079" />
+      <trkpt lat="50.7737926" lon="4.3504160" />
+      <trkpt lat="50.7742130" lon="4.3498255" />
+      <trkpt lat="50.7745057" lon="4.3495686" />
+      <trkpt lat="50.7745332" lon="4.3495445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Elsgatveld</name>
+    <desc>gemeente=Linkebeek, osm_way_id=31031088, highway=track, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7633823" lon="4.3614850" />
+      <trkpt lat="50.7633798" lon="4.3631195" />
+      <trkpt lat="50.7633936" lon="4.3632651" />
+      <trkpt lat="50.7634412" lon="4.3634892" />
+      <trkpt lat="50.7635807" lon="4.3638012" />
+      <trkpt lat="50.7637058" lon="4.3640360" />
+      <trkpt lat="50.7637334" lon="4.3641272" />
+      <trkpt lat="50.7637428" lon="4.3642430" />
+      <trkpt lat="50.7637168" lon="4.3648258" />
+      <trkpt lat="50.7637270" lon="4.3649593" />
+      <trkpt lat="50.7637687" lon="4.3651211" />
+      <trkpt lat="50.7638072" lon="4.3652231" />
+      <trkpt lat="50.7639146" lon="4.3654282" />
+      <trkpt lat="50.7641730" lon="4.3659062" />
+      <trkpt lat="50.7643012" lon="4.3661266" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kautergat</name>
+    <desc>gemeente=Linkebeek, osm_way_id=37523617, highway=path, surface=dirt, mtb:scale=0, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.7718863" lon="4.3576002" />
+      <trkpt lat="50.7713640" lon="4.3585685" />
+      <trkpt lat="50.7706754" lon="4.3597891" />
+      <trkpt lat="50.7702745" lon="4.3605395" />
+      <trkpt lat="50.7702164" lon="4.3606470" />
+      <trkpt lat="50.7700774" lon="4.3608890" />
+      <trkpt lat="50.7698378" lon="4.3612849" />
+      <trkpt lat="50.7697630" lon="4.3614052" />
+      <trkpt lat="50.7694949" lon="4.3617817" />
+      <trkpt lat="50.7692937" lon="4.3620197" />
+      <trkpt lat="50.7691052" lon="4.3622464" />
+      <trkpt lat="50.7688752" lon="4.3624732" />
+      <trkpt lat="50.7686746" lon="4.3626959" />
+      <trkpt lat="50.7685540" lon="4.3628864" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boesdaal</name>
+    <desc>gemeente=Linkebeek, osm_way_id=39172456, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.7602733" lon="4.3557008" />
+      <trkpt lat="50.7602855" lon="4.3554999" />
+      <trkpt lat="50.7603470" lon="4.3551680" />
+      <trkpt lat="50.7603940" lon="4.3550231" />
+      <trkpt lat="50.7604676" lon="4.3548817" />
+      <trkpt lat="50.7624119" lon="4.3529363" />
+      <trkpt lat="50.7627303" lon="4.3525876" />
+      <trkpt lat="50.7628916" lon="4.3524336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39443245</name>
+    <desc>gemeente=Linkebeek, osm_way_id=39443245, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7625930" lon="4.3678690" />
+      <trkpt lat="50.7626645" lon="4.3678471" />
+      <trkpt lat="50.7632249" lon="4.3672686" />
+      <trkpt lat="50.7633085" lon="4.3671931" />
+      <trkpt lat="50.7634386" lon="4.3670728" />
+      <trkpt lat="50.7637640" lon="4.3667371" />
+      <trkpt lat="50.7638997" lon="4.3665921" />
+      <trkpt lat="50.7640164" lon="4.3664633" />
+      <trkpt lat="50.7643012" lon="4.3661266" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 26</name>
+    <desc>gemeente=Linkebeek, osm_way_id=39443819, highway=footway, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7645152" lon="4.3543786" />
+      <trkpt lat="50.7644820" lon="4.3543599" />
+      <trkpt lat="50.7628916" lon="4.3524336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 26</name>
+    <desc>gemeente=Linkebeek, osm_way_id=39443820, highway=path, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7628916" lon="4.3524336" />
+      <trkpt lat="50.7628672" lon="4.3523824" />
+      <trkpt lat="50.7623198" lon="4.3516832" />
+      <trkpt lat="50.7617412" lon="4.3509352" />
+      <trkpt lat="50.7610815" lon="4.3500533" />
+      <trkpt lat="50.7610602" lon="4.3500248" />
+      <trkpt lat="50.7609771" lon="4.3499228" />
+      <trkpt lat="50.7607742" lon="4.3496738" />
+      <trkpt lat="50.7597281" lon="4.3484281" />
+      <trkpt lat="50.7596940" lon="4.3483385" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bospad</name>
+    <desc>gemeente=Linkebeek, osm_way_id=39443822, highway=footway, surface=dirt, bicycle=no, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7601456" lon="4.3474935" />
+      <trkpt lat="50.7601127" lon="4.3474220" />
+      <trkpt lat="50.7600921" lon="4.3473082" />
+      <trkpt lat="50.7601009" lon="4.3471069" />
+      <trkpt lat="50.7601817" lon="4.3464664" />
+      <trkpt lat="50.7602456" lon="4.3459602" />
+      <trkpt lat="50.7603993" lon="4.3455316" />
+      <trkpt lat="50.7604690" lon="4.3454680" />
+      <trkpt lat="50.7604976" lon="4.3453225" />
+      <trkpt lat="50.7605518" lon="4.3451917" />
+      <trkpt lat="50.7606837" lon="4.3447916" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39443824</name>
+    <desc>gemeente=Linkebeek, osm_way_id=39443824, highway=path, surface=grass, tracktype=grade2, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7601120" lon="4.3475617" />
+      <trkpt lat="50.7597006" lon="4.3482578" />
+      <trkpt lat="50.7596940" lon="4.3483385" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Chemin du Moulin Rose - Roze Molenweg</name>
+    <desc>gemeente=Linkebeek, osm_way_id=39464203, highway=track, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7734630" lon="4.3405523" />
+      <trkpt lat="50.7736035" lon="4.3405691" />
+      <trkpt lat="50.7737212" lon="4.3406544" />
+      <trkpt lat="50.7738550" lon="4.3408090" />
+      <trkpt lat="50.7742680" lon="4.3413805" />
+      <trkpt lat="50.7743837" lon="4.3415237" />
+      <trkpt lat="50.7744055" lon="4.3415373" />
+      <trkpt lat="50.7744247" lon="4.3415456" />
+      <trkpt lat="50.7746333" lon="4.3416193" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 39464292</name>
+    <desc>gemeente=Linkebeek, osm_way_id=39464292, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7734536" lon="4.3436846" />
+      <trkpt lat="50.7737890" lon="4.3431998" />
+      <trkpt lat="50.7743545" lon="4.3422044" />
+      <trkpt lat="50.7744226" lon="4.3420941" />
+      <trkpt lat="50.7744294" lon="4.3420770" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 75045433</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75045433, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7636161" lon="4.3423412" />
+      <trkpt lat="50.7636511" lon="4.3422992" />
+      <trkpt lat="50.7637984" lon="4.3421223" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 31</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75045434, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7642220" lon="4.3432166" />
+      <trkpt lat="50.7641047" lon="4.3430683" />
+      <trkpt lat="50.7640390" lon="4.3429851" />
+      <trkpt lat="50.7638614" lon="4.3427168" />
+      <trkpt lat="50.7636161" lon="4.3423412" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 75045435</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75045435, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7624738" lon="4.3393957" />
+      <trkpt lat="50.7622244" lon="4.3396027" />
+      <trkpt lat="50.7621586" lon="4.3396369" />
+      <trkpt lat="50.7613131" lon="4.3402369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 75045437</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75045437, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7632233" lon="4.3382531" />
+      <trkpt lat="50.7632202" lon="4.3384635" />
+      <trkpt lat="50.7632406" lon="4.3385497" />
+      <trkpt lat="50.7632390" lon="4.3386224" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 75045438</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75045438, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7635840" lon="4.3381860" />
+      <trkpt lat="50.7634114" lon="4.3380947" />
+      <trkpt lat="50.7633678" lon="4.3380699" />
+      <trkpt lat="50.7633062" lon="4.3381138" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 75045441</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75045441, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7640163" lon="4.3418685" />
+      <trkpt lat="50.7640467" lon="4.3418327" />
+      <trkpt lat="50.7641086" lon="4.3417601" />
+      <trkpt lat="50.7641792" lon="4.3417596" />
+      <trkpt lat="50.7642443" lon="4.3417121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 32</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75136463, highway=path, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7635633" lon="4.3412933" />
+      <trkpt lat="50.7638424" lon="4.3407352" />
+      <trkpt lat="50.7642085" lon="4.3398262" />
+      <trkpt lat="50.7642023" lon="4.3397096" />
+      <trkpt lat="50.7649494" lon="4.3378697" />
+      <trkpt lat="50.7649680" lon="4.3378211" />
+      <trkpt lat="50.7649848" lon="4.3377957" />
+      <trkpt lat="50.7650887" lon="4.3376393" />
+      <trkpt lat="50.7657362" lon="4.3370755" />
+      <trkpt lat="50.7660509" lon="4.3368235" />
+      <trkpt lat="50.7663232" lon="4.3366317" />
+      <trkpt lat="50.7665852" lon="4.3367431" />
+      <trkpt lat="50.7667087" lon="4.3367384" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 75136465</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75136465, highway=path, surface=compacted, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7635633" lon="4.3412933" />
+      <trkpt lat="50.7633283" lon="4.3408596" />
+      <trkpt lat="50.7631225" lon="4.3405376" />
+      <trkpt lat="50.7628392" lon="4.3400239" />
+      <trkpt lat="50.7626356" lon="4.3396789" />
+      <trkpt lat="50.7624738" lon="4.3393957" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Esselaar</name>
+    <desc>gemeente=Linkebeek, osm_way_id=75227895, highway=footway, foot=yes, access=no</desc>
+    <trkseg>
+      <trkpt lat="50.7650097" lon="4.3511693" />
+      <trkpt lat="50.7650572" lon="4.3511767" />
+      <trkpt lat="50.7650870" lon="4.3511979" />
+      <trkpt lat="50.7655405" lon="4.3518335" />
+      <trkpt lat="50.7655905" lon="4.3518332" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 82215615</name>
+    <desc>gemeente=Linkebeek, osm_way_id=82215615, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7712993" lon="4.3547119" />
+      <trkpt lat="50.7713571" lon="4.3537519" />
+      <trkpt lat="50.7713769" lon="4.3536478" />
+      <trkpt lat="50.7715401" lon="4.3533330" />
+      <trkpt lat="50.7729910" lon="4.3508896" />
+      <trkpt lat="50.7730958" lon="4.3507447" />
+      <trkpt lat="50.7731598" lon="4.3506465" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wijnbrondal - Vallée des Artistes</name>
+    <desc>gemeente=Linkebeek, osm_way_id=119039093, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7707423" lon="4.3374610" />
+      <trkpt lat="50.7707345" lon="4.3375293" />
+      <trkpt lat="50.7707131" lon="4.3376413" />
+      <trkpt lat="50.7706767" lon="4.3377531" />
+      <trkpt lat="50.7705016" lon="4.3380200" />
+      <trkpt lat="50.7703175" lon="4.3382994" />
+      <trkpt lat="50.7702227" lon="4.3384518" />
+      <trkpt lat="50.7701062" lon="4.3386355" />
+      <trkpt lat="50.7699541" lon="4.3388924" />
+      <trkpt lat="50.7698561" lon="4.3390224" />
+      <trkpt lat="50.7694899" lon="4.3394227" />
+      <trkpt lat="50.7690386" lon="4.3399967" />
+      <trkpt lat="50.7690104" lon="4.3400414" />
+      <trkpt lat="50.7689267" lon="4.3401737" />
+      <trkpt lat="50.7687861" lon="4.3403459" />
+      <trkpt lat="50.7684585" lon="4.3407531" />
+      <trkpt lat="50.7684178" lon="4.3408336" />
+      <trkpt lat="50.7682549" lon="4.3410213" />
+      <trkpt lat="50.7681074" lon="4.3410794" />
+      <trkpt lat="50.7678868" lon="4.3412211" />
+      <trkpt lat="50.7677995" lon="4.3412405" />
+      <trkpt lat="50.7677010" lon="4.3412587" />
+      <trkpt lat="50.7676069" lon="4.3413539" />
+      <trkpt lat="50.7674571" lon="4.3414947" />
+      <trkpt lat="50.7673456" lon="4.3416094" />
+      <trkpt lat="50.7672769" lon="4.3416919" />
+      <trkpt lat="50.7671522" lon="4.3419869" />
+      <trkpt lat="50.7670798" lon="4.3421367" />
+      <trkpt lat="50.7670134" lon="4.3422786" />
+      <trkpt lat="50.7668584" lon="4.3425746" />
+      <trkpt lat="50.7667455" lon="4.3427634" />
+      <trkpt lat="50.7666314" lon="4.3429947" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bospad - Sentier du Bois</name>
+    <desc>gemeente=Linkebeek, osm_way_id=119039809, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7636161" lon="4.3423412" />
+      <trkpt lat="50.7635580" lon="4.3423659" />
+      <trkpt lat="50.7634335" lon="4.3424697" />
+      <trkpt lat="50.7632198" lon="4.3425690" />
+      <trkpt lat="50.7630467" lon="4.3426575" />
+      <trkpt lat="50.7629144" lon="4.3427739" />
+      <trkpt lat="50.7627410" lon="4.3428957" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 119043150</name>
+    <desc>gemeente=Linkebeek, osm_way_id=119043150, highway=footway, surface=dirt, tracktype=grade3, bicycle=no, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7606837" lon="4.3447916" />
+      <trkpt lat="50.7608275" lon="4.3446691" />
+      <trkpt lat="50.7609487" lon="4.3446025" />
+      <trkpt lat="50.7610231" lon="4.3444988" />
+      <trkpt lat="50.7610373" lon="4.3443322" />
+      <trkpt lat="50.7610192" lon="4.3441827" />
+      <trkpt lat="50.7609834" lon="4.3439637" />
+      <trkpt lat="50.7609744" lon="4.3437805" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Rodestraat - Rue de Rhode</name>
+    <desc>gemeente=Linkebeek, osm_way_id=129212013, highway=track, surface=fine_gravel, tracktype=grade2, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7601120" lon="4.3475617" />
+      <trkpt lat="50.7603927" lon="4.3476831" />
+      <trkpt lat="50.7608994" lon="4.3479341" />
+      <trkpt lat="50.7609929" lon="4.3479804" />
+      <trkpt lat="50.7611609" lon="4.3480482" />
+      <trkpt lat="50.7612209" lon="4.3480706" />
+      <trkpt lat="50.7616777" lon="4.3481706" />
+      <trkpt lat="50.7621251" lon="4.3483064" />
+      <trkpt lat="50.7622066" lon="4.3483308" />
+      <trkpt lat="50.7622951" lon="4.3483478" />
+      <trkpt lat="50.7624243" lon="4.3483573" />
+      <trkpt lat="50.7627015" lon="4.3483626" />
+      <trkpt lat="50.7628924" lon="4.3483695" />
+      <trkpt lat="50.7631316" lon="4.3483671" />
+      <trkpt lat="50.7632752" lon="4.3483612" />
+      <trkpt lat="50.7634055" lon="4.3483489" />
+      <trkpt lat="50.7636379" lon="4.3483383" />
+      <trkpt lat="50.7637056" lon="4.3483374" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Elsgatveld</name>
+    <desc>gemeente=Linkebeek, osm_way_id=143863547, highway=track, surface=dirt, tracktype=grade4, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.7643012" lon="4.3661266" />
+      <trkpt lat="50.7643606" lon="4.3661613" />
+      <trkpt lat="50.7644280" lon="4.3661936" />
+      <trkpt lat="50.7644997" lon="4.3662140" />
+      <trkpt lat="50.7648746" lon="4.3662708" />
+      <trkpt lat="50.7653521" lon="4.3662953" />
+      <trkpt lat="50.7654677" lon="4.3663071" />
+      <trkpt lat="50.7658271" lon="4.3663056" />
+      <trkpt lat="50.7659076" lon="4.3663229" />
+      <trkpt lat="50.7659779" lon="4.3663715" />
+      <trkpt lat="50.7662960" lon="4.3666894" />
+      <trkpt lat="50.7663366" lon="4.3667092" />
+      <trkpt lat="50.7663888" lon="4.3667032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Scheeweg</name>
+    <desc>gemeente=Linkebeek, osm_way_id=178602204, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7671245" lon="4.3404359" />
+      <trkpt lat="50.7671825" lon="4.3405182" />
+      <trkpt lat="50.7673190" lon="4.3407221" />
+      <trkpt lat="50.7676982" lon="4.3405085" />
+      <trkpt lat="50.7679858" lon="4.3399369" />
+      <trkpt lat="50.7681565" lon="4.3396830" />
+      <trkpt lat="50.7682729" lon="4.3395108" />
+      <trkpt lat="50.7683750" lon="4.3393299" />
+      <trkpt lat="50.7685139" lon="4.3390934" />
+      <trkpt lat="50.7686625" lon="4.3388405" />
+      <trkpt lat="50.7686990" lon="4.3387922" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Scheeweg</name>
+    <desc>gemeente=Linkebeek, osm_way_id=178602316, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7686990" lon="4.3387922" />
+      <trkpt lat="50.7689103" lon="4.3389518" />
+      <trkpt lat="50.7689587" lon="4.3389717" />
+      <trkpt lat="50.7690062" lon="4.3389744" />
+      <trkpt lat="50.7691196" lon="4.3388785" />
+      <trkpt lat="50.7691875" lon="4.3388044" />
+      <trkpt lat="50.7693683" lon="4.3385361" />
+      <trkpt lat="50.7694706" lon="4.3383894" />
+      <trkpt lat="50.7696873" lon="4.3381081" />
+      <trkpt lat="50.7699399" lon="4.3377587" />
+      <trkpt lat="50.7700067" lon="4.3376598" />
+      <trkpt lat="50.7700665" lon="4.3375204" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Koekoekpad - Sentier du Coucou</name>
+    <desc>gemeente=Linkebeek, osm_way_id=188775016, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7691117" lon="4.3282162" />
+      <trkpt lat="50.7692187" lon="4.3284728" />
+      <trkpt lat="50.7692648" lon="4.3286428" />
+      <trkpt lat="50.7693933" lon="4.3290635" />
+      <trkpt lat="50.7696225" lon="4.3295047" />
+      <trkpt lat="50.7697324" lon="4.3297207" />
+      <trkpt lat="50.7697893" lon="4.3297910" />
+      <trkpt lat="50.7698434" lon="4.3298415" />
+      <trkpt lat="50.7699444" lon="4.3299836" />
+      <trkpt lat="50.7700187" lon="4.3300733" />
+      <trkpt lat="50.7701073" lon="4.3302951" />
+      <trkpt lat="50.7702226" lon="4.3304014" />
+      <trkpt lat="50.7702546" lon="4.3304493" />
+      <trkpt lat="50.7703058" lon="4.3306233" />
+      <trkpt lat="50.7703372" lon="4.3307271" />
+      <trkpt lat="50.7704003" lon="4.3308012" />
+      <trkpt lat="50.7704748" lon="4.3308473" />
+      <trkpt lat="50.7706019" lon="4.3309326" />
+      <trkpt lat="50.7707211" lon="4.3309661" />
+      <trkpt lat="50.7710080" lon="4.3310940" />
+      <trkpt lat="50.7710475" lon="4.3311238" />
+      <trkpt lat="50.7711574" lon="4.3312568" />
+      <trkpt lat="50.7712623" lon="4.3314841" />
+      <trkpt lat="50.7713056" lon="4.3315742" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 188775020</name>
+    <desc>gemeente=Linkebeek, osm_way_id=188775020, highway=footway, surface=dirt, tracktype=grade3, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7609744" lon="4.3437805" />
+      <trkpt lat="50.7609623" lon="4.3436250" />
+      <trkpt lat="50.7609433" lon="4.3433716" />
+      <trkpt lat="50.7609069" lon="4.3431478" />
+      <trkpt lat="50.7608812" lon="4.3429938" />
+      <trkpt lat="50.7608484" lon="4.3427201" />
+      <trkpt lat="50.7608113" lon="4.3425452" />
+      <trkpt lat="50.7607761" lon="4.3422164" />
+      <trkpt lat="50.7607279" lon="4.3419660" />
+      <trkpt lat="50.7606668" lon="4.3416007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 216856371</name>
+    <desc>gemeente=Linkebeek, osm_way_id=216856371, highway=path, mtb:scale=0, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7727871" lon="4.3461884" />
+      <trkpt lat="50.7725583" lon="4.3466448" />
+      <trkpt lat="50.7725130" lon="4.3466610" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 216856373</name>
+    <desc>gemeente=Linkebeek, osm_way_id=216856373, highway=path, mtb:scale=0, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7724183" lon="4.3493116" />
+      <trkpt lat="50.7728228" lon="4.3484748" />
+      <trkpt lat="50.7728376" lon="4.3484103" />
+      <trkpt lat="50.7728485" lon="4.3482404" />
+      <trkpt lat="50.7728441" lon="4.3479354" />
+      <trkpt lat="50.7727871" lon="4.3461884" />
+      <trkpt lat="50.7731202" lon="4.3454594" />
+      <trkpt lat="50.7731395" lon="4.3454202" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bankveld</name>
+    <desc>gemeente=Linkebeek, osm_way_id=217137101, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7694055" lon="4.3468127" />
+      <trkpt lat="50.7693224" lon="4.3468127" />
+      <trkpt lat="50.7690978" lon="4.3468584" />
+      <trkpt lat="50.7686228" lon="4.3468745" />
+      <trkpt lat="50.7683755" lon="4.3468517" />
+      <trkpt lat="50.7682058" lon="4.3468195" />
+      <trkpt lat="50.7680689" lon="4.3466872" />
+      <trkpt lat="50.7678604" lon="4.3464931" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 217138363</name>
+    <desc>gemeente=Linkebeek, osm_way_id=217138363, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7699778" lon="4.3447418" />
+      <trkpt lat="50.7699906" lon="4.3448579" />
+      <trkpt lat="50.7700518" lon="4.3452591" />
+      <trkpt lat="50.7700816" lon="4.3455442" />
+      <trkpt lat="50.7701146" lon="4.3460459" />
+      <trkpt lat="50.7700934" lon="4.3461335" />
+      <trkpt lat="50.7701029" lon="4.3463380" />
+      <trkpt lat="50.7701122" lon="4.3466734" />
+      <trkpt lat="50.7701214" lon="4.3468358" />
+      <trkpt lat="50.7701558" lon="4.3469077" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 241565588</name>
+    <desc>gemeente=Linkebeek, osm_way_id=241565588, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7665356" lon="4.3665639" />
+      <trkpt lat="50.7666863" lon="4.3667323" />
+      <trkpt lat="50.7670745" lon="4.3671307" />
+      <trkpt lat="50.7671447" lon="4.3672264" />
+      <trkpt lat="50.7671551" lon="4.3672402" />
+      <trkpt lat="50.7671619" lon="4.3672599" />
+      <trkpt lat="50.7671650" lon="4.3672813" />
+      <trkpt lat="50.7671713" lon="4.3673875" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bambos</name>
+    <desc>gemeente=Linkebeek, osm_way_id=268425300, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7640572" lon="4.3441645" />
+      <trkpt lat="50.7641068" lon="4.3442852" />
+      <trkpt lat="50.7642738" lon="4.3445215" />
+      <trkpt lat="50.7644039" lon="4.3447795" />
+      <trkpt lat="50.7644219" lon="4.3448001" />
+      <trkpt lat="50.7645705" lon="4.3449708" />
+      <trkpt lat="50.7648103" lon="4.3452435" />
+      <trkpt lat="50.7650106" lon="4.3454523" />
+      <trkpt lat="50.7650972" lon="4.3455359" />
+      <trkpt lat="50.7652364" lon="4.3457108" />
+      <trkpt lat="50.7654091" lon="4.3459500" />
+      <trkpt lat="50.7655394" lon="4.3461349" />
+      <trkpt lat="50.7656828" lon="4.3463322" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerkveldweg - Chemin Kerkveld</name>
+    <desc>gemeente=Linkebeek, osm_way_id=404790039, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7705851" lon="4.3419911" />
+      <trkpt lat="50.7705181" lon="4.3416636" />
+      <trkpt lat="50.7702506" lon="4.3404556" />
+      <trkpt lat="50.7700914" lon="4.3396044" />
+      <trkpt lat="50.7699541" lon="4.3388924" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 405165713</name>
+    <desc>gemeente=Linkebeek, osm_way_id=405165713, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7711456" lon="4.3447531" />
+      <trkpt lat="50.7718272" lon="4.3456059" />
+      <trkpt lat="50.7718449" lon="4.3456955" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 422613559</name>
+    <desc>gemeente=Linkebeek, osm_way_id=422613559, highway=footway, surface=dirt, tracktype=grade3, bicycle=no, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.7606668" lon="4.3416007" />
+      <trkpt lat="50.7606717" lon="4.3414692" />
+      <trkpt lat="50.7606967" lon="4.3412912" />
+      <trkpt lat="50.7607498" lon="4.3410915" />
+      <trkpt lat="50.7608149" lon="4.3408970" />
+      <trkpt lat="50.7609310" lon="4.3405867" />
+      <trkpt lat="50.7610231" lon="4.3404608" />
+      <trkpt lat="50.7611454" lon="4.3403520" />
+      <trkpt lat="50.7613131" lon="4.3402369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trap van de Honderdjarige - Escalier de la Centenaire</name>
+    <desc>gemeente=Linkebeek, osm_way_id=438266972, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7718904" lon="4.3347860" />
+      <trkpt lat="50.7718920" lon="4.3347570" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trap der Honderdjarige - Escalier de la Centenaire</name>
+    <desc>gemeente=Linkebeek, osm_way_id=438266975, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7718679" lon="4.3357608" />
+      <trkpt lat="50.7718536" lon="4.3356438" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Trap van de Honderdjarige - Escalier de la Centenaire</name>
+    <desc>gemeente=Linkebeek, osm_way_id=438266986, highway=footway</desc>
+    <trkseg>
+      <trkpt lat="50.7718427" lon="4.3355573" />
+      <trkpt lat="50.7718422" lon="4.3355142" />
+      <trkpt lat="50.7718420" lon="4.3355035" />
+      <trkpt lat="50.7718416" lon="4.3354519" />
+      <trkpt lat="50.7718394" lon="4.3352278" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kautergat</name>
+    <desc>gemeente=Linkebeek, osm_way_id=476082407, highway=path, surface=dirt, tracktype=grade5, mtb:scale=0, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.7685540" lon="4.3628864" />
+      <trkpt lat="50.7679227" lon="4.3641233" />
+      <trkpt lat="50.7676253" lon="4.3647172" />
+      <trkpt lat="50.7674457" lon="4.3651054" />
+      <trkpt lat="50.7673188" lon="4.3652999" />
+      <trkpt lat="50.7669080" lon="4.3659215" />
+      <trkpt lat="50.7666783" lon="4.3663224" />
+      <trkpt lat="50.7665356" lon="4.3665639" />
+      <trkpt lat="50.7664469" lon="4.3666580" />
+      <trkpt lat="50.7663888" lon="4.3667032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 476089797</name>
+    <desc>gemeente=Linkebeek, osm_way_id=476089797, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7615863" lon="4.3430657" />
+      <trkpt lat="50.7616358" lon="4.3421057" />
+      <trkpt lat="50.7616657" lon="4.3414843" />
+      <trkpt lat="50.7617130" lon="4.3412907" />
+      <trkpt lat="50.7618407" lon="4.3409091" />
+      <trkpt lat="50.7618972" lon="4.3407561" />
+      <trkpt lat="50.7619324" lon="4.3406420" />
+      <trkpt lat="50.7619698" lon="4.3404870" />
+      <trkpt lat="50.7619981" lon="4.3403270" />
+      <trkpt lat="50.7620247" lon="4.3402458" />
+      <trkpt lat="50.7620691" lon="4.3400220" />
+      <trkpt lat="50.7621192" lon="4.3398206" />
+      <trkpt lat="50.7621475" lon="4.3397441" />
+      <trkpt lat="50.7621586" lon="4.3396369" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 513507071</name>
+    <desc>gemeente=Linkebeek, osm_way_id=513507071, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7679278" lon="4.3334207" />
+      <trkpt lat="50.7679497" lon="4.3333839" />
+      <trkpt lat="50.7680127" lon="4.3332921" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552841049</name>
+    <desc>gemeente=Linkebeek, osm_way_id=552841049, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7615380" lon="4.3451906" />
+      <trkpt lat="50.7619690" lon="4.3467236" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552841050</name>
+    <desc>gemeente=Linkebeek, osm_way_id=552841050, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7622795" lon="4.3465546" />
+      <trkpt lat="50.7625560" lon="4.3463212" />
+      <trkpt lat="50.7622235" lon="4.3448406" />
+      <trkpt lat="50.7615380" lon="4.3451906" />
+      <trkpt lat="50.7614081" lon="4.3450047" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552841052</name>
+    <desc>gemeente=Linkebeek, osm_way_id=552841052, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.7603969" lon="4.3469758" />
+      <trkpt lat="50.7611580" lon="4.3474209" />
+      <trkpt lat="50.7619690" lon="4.3467236" />
+      <trkpt lat="50.7621624" lon="4.3465894" />
+      <trkpt lat="50.7622795" lon="4.3465546" />
+      <trkpt lat="50.7624712" lon="4.3466860" />
+      <trkpt lat="50.7629530" lon="4.3471903" />
+      <trkpt lat="50.7635332" lon="4.3474638" />
+      <trkpt lat="50.7635078" lon="4.3474987" />
+      <trkpt lat="50.7635468" lon="4.3476248" />
+      <trkpt lat="50.7636876" lon="4.3479493" />
+      <trkpt lat="50.7637708" lon="4.3481585" />
+      <trkpt lat="50.7637733" lon="4.3483365" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552841053</name>
+    <desc>gemeente=Linkebeek, osm_way_id=552841053, highway=path, surface=grass, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7622386" lon="4.3386064" />
+      <trkpt lat="50.7624738" lon="4.3393957" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 552841054</name>
+    <desc>gemeente=Linkebeek, osm_way_id=552841054, highway=path, surface=dirt, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7616358" lon="4.3421057" />
+      <trkpt lat="50.7618353" lon="4.3415303" />
+      <trkpt lat="50.7623931" lon="4.3412840" />
+      <trkpt lat="50.7629700" lon="4.3408978" />
+      <trkpt lat="50.7633283" lon="4.3408596" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oplinkebeekpad</name>
+    <desc>gemeente=Linkebeek, osm_way_id=559771977, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7732436" lon="4.3408982" />
+      <trkpt lat="50.7732284" lon="4.3409934" />
+      <trkpt lat="50.7730265" lon="4.3413474" />
+      <trkpt lat="50.7730087" lon="4.3414078" />
+      <trkpt lat="50.7730410" lon="4.3415907" />
+      <trkpt lat="50.7730659" lon="4.3418661" />
+      <trkpt lat="50.7730831" lon="4.3420258" />
+      <trkpt lat="50.7731071" lon="4.3421761" />
+      <trkpt lat="50.7731188" lon="4.3422373" />
+      <trkpt lat="50.7731335" lon="4.3423156" />
+      <trkpt lat="50.7731557" lon="4.3424243" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 582185855</name>
+    <desc>gemeente=Linkebeek, osm_way_id=582185855, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7744294" lon="4.3420770" />
+      <trkpt lat="50.7744667" lon="4.3420465" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598305003</name>
+    <desc>gemeente=Linkebeek, osm_way_id=598305003, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7735686" lon="4.3355540" />
+      <trkpt lat="50.7734746" lon="4.3355831" />
+      <trkpt lat="50.7734688" lon="4.3355761" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598305004</name>
+    <desc>gemeente=Linkebeek, osm_way_id=598305004, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7736883" lon="4.3355669" />
+      <trkpt lat="50.7736809" lon="4.3355090" />
+      <trkpt lat="50.7736731" lon="4.3354502" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598305005</name>
+    <desc>gemeente=Linkebeek, osm_way_id=598305005, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7736578" lon="4.3352879" />
+      <trkpt lat="50.7736548" lon="4.3353036" />
+      <trkpt lat="50.7736503" lon="4.3353271" />
+      <trkpt lat="50.7736633" lon="4.3354151" />
+      <trkpt lat="50.7736731" lon="4.3354502" />
+      <trkpt lat="50.7735696" lon="4.3354988" />
+      <trkpt lat="50.7735686" lon="4.3355540" />
+      <trkpt lat="50.7735777" lon="4.3355921" />
+      <trkpt lat="50.7736015" lon="4.3356066" />
+      <trkpt lat="50.7736883" lon="4.3355669" />
+      <trkpt lat="50.7736967" lon="4.3356185" />
+      <trkpt lat="50.7736982" lon="4.3356275" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 598305012</name>
+    <desc>gemeente=Linkebeek, osm_way_id=598305012, highway=footway, surface=compacted, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7734545" lon="4.3359910" />
+      <trkpt lat="50.7734504" lon="4.3359813" />
+      <trkpt lat="50.7737060" lon="4.3356849" />
+      <trkpt lat="50.7736982" lon="4.3356275" />
+      <trkpt lat="50.7739275" lon="4.3353598" />
+      <trkpt lat="50.7739031" lon="4.3352617" />
+      <trkpt lat="50.7736578" lon="4.3352879" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 624026924</name>
+    <desc>gemeente=Linkebeek, osm_way_id=624026924, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.7745332" lon="4.3495445" />
+      <trkpt lat="50.7745617" lon="4.3495198" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 624133972</name>
+    <desc>gemeente=Linkebeek, osm_way_id=624133972, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.7667304" lon="4.3555346" />
+      <trkpt lat="50.7669491" lon="4.3552355" />
+      <trkpt lat="50.7672816" lon="4.3546857" />
+      <trkpt lat="50.7675669" lon="4.3542213" />
+      <trkpt lat="50.7676236" lon="4.3541467" />
+      <trkpt lat="50.7676682" lon="4.3541200" />
+      <trkpt lat="50.7677793" lon="4.3541265" />
+      <trkpt lat="50.7678920" lon="4.3541808" />
+      <trkpt lat="50.7680762" lon="4.3543097" />
+      <trkpt lat="50.7681626" lon="4.3542781" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Amandinepad</name>
+    <desc>gemeente=Linkebeek, osm_way_id=711627639, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7693373" lon="4.3382057" />
+      <trkpt lat="50.7691622" lon="4.3379477" />
+      <trkpt lat="50.7687572" lon="4.3373402" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 731773146</name>
+    <desc>gemeente=Linkebeek, osm_way_id=731773146, highway=footway, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7609487" lon="4.3446025" />
+      <trkpt lat="50.7611273" lon="4.3446720" />
+      <trkpt lat="50.7612308" lon="4.3448437" />
+      <trkpt lat="50.7614081" lon="4.3450047" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schaveistraat</name>
+    <desc>gemeente=Linkebeek, osm_way_id=783875096, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7647858" lon="4.3440610" />
+      <trkpt lat="50.7647471" lon="4.3439691" />
+      <trkpt lat="50.7647057" lon="4.3439087" />
+      <trkpt lat="50.7645691" lon="4.3437094" />
+      <trkpt lat="50.7642220" lon="4.3432166" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 31</name>
+    <desc>gemeente=Linkebeek, osm_way_id=783875098, highway=path, surface=dirt, bicycle=no, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7636161" lon="4.3423412" />
+      <trkpt lat="50.7636074" lon="4.3422971" />
+      <trkpt lat="50.7636065" lon="4.3422732" />
+      <trkpt lat="50.7635974" lon="4.3420400" />
+      <trkpt lat="50.7635902" lon="4.3418527" />
+      <trkpt lat="50.7635808" lon="4.3416085" />
+      <trkpt lat="50.7635633" lon="4.3412933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 783875099</name>
+    <desc>gemeente=Linkebeek, osm_way_id=783875099, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7640467" lon="4.3418327" />
+      <trkpt lat="50.7640350" lon="4.3418981" />
+      <trkpt lat="50.7639823" lon="4.3419782" />
+      <trkpt lat="50.7639068" lon="4.3420669" />
+      <trkpt lat="50.7638371" lon="4.3421615" />
+      <trkpt lat="50.7637521" lon="4.3422486" />
+      <trkpt lat="50.7637119" lon="4.3422846" />
+      <trkpt lat="50.7636511" lon="4.3422992" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 783875100</name>
+    <desc>gemeente=Linkebeek, osm_way_id=783875100, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.7641792" lon="4.3417596" />
+      <trkpt lat="50.7641646" lon="4.3418328" />
+      <trkpt lat="50.7641751" lon="4.3419383" />
+      <trkpt lat="50.7641807" lon="4.3420417" />
+      <trkpt lat="50.7641611" lon="4.3421423" />
+      <trkpt lat="50.7641123" lon="4.3422133" />
+      <trkpt lat="50.7640935" lon="4.3423119" />
+      <trkpt lat="50.7640730" lon="4.3424807" />
+      <trkpt lat="50.7640805" lon="4.3427682" />
+      <trkpt lat="50.7640778" lon="4.3428536" />
+      <trkpt lat="50.7641092" lon="4.3429370" />
+      <trkpt lat="50.7641184" lon="4.3430087" />
+      <trkpt lat="50.7641047" lon="4.3430683" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 786534123</name>
+    <desc>gemeente=Linkebeek, osm_way_id=786534123, highway=footway, surface=dirt, tracktype=grade5, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7616657" lon="4.3414843" />
+      <trkpt lat="50.7614566" lon="4.3417776" />
+      <trkpt lat="50.7613480" lon="4.3420350" />
+      <trkpt lat="50.7613005" lon="4.3425500" />
+      <trkpt lat="50.7612462" lon="4.3431938" />
+      <trkpt lat="50.7612666" lon="4.3437087" />
+      <trkpt lat="50.7612666" lon="4.3440950" />
+      <trkpt lat="50.7611580" lon="4.3445134" />
+      <trkpt lat="50.7609487" lon="4.3446025" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 786534128</name>
+    <desc>gemeente=Linkebeek, osm_way_id=786534128, highway=footway, surface=dirt, tracktype=grade5, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7598668" lon="4.3458733" />
+      <trkpt lat="50.7599109" lon="4.3460798" />
+      <trkpt lat="50.7599788" lon="4.3463024" />
+      <trkpt lat="50.7600687" lon="4.3463910" />
+      <trkpt lat="50.7601397" lon="4.3464383" />
+      <trkpt lat="50.7601608" lon="4.3464524" />
+      <trkpt lat="50.7601817" lon="4.3464664" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 786534129</name>
+    <desc>gemeente=Linkebeek, osm_way_id=786534129, highway=footway, surface=unpaved, tracktype=grade5, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7603165" lon="4.3449640" />
+      <trkpt lat="50.7599737" lon="4.3455970" />
+      <trkpt lat="50.7598668" lon="4.3458733" />
+      <trkpt lat="50.7596853" lon="4.3460342" />
+      <trkpt lat="50.7596225" lon="4.3461013" />
+      <trkpt lat="50.7596446" lon="4.3462193" />
+      <trkpt lat="50.7597905" lon="4.3466565" />
+      <trkpt lat="50.7598557" lon="4.3468791" />
+      <trkpt lat="50.7598651" lon="4.3469113" />
+      <trkpt lat="50.7598991" lon="4.3470830" />
+      <trkpt lat="50.7599483" lon="4.3471768" />
+      <trkpt lat="50.7600666" lon="4.3472849" />
+      <trkpt lat="50.7600921" lon="4.3473082" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wijnbrondal - Vallée des Artistes</name>
+    <desc>gemeente=Linkebeek, osm_way_id=808536223, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7665636" lon="4.3432529" />
+      <trkpt lat="50.7664694" lon="4.3435292" />
+      <trkpt lat="50.7664321" lon="4.3436392" />
+      <trkpt lat="50.7663695" lon="4.3438680" />
+      <trkpt lat="50.7663155" lon="4.3440658" />
+      <trkpt lat="50.7662587" lon="4.3442735" />
+      <trkpt lat="50.7662257" lon="4.3443941" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 817891332</name>
+    <desc>gemeente=Linkebeek, osm_way_id=817891332, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7669222" lon="4.3406856" />
+      <trkpt lat="50.7669661" lon="4.3407011" />
+      <trkpt lat="50.7669983" lon="4.3407255" />
+      <trkpt lat="50.7670612" lon="4.3407946" />
+      <trkpt lat="50.7671178" lon="4.3408678" />
+      <trkpt lat="50.7671872" lon="4.3409592" />
+      <trkpt lat="50.7672631" lon="4.3410039" />
+      <trkpt lat="50.7673634" lon="4.3410588" />
+      <trkpt lat="50.7674444" lon="4.3410609" />
+      <trkpt lat="50.7675254" lon="4.3410954" />
+      <trkpt lat="50.7675999" lon="4.3411605" />
+      <trkpt lat="50.7677010" lon="4.3412587" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 817891336</name>
+    <desc>gemeente=Linkebeek, osm_way_id=817891336, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7645620" lon="4.3444338" />
+      <trkpt lat="50.7644975" lon="4.3445946" />
+      <trkpt lat="50.7644572" lon="4.3447008" />
+      <trkpt lat="50.7644219" lon="4.3448001" />
+      <trkpt lat="50.7643688" lon="4.3449237" />
+      <trkpt lat="50.7643497" lon="4.3449786" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 817891337</name>
+    <desc>gemeente=Linkebeek, osm_way_id=817891337, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7649848" lon="4.3377957" />
+      <trkpt lat="50.7650158" lon="4.3379205" />
+      <trkpt lat="50.7650337" lon="4.3380083" />
+      <trkpt lat="50.7650829" lon="4.3381849" />
+      <trkpt lat="50.7650567" lon="4.3384850" />
+      <trkpt lat="50.7650414" lon="4.3386386" />
+      <trkpt lat="50.7650711" lon="4.3387824" />
+      <trkpt lat="50.7650519" lon="4.3389457" />
+      <trkpt lat="50.7649693" lon="4.3390349" />
+      <trkpt lat="50.7648811" lon="4.3390900" />
+      <trkpt lat="50.7648354" lon="4.3392616" />
+      <trkpt lat="50.7647885" lon="4.3394948" />
+      <trkpt lat="50.7646914" lon="4.3397263" />
+      <trkpt lat="50.7646633" lon="4.3399251" />
+      <trkpt lat="50.7646724" lon="4.3400920" />
+      <trkpt lat="50.7646307" lon="4.3402850" />
+      <trkpt lat="50.7645217" lon="4.3404745" />
+      <trkpt lat="50.7644146" lon="4.3405427" />
+      <trkpt lat="50.7642601" lon="4.3406808" />
+      <trkpt lat="50.7641549" lon="4.3408860" />
+      <trkpt lat="50.7640989" lon="4.3409391" />
+      <trkpt lat="50.7640363" lon="4.3409594" />
+      <trkpt lat="50.7639625" lon="4.3410360" />
+      <trkpt lat="50.7638746" lon="4.3412544" />
+      <trkpt lat="50.7637110" lon="4.3413271" />
+      <trkpt lat="50.7635633" lon="4.3412933" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 817891338</name>
+    <desc>gemeente=Linkebeek, osm_way_id=817891338, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7642023" lon="4.3397096" />
+      <trkpt lat="50.7640430" lon="4.3398774" />
+      <trkpt lat="50.7639624" lon="4.3399269" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 834275572</name>
+    <desc>gemeente=Linkebeek, osm_way_id=834275572, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7704319" lon="4.3258308" />
+      <trkpt lat="50.7704341" lon="4.3256666" />
+      <trkpt lat="50.7704258" lon="4.3251172" />
+      <trkpt lat="50.7704239" lon="4.3249915" />
+      <trkpt lat="50.7705027" lon="4.3248950" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 854250723</name>
+    <desc>gemeente=Linkebeek, osm_way_id=854250723, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7700344" lon="4.3350511" />
+      <trkpt lat="50.7700938" lon="4.3348306" />
+      <trkpt lat="50.7700891" lon="4.3347515" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 854250724</name>
+    <desc>gemeente=Linkebeek, osm_way_id=854250724, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7701707" lon="4.3345764" />
+      <trkpt lat="50.7701281" lon="4.3346214" />
+      <trkpt lat="50.7701078" lon="4.3346764" />
+      <trkpt lat="50.7700891" lon="4.3347515" />
+      <trkpt lat="50.7699732" lon="4.3348844" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 854250725</name>
+    <desc>gemeente=Linkebeek, osm_way_id=854250725, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7699445" lon="4.3348571" />
+      <trkpt lat="50.7699732" lon="4.3348844" />
+      <trkpt lat="50.7699865" lon="4.3348970" />
+      <trkpt lat="50.7700170" lon="4.3349654" />
+      <trkpt lat="50.7700344" lon="4.3350511" />
+      <trkpt lat="50.7700391" lon="4.3350741" />
+      <trkpt lat="50.7700480" lon="4.3352008" />
+      <trkpt lat="50.7700666" lon="4.3355099" />
+      <trkpt lat="50.7700879" lon="4.3356252" />
+      <trkpt lat="50.7701057" lon="4.3357620" />
+      <trkpt lat="50.7701379" lon="4.3358066" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 911213129</name>
+    <desc>gemeente=Linkebeek, osm_way_id=911213129, highway=path, surface=unpaved, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7731848" lon="4.3506036" />
+      <trkpt lat="50.7731969" lon="4.3505811" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 911213130</name>
+    <desc>gemeente=Linkebeek, osm_way_id=911213130, highway=path, surface=wood, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7731598" lon="4.3506465" />
+      <trkpt lat="50.7731848" lon="4.3506036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 962238383</name>
+    <desc>gemeente=Linkebeek, osm_way_id=962238383, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.7745057" lon="4.3495686" />
+      <trkpt lat="50.7743726" lon="4.3493897" />
+      <trkpt lat="50.7741768" lon="4.3492286" />
+      <trkpt lat="50.7740267" lon="4.3491364" />
+      <trkpt lat="50.7741984" lon="4.3485896" />
+      <trkpt lat="50.7742943" lon="4.3482702" />
+      <trkpt lat="50.7744267" lon="4.3478985" />
+      <trkpt lat="50.7745559" lon="4.3475381" />
+      <trkpt lat="50.7747189" lon="4.3472040" />
+      <trkpt lat="50.7748303" lon="4.3470062" />
+      <trkpt lat="50.7749336" lon="4.3467331" />
+      <trkpt lat="50.7749572" lon="4.3464154" />
+      <trkpt lat="50.7749438" lon="4.3461588" />
+      <trkpt lat="50.7749512" lon="4.3458604" />
+      <trkpt lat="50.7748941" lon="4.3452504" />
+      <trkpt lat="50.7748663" lon="4.3448631" />
+      <trkpt lat="50.7748266" lon="4.3441147" />
+      <trkpt lat="50.7746478" lon="4.3435585" />
+      <trkpt lat="50.7743119" lon="4.3428665" />
+      <trkpt lat="50.7743545" lon="4.3422044" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1197157128</name>
+    <desc>gemeente=Linkebeek, osm_way_id=1197157128, highway=path, surface=dirt, bicycle=no, foot=yes, access=unknown</desc>
+    <trkseg>
+      <trkpt lat="50.7643012" lon="4.3661266" />
+      <trkpt lat="50.7680344" lon="4.3638715" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1257546931</name>
+    <desc>gemeente=Linkebeek, osm_way_id=1257546931, highway=footway, surface=mud, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7596196" lon="4.3473188" />
+      <trkpt lat="50.7596042" lon="4.3472266" />
+      <trkpt lat="50.7595625" lon="4.3469673" />
+      <trkpt lat="50.7594101" lon="4.3460182" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1342630024</name>
+    <desc>gemeente=Linkebeek, osm_way_id=1342630024, highway=path, bicycle=no</desc>
+    <trkseg>
+      <trkpt lat="50.7641549" lon="4.3408860" />
+      <trkpt lat="50.7641976" lon="4.3411021" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1346064637</name>
+    <desc>gemeente=Linkebeek, osm_way_id=1346064637, highway=footway, surface=compacted, smoothness=intermediate</desc>
+    <trkseg>
+      <trkpt lat="50.7733989" lon="4.3359022" />
+      <trkpt lat="50.7734103" lon="4.3359406" />
+      <trkpt lat="50.7734238" lon="4.3359689" />
+      <trkpt lat="50.7734393" lon="4.3359759" />
+      <trkpt lat="50.7734504" lon="4.3359813" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1552403746</name>
+    <desc>gemeente=Linkebeek, osm_way_id=1552403746, highway=path, surface=dirt, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7600330" lon="4.3512940" />
+      <trkpt lat="50.7600043" lon="4.3512000" />
+      <trkpt lat="50.7600011" lon="4.3511294" />
+      <trkpt lat="50.7600117" lon="4.3510622" />
+      <trkpt lat="50.7600638" lon="4.3509950" />
+      <trkpt lat="50.7601594" lon="4.3508976" />
+      <trkpt lat="50.7603007" lon="4.3507263" />
+      <trkpt lat="50.7604984" lon="4.3504978" />
+      <trkpt lat="50.7607874" lon="4.3501501" />
+      <trkpt lat="50.7609771" lon="4.3499228" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1552403747</name>
+    <desc>gemeente=Linkebeek, osm_way_id=1552403747, highway=path, surface=dirt, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7608994" lon="4.3479341" />
+      <trkpt lat="50.7608852" lon="4.3481427" />
+      <trkpt lat="50.7608628" lon="4.3484131" />
+      <trkpt lat="50.7608713" lon="4.3485114" />
+      <trkpt lat="50.7609649" lon="4.3489003" />
+      <trkpt lat="50.7609638" lon="4.3489658" />
+      <trkpt lat="50.7609898" lon="4.3490364" />
+      <trkpt lat="50.7610143" lon="4.3491976" />
+      <trkpt lat="50.7610483" lon="4.3492984" />
+      <trkpt lat="50.7610791" lon="4.3494454" />
+      <trkpt lat="50.7611922" lon="4.3498536" />
+      <trkpt lat="50.7611944" lon="4.3499031" />
+      <trkpt lat="50.7611694" lon="4.3499477" />
+      <trkpt lat="50.7610815" lon="4.3500533" />
+      <trkpt lat="50.7610137" lon="4.3501114" />
+      <trkpt lat="50.7609394" lon="4.3502005" />
+      <trkpt lat="50.7605398" lon="4.3506255" />
+      <trkpt lat="50.7603337" lon="4.3508590" />
+      <trkpt lat="50.7602508" lon="4.3509682" />
+      <trkpt lat="50.7601934" lon="4.3510303" />
+      <trkpt lat="50.7601382" lon="4.3511143" />
+      <trkpt lat="50.7600500" lon="4.3512604" />
+      <trkpt lat="50.7600330" lon="4.3512940" />
+      <trkpt lat="50.7600510" lon="4.3513915" />
+      <trkpt lat="50.7600521" lon="4.3514637" />
+      <trkpt lat="50.7600330" lon="4.3515561" />
+      <trkpt lat="50.7599915" lon="4.3516132" />
+      <trkpt lat="50.7599044" lon="4.3516922" />
+      <trkpt lat="50.7597705" lon="4.3517913" />
+      <trkpt lat="50.7596664" lon="4.3518601" />
+      <trkpt lat="50.7595809" lon="4.3518625" />
+      <trkpt lat="50.7595187" lon="4.3519021" />
+      <trkpt lat="50.7593051" lon="4.3521423" />
+      <trkpt lat="50.7593603" lon="4.3523036" />
+      <trkpt lat="50.7593518" lon="4.3523422" />
+      <trkpt lat="50.7592796" lon="4.3524380" />
+      <trkpt lat="50.7592116" lon="4.3525186" />
+      <trkpt lat="50.7591988" lon="4.3526161" />
+      <trkpt lat="50.7592434" lon="4.3527269" />
+      <trkpt lat="50.7592349" lon="4.3527840" />
+      <trkpt lat="50.7591265" lon="4.3528966" />
+      <trkpt lat="50.7590043" lon="4.3530427" />
+      <trkpt lat="50.7589257" lon="4.3531301" />
+      <trkpt lat="50.7588194" lon="4.3532258" />
+      <trkpt lat="50.7587419" lon="4.3532863" />
+      <trkpt lat="50.7587281" lon="4.3533249" />
+      <trkpt lat="50.7587344" lon="4.3533955" />
+      <trkpt lat="50.7587484" lon="4.3534540" />
+      <trkpt lat="50.7587706" lon="4.3535467" />
+      <trkpt lat="50.7588046" lon="4.3537079" />
+      <trkpt lat="50.7588450" lon="4.3540439" />
+      <trkpt lat="50.7588396" lon="4.3541145" />
+      <trkpt lat="50.7588131" lon="4.3541716" />
+      <trkpt lat="50.7587610" lon="4.3542404" />
+      <trkpt lat="50.7586866" lon="4.3543261" />
+      <trkpt lat="50.7584103" lon="4.3545731" />
+      <trkpt lat="50.7582084" lon="4.3547797" />
+      <trkpt lat="50.7581606" lon="4.3548385" />
+      <trkpt lat="50.7581181" lon="4.3549090" />
+      <trkpt lat="50.7581022" lon="4.3549577" />
+      <trkpt lat="50.7580937" lon="4.3549980" />
+      <trkpt lat="50.7580937" lon="4.3550568" />
+      <trkpt lat="50.7581107" lon="4.3551324" />
+      <trkpt lat="50.7581734" lon="4.3553256" />
+      <trkpt lat="50.7582392" lon="4.3555104" />
+      <trkpt lat="50.7583051" lon="4.3556817" />
+      <trkpt lat="50.7583604" lon="4.3558413" />
+      <trkpt lat="50.7584208" lon="4.3560016" />
+      <trkpt lat="50.7585302" lon="4.3562920" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1552409033</name>
+    <desc>gemeente=Linkebeek, osm_way_id=1552409033, highway=path, surface=dirt, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.7596664" lon="4.3518601" />
+      <trkpt lat="50.7596157" lon="4.3518889" />
+      <trkpt lat="50.7595847" lon="4.3519603" />
+      <trkpt lat="50.7595447" lon="4.3520572" />
+      <trkpt lat="50.7594744" lon="4.3521266" />
+      <trkpt lat="50.7594293" lon="4.3521959" />
+      <trkpt lat="50.7593886" lon="4.3522734" />
+      <trkpt lat="50.7594125" lon="4.3524193" />
+      <trkpt lat="50.7594002" lon="4.3525070" />
+      <trkpt lat="50.7593731" lon="4.3526100" />
+      <trkpt lat="50.7594112" lon="4.3527395" />
+      <trkpt lat="50.7594022" lon="4.3528517" />
+      <trkpt lat="50.7593318" lon="4.3529445" />
+      <trkpt lat="50.7591925" lon="4.3530853" />
+      <trkpt lat="50.7590847" lon="4.3531546" />
+      <trkpt lat="50.7590234" lon="4.3531760" />
+      <trkpt lat="50.7589396" lon="4.3532525" />
+      <trkpt lat="50.7588718" lon="4.3533515" />
+      <trkpt lat="50.7588054" lon="4.3534096" />
+      <trkpt lat="50.7587484" lon="4.3534540" />
+    </trkseg>
+  </trk>
+</gpx>

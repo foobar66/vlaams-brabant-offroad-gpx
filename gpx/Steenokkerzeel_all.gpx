@@ -1,0 +1,3320 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="overpass_to_gpx.py">
+  <trk>
+    <name>Way 1013873121</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1013873121, highway=path, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9368556" lon="4.5111724" />
+      <trkpt lat="50.9372726" lon="4.5101956" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1044131686</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1044131686, highway=path, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9438165" lon="4.5177895" />
+      <trkpt lat="50.9437670" lon="4.5178235" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1110005894</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1110005894, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9309873" lon="4.4898472" />
+      <trkpt lat="50.9310042" lon="4.4899331" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1110514002</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1110514002, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9517380" lon="4.5167443" />
+      <trkpt lat="50.9514969" lon="4.5167894" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zoetwaterweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=112499899, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9206840" lon="4.5258659" />
+      <trkpt lat="50.9198369" lon="4.5249668" />
+      <trkpt lat="50.9191099" lon="4.5244157" />
+      <trkpt lat="50.9185099" lon="4.5240035" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1231347583</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1231347583, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9392602" lon="4.4860479" />
+      <trkpt lat="50.9392716" lon="4.4855489" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1231347584</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1231347584, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9392599" lon="4.4861411" />
+      <trkpt lat="50.9392602" lon="4.4860479" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 126407132</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=126407132, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.8988971" lon="4.5295797" />
+      <trkpt lat="50.8988300" lon="4.5295333" />
+      <trkpt lat="50.8987836" lon="4.5294626" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1286878702</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1286878702, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9328139" lon="4.4962302" />
+      <trkpt lat="50.9327784" lon="4.4960824" />
+      <trkpt lat="50.9327699" lon="4.4960555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 128872366</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=128872366, highway=service, surface=pebblestone</desc>
+    <trkseg>
+      <trkpt lat="50.9353978" lon="4.4902795" />
+      <trkpt lat="50.9354126" lon="4.4903940" />
+      <trkpt lat="50.9350312" lon="4.4904891" />
+      <trkpt lat="50.9349946" lon="4.4904982" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1312751871</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1312751871, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9274832" lon="4.4824896" />
+      <trkpt lat="50.9275134" lon="4.4824582" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1312751872</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1312751872, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9274089" lon="4.4825691" />
+      <trkpt lat="50.9274405" lon="4.4825371" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Floordambos wandelpad</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=131948668, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9231812" lon="4.4805790" />
+      <trkpt lat="50.9230481" lon="4.4805912" />
+      <trkpt lat="50.9229488" lon="4.4806048" />
+      <trkpt lat="50.9228584" lon="4.4806460" />
+      <trkpt lat="50.9227703" lon="4.4807327" />
+      <trkpt lat="50.9226854" lon="4.4808371" />
+      <trkpt lat="50.9226120" lon="4.4809780" />
+      <trkpt lat="50.9225250" lon="4.4810858" />
+      <trkpt lat="50.9224028" lon="4.4811570" />
+      <trkpt lat="50.9222231" lon="4.4811550" />
+      <trkpt lat="50.9220144" lon="4.4811499" />
+      <trkpt lat="50.9219606" lon="4.4811750" />
+      <trkpt lat="50.9219189" lon="4.4812849" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1322298026</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1322298026, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9100336" lon="4.5120241" />
+      <trkpt lat="50.9099830" lon="4.5120569" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1322298027</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1322298027, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9101551" lon="4.5119372" />
+      <trkpt lat="50.9100336" lon="4.5120241" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Snijsselsbosweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=135434748, highway=track, surface=compacted, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9515820" lon="4.5150871" />
+      <trkpt lat="50.9514342" lon="4.5148479" />
+      <trkpt lat="50.9513662" lon="4.5147164" />
+      <trkpt lat="50.9512769" lon="4.5146471" />
+      <trkpt lat="50.9510387" lon="4.5144550" />
+      <trkpt lat="50.9509633" lon="4.5143384" />
+      <trkpt lat="50.9509117" lon="4.5142218" />
+      <trkpt lat="50.9504969" lon="4.5136863" />
+      <trkpt lat="50.9500162" lon="4.5128913" />
+      <trkpt lat="50.9496598" lon="4.5123064" />
+      <trkpt lat="50.9494376" lon="4.5119462" />
+      <trkpt lat="50.9492827" lon="4.5116942" />
+      <trkpt lat="50.9483730" lon="4.5102362" />
+      <trkpt lat="50.9481933" lon="4.5099343" />
+      <trkpt lat="50.9481096" lon="4.5097607" />
+      <trkpt lat="50.9480637" lon="4.5095555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Broekstraat</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=135434754, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9542695" lon="4.5169855" />
+      <trkpt lat="50.9543236" lon="4.5170023" />
+      <trkpt lat="50.9546834" lon="4.5172024" />
+      <trkpt lat="50.9548466" lon="4.5172772" />
+      <trkpt lat="50.9554708" lon="4.5173865" />
+      <trkpt lat="50.9555255" lon="4.5173817" />
+      <trkpt lat="50.9555711" lon="4.5173711" />
+      <trkpt lat="50.9556327" lon="4.5173312" />
+      <trkpt lat="50.9556592" lon="4.5173409" />
+      <trkpt lat="50.9556673" lon="4.5173439" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wolfsputwegel</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=135434755, highway=footway, surface=unpaved, tracktype=grade4, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9396866" lon="4.5145029" />
+      <trkpt lat="50.9397586" lon="4.5144381" />
+      <trkpt lat="50.9400414" lon="4.5139395" />
+      <trkpt lat="50.9396683" lon="4.5138548" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 135434756</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=135434756, highway=path, surface=dirt, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9514969" lon="4.5167894" />
+      <trkpt lat="50.9511713" lon="4.5168561" />
+      <trkpt lat="50.9509906" lon="4.5168424" />
+      <trkpt lat="50.9508025" lon="4.5168151" />
+      <trkpt lat="50.9506978" lon="4.5168048" />
+      <trkpt lat="50.9502784" lon="4.5167501" />
+      <trkpt lat="50.9501270" lon="4.5167381" />
+      <trkpt lat="50.9498294" lon="4.5167417" />
+      <trkpt lat="50.9496768" lon="4.5167433" />
+      <trkpt lat="50.9495859" lon="4.5167445" />
+      <trkpt lat="50.9494775" lon="4.5167585" />
+      <trkpt lat="50.9493475" lon="4.5167773" />
+      <trkpt lat="50.9491527" lon="4.5168173" />
+      <trkpt lat="50.9489968" lon="4.5168865" />
+      <trkpt lat="50.9485298" lon="4.5172381" />
+      <trkpt lat="50.9485235" lon="4.5172450" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 41 - Hoofdbosweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=135434757, highway=track, surface=dirt, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9520737" lon="4.5144250" />
+      <trkpt lat="50.9519699" lon="4.5147570" />
+      <trkpt lat="50.9519327" lon="4.5148856" />
+      <trkpt lat="50.9518672" lon="4.5149795" />
+      <trkpt lat="50.9517862" lon="4.5150160" />
+      <trkpt lat="50.9516763" lon="4.5150329" />
+      <trkpt lat="50.9515820" lon="4.5150871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1382861258</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1382861258, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9334811" lon="4.4977387" />
+      <trkpt lat="50.9335046" lon="4.4979879" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1382861259</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1382861259, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9335108" lon="4.4977288" />
+      <trkpt lat="50.9334944" lon="4.4975596" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1382861260</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1382861260, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9334724" lon="4.4977437" />
+      <trkpt lat="50.9334501" lon="4.4975654" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1382861261</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1382861261, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9337090" lon="4.4976159" />
+      <trkpt lat="50.9337156" lon="4.4975590" />
+      <trkpt lat="50.9337006" lon="4.4974201" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1382861262</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1382861262, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9337729" lon="4.4976438" />
+      <trkpt lat="50.9337469" lon="4.4974045" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1382861263</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1382861263, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9337243" lon="4.4976903" />
+      <trkpt lat="50.9337538" lon="4.4979123" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073350</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073350, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9336040" lon="4.4976988" />
+      <trkpt lat="50.9336347" lon="4.4979338" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073351</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073351, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9337862" lon="4.4976391" />
+      <trkpt lat="50.9338166" lon="4.4978653" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073352</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073352, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9338432" lon="4.4976192" />
+      <trkpt lat="50.9338772" lon="4.4978528" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073353</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073353, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9338998" lon="4.4975994" />
+      <trkpt lat="50.9339377" lon="4.4978336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073354</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073354, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9339347" lon="4.4975872" />
+      <trkpt lat="50.9338995" lon="4.4973552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073355</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073355, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9339959" lon="4.4975658" />
+      <trkpt lat="50.9339647" lon="4.4973435" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073356</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073356, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9339597" lon="4.4975784" />
+      <trkpt lat="50.9339952" lon="4.4978121" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073357</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073357, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9340203" lon="4.4975572" />
+      <trkpt lat="50.9340557" lon="4.4977940" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073358</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073358, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9340558" lon="4.4975448" />
+      <trkpt lat="50.9340236" lon="4.4973028" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073359</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073359, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9340787" lon="4.4975368" />
+      <trkpt lat="50.9341130" lon="4.4977736" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073360</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073360, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9341057" lon="4.4975273" />
+      <trkpt lat="50.9340717" lon="4.4972856" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073361</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073361, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9341382" lon="4.4975160" />
+      <trkpt lat="50.9341726" lon="4.4977536" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073362</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073362, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9341540" lon="4.4975104" />
+      <trkpt lat="50.9341215" lon="4.4972656" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073363</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073363, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9336637" lon="4.4977210" />
+      <trkpt lat="50.9336906" lon="4.4979342" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073364</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073364, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9341978" lon="4.4974957" />
+      <trkpt lat="50.9341783" lon="4.4973470" />
+      <trkpt lat="50.9341810" lon="4.4973259" />
+      <trkpt lat="50.9341882" lon="4.4972905" />
+      <trkpt lat="50.9341953" lon="4.4972871" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073365</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073365, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9341978" lon="4.4974957" />
+      <trkpt lat="50.9342352" lon="4.4977632" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073368</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073368, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9340213" lon="4.4980434" />
+      <trkpt lat="50.9341167" lon="4.4978036" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1383073369</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1383073369, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9339651" lon="4.4979844" />
+      <trkpt lat="50.9340335" lon="4.4978220" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Denderberghsdreefstraat</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=141217055, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9228146" lon="4.4823686" />
+      <trkpt lat="50.9229727" lon="4.4825453" />
+      <trkpt lat="50.9231438" lon="4.4827625" />
+      <trkpt lat="50.9232815" lon="4.4830851" />
+      <trkpt lat="50.9233862" lon="4.4833522" />
+      <trkpt lat="50.9235029" lon="4.4835665" />
+      <trkpt lat="50.9236767" lon="4.4838952" />
+      <trkpt lat="50.9237566" lon="4.4839249" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1414971329</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1414971329, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9474228" lon="4.5155007" />
+      <trkpt lat="50.9472177" lon="4.5150869" />
+      <trkpt lat="50.9468209" lon="4.5150503" />
+      <trkpt lat="50.9465229" lon="4.5144754" />
+      <trkpt lat="50.9463802" lon="4.5147097" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1414972349</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1414972349, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9494824" lon="4.5163737" />
+      <trkpt lat="50.9503437" lon="4.5155067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 142599668</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=142599668, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9251788" lon="4.5178975" />
+      <trkpt lat="50.9251497" lon="4.5179498" />
+      <trkpt lat="50.9250168" lon="4.5182786" />
+      <trkpt lat="50.9249555" lon="4.5183448" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oude Brusselsebaan</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=143685046, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9093531" lon="4.4682424" />
+      <trkpt lat="50.9091998" lon="4.4683997" />
+      <trkpt lat="50.9091846" lon="4.4684397" />
+      <trkpt lat="50.9091839" lon="4.4684669" />
+      <trkpt lat="50.9094319" lon="4.4696070" />
+      <trkpt lat="50.9095959" lon="4.4702855" />
+      <trkpt lat="50.9099661" lon="4.4721163" />
+      <trkpt lat="50.9102876" lon="4.4739639" />
+      <trkpt lat="50.9103371" lon="4.4743232" />
+      <trkpt lat="50.9103244" lon="4.4744479" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hulstweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=143693341, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9375309" lon="4.4882177" />
+      <trkpt lat="50.9380980" lon="4.4881348" />
+      <trkpt lat="50.9393049" lon="4.4879469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hulstweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=143693348, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9436618" lon="4.4871007" />
+      <trkpt lat="50.9421905" lon="4.4868887" />
+      <trkpt lat="50.9417413" lon="4.4870792" />
+      <trkpt lat="50.9393049" lon="4.4879469" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 32</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1464183949, highway=track, surface=earth, tracktype=grade4, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9123774" lon="4.5307195" />
+      <trkpt lat="50.9122730" lon="4.5303888" />
+      <trkpt lat="50.9121005" lon="4.5299064" />
+      <trkpt lat="50.9119548" lon="4.5295240" />
+      <trkpt lat="50.9118294" lon="4.5292162" />
+      <trkpt lat="50.9116540" lon="4.5288315" />
+      <trkpt lat="50.9114735" lon="4.5284704" />
+      <trkpt lat="50.9112327" lon="4.5279300" />
+      <trkpt lat="50.9111081" lon="4.5276302" />
+      <trkpt lat="50.9110068" lon="4.5273803" />
+      <trkpt lat="50.9108107" lon="4.5268764" />
+      <trkpt lat="50.9106936" lon="4.5265396" />
+      <trkpt lat="50.9106288" lon="4.5263290" />
+      <trkpt lat="50.9103379" lon="4.5252295" />
+      <trkpt lat="50.9100851" lon="4.5243090" />
+      <trkpt lat="50.9099554" lon="4.5239308" />
+      <trkpt lat="50.9098139" lon="4.5235660" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tiendeweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=151170851, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9195023" lon="4.5346795" />
+      <trkpt lat="50.9190423" lon="4.5345935" />
+      <trkpt lat="50.9185496" lon="4.5344672" />
+      <trkpt lat="50.9177851" lon="4.5342287" />
+      <trkpt lat="50.9173163" lon="4.5340938" />
+      <trkpt lat="50.9161215" lon="4.5336765" />
+      <trkpt lat="50.9157141" lon="4.5335133" />
+      <trkpt lat="50.9155788" lon="4.5334510" />
+      <trkpt lat="50.9132764" lon="4.5323860" />
+      <trkpt lat="50.9127832" lon="4.5321651" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 1526543959</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=1526543959, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9000186" lon="4.5271812" />
+      <trkpt lat="50.8999848" lon="4.5271690" />
+      <trkpt lat="50.8999552" lon="4.5270710" />
+      <trkpt lat="50.8999305" lon="4.5270433" />
+      <trkpt lat="50.8999489" lon="4.5269845" />
+      <trkpt lat="50.8999498" lon="4.5269070" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 154329262</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=154329262, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9085898" lon="4.5179109" />
+      <trkpt lat="50.9085714" lon="4.5180078" />
+      <trkpt lat="50.9085096" lon="4.5180824" />
+      <trkpt lat="50.9084369" lon="4.5181451" />
+      <trkpt lat="50.9083279" lon="4.5182850" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 154335313</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=154335313, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9242217" lon="4.5181763" />
+      <trkpt lat="50.9242426" lon="4.5183657" />
+      <trkpt lat="50.9239839" lon="4.5190678" />
+      <trkpt lat="50.9239502" lon="4.5191735" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 157584661</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=157584661, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9343737" lon="4.4889820" />
+      <trkpt lat="50.9344295" lon="4.4895946" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169239975</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=169239975, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9083451" lon="4.5093174" />
+      <trkpt lat="50.9083622" lon="4.5093688" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 169239976</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=169239976, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9083622" lon="4.5093688" />
+      <trkpt lat="50.9085063" lon="4.5097932" />
+      <trkpt lat="50.9085388" lon="4.5098358" />
+      <trkpt lat="50.9085806" lon="4.5098503" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 170358822</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=170358822, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9181276" lon="4.4768562" />
+      <trkpt lat="50.9181429" lon="4.4766001" />
+      <trkpt lat="50.9181178" lon="4.4764881" />
+      <trkpt lat="50.9180425" lon="4.4763588" />
+      <trkpt lat="50.9176285" lon="4.4748486" />
+      <trkpt lat="50.9176175" lon="4.4747366" />
+      <trkpt lat="50.9176583" lon="4.4746396" />
+      <trkpt lat="50.9176990" lon="4.4745899" />
+      <trkpt lat="50.9183139" lon="4.4741395" />
+      <trkpt lat="50.9186605" lon="4.4740027" />
+      <trkpt lat="50.9187123" lon="4.4740102" />
+      <trkpt lat="50.9187609" lon="4.4740624" />
+      <trkpt lat="50.9187866" lon="4.4742061" />
+      <trkpt lat="50.9188259" lon="4.4744259" />
+      <trkpt lat="50.9192157" lon="4.4766076" />
+      <trkpt lat="50.9192524" lon="4.4769208" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 170481666</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=170481666, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9154693" lon="4.4819016" />
+      <trkpt lat="50.9156028" lon="4.4817631" />
+      <trkpt lat="50.9157797" lon="4.4822032" />
+      <trkpt lat="50.9158865" lon="4.4824689" />
+      <trkpt lat="50.9159671" lon="4.4826555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 170481667</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=170481667, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9158865" lon="4.4824689" />
+      <trkpt lat="50.9152694" lon="4.4830824" />
+      <trkpt lat="50.9149077" lon="4.4834524" />
+      <trkpt lat="50.9148344" lon="4.4835305" />
+      <trkpt lat="50.9147816" lon="4.4835473" />
+      <trkpt lat="50.9147294" lon="4.4835622" />
+      <trkpt lat="50.9146155" lon="4.4835886" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pastoorsweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=181218313, highway=footway, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9131660" lon="4.5116066" />
+      <trkpt lat="50.9132020" lon="4.5115693" />
+      <trkpt lat="50.9137637" lon="4.5104977" />
+      <trkpt lat="50.9145054" lon="4.5093019" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 193167636</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=193167636, highway=track, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9160293" lon="4.4825685" />
+      <trkpt lat="50.9161201" lon="4.4827292" />
+      <trkpt lat="50.9163037" lon="4.4830231" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 193168347</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=193168347, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9165939" lon="4.4858373" />
+      <trkpt lat="50.9166030" lon="4.4857988" />
+      <trkpt lat="50.9167897" lon="4.4854640" />
+      <trkpt lat="50.9168793" lon="4.4853195" />
+      <trkpt lat="50.9168854" lon="4.4852569" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 193359576</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=193359576, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9343698" lon="4.4910814" />
+      <trkpt lat="50.9343796" lon="4.4912114" />
+      <trkpt lat="50.9342129" lon="4.4912461" />
+      <trkpt lat="50.9341767" lon="4.4913024" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 195143142</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=195143142, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9293054" lon="4.5115042" />
+      <trkpt lat="50.9287805" lon="4.5125919" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=195149927, highway=track, surface=unpaved, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9209434" lon="4.4864789" />
+      <trkpt lat="50.9206701" lon="4.4861883" />
+      <trkpt lat="50.9202091" lon="4.4856912" />
+      <trkpt lat="50.9195198" lon="4.4849390" />
+      <trkpt lat="50.9190523" lon="4.4844607" />
+      <trkpt lat="50.9189755" lon="4.4843828" />
+      <trkpt lat="50.9187276" lon="4.4841429" />
+      <trkpt lat="50.9185879" lon="4.4840074" />
+      <trkpt lat="50.9185617" lon="4.4839821" />
+      <trkpt lat="50.9185055" lon="4.4839275" />
+      <trkpt lat="50.9183119" lon="4.4837711" />
+      <trkpt lat="50.9181459" lon="4.4836527" />
+      <trkpt lat="50.9180276" lon="4.4835665" />
+      <trkpt lat="50.9179298" lon="4.4835149" />
+      <trkpt lat="50.9178204" lon="4.4834554" />
+      <trkpt lat="50.9177077" lon="4.4834093" />
+      <trkpt lat="50.9175116" lon="4.4833307" />
+      <trkpt lat="50.9171954" lon="4.4832333" />
+      <trkpt lat="50.9168619" lon="4.4831441" />
+      <trkpt lat="50.9165804" lon="4.4830688" />
+      <trkpt lat="50.9164236" lon="4.4830244" />
+      <trkpt lat="50.9163554" lon="4.4830269" />
+      <trkpt lat="50.9163037" lon="4.4830231" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 196916039</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=196916039, highway=track, surface=fine_gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9210828" lon="4.4834233" />
+      <trkpt lat="50.9219189" lon="4.4812849" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vogelzang</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=196916040, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9218625" lon="4.4844416" />
+      <trkpt lat="50.9212577" lon="4.4836444" />
+      <trkpt lat="50.9211564" lon="4.4835098" />
+      <trkpt lat="50.9210828" lon="4.4834233" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 200158931</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=200158931, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9157216" lon="4.4776671" />
+      <trkpt lat="50.9158800" lon="4.4777618" />
+      <trkpt lat="50.9162689" lon="4.4780196" />
+      <trkpt lat="50.9163800" lon="4.4783374" />
+      <trkpt lat="50.9165578" lon="4.4784552" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 200773681</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=200773681, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9174594" lon="4.4779671" />
+      <trkpt lat="50.9177259" lon="4.4785236" />
+      <trkpt lat="50.9177325" lon="4.4785669" />
+      <trkpt lat="50.9177120" lon="4.4789435" />
+      <trkpt lat="50.9176844" lon="4.4793841" />
+      <trkpt lat="50.9176836" lon="4.4794524" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 200773682</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=200773682, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9167776" lon="4.4776544" />
+      <trkpt lat="50.9170418" lon="4.4777783" />
+      <trkpt lat="50.9174594" lon="4.4779671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 200896202</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=200896202, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9281387" lon="4.5146613" />
+      <trkpt lat="50.9276117" lon="4.5157141" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bergseweg voetweg 52</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=200898200, highway=path, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9181929" lon="4.5103176" />
+      <trkpt lat="50.9181324" lon="4.5101780" />
+      <trkpt lat="50.9181102" lon="4.5100652" />
+      <trkpt lat="50.9180836" lon="4.5098902" />
+      <trkpt lat="50.9180571" lon="4.5096597" />
+      <trkpt lat="50.9180359" lon="4.5093652" />
+      <trkpt lat="50.9180147" lon="4.5090353" />
+      <trkpt lat="50.9179913" lon="4.5088738" />
+      <trkpt lat="50.9179616" lon="4.5087745" />
+      <trkpt lat="50.9178163" lon="4.5084851" />
+      <trkpt lat="50.9177357" lon="4.5083841" />
+      <trkpt lat="50.9176561" lon="4.5082663" />
+      <trkpt lat="50.9175984" lon="4.5082229" />
+      <trkpt lat="50.9175553" lon="4.5081418" />
+      <trkpt lat="50.9173622" lon="4.5078523" />
+      <trkpt lat="50.9172360" lon="4.5076924" />
+      <trkpt lat="50.9171222" lon="4.5075718" />
+      <trkpt lat="50.9170853" lon="4.5075999" />
+      <trkpt lat="50.9169482" lon="4.5077595" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 200898202</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=200898202, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9180836" lon="4.5098902" />
+      <trkpt lat="50.9180283" lon="4.5099214" />
+      <trkpt lat="50.9179662" lon="4.5099086" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 200902010</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=200902010, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9077061" lon="4.5188998" />
+      <trkpt lat="50.9077244" lon="4.5190081" />
+      <trkpt lat="50.9077859" lon="4.5190894" />
+      <trkpt lat="50.9078462" lon="4.5191292" />
+      <trkpt lat="50.9078861" lon="4.5192141" />
+      <trkpt lat="50.9079305" lon="4.5193568" />
+      <trkpt lat="50.9079510" lon="4.5194164" />
+      <trkpt lat="50.9080000" lon="4.5194597" />
+      <trkpt lat="50.9080747" lon="4.5194804" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zoetwaterweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=203921953, highway=track, surface=gravel, tracktype=grade1, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9141903" lon="4.5189808" />
+      <trkpt lat="50.9151323" lon="4.5200784" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 203922065</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=203922065, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9088299" lon="4.5148223" />
+      <trkpt lat="50.9087613" lon="4.5148410" />
+      <trkpt lat="50.9086902" lon="4.5147129" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>de Ribeaucourtdreef</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=220026357, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9339228" lon="4.5133394" />
+      <trkpt lat="50.9342961" lon="4.5133969" />
+      <trkpt lat="50.9343560" lon="4.5133977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 223954970</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=223954970, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9461079" lon="4.5107394" />
+      <trkpt lat="50.9456960" lon="4.5098760" />
+      <trkpt lat="50.9456483" lon="4.5098283" />
+      <trkpt lat="50.9455917" lon="4.5097975" />
+      <trkpt lat="50.9453691" lon="4.5097723" />
+      <trkpt lat="50.9450529" lon="4.5096657" />
+      <trkpt lat="50.9448850" lon="4.5096068" />
+      <trkpt lat="50.9448144" lon="4.5095648" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 224001172</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=224001172, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9310058" lon="4.4931203" />
+      <trkpt lat="50.9317168" lon="4.4931097" />
+      <trkpt lat="50.9318895" lon="4.4930836" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Perkstichelweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=224891627, highway=path, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9206012" lon="4.5087176" />
+      <trkpt lat="50.9205544" lon="4.5087786" />
+      <trkpt lat="50.9202114" lon="4.5093155" />
+      <trkpt lat="50.9197983" lon="4.5098938" />
+      <trkpt lat="50.9195536" lon="4.5102599" />
+      <trkpt lat="50.9193982" lon="4.5104944" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 226184565</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=226184565, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9232538" lon="4.4805718" />
+      <trkpt lat="50.9233107" lon="4.4804758" />
+      <trkpt lat="50.9233061" lon="4.4803270" />
+      <trkpt lat="50.9232736" lon="4.4802874" />
+      <trkpt lat="50.9232174" lon="4.4803052" />
+      <trkpt lat="50.9231571" lon="4.4803225" />
+      <trkpt lat="50.9231359" lon="4.4802291" />
+      <trkpt lat="50.9230750" lon="4.4799469" />
+      <trkpt lat="50.9231062" lon="4.4798443" />
+      <trkpt lat="50.9230677" lon="4.4796577" />
+      <trkpt lat="50.9230748" lon="4.4795406" />
+      <trkpt lat="50.9230786" lon="4.4794255" />
+      <trkpt lat="50.9230436" lon="4.4792904" />
+      <trkpt lat="50.9229204" lon="4.4791731" />
+      <trkpt lat="50.9228592" lon="4.4789466" />
+      <trkpt lat="50.9227978" lon="4.4787116" />
+      <trkpt lat="50.9227316" lon="4.4783571" />
+      <trkpt lat="50.9226468" lon="4.4779788" />
+      <trkpt lat="50.9227952" lon="4.4778978" />
+      <trkpt lat="50.9229124" lon="4.4778307" />
+      <trkpt lat="50.9229408" lon="4.4779540" />
+      <trkpt lat="50.9230057" lon="4.4782288" />
+      <trkpt lat="50.9230635" lon="4.4784533" />
+      <trkpt lat="50.9231452" lon="4.4785102" />
+      <trkpt lat="50.9233722" lon="4.4787052" />
+      <trkpt lat="50.9234814" lon="4.4787451" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Snijsselsbosweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=240675322, highway=track, surface=dirt, tracktype=grade3, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9515820" lon="4.5150871" />
+      <trkpt lat="50.9515601" lon="4.5152501" />
+      <trkpt lat="50.9515422" lon="4.5157093" />
+      <trkpt lat="50.9515405" lon="4.5166184" />
+      <trkpt lat="50.9514969" lon="4.5167894" />
+      <trkpt lat="50.9514961" lon="4.5168202" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 240675325</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=240675325, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9473450" lon="4.5111240" />
+      <trkpt lat="50.9472893" lon="4.5111872" />
+      <trkpt lat="50.9472619" lon="4.5112583" />
+      <trkpt lat="50.9486351" lon="4.5136701" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 242991647</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=242991647, highway=track, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9533388" lon="4.4926790" />
+      <trkpt lat="50.9532215" lon="4.4927299" />
+      <trkpt lat="50.9524585" lon="4.4929608" />
+      <trkpt lat="50.9520876" lon="4.4930853" />
+      <trkpt lat="50.9515513" lon="4.4932755" />
+      <trkpt lat="50.9512461" lon="4.4933751" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boektkerkweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=243699466, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9476228" lon="4.4963588" />
+      <trkpt lat="50.9482255" lon="4.4962616" />
+      <trkpt lat="50.9488196" lon="4.4961352" />
+      <trkpt lat="50.9489200" lon="4.4961158" />
+      <trkpt lat="50.9489458" lon="4.4961274" />
+      <trkpt lat="50.9489752" lon="4.4962460" />
+      <trkpt lat="50.9490070" lon="4.4965202" />
+      <trkpt lat="50.9490266" lon="4.4965980" />
+      <trkpt lat="50.9490658" lon="4.4966621" />
+      <trkpt lat="50.9490989" lon="4.4966699" />
+      <trkpt lat="50.9502418" lon="4.4963277" />
+      <trkpt lat="50.9505027" lon="4.4962208" />
+      <trkpt lat="50.9506423" lon="4.4961935" />
+      <trkpt lat="50.9507183" lon="4.4961974" />
+      <trkpt lat="50.9508457" lon="4.4962266" />
+      <trkpt lat="50.9510656" lon="4.4963177" />
+      <trkpt lat="50.9511225" lon="4.4963413" />
+      <trkpt lat="50.9512315" lon="4.4963607" />
+      <trkpt lat="50.9514643" lon="4.4962869" />
+      <trkpt lat="50.9516333" lon="4.4962013" />
+      <trkpt lat="50.9517766" lon="4.4961151" />
+      <trkpt lat="50.9518206" lon="4.4960886" />
+      <trkpt lat="50.9518542" lon="4.4960061" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 243699712</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=243699712, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9465329" lon="4.4880304" />
+      <trkpt lat="50.9465836" lon="4.4880357" />
+      <trkpt lat="50.9466512" lon="4.4880733" />
+      <trkpt lat="50.9466969" lon="4.4881538" />
+      <trkpt lat="50.9467314" lon="4.4882910" />
+      <trkpt lat="50.9468101" lon="4.4885534" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kabouterpad</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=24563621, highway=footway, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9276265" lon="4.4951593" />
+      <trkpt lat="50.9276686" lon="4.4952559" />
+      <trkpt lat="50.9282622" lon="4.4964174" />
+      <trkpt lat="50.9283023" lon="4.4965035" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=24566153, highway=track, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9386686" lon="4.4945922" />
+      <trkpt lat="50.9386716" lon="4.4946560" />
+      <trkpt lat="50.9386770" lon="4.4947228" />
+      <trkpt lat="50.9386842" lon="4.4948279" />
+      <trkpt lat="50.9386909" lon="4.4949654" />
+      <trkpt lat="50.9386794" lon="4.4951902" />
+      <trkpt lat="50.9386558" lon="4.4955463" />
+      <trkpt lat="50.9386395" lon="4.4958083" />
+      <trkpt lat="50.9386331" lon="4.4959397" />
+      <trkpt lat="50.9386372" lon="4.4960836" />
+      <trkpt lat="50.9386471" lon="4.4961932" />
+      <trkpt lat="50.9386820" lon="4.4965113" />
+      <trkpt lat="50.9387581" lon="4.4971080" />
+      <trkpt lat="50.9388359" lon="4.4976235" />
+      <trkpt lat="50.9390195" lon="4.4986618" />
+      <trkpt lat="50.9391813" lon="4.4996172" />
+      <trkpt lat="50.9391869" lon="4.4997339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Collegestraat</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=24884230, highway=track, surface=dirt, tracktype=grade3, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9465236" lon="4.5034294" />
+      <trkpt lat="50.9465376" lon="4.5035143" />
+      <trkpt lat="50.9464242" lon="4.5035975" />
+      <trkpt lat="50.9462773" lon="4.5036692" />
+      <trkpt lat="50.9460877" lon="4.5037876" />
+      <trkpt lat="50.9459724" lon="4.5038867" />
+      <trkpt lat="50.9459303" lon="4.5039647" />
+      <trkpt lat="50.9459319" lon="4.5040919" />
+      <trkpt lat="50.9459998" lon="4.5042933" />
+      <trkpt lat="50.9464848" lon="4.5054719" />
+      <trkpt lat="50.9467977" lon="4.5062522" />
+      <trkpt lat="50.9470819" lon="4.5069391" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=255268010, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9383957" lon="4.4892698" />
+      <trkpt lat="50.9386301" lon="4.4921515" />
+      <trkpt lat="50.9387006" lon="4.4932529" />
+      <trkpt lat="50.9387932" lon="4.4944077" />
+      <trkpt lat="50.9387993" lon="4.4944961" />
+      <trkpt lat="50.9388048" lon="4.4945720" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Perkstichelweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=279408534, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9192085" lon="4.5101886" />
+      <trkpt lat="50.9191621" lon="4.5102558" />
+      <trkpt lat="50.9184922" lon="4.5111211" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Bergseweg voetweg 52</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=279408535, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9183087" lon="4.5107324" />
+      <trkpt lat="50.9184922" lon="4.5111211" />
+      <trkpt lat="50.9188031" lon="4.5117936" />
+      <trkpt lat="50.9191783" lon="4.5125258" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hondenbergweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=288086825, highway=track, surface=ground, tracktype=grade4, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9391869" lon="4.4997339" />
+      <trkpt lat="50.9392267" lon="4.4997110" />
+      <trkpt lat="50.9426745" lon="4.4977475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boektkerkweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=289085722, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9476228" lon="4.4963588" />
+      <trkpt lat="50.9468826" lon="4.4964649" />
+      <trkpt lat="50.9462058" lon="4.4966088" />
+      <trkpt lat="50.9456606" lon="4.4967625" />
+      <trkpt lat="50.9451298" lon="4.4968365" />
+      <trkpt lat="50.9445812" lon="4.4969429" />
+      <trkpt lat="50.9445375" lon="4.4969591" />
+      <trkpt lat="50.9437092" lon="4.4972667" />
+      <trkpt lat="50.9436020" lon="4.4973364" />
+      <trkpt lat="50.9434116" lon="4.4973577" />
+      <trkpt lat="50.9426745" lon="4.4977475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29063757</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29063757, highway=service, surface=unpaved, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.9142122" lon="4.4659311" />
+      <trkpt lat="50.9149801" lon="4.4647952" />
+      <trkpt lat="50.9151581" lon="4.4645319" />
+      <trkpt lat="50.9152829" lon="4.4641282" />
+      <trkpt lat="50.9152886" lon="4.4641025" />
+      <trkpt lat="50.9153301" lon="4.4639140" />
+      <trkpt lat="50.9154436" lon="4.4633992" />
+      <trkpt lat="50.9156514" lon="4.4623885" />
+      <trkpt lat="50.9156538" lon="4.4623768" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29063943</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29063943, highway=footway, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9176836" lon="4.4794524" />
+      <trkpt lat="50.9176727" lon="4.4795385" />
+      <trkpt lat="50.9176055" lon="4.4801100" />
+      <trkpt lat="50.9175761" lon="4.4802079" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29063996</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29063996, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9141476" lon="4.4766577" />
+      <trkpt lat="50.9145142" lon="4.4755011" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 19 - Dollageweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29064007, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9116698" lon="4.4713698" />
+      <trkpt lat="50.9116197" lon="4.4715050" />
+      <trkpt lat="50.9109483" lon="4.4740210" />
+      <trkpt lat="50.9107587" lon="4.4748592" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29065247</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29065247, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9174809" lon="4.4974798" />
+      <trkpt lat="50.9179362" lon="4.4970497" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Sneeuwklokjesweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29065338, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9224562" lon="4.5040543" />
+      <trkpt lat="50.9232756" lon="4.5032117" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29065347</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29065347, highway=path, surface=unpaved, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9207987" lon="4.5034073" />
+      <trkpt lat="50.9207311" lon="4.5034216" />
+      <trkpt lat="50.9203667" lon="4.5031739" />
+      <trkpt lat="50.9195581" lon="4.5025923" />
+      <trkpt lat="50.9195032" lon="4.5025590" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29067413</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29067413, highway=footway, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9111787" lon="4.5154721" />
+      <trkpt lat="50.9111221" lon="4.5154214" />
+      <trkpt lat="50.9110570" lon="4.5150888" />
+      <trkpt lat="50.9110407" lon="4.5150530" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 3</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29390098, highway=track, surface=earth, tracktype=grade4, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9127417" lon="4.5401976" />
+      <trkpt lat="50.9127053" lon="4.5397617" />
+      <trkpt lat="50.9128238" lon="4.5375430" />
+      <trkpt lat="50.9129867" lon="4.5353415" />
+      <trkpt lat="50.9130289" lon="4.5346865" />
+      <trkpt lat="50.9130329" lon="4.5344142" />
+      <trkpt lat="50.9130164" lon="4.5339623" />
+      <trkpt lat="50.9129941" lon="4.5336406" />
+      <trkpt lat="50.9129497" lon="4.5332105" />
+      <trkpt lat="50.9128969" lon="4.5328331" />
+      <trkpt lat="50.9128426" lon="4.5324899" />
+      <trkpt lat="50.9127832" lon="4.5321651" />
+      <trkpt lat="50.9126161" lon="4.5315313" />
+      <trkpt lat="50.9124464" lon="4.5309278" />
+      <trkpt lat="50.9123774" lon="4.5307195" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 10</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29390105, highway=track, tracktype=grade4, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9095639" lon="4.5240567" />
+      <trkpt lat="50.9094907" lon="4.5244247" />
+      <trkpt lat="50.9091947" lon="4.5257386" />
+      <trkpt lat="50.9089542" lon="4.5269620" />
+      <trkpt lat="50.9088323" lon="4.5275876" />
+      <trkpt lat="50.9087069" lon="4.5283527" />
+      <trkpt lat="50.9085920" lon="4.5292192" />
+      <trkpt lat="50.9084957" lon="4.5301447" />
+      <trkpt lat="50.9084620" lon="4.5303649" />
+      <trkpt lat="50.9084035" lon="4.5306364" />
+      <trkpt lat="50.9083213" lon="4.5309241" />
+      <trkpt lat="50.9079269" lon="4.5321431" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 29390289</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=29390289, highway=track, surface=dirt, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9188589" lon="4.5292548" />
+      <trkpt lat="50.9188581" lon="4.5292476" />
+      <trkpt lat="50.9188471" lon="4.5290749" />
+      <trkpt lat="50.9188328" lon="4.5289895" />
+      <trkpt lat="50.9187338" lon="4.5286151" />
+      <trkpt lat="50.9186241" lon="4.5281053" />
+      <trkpt lat="50.9185108" lon="4.5276209" />
+      <trkpt lat="50.9184712" lon="4.5274614" />
+      <trkpt lat="50.9184753" lon="4.5272630" />
+      <trkpt lat="50.9184932" lon="4.5268651" />
+      <trkpt lat="50.9184889" lon="4.5267309" />
+      <trkpt lat="50.9184724" lon="4.5266200" />
+      <trkpt lat="50.9184721" lon="4.5266100" />
+      <trkpt lat="50.9184669" lon="4.5265925" />
+      <trkpt lat="50.9184460" lon="4.5265223" />
+      <trkpt lat="50.9183728" lon="4.5263879" />
+      <trkpt lat="50.9179987" lon="4.5260246" />
+      <trkpt lat="50.9179156" lon="4.5258844" />
+      <trkpt lat="50.9178675" lon="4.5257650" />
+      <trkpt lat="50.9178483" lon="4.5255803" />
+      <trkpt lat="50.9178530" lon="4.5254982" />
+      <trkpt lat="50.9178733" lon="4.5253967" />
+      <trkpt lat="50.9179105" lon="4.5253144" />
+      <trkpt lat="50.9179569" lon="4.5252368" />
+      <trkpt lat="50.9180264" lon="4.5251884" />
+      <trkpt lat="50.9182927" lon="4.5251133" />
+      <trkpt lat="50.9183385" lon="4.5250742" />
+      <trkpt lat="50.9183620" lon="4.5250127" />
+      <trkpt lat="50.9183806" lon="4.5249262" />
+      <trkpt lat="50.9184901" lon="4.5241039" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Karstraatweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=303836949, highway=track, tracktype=grade3, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9168854" lon="4.4852569" />
+      <trkpt lat="50.9171061" lon="4.4861501" />
+      <trkpt lat="50.9172233" lon="4.4865578" />
+      <trkpt lat="50.9174063" lon="4.4871882" />
+      <trkpt lat="50.9174266" lon="4.4872632" />
+      <trkpt lat="50.9175363" lon="4.4876772" />
+      <trkpt lat="50.9177322" lon="4.4884102" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 31</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=30710586, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.8867550" lon="4.5169163" />
+      <trkpt lat="50.8867609" lon="4.5168731" />
+      <trkpt lat="50.8867911" lon="4.5166537" />
+      <trkpt lat="50.8868481" lon="4.5164853" />
+      <trkpt lat="50.8896557" lon="4.5111126" />
+      <trkpt lat="50.8899949" lon="4.5107206" />
+      <trkpt lat="50.8903175" lon="4.5103280" />
+      <trkpt lat="50.8904291" lon="4.5101717" />
+      <trkpt lat="50.8904826" lon="4.5100967" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30883230</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=30883230, highway=service, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9204610" lon="4.4636565" />
+      <trkpt lat="50.9205259" lon="4.4636180" />
+      <trkpt lat="50.9205290" lon="4.4635049" />
+      <trkpt lat="50.9204764" lon="4.4634300" />
+      <trkpt lat="50.9200988" lon="4.4631964" />
+      <trkpt lat="50.9199941" lon="4.4630920" />
+      <trkpt lat="50.9186227" lon="4.4619877" />
+      <trkpt lat="50.9176947" lon="4.4613003" />
+      <trkpt lat="50.9167532" lon="4.4606451" />
+      <trkpt lat="50.9166866" lon="4.4606345" />
+      <trkpt lat="50.9166253" lon="4.4606585" />
+      <trkpt lat="50.9165661" lon="4.4607037" />
+      <trkpt lat="50.9165061" lon="4.4607784" />
+      <trkpt lat="50.9164504" lon="4.4609314" />
+      <trkpt lat="50.9163960" lon="4.4610956" />
+      <trkpt lat="50.9163286" lon="4.4612403" />
+      <trkpt lat="50.9162235" lon="4.4613837" />
+      <trkpt lat="50.9161469" lon="4.4614905" />
+      <trkpt lat="50.9158687" lon="4.4621532" />
+      <trkpt lat="50.9158314" lon="4.4622861" />
+      <trkpt lat="50.9157670" lon="4.4622849" />
+      <trkpt lat="50.9157548" lon="4.4622957" />
+      <trkpt lat="50.9156538" lon="4.4623768" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 30883231</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=30883231, highway=track, surface=unpaved, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.9202106" lon="4.4636363" />
+      <trkpt lat="50.9203531" lon="4.4636588" />
+      <trkpt lat="50.9204610" lon="4.4636565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 10 - Lijsterlaan</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=30883236, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9137382" lon="4.4763355" />
+      <trkpt lat="50.9141476" lon="4.4766577" />
+      <trkpt lat="50.9142736" lon="4.4767644" />
+      <trkpt lat="50.9144209" lon="4.4768845" />
+      <trkpt lat="50.9145894" lon="4.4770139" />
+      <trkpt lat="50.9148244" lon="4.4771911" />
+      <trkpt lat="50.9148944" lon="4.4772428" />
+      <trkpt lat="50.9149070" lon="4.4772524" />
+      <trkpt lat="50.9149398" lon="4.4772787" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31023782</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31023782, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9147350" lon="4.4728628" />
+      <trkpt lat="50.9147690" lon="4.4728510" />
+      <trkpt lat="50.9147989" lon="4.4728160" />
+      <trkpt lat="50.9148158" lon="4.4727691" />
+      <trkpt lat="50.9148199" lon="4.4727391" />
+      <trkpt lat="50.9148180" lon="4.4726946" />
+      <trkpt lat="50.9147998" lon="4.4726370" />
+      <trkpt lat="50.9147770" lon="4.4726068" />
+      <trkpt lat="50.9147493" lon="4.4725907" />
+      <trkpt lat="50.9147283" lon="4.4725887" />
+      <trkpt lat="50.9146997" lon="4.4725995" />
+      <trkpt lat="50.9146660" lon="4.4726403" />
+      <trkpt lat="50.9146519" lon="4.4726815" />
+      <trkpt lat="50.9146473" lon="4.4727281" />
+      <trkpt lat="50.9146596" lon="4.4727963" />
+      <trkpt lat="50.9146696" lon="4.4728143" />
+      <trkpt lat="50.9146796" lon="4.4728326" />
+      <trkpt lat="50.9147063" lon="4.4728558" />
+      <trkpt lat="50.9147350" lon="4.4728628" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31096330</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31096330, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9183155" lon="4.4729767" />
+      <trkpt lat="50.9182642" lon="4.4726565" />
+      <trkpt lat="50.9182479" lon="4.4725676" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Burgdreef</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31096331, highway=track, surface=compacted, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.9183447" lon="4.4712613" />
+      <trkpt lat="50.9172365" lon="4.4728188" />
+      <trkpt lat="50.9170362" lon="4.4730976" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Heilig Kruisdreef</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31096332, highway=track, surface=fine_gravel, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9183447" lon="4.4712613" />
+      <trkpt lat="50.9185729" lon="4.4725211" />
+      <trkpt lat="50.9186167" lon="4.4727685" />
+      <trkpt lat="50.9193079" lon="4.4766091" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31096333</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31096333, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9185729" lon="4.4725211" />
+      <trkpt lat="50.9182642" lon="4.4726565" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 13</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31096335, highway=track, surface=gravel, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9199051" lon="4.4799293" />
+      <trkpt lat="50.9207694" lon="4.4803124" />
+      <trkpt lat="50.9210381" lon="4.4804106" />
+      <trkpt lat="50.9212694" lon="4.4804685" />
+      <trkpt lat="50.9219189" lon="4.4812849" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31096336</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31096336, highway=track, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9175761" lon="4.4802079" />
+      <trkpt lat="50.9169345" lon="4.4815034" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Buurtweg 15 - Vogelzang</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31096337, highway=track, surface=fine_gravel, tracktype=grade3, bicycle=yes, foot=yes, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9169345" lon="4.4815034" />
+      <trkpt lat="50.9169968" lon="4.4815114" />
+      <trkpt lat="50.9171483" lon="4.4816608" />
+      <trkpt lat="50.9173324" lon="4.4818100" />
+      <trkpt lat="50.9174466" lon="4.4819070" />
+      <trkpt lat="50.9178102" lon="4.4822465" />
+      <trkpt lat="50.9180268" lon="4.4824633" />
+      <trkpt lat="50.9181013" lon="4.4825408" />
+      <trkpt lat="50.9182434" lon="4.4826619" />
+      <trkpt lat="50.9183348" lon="4.4827036" />
+      <trkpt lat="50.9186818" lon="4.4825173" />
+      <trkpt lat="50.9188616" lon="4.4823998" />
+      <trkpt lat="50.9189717" lon="4.4823455" />
+      <trkpt lat="50.9190697" lon="4.4823143" />
+      <trkpt lat="50.9191201" lon="4.4823142" />
+      <trkpt lat="50.9192826" lon="4.4823259" />
+      <trkpt lat="50.9194969" lon="4.4823806" />
+      <trkpt lat="50.9200108" lon="4.4826662" />
+      <trkpt lat="50.9201115" lon="4.4827222" />
+      <trkpt lat="50.9202631" lon="4.4828065" />
+      <trkpt lat="50.9203971" lon="4.4828845" />
+      <trkpt lat="50.9206010" lon="4.4830136" />
+      <trkpt lat="50.9210828" lon="4.4834233" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 311803039</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=311803039, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9147111" lon="4.4719343" />
+      <trkpt lat="50.9147344" lon="4.4719802" />
+      <trkpt lat="50.9147010" lon="4.4720518" />
+      <trkpt lat="50.9146843" lon="4.4721499" />
+      <trkpt lat="50.9146821" lon="4.4722825" />
+      <trkpt lat="50.9146792" lon="4.4724071" />
+      <trkpt lat="50.9146625" lon="4.4724945" />
+      <trkpt lat="50.9146575" lon="4.4725476" />
+      <trkpt lat="50.9146997" lon="4.4725995" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31261486, highway=track, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9238753" lon="4.4904644" />
+      <trkpt lat="50.9238632" lon="4.4904514" />
+      <trkpt lat="50.9237881" lon="4.4903793" />
+      <trkpt lat="50.9237028" lon="4.4903102" />
+      <trkpt lat="50.9236206" lon="4.4902411" />
+      <trkpt lat="50.9235717" lon="4.4901950" />
+      <trkpt lat="50.9235271" lon="4.4901508" />
+      <trkpt lat="50.9234890" lon="4.4901035" />
+      <trkpt lat="50.9234081" lon="4.4899792" />
+      <trkpt lat="50.9230905" lon="4.4894191" />
+      <trkpt lat="50.9228542" lon="4.4889993" />
+      <trkpt lat="50.9228087" lon="4.4889101" />
+      <trkpt lat="50.9227746" lon="4.4888229" />
+      <trkpt lat="50.9227399" lon="4.4887004" />
+      <trkpt lat="50.9227213" lon="4.4886007" />
+      <trkpt lat="50.9227093" lon="4.4884760" />
+      <trkpt lat="50.9226982" lon="4.4883359" />
+      <trkpt lat="50.9226861" lon="4.4882084" />
+      <trkpt lat="50.9226705" lon="4.4881155" />
+      <trkpt lat="50.9226308" lon="4.4879702" />
+      <trkpt lat="50.9225841" lon="4.4878483" />
+      <trkpt lat="50.9225310" lon="4.4877315" />
+      <trkpt lat="50.9224750" lon="4.4876227" />
+      <trkpt lat="50.9224361" lon="4.4875650" />
+      <trkpt lat="50.9223956" lon="4.4875167" />
+      <trkpt lat="50.9223618" lon="4.4874765" />
+      <trkpt lat="50.9223038" lon="4.4874215" />
+      <trkpt lat="50.9222532" lon="4.4873813" />
+      <trkpt lat="50.9221425" lon="4.4873077" />
+      <trkpt lat="50.9215896" lon="4.4870379" />
+      <trkpt lat="50.9214157" lon="4.4869206" />
+      <trkpt lat="50.9213261" lon="4.4868502" />
+      <trkpt lat="50.9212171" lon="4.4867476" />
+      <trkpt lat="50.9209434" lon="4.4864789" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31261490</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31261490, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9187699" lon="4.4957927" />
+      <trkpt lat="50.9187118" lon="4.4959367" />
+      <trkpt lat="50.9183987" lon="4.4966154" />
+      <trkpt lat="50.9183544" lon="4.4967221" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Elfenpad</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31342964, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9293848" lon="4.4929705" />
+      <trkpt lat="50.9294344" lon="4.4930632" />
+      <trkpt lat="50.9297356" lon="4.4936405" />
+      <trkpt lat="50.9300150" lon="4.4942117" />
+      <trkpt lat="50.9300497" lon="4.4942699" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31342980</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31342980, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9281794" lon="4.5118843" />
+      <trkpt lat="50.9281399" lon="4.5119575" />
+      <trkpt lat="50.9277904" lon="4.5126465" />
+      <trkpt lat="50.9277244" lon="4.5127767" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31342983</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31342983, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9277303" lon="4.5141391" />
+      <trkpt lat="50.9277846" lon="4.5140286" />
+      <trkpt lat="50.9280879" lon="4.5134371" />
+      <trkpt lat="50.9281391" lon="4.5133372" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31343223</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31343223, highway=footway, surface=unpaved, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9280144" lon="4.5192585" />
+      <trkpt lat="50.9277311" lon="4.5189226" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31343224</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31343224, highway=footway, surface=unpaved, access=permissive</desc>
+    <trkseg>
+      <trkpt lat="50.9268551" lon="4.5193837" />
+      <trkpt lat="50.9268960" lon="4.5193452" />
+      <trkpt lat="50.9272817" lon="4.5189650" />
+      <trkpt lat="50.9273858" lon="4.5189317" />
+      <trkpt lat="50.9274303" lon="4.5189305" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31344494</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31344494, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9263209" lon="4.5160533" />
+      <trkpt lat="50.9263537" lon="4.5159935" />
+      <trkpt lat="50.9266170" lon="4.5154640" />
+      <trkpt lat="50.9266530" lon="4.5154472" />
+      <trkpt lat="50.9269546" lon="4.5148577" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Fazantenpad</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31344499, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9249449" lon="4.5109152" />
+      <trkpt lat="50.9255122" lon="4.5096790" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Tulpenpad</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31344507, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9226444" lon="4.5067703" />
+      <trkpt lat="50.9226763" lon="4.5067071" />
+      <trkpt lat="50.9228163" lon="4.5064221" />
+      <trkpt lat="50.9231136" lon="4.5057940" />
+      <trkpt lat="50.9231897" lon="4.5057063" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31344515</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31344515, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9222057" lon="4.5034829" />
+      <trkpt lat="50.9221546" lon="4.5035395" />
+      <trkpt lat="50.9216991" lon="4.5040218" />
+      <trkpt lat="50.9212676" lon="4.5044412" />
+      <trkpt lat="50.9212240" lon="4.5044861" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31464032</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31464032, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9210283" lon="4.5249395" />
+      <trkpt lat="50.9209053" lon="4.5252358" />
+      <trkpt lat="50.9208062" lon="4.5254732" />
+      <trkpt lat="50.9207360" lon="4.5256725" />
+      <trkpt lat="50.9206840" lon="4.5258659" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31466742</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31466742, highway=track, surface=gravel, tracktype=grade1</desc>
+    <trkseg>
+      <trkpt lat="50.9236758" lon="4.5164478" />
+      <trkpt lat="50.9237172" lon="4.5165070" />
+      <trkpt lat="50.9237899" lon="4.5166880" />
+      <trkpt lat="50.9240269" lon="4.5173527" />
+      <trkpt lat="50.9240476" lon="4.5174249" />
+      <trkpt lat="50.9240368" lon="4.5175306" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Perkweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31466744, highway=path, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9203143" lon="4.5050038" />
+      <trkpt lat="50.9202280" lon="4.5051221" />
+      <trkpt lat="50.9195643" lon="4.5060392" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Perkstichelweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31466745, highway=path, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9205923" lon="4.5086607" />
+      <trkpt lat="50.9206440" lon="4.5086276" />
+      <trkpt lat="50.9208323" lon="4.5084165" />
+      <trkpt lat="50.9208460" lon="4.5084092" />
+      <trkpt lat="50.9208606" lon="4.5084066" />
+      <trkpt lat="50.9209224" lon="4.5084191" />
+      <trkpt lat="50.9209500" lon="4.5084269" />
+      <trkpt lat="50.9209652" lon="4.5084247" />
+      <trkpt lat="50.9209780" lon="4.5084180" />
+      <trkpt lat="50.9209916" lon="4.5084050" />
+      <trkpt lat="50.9210054" lon="4.5083812" />
+      <trkpt lat="50.9212762" lon="4.5078303" />
+      <trkpt lat="50.9213053" lon="4.5078595" />
+      <trkpt lat="50.9213890" lon="4.5077735" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenveldweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31466746, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9228647" lon="4.5119000" />
+      <trkpt lat="50.9225655" lon="4.5123846" />
+      <trkpt lat="50.9224057" lon="4.5126363" />
+      <trkpt lat="50.9218131" lon="4.5132138" />
+      <trkpt lat="50.9215008" lon="4.5136969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31466777</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31466777, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9083185" lon="4.5092399" />
+      <trkpt lat="50.9083347" lon="4.5092876" />
+      <trkpt lat="50.9083451" lon="4.5093174" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31665986</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31665986, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9182714" lon="4.5069887" />
+      <trkpt lat="50.9184651" lon="4.5073558" />
+      <trkpt lat="50.9186860" lon="4.5071045" />
+      <trkpt lat="50.9194764" lon="4.5072081" />
+      <trkpt lat="50.9199023" lon="4.5066817" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31666493</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31666493, highway=track, surface=gravel, tracktype=grade1, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9124603" lon="4.5129837" />
+      <trkpt lat="50.9117017" lon="4.5118933" />
+      <trkpt lat="50.9116187" lon="4.5117602" />
+      <trkpt lat="50.9115870" lon="4.5117093" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31666716</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31666716, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9080937" lon="4.5148548" />
+      <trkpt lat="50.9082354" lon="4.5160245" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kazeweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31667546, highway=footway, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9090657" lon="4.5224125" />
+      <trkpt lat="50.9090505" lon="4.5223192" />
+      <trkpt lat="50.9090350" lon="4.5222341" />
+      <trkpt lat="50.9076500" lon="4.5204613" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vanhammeweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31667547, highway=track, surface=ground, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9076500" lon="4.5204613" />
+      <trkpt lat="50.9076871" lon="4.5203844" />
+      <trkpt lat="50.9078426" lon="4.5198816" />
+      <trkpt lat="50.9080747" lon="4.5194804" />
+      <trkpt lat="50.9081749" lon="4.5193072" />
+      <trkpt lat="50.9085585" lon="4.5186442" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kazeweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31745144, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9076500" lon="4.5204613" />
+      <trkpt lat="50.9075617" lon="4.5204185" />
+      <trkpt lat="50.9074685" lon="4.5203705" />
+      <trkpt lat="50.9073365" lon="4.5202674" />
+      <trkpt lat="50.9067900" lon="4.5198556" />
+      <trkpt lat="50.9062719" lon="4.5195216" />
+      <trkpt lat="50.9061254" lon="4.5194199" />
+      <trkpt lat="50.9058316" lon="4.5190499" />
+      <trkpt lat="50.9057395" lon="4.5189408" />
+      <trkpt lat="50.9055381" lon="4.5187020" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 31745145</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31745145, highway=footway, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9073365" lon="4.5202674" />
+      <trkpt lat="50.9072877" lon="4.5204055" />
+      <trkpt lat="50.9072619" lon="4.5204764" />
+      <trkpt lat="50.9070945" lon="4.5209348" />
+      <trkpt lat="50.9068997" lon="4.5215346" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kazeweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31745147, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9055381" lon="4.5187020" />
+      <trkpt lat="50.9048995" lon="4.5178165" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Warandeweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31745155, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9000062" lon="4.5145389" />
+      <trkpt lat="50.9001162" lon="4.5150258" />
+      <trkpt lat="50.9006142" lon="4.5160467" />
+      <trkpt lat="50.9007026" lon="4.5162199" />
+      <trkpt lat="50.9010221" lon="4.5167810" />
+      <trkpt lat="50.9012192" lon="4.5171503" />
+      <trkpt lat="50.9013115" lon="4.5173221" />
+      <trkpt lat="50.9013720" lon="4.5174277" />
+      <trkpt lat="50.9014117" lon="4.5174850" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Peperstraat - Buurtweg 1</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=31745159, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9013945" lon="4.5402253" />
+      <trkpt lat="50.9013798" lon="4.5400835" />
+      <trkpt lat="50.9012483" lon="4.5386340" />
+      <trkpt lat="50.9011161" lon="4.5376484" />
+      <trkpt lat="50.9011107" lon="4.5370819" />
+      <trkpt lat="50.9010890" lon="4.5361721" />
+      <trkpt lat="50.9009416" lon="4.5317932" />
+      <trkpt lat="50.9009116" lon="4.5310707" />
+      <trkpt lat="50.9008562" lon="4.5300438" />
+      <trkpt lat="50.9008866" lon="4.5297047" />
+      <trkpt lat="50.9009328" lon="4.5293513" />
+      <trkpt lat="50.9009556" lon="4.5291250" />
+      <trkpt lat="50.9009675" lon="4.5290083" />
+      <trkpt lat="50.9009838" lon="4.5288598" />
+      <trkpt lat="50.9010890" lon="4.5283529" />
+      <trkpt lat="50.9011810" lon="4.5277950" />
+      <trkpt lat="50.9012199" lon="4.5272610" />
+      <trkpt lat="50.9012297" lon="4.5265934" />
+      <trkpt lat="50.9012048" lon="4.5257994" />
+      <trkpt lat="50.9012531" lon="4.5248766" />
+      <trkpt lat="50.9012433" lon="4.5248052" />
+      <trkpt lat="50.9012097" lon="4.5247417" />
+      <trkpt lat="50.9010545" lon="4.5245416" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 321459441</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=321459441, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9184522" lon="4.5065247" />
+      <trkpt lat="50.9186072" lon="4.5066386" />
+      <trkpt lat="50.9193868" lon="4.5057048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 35275255</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=35275255, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9436618" lon="4.4871007" />
+      <trkpt lat="50.9440891" lon="4.4870663" />
+      <trkpt lat="50.9443054" lon="4.4885426" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerselaerestraat</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=35275261, highway=track, surface=ground, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9441178" lon="4.4926875" />
+      <trkpt lat="50.9440775" lon="4.4926534" />
+      <trkpt lat="50.9437898" lon="4.4925446" />
+      <trkpt lat="50.9433865" lon="4.4923803" />
+      <trkpt lat="50.9426821" lon="4.4921008" />
+      <trkpt lat="50.9422586" lon="4.4919344" />
+      <trkpt lat="50.9418523" lon="4.4917794" />
+      <trkpt lat="50.9410411" lon="4.4913187" />
+      <trkpt lat="50.9396498" lon="4.4904048" />
+      <trkpt lat="50.9383957" lon="4.4892698" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Robynspachthofweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=35276944, highway=path, surface=unpaved, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9156449" lon="4.4749797" />
+      <trkpt lat="50.9155878" lon="4.4749848" />
+      <trkpt lat="50.9155394" lon="4.4750778" />
+      <trkpt lat="50.9154891" lon="4.4751893" />
+      <trkpt lat="50.9152396" lon="4.4761797" />
+      <trkpt lat="50.9152265" lon="4.4762344" />
+      <trkpt lat="50.9149200" lon="4.4772023" />
+      <trkpt lat="50.9148944" lon="4.4772428" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 370344287</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=370344287, highway=track, tracktype=grade3, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9177322" lon="4.4884102" />
+      <trkpt lat="50.9177345" lon="4.4884464" />
+      <trkpt lat="50.9177356" lon="4.4884614" />
+      <trkpt lat="50.9177345" lon="4.4884786" />
+      <trkpt lat="50.9175720" lon="4.4889771" />
+      <trkpt lat="50.9175568" lon="4.4890219" />
+      <trkpt lat="50.9175442" lon="4.4890506" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Zoetwaterweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=370470439, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9151903" lon="4.5200234" />
+      <trkpt lat="50.9158679" lon="4.5210925" />
+      <trkpt lat="50.9159189" lon="4.5211719" />
+      <trkpt lat="50.9164124" lon="4.5218959" />
+      <trkpt lat="50.9167889" lon="4.5222519" />
+      <trkpt lat="50.9169686" lon="4.5230167" />
+      <trkpt lat="50.9178359" lon="4.5236124" />
+      <trkpt lat="50.9178555" lon="4.5236253" />
+      <trkpt lat="50.9181455" lon="4.5238228" />
+      <trkpt lat="50.9184114" lon="4.5239980" />
+      <trkpt lat="50.9184976" lon="4.5240499" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meulekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=375972564, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9577427" lon="4.5081413" />
+      <trkpt lat="50.9576607" lon="4.5082682" />
+      <trkpt lat="50.9575595" lon="4.5085079" />
+      <trkpt lat="50.9575367" lon="4.5085869" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 390590168</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=390590168, highway=service, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9148107" lon="4.5073004" />
+      <trkpt lat="50.9147802" lon="4.5072558" />
+      <trkpt lat="50.9145837" lon="4.5069681" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391538123</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391538123, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9518064" lon="4.5108693" />
+      <trkpt lat="50.9519609" lon="4.5108457" />
+      <trkpt lat="50.9522282" lon="4.5106582" />
+      <trkpt lat="50.9524283" lon="4.5105545" />
+      <trkpt lat="50.9527620" lon="4.5104876" />
+      <trkpt lat="50.9528872" lon="4.5104417" />
+      <trkpt lat="50.9530065" lon="4.5104043" />
+      <trkpt lat="50.9531553" lon="4.5103665" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391538126</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391538126, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9519396" lon="4.5115386" />
+      <trkpt lat="50.9524180" lon="4.5110627" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391538339</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391538339, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9534318" lon="4.5090990" />
+      <trkpt lat="50.9537775" lon="4.5101328" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391538896</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391538896, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9576075" lon="4.5086309" />
+      <trkpt lat="50.9572426" lon="4.5096983" />
+      <trkpt lat="50.9570236" lon="4.5101298" />
+      <trkpt lat="50.9567710" lon="4.5107951" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391642932</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391642932, highway=track, surface=grass, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9547312" lon="4.4901645" />
+      <trkpt lat="50.9549034" lon="4.4876674" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391643057</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391643057, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9559149" lon="4.4995602" />
+      <trkpt lat="50.9563114" lon="4.4994258" />
+      <trkpt lat="50.9566731" lon="4.4993179" />
+      <trkpt lat="50.9569357" lon="4.5000845" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391643853</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391643853, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9575240" lon="4.4976739" />
+      <trkpt lat="50.9575245" lon="4.4977452" />
+      <trkpt lat="50.9575361" lon="4.4993062" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391649656</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391649656, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9515878" lon="4.5024202" />
+      <trkpt lat="50.9516299" lon="4.5024869" />
+      <trkpt lat="50.9516772" lon="4.5028666" />
+      <trkpt lat="50.9516881" lon="4.5029400" />
+      <trkpt lat="50.9517024" lon="4.5031481" />
+      <trkpt lat="50.9517519" lon="4.5033688" />
+      <trkpt lat="50.9518292" lon="4.5038551" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391653825</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391653825, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9511946" lon="4.5056040" />
+      <trkpt lat="50.9507226" lon="4.5058562" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391653967</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391653967, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9507226" lon="4.5058562" />
+      <trkpt lat="50.9506653" lon="4.5058890" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391653968</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391653968, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9506653" lon="4.5058890" />
+      <trkpt lat="50.9505874" lon="4.5059363" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391656669</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391656669, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9495362" lon="4.5092885" />
+      <trkpt lat="50.9487086" lon="4.5069448" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391946408</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391946408, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9486351" lon="4.5136701" />
+      <trkpt lat="50.9489305" lon="4.5141351" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391946409</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391946409, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9489305" lon="4.5141351" />
+      <trkpt lat="50.9488442" lon="4.5143998" />
+      <trkpt lat="50.9493101" lon="4.5157772" />
+      <trkpt lat="50.9494824" lon="4.5163737" />
+      <trkpt lat="50.9495687" lon="4.5166726" />
+      <trkpt lat="50.9495859" lon="4.5167445" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391946660</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391946660, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9493951" lon="4.5136469" />
+      <trkpt lat="50.9497601" lon="4.5142558" />
+      <trkpt lat="50.9502795" lon="4.5152591" />
+      <trkpt lat="50.9503437" lon="4.5155067" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391947091</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391947091, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9485298" lon="4.5172381" />
+      <trkpt lat="50.9485697" lon="4.5173671" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391947328</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391947328, highway=path, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9485697" lon="4.5173671" />
+      <trkpt lat="50.9490851" lon="4.5169686" />
+      <trkpt lat="50.9492078" lon="4.5169236" />
+      <trkpt lat="50.9496289" lon="4.5168727" />
+      <trkpt lat="50.9500858" lon="4.5168756" />
+      <trkpt lat="50.9506056" lon="4.5169275" />
+      <trkpt lat="50.9506398" lon="4.5169321" />
+      <trkpt lat="50.9507286" lon="4.5169438" />
+      <trkpt lat="50.9507888" lon="4.5169541" />
+      <trkpt lat="50.9510795" lon="4.5169977" />
+      <trkpt lat="50.9512290" lon="4.5169919" />
+      <trkpt lat="50.9513999" lon="4.5169758" />
+      <trkpt lat="50.9514576" lon="4.5169804" />
+      <trkpt lat="50.9515055" lon="4.5169680" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391948094</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391948094, highway=path, surface=ground</desc>
+    <trkseg>
+      <trkpt lat="50.9485697" lon="4.5173671" />
+      <trkpt lat="50.9481995" lon="4.5176937" />
+      <trkpt lat="50.9477765" lon="4.5181072" />
+      <trkpt lat="50.9474103" lon="4.5184818" />
+      <trkpt lat="50.9472328" lon="4.5185837" />
+      <trkpt lat="50.9469061" lon="4.5186616" />
+      <trkpt lat="50.9467249" lon="4.5186886" />
+      <trkpt lat="50.9462094" lon="4.5186467" />
+      <trkpt lat="50.9459356" lon="4.5186047" />
+      <trkpt lat="50.9453843" lon="4.5183889" />
+      <trkpt lat="50.9447574" lon="4.5181881" />
+      <trkpt lat="50.9441910" lon="4.5180413" />
+      <trkpt lat="50.9439039" lon="4.5179784" />
+      <trkpt lat="50.9438374" lon="4.5179889" />
+      <trkpt lat="50.9438135" lon="4.5180432" />
+      <trkpt lat="50.9437551" lon="4.5180346" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>De Voetweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391948095, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9483064" lon="4.5174498" />
+      <trkpt lat="50.9482637" lon="4.5173511" />
+      <trkpt lat="50.9481939" lon="4.5171264" />
+      <trkpt lat="50.9480598" lon="4.5167758" />
+      <trkpt lat="50.9479975" lon="4.5166379" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391948096</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391948096, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9479975" lon="4.5166379" />
+      <trkpt lat="50.9478785" lon="4.5163609" />
+      <trkpt lat="50.9474228" lon="4.5155007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391948097</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391948097, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9486351" lon="4.5136701" />
+      <trkpt lat="50.9474228" lon="4.5155007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391948098</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391948098, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9488442" lon="4.5143998" />
+      <trkpt lat="50.9485173" lon="4.5155597" />
+      <trkpt lat="50.9484073" lon="4.5158654" />
+      <trkpt lat="50.9479975" lon="4.5166379" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391948099</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391948099, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9474228" lon="4.5155007" />
+      <trkpt lat="50.9470639" lon="4.5160401" />
+      <trkpt lat="50.9470180" lon="4.5161347" />
+      <trkpt lat="50.9472565" lon="4.5167969" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391949364</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391949364, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9463802" lon="4.5147097" />
+      <trkpt lat="50.9468334" lon="4.5158710" />
+      <trkpt lat="50.9470180" lon="4.5161347" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391949400</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391949400, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9449740" lon="4.5118880" />
+      <trkpt lat="50.9459040" lon="4.5138081" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391949607</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391949607, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9485697" lon="4.5173671" />
+      <trkpt lat="50.9486096" lon="4.5175104" />
+      <trkpt lat="50.9486765" lon="4.5175281" />
+      <trkpt lat="50.9488518" lon="4.5173779" />
+      <trkpt lat="50.9490160" lon="4.5172719" />
+      <trkpt lat="50.9492220" lon="4.5171835" />
+      <trkpt lat="50.9492721" lon="4.5172454" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391953766</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391953766, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9441404" lon="4.5041139" />
+      <trkpt lat="50.9439140" lon="4.5034312" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391953767</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391953767, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9417971" lon="4.5061158" />
+      <trkpt lat="50.9414536" lon="4.5053145" />
+      <trkpt lat="50.9411866" lon="4.5046695" />
+      <trkpt lat="50.9408307" lon="4.5037397" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Molenweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391954352, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9392267" lon="4.4997110" />
+      <trkpt lat="50.9398170" lon="4.5018899" />
+      <trkpt lat="50.9401535" lon="4.5030558" />
+      <trkpt lat="50.9404936" lon="4.5040918" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Pastorieweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391957243, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9362040" lon="4.4964023" />
+      <trkpt lat="50.9367684" lon="4.4963244" />
+      <trkpt lat="50.9371440" lon="4.4962078" />
+      <trkpt lat="50.9373938" lon="4.4961320" />
+      <trkpt lat="50.9375934" lon="4.4960666" />
+      <trkpt lat="50.9381142" lon="4.4958887" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boektkerkweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391957244, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9381142" lon="4.4958887" />
+      <trkpt lat="50.9382146" lon="4.4962336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Boektkerkweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391957245, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9382146" lon="4.4962336" />
+      <trkpt lat="50.9382269" lon="4.4962459" />
+      <trkpt lat="50.9383089" lon="4.4962130" />
+      <trkpt lat="50.9385383" lon="4.4961221" />
+      <trkpt lat="50.9386372" lon="4.4960836" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391957357</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391957357, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9362657" lon="4.4967182" />
+      <trkpt lat="50.9366097" lon="4.4982050" />
+      <trkpt lat="50.9361120" lon="4.4985459" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391958680</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391958680, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9392619" lon="4.4863906" />
+      <trkpt lat="50.9392599" lon="4.4861411" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391960070</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391960070, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9345225" lon="4.4786029" />
+      <trkpt lat="50.9345709" lon="4.4785520" />
+      <trkpt lat="50.9347022" lon="4.4783729" />
+      <trkpt lat="50.9349875" lon="4.4777508" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391960548</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391960548, highway=service, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9319139" lon="4.4864644" />
+      <trkpt lat="50.9327046" lon="4.4860474" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391963912</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391963912, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9290703" lon="4.4877742" />
+      <trkpt lat="50.9290070" lon="4.4878154" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391964005</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391964005, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9289686" lon="4.4878439" />
+      <trkpt lat="50.9289614" lon="4.4871938" />
+      <trkpt lat="50.9289445" lon="4.4860190" />
+      <trkpt lat="50.9289614" lon="4.4851607" />
+      <trkpt lat="50.9287749" lon="4.4848493" />
+      <trkpt lat="50.9278259" lon="4.4832651" />
+      <trkpt lat="50.9274089" lon="4.4825691" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391967733</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391967733, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9274405" lon="4.4825371" />
+      <trkpt lat="50.9274832" lon="4.4824896" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391969004</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391969004, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9275134" lon="4.4824582" />
+      <trkpt lat="50.9270873" lon="4.4810634" />
+      <trkpt lat="50.9270652" lon="4.4809044" />
+      <trkpt lat="50.9270432" lon="4.4807040" />
+      <trkpt lat="50.9270134" lon="4.4804611" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Wagemansbosvoetweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391969377, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9274089" lon="4.4825691" />
+      <trkpt lat="50.9261478" lon="4.4837256" />
+      <trkpt lat="50.9251538" lon="4.4846372" />
+      <trkpt lat="50.9249523" lon="4.4848527" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Keyenberghsvoetweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391972300, highway=path, surface=grass</desc>
+    <trkseg>
+      <trkpt lat="50.9275134" lon="4.4824582" />
+      <trkpt lat="50.9279839" lon="4.4819847" />
+      <trkpt lat="50.9284155" lon="4.4824795" />
+      <trkpt lat="50.9293177" lon="4.4838138" />
+      <trkpt lat="50.9299248" lon="4.4834692" />
+      <trkpt lat="50.9304455" lon="4.4840214" />
+      <trkpt lat="50.9309356" lon="4.4835664" />
+      <trkpt lat="50.9317446" lon="4.4834504" />
+      <trkpt lat="50.9317640" lon="4.4834818" />
+      <trkpt lat="50.9321697" lon="4.4834443" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Veldekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391974793, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9223618" lon="4.4874765" />
+      <trkpt lat="50.9223292" lon="4.4873209" />
+      <trkpt lat="50.9223055" lon="4.4872056" />
+      <trkpt lat="50.9222869" lon="4.4870540" />
+      <trkpt lat="50.9222772" lon="4.4869159" />
+      <trkpt lat="50.9222713" lon="4.4867878" />
+      <trkpt lat="50.9222552" lon="4.4865055" />
+      <trkpt lat="50.9222346" lon="4.4861364" />
+      <trkpt lat="50.9222121" lon="4.4860057" />
+      <trkpt lat="50.9221217" lon="4.4856928" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Oudebosweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391974794, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9237566" lon="4.4839249" />
+      <trkpt lat="50.9239495" lon="4.4838829" />
+      <trkpt lat="50.9240943" lon="4.4837390" />
+      <trkpt lat="50.9241535" lon="4.4836925" />
+      <trkpt lat="50.9242453" lon="4.4836069" />
+      <trkpt lat="50.9243110" lon="4.4835525" />
+      <trkpt lat="50.9244024" lon="4.4834899" />
+      <trkpt lat="50.9244239" lon="4.4835429" />
+      <trkpt lat="50.9245106" lon="4.4837390" />
+      <trkpt lat="50.9246080" lon="4.4840450" />
+      <trkpt lat="50.9247177" lon="4.4842851" />
+      <trkpt lat="50.9248306" lon="4.4845603" />
+      <trkpt lat="50.9249036" lon="4.4847077" />
+      <trkpt lat="50.9249523" lon="4.4848527" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleine Veldekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391974795, highway=path, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9221217" lon="4.4856928" />
+      <trkpt lat="50.9220714" lon="4.4855071" />
+      <trkpt lat="50.9220063" lon="4.4852187" />
+      <trkpt lat="50.9218545" lon="4.4845723" />
+      <trkpt lat="50.9218334" lon="4.4845046" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 391977519</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=391977519, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9308860" lon="4.4931155" />
+      <trkpt lat="50.9308511" lon="4.4931595" />
+      <trkpt lat="50.9308316" lon="4.4932463" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 392144079</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=392144079, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9182799" lon="4.5001509" />
+      <trkpt lat="50.9177669" lon="4.5006476" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 392144978</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=392144978, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9160571" lon="4.5100801" />
+      <trkpt lat="50.9164088" lon="4.5107413" />
+      <trkpt lat="50.9166706" lon="4.5111158" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 392145457</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=392145457, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9107836" lon="4.5173364" />
+      <trkpt lat="50.9103917" lon="4.5174924" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 392146427</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=392146427, highway=track, surface=dirt</desc>
+    <trkseg>
+      <trkpt lat="50.9052032" lon="4.5134323" />
+      <trkpt lat="50.9047857" lon="4.5123590" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 392146962</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=392146962, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9019833" lon="4.5215607" />
+      <trkpt lat="50.9012640" lon="4.5215390" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 392147379</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=392147379, highway=track, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9067225" lon="4.5237708" />
+      <trkpt lat="50.9066574" lon="4.5250366" />
+      <trkpt lat="50.9066738" lon="4.5252059" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 392147381</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=392147381, highway=track, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9079597" lon="4.5239340" />
+      <trkpt lat="50.9079571" lon="4.5244790" />
+      <trkpt lat="50.9079396" lon="4.5251196" />
+      <trkpt lat="50.9079097" lon="4.5254636" />
+      <trkpt lat="50.9078299" lon="4.5259935" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 392147382</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=392147382, highway=track, surface=dirt, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9106288" lon="4.5263290" />
+      <trkpt lat="50.9104363" lon="4.5278191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 40730571</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40730571, highway=track, surface=fine_gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9353838" lon="4.5080635" />
+      <trkpt lat="50.9351550" lon="4.5092637" />
+      <trkpt lat="50.9349480" lon="4.5102955" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meuterweg voetweg 25</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40730572, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9349480" lon="4.5102955" />
+      <trkpt lat="50.9345585" lon="4.5123332" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 40730574</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40730574, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9345289" lon="4.5125079" />
+      <trkpt lat="50.9343560" lon="4.5133977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kleinenvoetweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40730920, highway=track, surface=ground, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9399117" lon="4.5121363" />
+      <trkpt lat="50.9399505" lon="4.5120534" />
+      <trkpt lat="50.9400372" lon="4.5118536" />
+      <trkpt lat="50.9401646" lon="4.5115612" />
+      <trkpt lat="50.9404993" lon="4.5108256" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Lillebeekstraat buurtweg 17</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40730921, highway=track, surface=gravel, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9400578" lon="4.5123774" />
+      <trkpt lat="50.9400040" lon="4.5125572" />
+      <trkpt lat="50.9398438" lon="4.5132431" />
+      <trkpt lat="50.9396843" lon="4.5137337" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hondenbergweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40730922, highway=track, surface=ground, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9361400" lon="4.5025351" />
+      <trkpt lat="50.9364370" lon="4.5022493" />
+      <trkpt lat="50.9391869" lon="4.4997339" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Hoofdbosweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40732868, highway=track, surface=dirt, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9573444" lon="4.5084481" />
+      <trkpt lat="50.9572754" lon="4.5086038" />
+      <trkpt lat="50.9569644" lon="4.5089486" />
+      <trkpt lat="50.9560770" lon="4.5099419" />
+      <trkpt lat="50.9559151" lon="4.5101204" />
+      <trkpt lat="50.9554464" lon="4.5106915" />
+      <trkpt lat="50.9552843" lon="4.5108648" />
+      <trkpt lat="50.9547766" lon="4.5114326" />
+      <trkpt lat="50.9540041" lon="4.5123163" />
+      <trkpt lat="50.9533374" lon="4.5130726" />
+      <trkpt lat="50.9529179" lon="4.5135443" />
+      <trkpt lat="50.9521953" lon="4.5143555" />
+      <trkpt lat="50.9520737" lon="4.5144250" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meuterweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40732869, highway=track, surface=ground, tracktype=grade4</desc>
+    <trkseg>
+      <trkpt lat="50.9375978" lon="4.5047270" />
+      <trkpt lat="50.9359921" lon="4.5072083" />
+      <trkpt lat="50.9358107" lon="4.5074709" />
+      <trkpt lat="50.9356346" lon="4.5077433" />
+      <trkpt lat="50.9354767" lon="4.5081528" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meulekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=40734475, highway=path, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9593727" lon="4.5052447" />
+      <trkpt lat="50.9593665" lon="4.5052843" />
+      <trkpt lat="50.9593696" lon="4.5053765" />
+      <trkpt lat="50.9593634" lon="4.5054945" />
+      <trkpt lat="50.9593432" lon="4.5056081" />
+      <trkpt lat="50.9593008" lon="4.5057493" />
+      <trkpt lat="50.9592178" lon="4.5059647" />
+      <trkpt lat="50.9590829" lon="4.5062672" />
+      <trkpt lat="50.9589116" lon="4.5066932" />
+      <trkpt lat="50.9588051" lon="4.5069311" />
+      <trkpt lat="50.9587551" lon="4.5070170" />
+      <trkpt lat="50.9586917" lon="4.5071064" />
+      <trkpt lat="50.9585618" lon="4.5072663" />
+      <trkpt lat="50.9583515" lon="4.5075037" />
+      <trkpt lat="50.9582181" lon="4.5076381" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 41082511</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=41082511, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9342604" lon="4.4971861" />
+      <trkpt lat="50.9336582" lon="4.4973897" />
+      <trkpt lat="50.9336136" lon="4.4974420" />
+      <trkpt lat="50.9335601" lon="4.4975166" />
+      <trkpt lat="50.9332414" lon="4.4975760" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Groenegrachtweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=41082514, highway=track, surface=ground, tracktype=grade3, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9453754" lon="4.5031996" />
+      <trkpt lat="50.9453120" lon="4.5030601" />
+      <trkpt lat="50.9447509" lon="4.5022126" />
+      <trkpt lat="50.9443614" lon="4.5016198" />
+      <trkpt lat="50.9439025" lon="4.5009345" />
+      <trkpt lat="50.9437783" lon="4.5007561" />
+      <trkpt lat="50.9435304" lon="4.5004060" />
+      <trkpt lat="50.9433950" lon="4.5000983" />
+      <trkpt lat="50.9433291" lon="4.4998404" />
+      <trkpt lat="50.9426745" lon="4.4977475" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Voetweg 44 - Bundersweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=41425229, highway=footway, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9560937" lon="4.4975660" />
+      <trkpt lat="50.9565572" lon="4.4974617" />
+      <trkpt lat="50.9567008" lon="4.4974294" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 41579456</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=41579456, highway=track, surface=unpaved, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9518064" lon="4.5108693" />
+      <trkpt lat="50.9518346" lon="4.5110154" />
+      <trkpt lat="50.9519074" lon="4.5114230" />
+      <trkpt lat="50.9519396" lon="4.5115386" />
+      <trkpt lat="50.9521318" lon="4.5122277" />
+      <trkpt lat="50.9521897" lon="4.5124829" />
+      <trkpt lat="50.9522320" lon="4.5127171" />
+      <trkpt lat="50.9522549" lon="4.5129537" />
+      <trkpt lat="50.9522511" lon="4.5131912" />
+      <trkpt lat="50.9522313" lon="4.5134624" />
+      <trkpt lat="50.9521963" lon="4.5137524" />
+      <trkpt lat="50.9521494" lon="4.5140653" />
+      <trkpt lat="50.9520737" lon="4.5144250" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 419455790</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=419455790, highway=track, surface=grass, tracktype=grade5</desc>
+    <trkseg>
+      <trkpt lat="50.9593727" lon="4.5052447" />
+      <trkpt lat="50.9593182" lon="4.5050974" />
+      <trkpt lat="50.9592663" lon="4.5049862" />
+      <trkpt lat="50.9591939" lon="4.5048791" />
+      <trkpt lat="50.9590734" lon="4.5047569" />
+      <trkpt lat="50.9589414" lon="4.5046318" />
+      <trkpt lat="50.9588796" lon="4.5045087" />
+      <trkpt lat="50.9587512" lon="4.5042190" />
+      <trkpt lat="50.9586329" lon="4.5039239" />
+      <trkpt lat="50.9585248" lon="4.5037255" />
+      <trkpt lat="50.9583761" lon="4.5035699" />
+      <trkpt lat="50.9581261" lon="4.5033982" />
+      <trkpt lat="50.9578963" lon="4.5032373" />
+      <trkpt lat="50.9577105" lon="4.5030710" />
+      <trkpt lat="50.9575595" lon="4.5028745" />
+      <trkpt lat="50.9575179" lon="4.5026740" />
+      <trkpt lat="50.9574854" lon="4.5025131" />
+      <trkpt lat="50.9574570" lon="4.5023093" />
+      <trkpt lat="50.9574401" lon="4.5018426" />
+      <trkpt lat="50.9574570" lon="4.5016119" />
+      <trkpt lat="50.9575280" lon="4.5013007" />
+      <trkpt lat="50.9576868" lon="4.5007911" />
+      <trkpt lat="50.9577882" lon="4.5004478" />
+      <trkpt lat="50.9578760" lon="4.5000455" />
+      <trkpt lat="50.9579064" lon="4.4997987" />
+      <trkpt lat="50.9579402" lon="4.4993535" />
+      <trkpt lat="50.9579537" lon="4.4989619" />
+      <trkpt lat="50.9579639" lon="4.4985434" />
+      <trkpt lat="50.9579607" lon="4.4979067" />
+      <trkpt lat="50.9579699" lon="4.4977979" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 41957421</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=41957421, highway=track, surface=ground, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8966672" lon="4.5208429" />
+      <trkpt lat="50.8965975" lon="4.5208018" />
+      <trkpt lat="50.8964518" lon="4.5207582" />
+      <trkpt lat="50.8961066" lon="4.5206735" />
+      <trkpt lat="50.8955966" lon="4.5205361" />
+      <trkpt lat="50.8945831" lon="4.5202829" />
+      <trkpt lat="50.8929503" lon="4.5193121" />
+      <trkpt lat="50.8920786" lon="4.5190566" />
+      <trkpt lat="50.8894030" lon="4.5183597" />
+      <trkpt lat="50.8877940" lon="4.5178694" />
+      <trkpt lat="50.8869889" lon="4.5174417" />
+      <trkpt lat="50.8869490" lon="4.5174682" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 41957422</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=41957422, highway=track, surface=ground, tracktype=grade4, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.8961871" lon="4.5187672" />
+      <trkpt lat="50.8961074" lon="4.5188402" />
+      <trkpt lat="50.8955110" lon="4.5194666" />
+      <trkpt lat="50.8945831" lon="4.5202829" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 46774003</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=46774003, highway=track, surface=unpaved, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9404993" lon="4.5108256" />
+      <trkpt lat="50.9408438" lon="4.5114243" />
+      <trkpt lat="50.9411298" lon="4.5119605" />
+      <trkpt lat="50.9414845" lon="4.5126146" />
+      <trkpt lat="50.9416689" lon="4.5129604" />
+      <trkpt lat="50.9417208" lon="4.5131217" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 483481329</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=483481329, highway=path, foot=designated, access=private</desc>
+    <trkseg>
+      <trkpt lat="50.9116540" lon="4.4649550" />
+      <trkpt lat="50.9117177" lon="4.4649689" />
+      <trkpt lat="50.9126662" lon="4.4650834" />
+      <trkpt lat="50.9127257" lon="4.4650138" />
+      <trkpt lat="50.9127781" lon="4.4648970" />
+      <trkpt lat="50.9128134" lon="4.4648342" />
+      <trkpt lat="50.9128956" lon="4.4648095" />
+      <trkpt lat="50.9129593" lon="4.4647982" />
+      <trkpt lat="50.9130060" lon="4.4646837" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 493443029</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=493443029, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9099730" lon="4.4774798" />
+      <trkpt lat="50.9099118" lon="4.4774942" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558562915</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=558562915, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9147774" lon="4.4831373" />
+      <trkpt lat="50.9149077" lon="4.4834524" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558562917</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=558562917, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9151400" lon="4.4827754" />
+      <trkpt lat="50.9152694" lon="4.4830824" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558562918</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=558562918, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9144585" lon="4.4829028" />
+      <trkpt lat="50.9145294" lon="4.4828794" />
+      <trkpt lat="50.9145644" lon="4.4828865" />
+      <trkpt lat="50.9146331" lon="4.4828190" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 558562919</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=558562919, highway=footway, surface=compacted</desc>
+    <trkseg>
+      <trkpt lat="50.9156167" lon="4.4822828" />
+      <trkpt lat="50.9156730" lon="4.4822553" />
+      <trkpt lat="50.9157239" lon="4.4822304" />
+      <trkpt lat="50.9157797" lon="4.4822032" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563488145</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=563488145, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9240368" lon="4.5175306" />
+      <trkpt lat="50.9240331" lon="4.5175561" />
+      <trkpt lat="50.9240339" lon="4.5176232" />
+      <trkpt lat="50.9240474" lon="4.5178217" />
+      <trkpt lat="50.9240855" lon="4.5179477" />
+      <trkpt lat="50.9241404" lon="4.5180631" />
+      <trkpt lat="50.9241819" lon="4.5181207" />
+      <trkpt lat="50.9242217" lon="4.5181763" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563490173</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=563490173, highway=service, surface=fine_gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9321877" lon="4.4955979" />
+      <trkpt lat="50.9322997" lon="4.4957096" />
+      <trkpt lat="50.9324785" lon="4.4956606" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 563490174</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=563490174, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9324785" lon="4.4956606" />
+      <trkpt lat="50.9326138" lon="4.4955811" />
+      <trkpt lat="50.9327199" lon="4.4960347" />
+      <trkpt lat="50.9327699" lon="4.4960555" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 627543412</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=627543412, highway=path, surface=compacted, bicycle=yes, foot=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9195032" lon="4.5025590" />
+      <trkpt lat="50.9194865" lon="4.5025501" />
+      <trkpt lat="50.9194475" lon="4.5025398" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 650765551</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765551, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9435348" lon="4.4863392" />
+      <trkpt lat="50.9436618" lon="4.4871007" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kardinaal Goossensstraat</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765552, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9393049" lon="4.4879469" />
+      <trkpt lat="50.9395057" lon="4.4894816" />
+      <trkpt lat="50.9396498" lon="4.4904048" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 650765553</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765553, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9393049" lon="4.4879469" />
+      <trkpt lat="50.9392619" lon="4.4863906" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerselaerestraat</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765554, highway=track, surface=ground, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9383957" lon="4.4892698" />
+      <trkpt lat="50.9382447" lon="4.4891162" />
+      <trkpt lat="50.9377197" lon="4.4884406" />
+      <trkpt lat="50.9375309" lon="4.4882177" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Kerselaerestraat</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765555, highway=track, surface=ground, tracktype=grade2, bicycle=yes, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9375309" lon="4.4882177" />
+      <trkpt lat="50.9374189" lon="4.4880782" />
+      <trkpt lat="50.9372978" lon="4.4879534" />
+      <trkpt lat="50.9371544" lon="4.4878435" />
+      <trkpt lat="50.9368751" lon="4.4876776" />
+      <trkpt lat="50.9367247" lon="4.4876005" />
+      <trkpt lat="50.9365747" lon="4.4875120" />
+      <trkpt lat="50.9364216" lon="4.4874085" />
+      <trkpt lat="50.9362802" lon="4.4873018" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 650765562</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765562, highway=track, surface=gravel, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9227499" lon="4.4825558" />
+      <trkpt lat="50.9220549" lon="4.4840795" />
+      <trkpt lat="50.9219458" lon="4.4843021" />
+      <trkpt lat="50.9218625" lon="4.4844416" />
+      <trkpt lat="50.9218334" lon="4.4845046" />
+      <trkpt lat="50.9217919" lon="4.4846039" />
+      <trkpt lat="50.9217154" lon="4.4847688" />
+      <trkpt lat="50.9215958" lon="4.4850330" />
+      <trkpt lat="50.9214242" lon="4.4854125" />
+      <trkpt lat="50.9209434" lon="4.4864789" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vogelzang</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765563, highway=track, surface=gravel, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9228146" lon="4.4823686" />
+      <trkpt lat="50.9227499" lon="4.4825558" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765564, highway=footway, surface=unpaved, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9251612" lon="4.4922303" />
+      <trkpt lat="50.9251202" lon="4.4921810" />
+      <trkpt lat="50.9250810" lon="4.4921325" />
+      <trkpt lat="50.9249927" lon="4.4920250" />
+      <trkpt lat="50.9247660" lon="4.4917487" />
+      <trkpt lat="50.9246636" lon="4.4915973" />
+      <trkpt lat="50.9244674" lon="4.4913013" />
+      <trkpt lat="50.9242539" lon="4.4909894" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 650765565</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765565, highway=track, surface=gravel, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9209434" lon="4.4864789" />
+      <trkpt lat="50.9196137" lon="4.4893561" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 650765567</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765567, highway=track, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9168854" lon="4.4852569" />
+      <trkpt lat="50.9164458" lon="4.4835739" />
+      <trkpt lat="50.9163447" lon="4.4831771" />
+      <trkpt lat="50.9163037" lon="4.4830231" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 650765571</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650765571, highway=footway, surface=gravel</desc>
+    <trkseg>
+      <trkpt lat="50.9162689" lon="4.4780196" />
+      <trkpt lat="50.9164517" lon="4.4775376" />
+      <trkpt lat="50.9164854" lon="4.4775109" />
+      <trkpt lat="50.9167776" lon="4.4776544" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 650766894</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650766894, highway=footway, surface=gravel, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9174594" lon="4.4779671" />
+      <trkpt lat="50.9175133" lon="4.4771964" />
+      <trkpt lat="50.9175662" lon="4.4767374" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Vogelzang</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=650976677, highway=track, surface=gravel, tracktype=grade2, access=destination</desc>
+    <trkseg>
+      <trkpt lat="50.9219189" lon="4.4812849" />
+      <trkpt lat="50.9222187" lon="4.4816444" />
+      <trkpt lat="50.9224548" lon="4.4819330" />
+      <trkpt lat="50.9228146" lon="4.4823686" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Collegestraat</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=651037113, highway=track, surface=dirt, tracktype=grade3, foot=yes, access=agricultural</desc>
+    <trkseg>
+      <trkpt lat="50.9470819" lon="4.5069391" />
+      <trkpt lat="50.9471072" lon="4.5070002" />
+      <trkpt lat="50.9473537" lon="4.5076758" />
+      <trkpt lat="50.9477393" lon="4.5087294" />
+      <trkpt lat="50.9478263" lon="4.5089958" />
+      <trkpt lat="50.9478906" lon="4.5092296" />
+      <trkpt lat="50.9478945" lon="4.5093210" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Meulekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=651037313, highway=track, surface=compacted, tracktype=grade2</desc>
+    <trkseg>
+      <trkpt lat="50.9582181" lon="4.5076381" />
+      <trkpt lat="50.9580201" lon="4.5078526" />
+      <trkpt lat="50.9577427" lon="4.5081413" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 651772632</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=651772632, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9147455" lon="4.5073048" />
+      <trkpt lat="50.9147306" lon="4.5073260" />
+      <trkpt lat="50.9146459" lon="4.5074458" />
+      <trkpt lat="50.9142956" lon="4.5079307" />
+      <trkpt lat="50.9135696" lon="4.5089796" />
+      <trkpt lat="50.9129700" lon="4.5098115" />
+      <trkpt lat="50.9129351" lon="4.5098607" />
+      <trkpt lat="50.9126253" lon="4.5102988" />
+      <trkpt lat="50.9124229" lon="4.5105641" />
+      <trkpt lat="50.9118355" lon="4.5113150" />
+      <trkpt lat="50.9116527" lon="4.5115486" />
+      <trkpt lat="50.9115645" lon="4.5116649" />
+      <trkpt lat="50.9115158" lon="4.5117249" />
+      <trkpt lat="50.9113727" lon="4.5119016" />
+      <trkpt lat="50.9112618" lon="4.5120075" />
+      <trkpt lat="50.9112213" lon="4.5120361" />
+      <trkpt lat="50.9112044" lon="4.5121287" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 655301945</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=655301945, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9255922" lon="4.4821027" />
+      <trkpt lat="50.9255580" lon="4.4821473" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Veldekensweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=750024922, highway=footway, surface=compacted, bicycle=yes</desc>
+    <trkseg>
+      <trkpt lat="50.9242539" lon="4.4909894" />
+      <trkpt lat="50.9240623" lon="4.4907246" />
+      <trkpt lat="50.9238753" lon="4.4904644" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 758973524</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=758973524, highway=path, bicycle=designated, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9112044" lon="4.5121287" />
+      <trkpt lat="50.9112802" lon="4.5121407" />
+      <trkpt lat="50.9113035" lon="4.5121173" />
+      <trkpt lat="50.9114186" lon="4.5120075" />
+      <trkpt lat="50.9115655" lon="4.5118261" />
+      <trkpt lat="50.9116187" lon="4.5117602" />
+      <trkpt lat="50.9117038" lon="4.5116480" />
+      <trkpt lat="50.9118869" lon="4.5114140" />
+      <trkpt lat="50.9124782" lon="4.5106586" />
+      <trkpt lat="50.9126780" lon="4.5103962" />
+      <trkpt lat="50.9129892" lon="4.5099561" />
+      <trkpt lat="50.9130235" lon="4.5099077" />
+      <trkpt lat="50.9136188" lon="4.5090819" />
+      <trkpt lat="50.9136244" lon="4.5090739" />
+      <trkpt lat="50.9143471" lon="4.5080505" />
+      <trkpt lat="50.9147001" lon="4.5075410" />
+      <trkpt lat="50.9147872" lon="4.5074168" />
+      <trkpt lat="50.9148334" lon="4.5073446" />
+      <trkpt lat="50.9148586" lon="4.5073099" />
+      <trkpt lat="50.9151986" lon="4.5068241" />
+      <trkpt lat="50.9152251" lon="4.5067881" />
+      <trkpt lat="50.9152684" lon="4.5067155" />
+      <trkpt lat="50.9153193" lon="4.5066303" />
+      <trkpt lat="50.9153299" lon="4.5065540" />
+      <trkpt lat="50.9153157" lon="4.5064889" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 768550765</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=768550765, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9224488" lon="4.4747502" />
+      <trkpt lat="50.9228107" lon="4.4756294" />
+      <trkpt lat="50.9228524" lon="4.4756657" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 792730600</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=792730600, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9158463" lon="4.4656243" />
+      <trkpt lat="50.9158331" lon="4.4656617" />
+      <trkpt lat="50.9158161" lon="4.4657037" />
+      <trkpt lat="50.9158051" lon="4.4657364" />
+      <trkpt lat="50.9157941" lon="4.4657691" />
+      <trkpt lat="50.9157999" lon="4.4657971" />
+      <trkpt lat="50.9158044" lon="4.4658322" />
+      <trkpt lat="50.9157992" lon="4.4658672" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 792730601</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=792730601, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9157661" lon="4.4659466" />
+      <trkpt lat="50.9157447" lon="4.4659828" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 793066119</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=793066119, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9151207" lon="4.4637027" />
+      <trkpt lat="50.9151410" lon="4.4637154" />
+      <trkpt lat="50.9151721" lon="4.4637593" />
+      <trkpt lat="50.9152012" lon="4.4638032" />
+      <trkpt lat="50.9152391" lon="4.4638487" />
+      <trkpt lat="50.9152551" lon="4.4638872" />
+      <trkpt lat="50.9153027" lon="4.4639072" />
+      <trkpt lat="50.9153301" lon="4.4639140" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 793066144</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=793066144, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9160155" lon="4.4615135" />
+      <trkpt lat="50.9159579" lon="4.4616945" />
+      <trkpt lat="50.9158592" lon="4.4619431" />
+      <trkpt lat="50.9157794" lon="4.4621289" />
+      <trkpt lat="50.9157594" lon="4.4621717" />
+      <trkpt lat="50.9157513" lon="4.4622141" />
+      <trkpt lat="50.9157548" lon="4.4622957" />
+      <trkpt lat="50.9157543" lon="4.4623360" />
+      <trkpt lat="50.9157565" lon="4.4623873" />
+      <trkpt lat="50.9157619" lon="4.4624324" />
+      <trkpt lat="50.9157638" lon="4.4624483" />
+      <trkpt lat="50.9157738" lon="4.4624890" />
+      <trkpt lat="50.9158001" lon="4.4625182" />
+      <trkpt lat="50.9158904" lon="4.4625811" />
+      <trkpt lat="50.9160048" lon="4.4626563" />
+      <trkpt lat="50.9162095" lon="4.4628076" />
+      <trkpt lat="50.9162737" lon="4.4628615" />
+      <trkpt lat="50.9162910" lon="4.4628668" />
+      <trkpt lat="50.9162809" lon="4.4628182" />
+      <trkpt lat="50.9162759" lon="4.4627200" />
+      <trkpt lat="50.9162780" lon="4.4626977" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 793066157</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=793066157, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9147350" lon="4.4728628" />
+      <trkpt lat="50.9147302" lon="4.4728898" />
+      <trkpt lat="50.9147314" lon="4.4729252" />
+      <trkpt lat="50.9147414" lon="4.4729482" />
+      <trkpt lat="50.9147838" lon="4.4729747" />
+      <trkpt lat="50.9148730" lon="4.4730136" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 838901397</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=838901397, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9266805" lon="4.4876417" />
+      <trkpt lat="50.9266178" lon="4.4875997" />
+      <trkpt lat="50.9265188" lon="4.4875355" />
+      <trkpt lat="50.9263871" lon="4.4877030" />
+      <trkpt lat="50.9260860" lon="4.4880467" />
+      <trkpt lat="50.9260728" lon="4.4880618" />
+      <trkpt lat="50.9260415" lon="4.4880677" />
+      <trkpt lat="50.9260319" lon="4.4880613" />
+      <trkpt lat="50.9260200" lon="4.4880316" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 850545949</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=850545949, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9224223" lon="4.4775299" />
+      <trkpt lat="50.9223880" lon="4.4775284" />
+      <trkpt lat="50.9222969" lon="4.4775614" />
+      <trkpt lat="50.9222243" lon="4.4775261" />
+      <trkpt lat="50.9218455" lon="4.4767247" />
+      <trkpt lat="50.9217877" lon="4.4765422" />
+      <trkpt lat="50.9217783" lon="4.4764472" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323677</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323677, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9148196" lon="4.4719537" />
+      <trkpt lat="50.9148180" lon="4.4718530" />
+      <trkpt lat="50.9148313" lon="4.4717576" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323678</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323678, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9147344" lon="4.4719802" />
+      <trkpt lat="50.9147914" lon="4.4719135" />
+      <trkpt lat="50.9148180" lon="4.4718530" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323680</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323680, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9146792" lon="4.4724071" />
+      <trkpt lat="50.9146567" lon="4.4723514" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323681</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323681, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9149796" lon="4.4724191" />
+      <trkpt lat="50.9150517" lon="4.4723253" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323682</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323682, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9149311" lon="4.4724754" />
+      <trkpt lat="50.9149796" lon="4.4724191" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323683</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323683, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9147998" lon="4.4726370" />
+      <trkpt lat="50.9148362" lon="4.4725921" />
+      <trkpt lat="50.9149311" lon="4.4724754" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323685</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323685, highway=path, surface=dirt, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9183695" lon="4.4711264" />
+      <trkpt lat="50.9183970" lon="4.4711861" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323686</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323686, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9166724" lon="4.4662394" />
+      <trkpt lat="50.9167485" lon="4.4663534" />
+      <trkpt lat="50.9167776" lon="4.4664134" />
+      <trkpt lat="50.9168426" lon="4.4664610" />
+      <trkpt lat="50.9169395" lon="4.4665503" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323687</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323687, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9169395" lon="4.4665503" />
+      <trkpt lat="50.9171462" lon="4.4666402" />
+      <trkpt lat="50.9172475" lon="4.4666210" />
+      <trkpt lat="50.9173478" lon="4.4666605" />
+      <trkpt lat="50.9174896" lon="4.4667718" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323688</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323688, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9170752" lon="4.4677364" />
+      <trkpt lat="50.9169955" lon="4.4676898" />
+      <trkpt lat="50.9168403" lon="4.4674835" />
+      <trkpt lat="50.9166368" lon="4.4672074" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323693</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323693, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9182326" lon="4.4651242" />
+      <trkpt lat="50.9181986" lon="4.4652444" />
+      <trkpt lat="50.9181092" lon="4.4654373" />
+      <trkpt lat="50.9174896" lon="4.4667718" />
+      <trkpt lat="50.9173752" lon="4.4670543" />
+      <trkpt lat="50.9171037" lon="4.4676717" />
+      <trkpt lat="50.9170752" lon="4.4677364" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323694</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323694, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9170752" lon="4.4677364" />
+      <trkpt lat="50.9167568" lon="4.4684656" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 857323697</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=857323697, highway=path, foot=designated</desc>
+    <trkseg>
+      <trkpt lat="50.9189087" lon="4.4634791" />
+      <trkpt lat="50.9189029" lon="4.4635290" />
+      <trkpt lat="50.9188533" lon="4.4637806" />
+      <trkpt lat="50.9184396" lon="4.4647124" />
+      <trkpt lat="50.9182326" lon="4.4651242" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 878930640</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=878930640, highway=path, surface=unpaved</desc>
+    <trkseg>
+      <trkpt lat="50.9206840" lon="4.5258659" />
+      <trkpt lat="50.9206895" lon="4.5260105" />
+      <trkpt lat="50.9207369" lon="4.5263336" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 940667031</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=940667031, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9308957" lon="4.4897107" />
+      <trkpt lat="50.9308479" lon="4.4897381" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 961066129</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=961066129, highway=track, surface=gravel, tracktype=grade3</desc>
+    <trkseg>
+      <trkpt lat="50.9468101" lon="4.4885534" />
+      <trkpt lat="50.9468654" lon="4.4888066" />
+      <trkpt lat="50.9469199" lon="4.4890094" />
+      <trkpt lat="50.9473267" lon="4.4907140" />
+      <trkpt lat="50.9476416" lon="4.4920176" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Schoolmeestersweg</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=96571429, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9057244" lon="4.5233055" />
+      <trkpt lat="50.9057543" lon="4.5232425" />
+      <trkpt lat="50.9060164" lon="4.5229198" />
+      <trkpt lat="50.9060985" lon="4.5227736" />
+      <trkpt lat="50.9061722" lon="4.5226148" />
+      <trkpt lat="50.9062469" lon="4.5224380" />
+      <trkpt lat="50.9063061" lon="4.5222722" />
+      <trkpt lat="50.9065359" lon="4.5216331" />
+      <trkpt lat="50.9066164" lon="4.5214257" />
+      <trkpt lat="50.9066259" lon="4.5213651" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 98854323</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=98854323, highway=track</desc>
+    <trkseg>
+      <trkpt lat="50.9177669" lon="4.5006476" />
+      <trkpt lat="50.9178074" lon="4.5011277" />
+      <trkpt lat="50.9178260" lon="4.5016105" />
+      <trkpt lat="50.9178396" lon="4.5018814" />
+    </trkseg>
+  </trk>
+  <trk>
+    <name>Way 998987428</name>
+    <desc>gemeente=Steenokkerzeel, osm_way_id=998987428, highway=path</desc>
+    <trkseg>
+      <trkpt lat="50.9103501" lon="4.5117834" />
+      <trkpt lat="50.9103167" lon="4.5118283" />
+      <trkpt lat="50.9101551" lon="4.5119372" />
+    </trkseg>
+  </trk>
+</gpx>
