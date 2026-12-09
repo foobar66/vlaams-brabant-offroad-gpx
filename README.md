@@ -32,3 +32,5 @@ Geen externe Python-packages vereist (enkel de standaardbibliotheek).
 - **Scripts (`*.py`)**: beschikbaar onder de [MIT License](LICENSE).
 - **GPX-data (`gpx/`)**: kaartgegevens © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), beschikbaar onder de [Open Database License (ODbL 1.0)](https://opendatacommons.org/licenses/odbl/).
 
+> **Opmerking:** De GPX-bestanden zijn automatisch gegenereerd op basis van OpenStreetMap en bevatten ook voetwegen en paden waar fietsen mogelijk niet toegestaan is (bv. `bicycle=no`). Respecteer ter plaatse altijd de lokale verkeersborden, toegangsregels en natuurbeheerregels.
+
